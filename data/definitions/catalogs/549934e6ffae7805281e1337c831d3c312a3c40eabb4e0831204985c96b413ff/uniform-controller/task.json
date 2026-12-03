@@ -1,0 +1,736 @@
+{
+  "id": "uniform-controller",
+  "title": "Observation-uniform finite-memory controller synthesis and checking",
+  "cases": [
+    {
+      "id": "root-1-odd-selfloop-synth-2",
+      "kind": "feature",
+      "requirement": "held-manual-core",
+      "stdin": "5 1 1 1 2 0 1 1 1",
+      "stdout": "0"
+    },
+    {
+      "id": "root-1-odd-selfloop-check",
+      "kind": "feature",
+      "requirement": "held-manual-core",
+      "stdin": "6 1 1 1 0 1 1 1 1 0 0",
+      "stdout": "2 1 0 0 1 0 0"
+    },
+    {
+      "id": "root-2-even-selfloop-synth-1",
+      "kind": "feature",
+      "requirement": "held-manual-core",
+      "stdin": "5 1 1 1 1 0 0 1 1",
+      "stdout": "1 1 0 0"
+    },
+    {
+      "id": "root-2-even-selfloop-check",
+      "kind": "feature",
+      "requirement": "held-manual-core",
+      "stdin": "6 1 1 1 0 0 1 1 1 0 0",
+      "stdout": "1"
+    },
+    {
+      "id": "root-3-conflicting-initials-synth-1",
+      "kind": "feature",
+      "requirement": "held-manual-core",
+      "stdin": "5 2 1 3 1 0 0 1 0 0 0 0 2",
+      "stdout": "0"
+    },
+    {
+      "id": "root-3-conflicting-initials-check",
+      "kind": "feature",
+      "requirement": "held-manual-core",
+      "stdin": "6 2 1 3 0 0 1 0 0 0 0 2 1 0 0",
+      "stdout": "0 1 1 0"
+    },
+    {
+      "id": "root-4-same-observation-constant-one-synth-1",
+      "kind": "feature",
+      "requirement": "held-manual-core",
+      "stdin": "5 2 1 1 1 0 1 1 2 0 2 2 1",
+      "stdout": "1 1 1 0"
+    },
+    {
+      "id": "root-4-same-observation-constant-one-synth-2",
+      "kind": "feature",
+      "requirement": "held-manual-core",
+      "stdin": "5 2 1 1 2 0 1 1 2 0 2 2 1",
+      "stdout": "1 1 1 0"
+    },
+    {
+      "id": "root-4-same-observation-constant-one-check",
+      "kind": "feature",
+      "requirement": "held-manual-core",
+      "stdin": "6 2 1 1 0 1 1 2 0 2 2 1 1 0 0",
+      "stdout": "2 1 0 0 1 0 0"
+    },
+    {
+      "id": "root-5-two-memory-required-synth-1",
+      "kind": "feature",
+      "requirement": "held-manual-core",
+      "stdin": "5 3 1 1 1 0 0 2 4 0 2 4 1 0 3 4 4",
+      "stdout": "0"
+    },
+    {
+      "id": "root-6-even-whole-scc-odd-subcycle-synth-1",
+      "kind": "feature",
+      "requirement": "held-manual-core",
+      "stdin": "5 2 1 1 1 0 4 3 0 0 3 3 0",
+      "stdout": "0"
+    },
+    {
+      "id": "root-6-even-whole-scc-odd-subcycle-synth-2",
+      "kind": "feature",
+      "requirement": "held-manual-core",
+      "stdin": "5 2 1 1 2 0 4 3 0 0 3 3 0",
+      "stdout": "0"
+    },
+    {
+      "id": "root-7-finite-odd-prefix-synth-1",
+      "kind": "feature",
+      "requirement": "held-manual-core",
+      "stdin": "5 2 1 1 1 0 5 2 0 0 2 2 0",
+      "stdout": "1 1 0 0"
+    },
+    {
+      "id": "root-7-finite-odd-prefix-synth-2",
+      "kind": "feature",
+      "requirement": "held-manual-core",
+      "stdin": "5 2 1 1 2 0 5 2 0 0 2 2 0",
+      "stdout": "1 1 0 0"
+    },
+    {
+      "id": "root-3-singleton-zero",
+      "kind": "feature",
+      "requirement": "held-manual-core",
+      "stdin": "5 2 1 1 1 0 0 1 0 0 0 0 2",
+      "stdout": "1 1 0 0"
+    },
+    {
+      "id": "root-3-singleton-one",
+      "kind": "feature",
+      "requirement": "held-manual-core",
+      "stdin": "5 2 1 2 1 0 0 1 0 0 0 0 2",
+      "stdout": "1 1 1 0"
+    },
+    {
+      "id": "root-5-direct-constant-zero-loses",
+      "kind": "feature",
+      "requirement": "held-manual-core",
+      "stdin": "6 3 1 1 0 0 2 4 0 2 4 1 0 3 4 4 1 0 0",
+      "stdout": "2 3 0 0 1 0 2 0 1 2 0"
+    },
+    {
+      "id": "author-successor-observation-update",
+      "kind": "feature",
+      "requirement": "held-manual-core",
+      "stdin": "6 4 2 1 0 0 2 0 1 0 8 4 0 2 4 4 0 3 8 8 2 0 0 0 1 0 1 0 0",
+      "stdout": "1"
+    },
+    {
+      "id": "author-finite-even-prefix-odd-loop",
+      "kind": "feature",
+      "requirement": "held-manual-core",
+      "stdin": "6 2 1 1 0 4 2 0 0 3 2 0 1 0 0",
+      "stdout": "2 2 0 0 1 0 1 1 0"
+    },
+    {
+      "id": "cycle-choice-0",
+      "kind": "feature",
+      "requirement": "cycle-priority-observation-interaction",
+      "stdin": "5 3 1 5 1 0 0 2 1 0 1 4 2 0 2 1 4",
+      "stdout": "1 1 0 0"
+    },
+    {
+      "id": "cycle-choice-1",
+      "kind": "feature",
+      "requirement": "cycle-priority-observation-interaction",
+      "stdin": "5 4 2 9 2 0 1 2 1 1 2 4 2 0 3 8 4 1 4 1 8",
+      "stdout": "1 1 0 0 0 0"
+    },
+    {
+      "id": "cycle-choice-2",
+      "kind": "feature",
+      "requirement": "cycle-priority-observation-interaction",
+      "stdin": "5 5 3 17 1 0 2 2 1 1 3 4 2 2 4 8 4 0 5 16 8 1 0 1 16",
+      "stdout": "1 1 0 0 1 0 0 0"
+    },
+    {
+      "id": "cycle-choice-3",
+      "kind": "feature",
+      "requirement": "cycle-priority-observation-interaction",
+      "stdin": "5 6 1 33 2 0 3 2 1 0 4 4 2 0 5 8 4 0 0 16 8 0 1 32 16 0 2 1 32",
+      "stdout": "0"
+    },
+    {
+      "id": "cycle-choice-4",
+      "kind": "feature",
+      "requirement": "cycle-priority-observation-interaction",
+      "stdin": "5 3 2 5 1 0 4 2 1 1 5 4 2 0 0 1 4",
+      "stdout": "1 1 1 0 0 0"
+    },
+    {
+      "id": "cycle-choice-5",
+      "kind": "feature",
+      "requirement": "cycle-priority-observation-interaction",
+      "stdin": "5 4 3 9 2 0 5 2 1 1 0 4 2 2 1 8 4 0 2 1 8",
+      "stdout": "1 1 0 1 0 0 0 0"
+    },
+    {
+      "id": "cycle-choice-6",
+      "kind": "feature",
+      "requirement": "cycle-priority-observation-interaction",
+      "stdin": "5 5 1 17 1 0 0 2 1 0 1 4 2 0 2 8 4 0 3 16 8 0 4 1 16",
+      "stdout": "1 1 0 0"
+    },
+    {
+      "id": "cycle-choice-7",
+      "kind": "feature",
+      "requirement": "cycle-priority-observation-interaction",
+      "stdin": "5 6 2 33 2 0 1 2 1 1 2 4 2 0 3 8 4 1 4 16 8 0 5 32 16 1 0 1 32",
+      "stdout": "1 1 0 1 0 0"
+    },
+    {
+      "id": "synthesis-seeded-0",
+      "kind": "feature",
+      "requirement": "small-complete-controller-search",
+      "stdin": "5 2 1 2 1 0 4 1 0 0 2 3 2",
+      "stdout": "1 1 0 0"
+    },
+    {
+      "id": "synthesis-seeded-1",
+      "kind": "feature",
+      "requirement": "small-complete-controller-search",
+      "stdin": "5 6 3 50 2 0 1 0 32 1 4 44 15 2 2 56 10 2 2 0 14 0 1 36 8 2 1 0 1",
+      "stdout": "0"
+    },
+    {
+      "id": "synthesis-seeded-2",
+      "kind": "feature",
+      "requirement": "small-complete-controller-search",
+      "stdin": "5 6 1 39 1 0 3 24 1 0 1 8 36 0 1 24 0 0 4 3 19 0 0 38 6 0 5 1 0",
+      "stdout": "0"
+    },
+    {
+      "id": "synthesis-seeded-3",
+      "kind": "feature",
+      "requirement": "small-complete-controller-search",
+      "stdin": "5 7 3 36 2 2 2 64 2 0 3 32 35 2 5 20 83 0 4 92 16 2 5 34 72 1 3 4 6 0 5 74 67",
+      "stdout": "0"
+    },
+    {
+      "id": "synthesis-seeded-4",
+      "kind": "feature",
+      "requirement": "small-complete-controller-search",
+      "stdin": "5 3 3 4 1 2 2 0 2 2 5 0 3 0 5 2 4",
+      "stdout": "0"
+    },
+    {
+      "id": "synthesis-seeded-5",
+      "kind": "feature",
+      "requirement": "small-complete-controller-search",
+      "stdin": "5 6 1 23 2 0 5 10 48 0 1 0 5 0 3 34 16 0 2 9 1 0 5 0 8 0 4 13 4",
+      "stdout": "0"
+    },
+    {
+      "id": "synthesis-seeded-6",
+      "kind": "feature",
+      "requirement": "small-complete-controller-search",
+      "stdin": "5 4 3 13 1 0 5 2 8 1 3 6 1 1 5 0 5 2 4 8 8",
+      "stdout": "0"
+    },
+    {
+      "id": "synthesis-seeded-7",
+      "kind": "feature",
+      "requirement": "small-complete-controller-search",
+      "stdin": "5 3 1 7 2 0 1 0 3 0 4 5 6 0 3 4 0",
+      "stdout": "0"
+    },
+    {
+      "id": "synthesis-seeded-8",
+      "kind": "feature",
+      "requirement": "small-complete-controller-search",
+      "stdin": "5 5 3 13 1 2 5 8 0 0 2 12 4 0 3 12 2 2 0 1 0 0 1 2 20",
+      "stdout": "0"
+    },
+    {
+      "id": "synthesis-seeded-9",
+      "kind": "feature",
+      "requirement": "small-complete-controller-search",
+      "stdin": "5 4 1 8 2 0 0 9 1 0 4 2 8 0 0 12 1 0 5 4 5",
+      "stdout": "1 1 1 0"
+    },
+    {
+      "id": "synthesis-seeded-10",
+      "kind": "feature",
+      "requirement": "small-complete-controller-search",
+      "stdin": "5 5 1 4 1 0 1 2 13 0 0 21 8 0 0 1 4 0 1 14 1 0 5 6 20",
+      "stdout": "1 1 1 0"
+    },
+    {
+      "id": "synthesis-seeded-11",
+      "kind": "feature",
+      "requirement": "small-complete-controller-search",
+      "stdin": "5 3 1 1 2 0 3 1 1 0 2 5 1 0 0 1 7",
+      "stdout": "0"
+    },
+    {
+      "id": "synthesis-seeded-12",
+      "kind": "feature",
+      "requirement": "small-complete-controller-search",
+      "stdin": "5 4 2 14 1 0 5 2 9 1 4 3 8 0 3 0 2 0 2 0 4",
+      "stdout": "1 1 1 1 0 0"
+    },
+    {
+      "id": "synthesis-seeded-13",
+      "kind": "feature",
+      "requirement": "small-complete-controller-search",
+      "stdin": "5 5 1 14 2 0 5 0 4 0 4 4 18 0 5 0 1 0 3 16 8 0 0 13 0",
+      "stdout": "0"
+    },
+    {
+      "id": "synthesis-seeded-14",
+      "kind": "feature",
+      "requirement": "small-complete-controller-search",
+      "stdin": "5 4 2 1 1 1 0 5 0 0 2 9 2 0 0 3 1 0 0 2 1",
+      "stdout": "1 1 0 0 0 0"
+    },
+    {
+      "id": "synthesis-seeded-15",
+      "kind": "feature",
+      "requirement": "small-complete-controller-search",
+      "stdin": "5 5 3 26 2 1 4 16 17 0 2 17 6 2 5 16 0 2 1 0 10 2 5 4 18",
+      "stdout": "0"
+    },
+    {
+      "id": "synthesis-seeded-16",
+      "kind": "feature",
+      "requirement": "small-complete-controller-search",
+      "stdin": "5 3 1 5 1 0 1 0 6 0 1 5 4 0 3 0 2",
+      "stdout": "0"
+    },
+    {
+      "id": "synthesis-seeded-17",
+      "kind": "feature",
+      "requirement": "small-complete-controller-search",
+      "stdin": "5 5 2 11 2 0 1 16 0 0 5 4 0 1 2 8 0 1 2 17 0 1 2 8 1",
+      "stdout": "1 1 0 0 0 0"
+    },
+    {
+      "id": "synthesis-seeded-18",
+      "kind": "feature",
+      "requirement": "small-complete-controller-search",
+      "stdin": "5 5 3 2 1 2 3 1 12 2 2 5 9 0 2 2 0 0 0 8 0 1 1 24 18",
+      "stdout": "0"
+    },
+    {
+      "id": "synthesis-seeded-19",
+      "kind": "feature",
+      "requirement": "small-complete-controller-search",
+      "stdin": "5 2 2 0 2 1 2 0 1 1 3 0 1",
+      "stdout": "1 1 0 0 0 0"
+    },
+    {
+      "id": "synthesis-seeded-20",
+      "kind": "feature",
+      "requirement": "small-complete-controller-search",
+      "stdin": "5 6 2 14 1 1 3 10 0 1 1 1 10 0 3 48 0 0 3 24 13 0 1 0 0 0 1 24 1",
+      "stdout": "0"
+    },
+    {
+      "id": "synthesis-seeded-21",
+      "kind": "feature",
+      "requirement": "small-complete-controller-search",
+      "stdin": "5 7 3 95 2 1 5 10 0 0 1 1 16 1 2 0 0 0 5 0 8 0 5 64 70 0 5 83 72 0 1 1 98",
+      "stdout": "0"
+    },
+    {
+      "id": "synthesis-seeded-22",
+      "kind": "feature",
+      "requirement": "small-complete-controller-search",
+      "stdin": "5 6 2 24 1 0 1 32 28 1 2 0 2 0 4 0 49 1 1 2 32 0 2 13 52 0 2 40 32",
+      "stdout": "1 1 1 1 0 0"
+    },
+    {
+      "id": "synthesis-seeded-23",
+      "kind": "feature",
+      "requirement": "small-complete-controller-search",
+      "stdin": "5 2 2 0 2 0 5 2 0 1 5 0 0",
+      "stdout": "1 1 0 0 0 0"
+    },
+    {
+      "id": "synthesis-seeded-24",
+      "kind": "feature",
+      "requirement": "small-complete-controller-search",
+      "stdin": "5 7 3 103 1 2 1 88 8 2 4 18 20 0 0 0 1 1 3 0 7 1 2 24 64 2 1 0 122 2 1 4 1",
+      "stdout": "0"
+    },
+    {
+      "id": "synthesis-seeded-25",
+      "kind": "feature",
+      "requirement": "small-complete-controller-search",
+      "stdin": "5 4 1 10 2 0 4 1 6 0 4 8 8 0 1 0 0 0 5 8 4",
+      "stdout": "0"
+    },
+    {
+      "id": "synthesis-seeded-26",
+      "kind": "feature",
+      "requirement": "small-complete-controller-search",
+      "stdin": "5 6 1 37 1 0 2 2 8 0 4 39 18 0 5 34 0 0 5 0 2 0 5 1 9 0 3 36 16",
+      "stdout": "0"
+    },
+    {
+      "id": "synthesis-seeded-27",
+      "kind": "feature",
+      "requirement": "small-complete-controller-search",
+      "stdin": "5 3 1 1 2 0 5 2 1 0 0 4 2 0 3 4 4",
+      "stdout": "1 2 0 1 1 1"
+    },
+    {
+      "id": "synthesis-seeded-28",
+      "kind": "feature",
+      "requirement": "small-complete-controller-search",
+      "stdin": "5 6 1 58 1 0 2 1 1 0 0 1 8 0 4 32 36 0 4 32 0 0 2 42 32 0 5 33 0",
+      "stdout": "0"
+    },
+    {
+      "id": "synthesis-seeded-29",
+      "kind": "feature",
+      "requirement": "small-complete-controller-search",
+      "stdin": "5 4 1 3 2 0 3 0 8 0 2 8 0 0 5 9 4 0 2 4 12",
+      "stdout": "0"
+    },
+    {
+      "id": "check-seeded-0",
+      "kind": "feature",
+      "requirement": "direct-product-certificate",
+      "stdin": "6 7 1 117 0 3 0 16 0 5 118 2 0 1 67 26 0 1 31 2 0 4 97 18 0 2 28 109 0 3 20 0 1 1 0",
+      "stdout": "0 1 6 0"
+    },
+    {
+      "id": "check-seeded-1",
+      "kind": "feature",
+      "requirement": "direct-product-certificate",
+      "stdin": "6 8 2 188 0 3 128 41 1 4 1 21 0 3 148 0 1 3 42 67 0 0 2 30 0 0 228 21 1 5 0 1 0 0 48 176 2 0 0 0 1 1 0 1 1",
+      "stdout": "0 2 5 0 6 0"
+    },
+    {
+      "id": "check-seeded-2",
+      "kind": "feature",
+      "requirement": "direct-product-certificate",
+      "stdin": "6 7 3 85 0 2 68 0 2 0 2 29 0 3 9 26 0 0 0 5 1 2 34 51 2 4 65 38 2 4 0 12 1 1 0 1 0 0 0",
+      "stdout": "0 1 0 0"
+    },
+    {
+      "id": "check-seeded-3",
+      "kind": "feature",
+      "requirement": "direct-product-certificate",
+      "stdin": "6 7 4 2 1 1 0 106 1 2 37 41 0 2 72 9 0 0 66 64 0 5 10 113 3 1 12 0 1 5 56 5 2 1 1 1 1 0 0 1 0 0 0 0 1 0 0 1 1",
+      "stdout": "2 3 1 0 0 0 6 0 2 6 0 0 0"
+    },
+    {
+      "id": "check-seeded-4",
+      "kind": "feature",
+      "requirement": "direct-product-certificate",
+      "stdin": "6 7 2 88 0 3 0 0 1 3 24 19 0 0 66 5 0 3 1 36 1 4 0 96 0 2 21 46 0 0 2 2 1 0 1 0 0",
+      "stdout": "0 2 3 0 0 0"
+    },
+    {
+      "id": "check-seeded-5",
+      "kind": "feature",
+      "requirement": "direct-product-certificate",
+      "stdin": "6 3 1 4 0 3 2 0 0 3 1 1 0 3 7 0 2 0 1 1 0",
+      "stdout": "0 2 2 0 0 1"
+    },
+    {
+      "id": "check-seeded-6",
+      "kind": "feature",
+      "requirement": "direct-product-certificate",
+      "stdin": "6 6 1 62 0 5 4 34 0 1 34 38 0 5 2 36 0 3 22 36 0 4 12 18 0 1 36 40 1 0 0",
+      "stdout": "2 1 1 0 1 1 0"
+    },
+    {
+      "id": "check-seeded-7",
+      "kind": "feature",
+      "requirement": "direct-product-certificate",
+      "stdin": "6 4 4 4 3 5 10 0 0 2 1 5 1 1 7 1 3 1 8 1 2 0 1 0 0 0 0 1 0 1 1 0 1 0 1 0 1",
+      "stdout": "2 3 2 0 0 1 3 1 1 3 1"
+    },
+    {
+      "id": "check-seeded-8",
+      "kind": "feature",
+      "requirement": "direct-product-certificate",
+      "stdin": "6 3 2 5 1 3 0 4 0 4 2 1 1 2 4 0 1 1 1 0 0",
+      "stdout": "0 1 2 0"
+    },
+    {
+      "id": "check-seeded-9",
+      "kind": "feature",
+      "requirement": "direct-product-certificate",
+      "stdin": "6 7 3 62 0 5 4 86 2 0 2 107 2 0 4 0 2 1 121 104 2 5 40 40 0 4 123 116 0 5 36 29 2 1 1 0 1 0 0 0 0 0 0 1 0",
+      "stdout": "2 1 3 0 1 3 0"
+    },
+    {
+      "id": "check-seeded-10",
+      "kind": "feature",
+      "requirement": "direct-product-certificate",
+      "stdin": "6 2 1 1 0 1 0 2 0 0 2 1 1 1 0",
+      "stdout": "2 1 0 0 2 0 0 1 0"
+    },
+    {
+      "id": "check-seeded-11",
+      "kind": "feature",
+      "requirement": "direct-product-certificate",
+      "stdin": "6 5 2 9 1 0 3 4 0 4 2 12 0 1 12 2 0 5 2 9 1 3 0 8 2 0 1 0 1 0 1 0 1",
+      "stdout": "2 2 0 0 2 0 1 2 0"
+    },
+    {
+      "id": "bound-two-memory-unused-observations",
+      "kind": "feature",
+      "requirement": "full-bound-synthesis-memory",
+      "stdin": "5 16 5 1 2 0 0 2 4 0 2 4 1 0 3 4 4 3 2 8 8 4 2 16 16 0 2 32 32 1 2 64 64 2 2 128 128 3 2 256 256 4 2 512 512 0 2 1024 1024 1 2 2048 2048 2 2 4096 4096 3 2 8192 8192 4 2 16384 16384 0 2 32768 32768",
+      "stdout": "1 2 0 0 0 0 0 1 0 0 0 0 1 0 0 0 0 0 0 0 0 0"
+    },
+    {
+      "id": "bound-uniform-initial-conflict",
+      "kind": "feature",
+      "requirement": "full-bound-complete-NONE",
+      "stdin": "5 16 5 3 2 0 0 1 0 0 0 0 2 2 2 4 4 3 2 8 8 4 2 16 16 0 2 32 32 1 2 64 64 2 2 128 128 3 2 256 256 4 2 512 512 0 2 1024 1024 1 2 2048 2048 2 2 4096 4096 3 2 8192 8192 4 2 16384 16384 0 2 32768 32768",
+      "stdout": "0"
+    },
+    {
+      "id": "bound-odd-absorbing-states",
+      "kind": "feature",
+      "requirement": "full-bound-complete-NONE",
+      "stdin": "5 16 5 65535 2 0 5 1 1 1 5 2 2 2 5 4 4 3 5 8 8 4 5 16 16 0 5 32 32 1 5 64 64 2 5 128 128 3 5 256 256 4 5 512 512 0 5 1024 1024 1 5 2048 2048 2 5 4096 4096 3 5 8192 8192 4 5 16384 16384 0 5 32768 32768",
+      "stdout": "0"
+    },
+    {
+      "id": "bound-even-dense",
+      "kind": "feature",
+      "requirement": "full-bound-safe-closure",
+      "stdin": "5 16 5 32768 2 0 4 65535 0 1 4 65535 0 2 4 65535 0 3 4 65535 0 4 4 65535 0 0 4 65535 0 1 4 65535 0 2 4 65535 0 3 4 65535 0 4 4 65535 0 0 4 65535 0 1 4 65535 0 2 4 65535 0 3 4 65535 0 4 4 65535 0 0 4 65535 0",
+      "stdout": "1 1 0 0 0 0 0 0 0 0 0 0"
+    },
+    {
+      "id": "bound-empty-initial",
+      "kind": "feature",
+      "requirement": "full-bound-empty-initial",
+      "stdin": "5 16 5 0 2 0 5 1 1 1 5 2 2 2 5 4 4 3 5 8 8 4 5 16 16 0 5 32 32 1 5 64 64 2 5 128 128 3 5 256 256 4 5 512 512 0 5 1024 1024 1 5 2048 2048 2 5 4096 4096 3 5 8192 8192 4 5 16384 16384 0 5 32768 32768",
+      "stdout": "1 1 0 0 0 0 0 0 0 0 0 0"
+    },
+    {
+      "id": "bound-direct-0",
+      "kind": "feature",
+      "requirement": "full-bound-product-check",
+      "stdin": "6 16 5 1 0 0 3 0 1 1 6 0 2 2 12 0 3 3 24 0 4 4 48 0 0 5 96 0 1 0 192 0 2 1 384 0 3 2 768 0 4 3 1536 0 0 4 3072 0 1 5 6144 0 2 0 12288 0 3 1 24576 0 4 2 49152 0 0 3 32769 0 2 0 1 0 1 0 1 0 1 0 1 0 1 0 1 0 1 0 1 0 1",
+      "stdout": "0 3 0 0 1 1 1 0"
+    },
+    {
+      "id": "bound-direct-1",
+      "kind": "feature",
+      "requirement": "full-bound-product-check",
+      "stdin": "6 16 5 2 0 1 3 65535 1 2 6 65535 2 3 12 65535 3 4 24 65535 4 5 48 65535 0 0 96 65535 1 1 192 65535 2 2 384 65535 3 3 768 65535 4 4 1536 65535 0 5 3072 65535 1 0 6144 65535 2 1 12288 65535 3 2 24576 65535 4 3 49152 65535 0 4 32769 65535 2 1 0 1 0 1 0 1 0 1 0 1 0 1 0 1 0 1 0 1 0",
+      "stdout": "2 4 1 0 2 1 3 1 0 0 2 0 0 0 1"
+    },
+    {
+      "id": "bound-direct-2",
+      "kind": "feature",
+      "requirement": "full-bound-product-check",
+      "stdin": "6 16 5 4 0 2 3 0 1 3 6 0 2 4 12 0 3 5 24 0 4 0 48 0 0 1 96 0 1 2 192 0 2 3 384 0 3 4 768 0 4 5 1536 0 0 0 3072 0 1 1 6144 0 2 2 12288 0 3 3 24576 0 4 4 49152 0 0 5 32769 0 2 0 1 0 1 0 1 0 1 0 1 0 1 0 1 0 1 0 1 0 1",
+      "stdout": "0 3 2 0 3 1 3 0"
+    },
+    {
+      "id": "bound-direct-3",
+      "kind": "feature",
+      "requirement": "full-bound-product-check",
+      "stdin": "6 16 5 8 0 3 3 65535 1 4 6 65535 2 5 12 65535 3 0 24 65535 4 1 48 65535 0 2 96 65535 1 3 192 65535 2 4 384 65535 3 5 768 65535 4 0 1536 65535 0 1 3072 65535 1 2 6144 65535 2 3 12288 65535 3 4 24576 65535 4 5 49152 65535 0 0 32769 65535 2 1 0 1 0 1 0 1 0 1 0 1 0 1 0 1 0 1 0 1 0",
+      "stdout": "2 3 3 0 4 1 4 0 2 4 0 4 1"
+    },
+    {
+      "id": "bound-direct-4",
+      "kind": "feature",
+      "requirement": "full-bound-product-check",
+      "stdin": "6 16 5 16 0 4 3 0 1 5 6 0 2 0 12 0 3 1 24 0 4 2 48 0 0 3 96 0 1 4 192 0 2 5 384 0 3 0 768 0 4 1 1536 0 0 2 3072 0 1 3 6144 0 2 4 12288 0 3 5 24576 0 4 0 49152 0 0 1 32769 0 2 0 1 0 1 0 1 0 1 0 1 0 1 0 1 0 1 0 1 0 1",
+      "stdout": "0 4 4 0 5 0 6 1 6 0"
+    },
+    {
+      "id": "bound-direct-5",
+      "kind": "feature",
+      "requirement": "full-bound-product-check",
+      "stdin": "6 16 5 32 0 5 3 65535 1 0 6 65535 2 1 12 65535 3 2 24 65535 4 3 48 65535 0 4 96 65535 1 5 192 65535 2 0 384 65535 3 1 768 65535 4 2 1536 65535 0 3 3072 65535 1 4 6144 65535 2 5 12288 65535 3 0 24576 65535 4 1 49152 65535 0 2 32769 65535 2 1 0 1 0 1 0 1 0 1 0 1 0 1 0 1 0 1 0 1 0",
+      "stdout": "2 3 5 0 2 1 2 0 2 2 0 2 1"
+    },
+    {
+      "id": "empty-graph",
+      "kind": "regression",
+      "requirement": "legacy-regression",
+      "stdin": "1 0 0",
+      "stdout": "0"
+    },
+    {
+      "id": "cycle-and-isolate",
+      "kind": "regression",
+      "requirement": "legacy-regression",
+      "stdin": "1 4 1 2 4 1 0",
+      "stdout": "3 0 1 2"
+    },
+    {
+      "id": "canonical-scc",
+      "kind": "regression",
+      "requirement": "legacy-regression",
+      "stdin": "2 5 2 1 8 4 0",
+      "stdout": "3 2 0 1 2 2 3 1 4"
+    },
+    {
+      "id": "disabled-shortest-tie",
+      "kind": "regression",
+      "requirement": "legacy-regression",
+      "stdin": "3 4 1 8 6 0 0 0 8 0 8 0 0 0 0 0",
+      "stdout": "0 4 0 1 2 3 2 0 1"
+    },
+    {
+      "id": "closure-through-bad",
+      "kind": "regression",
+      "requirement": "legacy-regression",
+      "stdin": "3 3 1 2 2 0 4 0 1 0 0 0 0",
+      "stdout": "0 3 0 1 2 2 0 1"
+    },
+    {
+      "id": "safe-cycle",
+      "kind": "regression",
+      "requirement": "legacy-regression",
+      "stdin": "3 2 1 0 2 0 1 0 0 0",
+      "stdout": "1 2 0 1 0"
+    },
+    {
+      "id": "no-initial-is-safe",
+      "kind": "regression",
+      "requirement": "legacy-regression",
+      "stdin": "3 1 0 1 0 0 1",
+      "stdout": "1 0 0"
+    },
+    {
+      "id": "empty-cnf",
+      "kind": "regression",
+      "requirement": "legacy-regression",
+      "stdin": "4 0 0 0",
+      "stdout": "1 0"
+    },
+    {
+      "id": "empty-clause",
+      "kind": "regression",
+      "requirement": "legacy-regression",
+      "stdin": "4 0 1 0 0",
+      "stdout": "0"
+    },
+    {
+      "id": "lex-unused-variables",
+      "kind": "regression",
+      "requirement": "legacy-regression",
+      "stdin": "4 4 1 0 2 1 2",
+      "stdout": "1 4 0 1 0 0"
+    },
+    {
+      "id": "contradictory-assumptions",
+      "kind": "regression",
+      "requirement": "legacy-regression",
+      "stdin": "4 2 0 2 1 -1",
+      "stdout": "0"
+    },
+    {
+      "id": "tautology-repeated-literal",
+      "kind": "regression",
+      "requirement": "legacy-regression",
+      "stdin": "4 2 2 1 -2 3 1 -1 1 2 2 2",
+      "stdout": "0"
+    },
+    {
+      "id": "reach-16-dense",
+      "kind": "regression",
+      "requirement": "legacy-regression",
+      "stdin": "1 16 32768 65535 65535 65535 65535 65535 65535 65535 65535 65535 65535 65535 65535 65535 65535 65535 65535",
+      "stdout": "16 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15"
+    },
+    {
+      "id": "scc-16-dense",
+      "kind": "regression",
+      "requirement": "legacy-regression",
+      "stdin": "2 16 65535 65535 65535 65535 65535 65535 65535 65535 65535 65535 65535 65535 65535 65535 65535 65535",
+      "stdout": "1 16 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15"
+    },
+    {
+      "id": "sat-20-pigeonhole-unsat",
+      "kind": "regression",
+      "requirement": "legacy-regression",
+      "stdin": "4 20 45 0 4 1 2 3 4 4 5 6 7 8 4 9 10 11 12 4 13 14 15 16 4 17 18 19 20 2 -1 -5 2 -2 -6 2 -3 -7 2 -4 -8 2 -1 -9 2 -2 -10 2 -3 -11 2 -4 -12 2 -1 -13 2 -2 -14 2 -3 -15 2 -4 -16 2 -1 -17 2 -2 -18 2 -3 -19 2 -4 -20 2 -5 -9 2 -6 -10 2 -7 -11 2 -8 -12 2 -5 -13 2 -6 -14 2 -7 -15 2 -8 -16 2 -5 -17 2 -6 -18 2 -7 -19 2 -8 -20 2 -9 -13 2 -10 -14 2 -11 -15 2 -12 -16 2 -9 -17 2 -10 -18 2 -11 -19 2 -12 -20 2 -13 -17 2 -14 -18 2 -15 -19 2 -16 -20",
+      "stdout": "0"
+    },
+    {
+      "id": "policy-16-chain-disabled",
+      "kind": "regression",
+      "requirement": "legacy-regression",
+      "stdin": "3 16 1 0 2 0 4 0 8 0 16 0 32 0 64 0 128 0 256 0 512 0 1024 0 2048 0 4096 0 8192 0 16384 0 32768 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0",
+      "stdout": "0 16 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15"
+    }
+  ],
+  "examples": [
+    {
+      "id": "root-1-odd-selfloop-synth-1",
+      "kind": "feature",
+      "requirement": "held-public-hand-example",
+      "stdin": "5 1 1 1 1 0 1 1 1",
+      "stdout": "0"
+    },
+    {
+      "id": "root-2-even-selfloop-synth-2",
+      "kind": "feature",
+      "requirement": "held-public-hand-example",
+      "stdin": "5 1 1 1 2 0 0 1 1",
+      "stdout": "1 1 0 0"
+    },
+    {
+      "id": "root-3-conflicting-initials-synth-2",
+      "kind": "feature",
+      "requirement": "held-public-hand-example",
+      "stdin": "5 2 1 3 2 0 0 1 0 0 0 0 2",
+      "stdout": "0"
+    },
+    {
+      "id": "root-5-two-memory-required-synth-2",
+      "kind": "feature",
+      "requirement": "held-public-hand-example",
+      "stdin": "5 3 1 1 2 0 0 2 4 0 2 4 1 0 3 4 4",
+      "stdout": "1 2 0 1 1 0"
+    },
+    {
+      "id": "root-5-two-memory-required-check",
+      "kind": "feature",
+      "requirement": "held-public-hand-example",
+      "stdin": "6 3 1 1 0 0 2 4 0 2 4 1 0 3 4 4 2 0 1 1 0",
+      "stdout": "1"
+    },
+    {
+      "id": "root-6-even-whole-scc-odd-subcycle-check",
+      "kind": "feature",
+      "requirement": "held-public-hand-example",
+      "stdin": "6 2 1 1 0 4 3 0 0 3 3 0 1 0 0",
+      "stdout": "2 2 0 0 1 0 1 1 0"
+    },
+    {
+      "id": "root-7-finite-odd-prefix-check",
+      "kind": "feature",
+      "requirement": "held-public-hand-example",
+      "stdin": "6 2 1 1 0 5 2 0 0 2 2 0 1 0 0",
+      "stdout": "1"
+    },
+    {
+      "id": "author-product-state-cycle-closure",
+      "kind": "feature",
+      "requirement": "held-public-hand-example",
+      "stdin": "6 1 1 1 0 1 1 1 2 0 0 1 0",
+      "stdout": "2 1 0 0 2 0 0 0 1"
+    }
+  ]
+}

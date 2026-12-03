@@ -1,0 +1,471 @@
+{
+  "id": "business-freight-billing",
+  "title": "Multi-parcel account freight billing",
+  "domain": "business",
+  "cases": [
+    {
+      "id": "regression-000",
+      "kind": "regression",
+      "requirement": "freight-billing-legacy-policy",
+      "stdin": "1 589 2034 0 1679 2919 3243 12 24 21",
+      "stdout": "4 2356 0 4035 1116 0"
+    },
+    {
+      "id": "regression-001",
+      "kind": "regression",
+      "requirement": "freight-billing-legacy-policy",
+      "stdin": "1 918 2516 0 1071 6254 7046 12 32 16",
+      "stdout": "8 7344 0 8415 2161 0"
+    },
+    {
+      "id": "regression-002",
+      "kind": "regression",
+      "requirement": "freight-billing-legacy-policy",
+      "stdin": "1 551 293 500 1091 9531 3324 16 44 48",
+      "stdout": "7 3857 193 5141 0 4390"
+    },
+    {
+      "id": "regression-003",
+      "kind": "regression",
+      "requirement": "freight-billing-legacy-policy",
+      "stdin": "1 149 1784 1750 1354 7907 9591 26 46 34",
+      "stdout": "10 1784 312 3450 0 4457"
+    },
+    {
+      "id": "regression-004",
+      "kind": "regression",
+      "requirement": "freight-billing-legacy-policy",
+      "stdin": "1 916 1017 500 1379 8807 1849 32 5 9",
+      "stdout": "2 1832 92 3303 0 5504"
+    },
+    {
+      "id": "regression-005",
+      "kind": "regression",
+      "requirement": "freight-billing-legacy-policy",
+      "stdin": "1 430 2624 0 1011 7017 9629 36 17 35",
+      "stdout": "10 4300 0 5311 0 1706"
+    },
+    {
+      "id": "regression-006",
+      "kind": "regression",
+      "requirement": "freight-billing-legacy-policy",
+      "stdin": "1 365 3693 0 783 2454 4031 18 50 48",
+      "stdout": "9 3693 0 4476 2022 0"
+    },
+    {
+      "id": "regression-007",
+      "kind": "regression",
+      "requirement": "freight-billing-legacy-policy",
+      "stdin": "1 645 3937 0 1278 6351 9624 28 50 25",
+      "stdout": "10 6450 0 7728 1377 0"
+    },
+    {
+      "id": "regression-008",
+      "kind": "regression",
+      "requirement": "freight-billing-legacy-policy",
+      "stdin": "1 651 459 1750 1389 8163 694 49 28 41",
+      "stdout": "12 7812 1367 10568 2405 0"
+    },
+    {
+      "id": "regression-009",
+      "kind": "regression",
+      "requirement": "freight-billing-legacy-policy",
+      "stdin": "1 224 1128 500 1802 7769 8789 18 32 27",
+      "stdout": "9 2016 101 3919 0 3850"
+    },
+    {
+      "id": "regression-010",
+      "kind": "regression",
+      "requirement": "freight-billing-legacy-policy",
+      "stdin": "1 997 2536 1000 1627 525 8667 29 6 26",
+      "stdout": "9 8973 897 11497 10972 0"
+    },
+    {
+      "id": "regression-011",
+      "kind": "regression",
+      "requirement": "freight-billing-legacy-policy",
+      "stdin": "1 153 83 1000 827 7237 306 50 12 12",
+      "stdout": "2 306 31 1164 0 6073"
+    },
+    {
+      "id": "regression-012",
+      "kind": "regression",
+      "requirement": "freight-billing-legacy-policy",
+      "stdin": "1 973 968 500 418 9377 1451 39 43 6",
+      "stdout": "3 2919 146 3483 0 5894"
+    },
+    {
+      "id": "regression-013",
+      "kind": "regression",
+      "requirement": "freight-billing-legacy-policy",
+      "stdin": "1 627 2410 500 86 8606 3285 29 20 10",
+      "stdout": "4 2508 125 2719 0 5887"
+    },
+    {
+      "id": "regression-014",
+      "kind": "regression",
+      "requirement": "freight-billing-legacy-policy",
+      "stdin": "1 188 4557 1750 104 5283 6399 25 44 12",
+      "stdout": "7 4557 797 5458 175 0"
+    },
+    {
+      "id": "regression-015",
+      "kind": "regression",
+      "requirement": "freight-billing-legacy-policy",
+      "stdin": "1 561 329 1750 1877 1071 2998 5 29 32",
+      "stdout": "3 1683 295 3855 2784 0"
+    },
+    {
+      "id": "regression-016",
+      "kind": "regression",
+      "requirement": "freight-billing-legacy-policy",
+      "stdin": "1 915 4085 1000 376 6983 6138 48 15 17",
+      "stdout": "7 6405 641 7422 439 0"
+    },
+    {
+      "id": "regression-017",
+      "kind": "regression",
+      "requirement": "freight-billing-legacy-policy",
+      "stdin": "1 24 1623 500 620 8652 5406 7 34 48",
+      "stdout": "6 1623 81 2324 0 6328"
+    },
+    {
+      "id": "regression-018",
+      "kind": "regression",
+      "requirement": "freight-billing-legacy-policy",
+      "stdin": "1 231 231 1000 709 6870 17 19 24 40",
+      "stdout": "4 924 92 1725 0 5145"
+    },
+    {
+      "id": "regression-019",
+      "kind": "regression",
+      "requirement": "freight-billing-legacy-policy",
+      "stdin": "1 88 4096 1000 123 5339 4857 20 50 23",
+      "stdout": "5 4096 410 4629 0 710"
+    },
+    {
+      "id": "feature-000",
+      "kind": "feature",
+      "requirement": "freight-billing-business-change",
+      "stdin": "3 139 2796 0 1131 1607 4365 2 19 27 2508 29 20 28 422 8 31 9",
+      "stdout": "10 2796 0 3927 2320 0"
+    },
+    {
+      "id": "feature-001",
+      "kind": "feature",
+      "requirement": "freight-billing-business-change",
+      "stdin": "4 727 21 0 1004 5006 1199 27 40 9 301 30 47 44 3165 33 7 21 6973 40 35 3",
+      "stdout": "26 18902 0 19906 14900 0"
+    },
+    {
+      "id": "feature-002",
+      "kind": "feature",
+      "requirement": "freight-billing-business-change",
+      "stdin": "3 626 1585 1000 684 339 9755 36 46 33 9554 17 28 16 377 29 12 5",
+      "stdout": "22 13772 1377 15833 15494 0"
+    },
+    {
+      "id": "feature-003",
+      "kind": "feature",
+      "requirement": "freight-billing-business-change",
+      "stdin": "2 254 74 1750 884 4972 2323 28 26 50 8079 45 7 33",
+      "stdout": "17 4318 756 5958 986 0"
+    },
+    {
+      "id": "feature-004",
+      "kind": "feature",
+      "requirement": "freight-billing-business-change",
+      "stdin": "2 699 2895 500 1249 6632 9061 8 29 5 7590 6 19 39",
+      "stdout": "18 12582 629 14460 7828 0"
+    },
+    {
+      "id": "feature-005",
+      "kind": "feature",
+      "requirement": "freight-billing-business-change",
+      "stdin": "3 238 1054 1750 1835 9932 9624 18 39 8 9767 38 39 11 3871 9 20 20",
+      "stdout": "24 5712 1000 8547 0 1385"
+    },
+    {
+      "id": "feature-006",
+      "kind": "feature",
+      "requirement": "freight-billing-business-change",
+      "stdin": "4 154 1571 1000 793 6712 1972 4 22 37 494 10 32 28 6569 50 31 32 1943 1 44 41",
+      "stdout": "16 2464 246 3503 0 3209"
+    },
+    {
+      "id": "feature-007",
+      "kind": "feature",
+      "requirement": "freight-billing-business-change",
+      "stdin": "2 179 4584 0 1506 328 866 49 20 42 1270 46 11 7",
+      "stdout": "11 4584 0 6090 5762 0"
+    },
+    {
+      "id": "feature-008",
+      "kind": "feature",
+      "requirement": "freight-billing-business-change",
+      "stdin": "4 761 792 1000 1089 5157 5854 44 25 43 7399 37 10 19 9597 13 11 40 735 12 9 11",
+      "stdout": "29 22069 2207 25365 20208 0"
+    },
+    {
+      "id": "feature-009",
+      "kind": "feature",
+      "requirement": "freight-billing-business-change",
+      "stdin": "4 699 1470 0 1640 4631 1901 9 1 25 8642 34 25 47 2530 36 17 3 2182 8 39 44",
+      "stdout": "17 11883 0 13523 8892 0"
+    },
+    {
+      "id": "feature-010",
+      "kind": "feature",
+      "requirement": "freight-billing-business-change",
+      "stdin": "3 399 4283 0 1423 8533 385 21 22 33 5845 15 10 12 3653 11 14 44",
+      "stdout": "14 5586 0 7009 0 1524"
+    },
+    {
+      "id": "feature-011",
+      "kind": "feature",
+      "requirement": "freight-billing-business-change",
+      "stdin": "3 923 1623 500 1614 6285 6132 8 16 38 5065 37 23 19 240 30 48 17",
+      "stdout": "18 16614 831 19059 12774 0"
+    },
+    {
+      "id": "feature-012",
+      "kind": "feature",
+      "requirement": "freight-billing-business-change",
+      "stdin": "2 824 4669 1000 1376 1951 3307 12 49 35 5735 34 9 49",
+      "stdout": "11 9064 906 11346 9395 0"
+    },
+    {
+      "id": "feature-013",
+      "kind": "feature",
+      "requirement": "freight-billing-business-change",
+      "stdin": "3 60 1198 500 1216 1425 4750 4 28 46 7575 15 36 34 6744 33 10 27",
+      "stdout": "20 1200 60 2476 1051 0"
+    },
+    {
+      "id": "feature-014",
+      "kind": "feature",
+      "requirement": "freight-billing-business-change",
+      "stdin": "4 360 2880 0 1895 6768 7703 11 11 11 1149 14 28 10 2751 38 50 36 5780 3 25 12",
+      "stdout": "30 10800 0 12695 5927 0"
+    },
+    {
+      "id": "feature-015",
+      "kind": "feature",
+      "requirement": "freight-billing-business-change",
+      "stdin": "2 440 2031 500 506 8732 4377 44 37 25 5960 6 20 23",
+      "stdout": "15 6600 330 7436 0 1296"
+    },
+    {
+      "id": "feature-016",
+      "kind": "feature",
+      "requirement": "freight-billing-business-change",
+      "stdin": "3 959 4402 1000 722 4737 1117 12 2 39 9087 7 37 27 8314 24 5 46",
+      "stdout": "21 20139 2014 22875 18138 0"
+    },
+    {
+      "id": "feature-017",
+      "kind": "feature",
+      "requirement": "freight-billing-business-change",
+      "stdin": "2 103 1733 500 879 8916 7444 3 37 31 1365 26 23 7",
+      "stdout": "10 1733 87 2699 0 6217"
+    },
+    {
+      "id": "feature-018",
+      "kind": "feature",
+      "requirement": "freight-billing-business-change",
+      "stdin": "4 288 1908 1000 1225 3483 6914 29 8 25 422 13 25 17 9839 1 6 28 5213 39 13 45",
+      "stdout": "25 7200 720 9145 5662 0"
+    },
+    {
+      "id": "feature-019",
+      "kind": "feature",
+      "requirement": "freight-billing-business-change",
+      "stdin": "2 685 3141 1750 953 4055 7329 22 18 2 2300 6 21 27",
+      "stdout": "11 7535 1319 9807 5752 0"
+    },
+    {
+      "id": "feature-020",
+      "kind": "feature",
+      "requirement": "freight-billing-business-change",
+      "stdin": "3 380 3551 1750 1703 7429 2317 9 27 39 1521 43 5 10 7619 3 49 40",
+      "stdout": "13 4940 865 7508 79 0"
+    },
+    {
+      "id": "feature-021",
+      "kind": "feature",
+      "requirement": "freight-billing-business-change",
+      "stdin": "3 536 1220 1000 886 6777 5590 10 1 34 2682 46 9 44 8417 19 15 12",
+      "stdout": "19 10184 1018 12088 5311 0"
+    },
+    {
+      "id": "feature-022",
+      "kind": "feature",
+      "requirement": "freight-billing-business-change",
+      "stdin": "4 615 274 500 50 7663 6010 15 8 28 7687 15 22 10 2808 28 38 1 3354 47 26 29",
+      "stdout": "26 15990 800 16840 9177 0"
+    },
+    {
+      "id": "feature-023",
+      "kind": "feature",
+      "requirement": "freight-billing-business-change",
+      "stdin": "4 868 1347 1000 446 4798 6430 13 25 16 9621 16 29 26 526 16 34 35 6286 27 44 3",
+      "stdout": "28 24304 2430 27180 22382 0"
+    },
+    {
+      "id": "feature-024",
+      "kind": "feature",
+      "requirement": "freight-billing-business-change",
+      "stdin": "3 681 3084 1750 1933 2288 3392 21 6 33 5728 28 1 2 5927 19 30 25",
+      "stdout": "16 10896 1907 14736 12448 0"
+    },
+    {
+      "id": "feature-025",
+      "kind": "feature",
+      "requirement": "freight-billing-business-change",
+      "stdin": "2 64 658 0 1154 9162 9814 31 6 28 5062 39 20 23",
+      "stdout": "16 1024 0 2178 0 6984"
+    },
+    {
+      "id": "feature-026",
+      "kind": "feature",
+      "requirement": "freight-billing-business-change",
+      "stdin": "3 522 697 0 1673 3242 8287 12 35 32 5286 30 21 45 9329 29 44 49",
+      "stdout": "28 14616 0 16289 13047 0"
+    },
+    {
+      "id": "feature-027",
+      "kind": "feature",
+      "requirement": "freight-billing-business-change",
+      "stdin": "3 746 3663 1000 377 3332 9122 4 11 44 3117 44 42 16 348 46 48 35",
+      "stdout": "32 23872 2387 26636 23304 0"
+    },
+    {
+      "id": "feature-028",
+      "kind": "feature",
+      "requirement": "freight-billing-business-change",
+      "stdin": "4 589 2547 1750 1479 4182 3832 30 37 41 8845 47 36 27 5202 18 8 46 8208 46 5 27",
+      "stdout": "35 20615 3608 25702 21520 0"
+    },
+    {
+      "id": "feature-029",
+      "kind": "feature",
+      "requirement": "freight-billing-business-change",
+      "stdin": "3 766 2312 500 244 9584 8727 49 34 50 2442 46 48 6 6685 46 30 4",
+      "stdout": "27 20682 1034 21960 12376 0"
+    },
+    {
+      "id": "feature-030",
+      "kind": "feature",
+      "requirement": "freight-billing-business-change",
+      "stdin": "3 940 2085 1000 4 6133 7195 14 40 47 1215 50 38 34 2669 14 45 43",
+      "stdout": "27 25380 2538 27922 21789 0"
+    },
+    {
+      "id": "feature-031",
+      "kind": "feature",
+      "requirement": "freight-billing-business-change",
+      "stdin": "3 145 675 0 857 8507 9695 35 22 7 4560 27 41 3 99 26 50 46",
+      "stdout": "27 3915 0 4772 0 3735"
+    },
+    {
+      "id": "feature-032",
+      "kind": "feature",
+      "requirement": "freight-billing-business-change",
+      "stdin": "3 876 4533 1750 1184 786 6037 22 15 29 9358 16 8 38 5334 40 39 14",
+      "stdout": "23 20148 3526 24858 24072 0"
+    },
+    {
+      "id": "feature-033",
+      "kind": "feature",
+      "requirement": "freight-billing-business-change",
+      "stdin": "3 93 4223 1750 1000 9853 5680 14 25 20 5295 27 28 19 9755 45 21 38",
+      "stdout": "22 4223 739 5962 0 3891"
+    },
+    {
+      "id": "feature-034",
+      "kind": "feature",
+      "requirement": "freight-billing-business-change",
+      "stdin": "2 334 4929 1750 1889 4865 6780 18 4 26 8706 39 31 45",
+      "stdout": "18 6012 1052 8953 4088 0"
+    },
+    {
+      "id": "feature-035",
+      "kind": "feature",
+      "requirement": "freight-billing-business-change",
+      "stdin": "4 782 1991 0 1178 5270 3803 8 9 44 5674 17 8 25 5827 31 19 12 7212 11 18 42",
+      "stdout": "24 18768 0 19946 14676 0"
+    },
+    {
+      "id": "feature-036",
+      "kind": "feature",
+      "requirement": "freight-billing-business-change",
+      "stdin": "2 646 397 0 648 3561 8900 26 13 20 7278 32 17 22",
+      "stdout": "17 10982 0 11630 8069 0"
+    },
+    {
+      "id": "feature-037",
+      "kind": "feature",
+      "requirement": "freight-billing-business-change",
+      "stdin": "3 895 2503 0 1945 8805 6443 5 16 33 6577 32 25 15 7452 40 18 11",
+      "stdout": "22 19690 0 21635 12830 0"
+    },
+    {
+      "id": "feature-038",
+      "kind": "feature",
+      "requirement": "freight-billing-business-change",
+      "stdin": "4 430 3353 0 1309 346 7992 3 30 38 6159 21 21 13 8952 29 29 16 9742 16 45 6",
+      "stdout": "34 14620 0 15929 15583 0"
+    },
+    {
+      "id": "feature-039",
+      "kind": "feature",
+      "requirement": "freight-billing-business-change",
+      "stdin": "4 30 2550 500 1634 7094 442 42 44 38 816 22 25 15 5076 46 48 19 1872 29 36 1",
+      "stdout": "28 2550 128 4312 0 2782"
+    },
+    {
+      "id": "feature-040",
+      "kind": "feature",
+      "requirement": "freight-billing-business-change",
+      "stdin": "3 22 1958 0 1256 8953 9312 28 10 43 5427 49 25 12 3563 11 24 33",
+      "stdout": "20 1958 0 3214 0 5739"
+    },
+    {
+      "id": "feature-041",
+      "kind": "feature",
+      "requirement": "freight-billing-business-change",
+      "stdin": "2 816 4230 1750 1981 9134 1358 3 30 19 2155 3 8 44",
+      "stdout": "5 4230 740 6951 0 2183"
+    },
+    {
+      "id": "feature-042",
+      "kind": "feature",
+      "requirement": "freight-billing-business-change",
+      "stdin": "2 396 2029 1000 314 4788 6346 13 17 23 4726 32 3 7",
+      "stdout": "12 4752 475 5541 753 0"
+    },
+    {
+      "id": "feature-043",
+      "kind": "feature",
+      "requirement": "freight-billing-business-change",
+      "stdin": "2 65 4076 500 49 7687 2106 46 48 38 773 20 20 25",
+      "stdout": "19 4076 204 4329 0 3358"
+    },
+    {
+      "id": "feature-044",
+      "kind": "feature",
+      "requirement": "freight-billing-business-change",
+      "stdin": "3 420 1234 1750 1487 6815 5366 47 16 40 7083 37 21 50 8624 1 45 8",
+      "stdout": "24 10080 1764 13331 6516 0"
+    }
+  ],
+  "examples": [
+    {
+      "id": "public-business-receipt",
+      "kind": "feature",
+      "requirement": "freight-billing-business-change",
+      "stdin": "2 100 250 1000 40 50 1500 10 10 10 500 30 30 30",
+      "stdout": "8 800 80 920 870 0"
+    }
+  ]
+}

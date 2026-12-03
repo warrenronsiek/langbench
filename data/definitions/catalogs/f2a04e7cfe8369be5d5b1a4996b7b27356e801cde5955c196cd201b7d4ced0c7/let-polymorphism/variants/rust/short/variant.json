@@ -1,0 +1,8 @@
+{
+  "task": "let-polymorphism",
+  "language": "rust",
+  "naming": "short",
+  "source": "solution.rs",
+  "build": "rustc --edition=2021 runner.rs -o program",
+  "run": "./program"
+}

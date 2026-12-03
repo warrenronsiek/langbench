@@ -1,0 +1,3 @@
+#![allow(dead_code, unused_variables, unused_mut, unused_parens)]
+fn m(a:i64,b:i64)->i64{a.max(b)}fn n(a:i64,b:i64)->i64{a.min(b)}fn h(a:i64,b:i64)->i64{(2*a+b)/(2*b)}
+pub fn solve(s:&str)->String{let x:Vec<i64>=s.split_whitespace().map(|t|t.parse().unwrap()).collect();let v0=(m(0,(x[0]-x[1]))+x[2]);let v1=h((v0*x[3]),10000);let v2=h((v1*x[4]),10000);let v3=((v0+v1)-v2);let v4=m(0,((v0+v1)-x[5]));let v5=m(0,((x[5]-v0)-v1));let v6=v4;let v7=(if (v6<=x[7]){0}else{(if (v6<=x[8]){1}else{2})});let v8=(if (v6<=x[6]){1}else{0});[v3,v2,v4,v5,v7,v8].iter().map(|v|v.to_string()).collect::<Vec<_>>().join(" ")}

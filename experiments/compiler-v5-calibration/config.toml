@@ -1,0 +1,35 @@
+# Prospective compiler-v5 calibration. Freeze only after fixture, VM and calculator review.
+name = "compiler-v5-calibration"
+interaction = "source-revision"
+repetitions = 3
+parallelism = 4
+seed = 20261105
+variants = [
+  "closure-values/c/descriptive",
+  "closure-values/javascript/descriptive",
+  "closure-values/python/descriptive",
+  "closure-values/rust/descriptive",
+  "closure-cells/c/descriptive",
+  "closure-cells/javascript/descriptive",
+  "closure-cells/python/descriptive",
+  "closure-cells/rust/descriptive",
+]
+
+[models.terra]
+provider = "codex"
+model = "gpt-6.1-terra"
+reasoning_effort = "medium"
+codex = {version = "codex-cli 0.162.1", sha256 = "74c6a6d263f40d65f99c27a815275f5b4ed0bcc2baecc396b4cf3255498bdfc0"}
+
+[models.luna]
+provider = "codex"
+model = "gpt-6-luna"
+reasoning_effort = "medium"
+codex = {version = "codex-cli 0.162.1", sha256 = "74c6a6d263f40d65f99c27a815275f5b4ed0bcc2baecc396b4cf3255498bdfc0"}
+
+[budget]
+max_turns = 3
+max_output_tokens = "provider-default"
+max_reported_tokens = 360000
+max_seconds = 600
+tool_seconds = 20

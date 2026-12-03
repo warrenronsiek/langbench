@@ -1,0 +1,8 @@
+{
+  "task": "large-baseline",
+  "language": "javascript",
+  "naming": "descriptive",
+  "source": "solution.mjs",
+  "build": "node --check solution.mjs && node --check runner.mjs",
+  "run": "node runner.mjs"
+}

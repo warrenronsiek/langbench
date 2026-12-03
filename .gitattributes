@@ -1,0 +1,3 @@
+# Recorded fixtures and historical sources are identified by their exact bytes.
+# Do not let a contributor's core.autocrlf setting change those bytes on add/checkout.
+* -text

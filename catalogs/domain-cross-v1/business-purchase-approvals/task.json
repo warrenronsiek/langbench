@@ -1,0 +1,471 @@
+{
+  "id": "business-purchase-approvals",
+  "title": "Purchase approval exposure",
+  "domain": "business",
+  "cases": [
+    {
+      "id": "regression-000",
+      "kind": "regression",
+      "requirement": "purchase-approvals-legacy-policy",
+      "stdin": "46433 5132 273 0 0 0 143290 40194 163663",
+      "stdout": "41574 0 41574 0 1 1"
+    },
+    {
+      "id": "regression-001",
+      "kind": "regression",
+      "requirement": "purchase-approvals-legacy-policy",
+      "stdin": "3910 309 8246 500 0 0 172622 100802 101656",
+      "stdout": "12439 0 12439 0 0 1"
+    },
+    {
+      "id": "regression-002",
+      "kind": "regression",
+      "requirement": "purchase-approvals-legacy-policy",
+      "stdin": "17068 3533 9999 0 0 0 24531 39340 155101",
+      "stdout": "23534 0 23534 0 0 1"
+    },
+    {
+      "id": "regression-003",
+      "kind": "regression",
+      "requirement": "purchase-approvals-legacy-policy",
+      "stdin": "154363 32202 8991 0 0 0 16353 15263 60186",
+      "stdout": "131152 0 131152 0 2 0"
+    },
+    {
+      "id": "regression-004",
+      "kind": "regression",
+      "requirement": "purchase-approvals-legacy-policy",
+      "stdin": "74645 24139 458 0 0 0 144889 44825 209026",
+      "stdout": "50964 0 50964 0 1 1"
+    },
+    {
+      "id": "regression-005",
+      "kind": "regression",
+      "requirement": "purchase-approvals-legacy-policy",
+      "stdin": "92477 13732 601 1750 0 0 240225 111211 232751",
+      "stdout": "93232 0 93232 0 0 1"
+    },
+    {
+      "id": "regression-006",
+      "kind": "regression",
+      "requirement": "purchase-approvals-legacy-policy",
+      "stdin": "227861 8774 4437 1750 0 0 226057 99149 170740",
+      "stdout": "262641 0 262641 0 2 0"
+    },
+    {
+      "id": "regression-007",
+      "kind": "regression",
+      "requirement": "purchase-approvals-legacy-policy",
+      "stdin": "114676 26530 7485 500 0 0 242438 135384 175488",
+      "stdout": "100413 0 100413 0 0 1"
+    },
+    {
+      "id": "regression-008",
+      "kind": "regression",
+      "requirement": "purchase-approvals-legacy-policy",
+      "stdin": "204787 67122 2441 1000 0 0 187110 78497 246981",
+      "stdout": "154117 0 154117 0 1 1"
+    },
+    {
+      "id": "regression-009",
+      "kind": "regression",
+      "requirement": "purchase-approvals-legacy-policy",
+      "stdin": "81798 27061 2806 500 0 0 261730 37149 193566",
+      "stdout": "60420 0 60420 0 1 1"
+    },
+    {
+      "id": "regression-010",
+      "kind": "regression",
+      "requirement": "purchase-approvals-legacy-policy",
+      "stdin": "172790 53452 8994 1750 0 0 231190 101046 164143",
+      "stdout": "150790 0 150790 0 1 1"
+    },
+    {
+      "id": "regression-011",
+      "kind": "regression",
+      "requirement": "purchase-approvals-legacy-policy",
+      "stdin": "288161 57106 4272 1750 0 0 53121 21848 30476",
+      "stdout": "276509 0 276509 0 2 0"
+    },
+    {
+      "id": "regression-012",
+      "kind": "regression",
+      "requirement": "purchase-approvals-legacy-policy",
+      "stdin": "253606 75382 2677 500 0 0 82581 62858 149964",
+      "stdout": "189946 0 189946 0 2 0"
+    },
+    {
+      "id": "regression-013",
+      "kind": "regression",
+      "requirement": "purchase-approvals-legacy-policy",
+      "stdin": "233997 45620 9198 500 0 0 49070 85650 102531",
+      "stdout": "207454 0 207454 0 2 0"
+    },
+    {
+      "id": "regression-014",
+      "kind": "regression",
+      "requirement": "purchase-approvals-legacy-policy",
+      "stdin": "195011 32559 6156 1000 0 0 215925 148520 174817",
+      "stdout": "185469 0 185469 0 2 1"
+    },
+    {
+      "id": "regression-015",
+      "kind": "regression",
+      "requirement": "purchase-approvals-legacy-policy",
+      "stdin": "299422 76958 8905 1750 0 0 137413 40135 150755",
+      "stdout": "271859 0 271859 0 2 0"
+    },
+    {
+      "id": "regression-016",
+      "kind": "regression",
+      "requirement": "purchase-approvals-legacy-policy",
+      "stdin": "208554 41594 3551 1750 0 0 248269 34769 42700",
+      "stdout": "200350 0 200350 0 2 1"
+    },
+    {
+      "id": "regression-017",
+      "kind": "regression",
+      "requirement": "purchase-approvals-legacy-policy",
+      "stdin": "136398 13546 649 0 0 0 290956 26313 190556",
+      "stdout": "123501 0 123501 0 1 1"
+    },
+    {
+      "id": "regression-018",
+      "kind": "regression",
+      "requirement": "purchase-approvals-legacy-policy",
+      "stdin": "161945 18504 9414 0 0 0 50004 80717 194860",
+      "stdout": "152855 0 152855 0 1 0"
+    },
+    {
+      "id": "regression-019",
+      "kind": "regression",
+      "requirement": "purchase-approvals-legacy-policy",
+      "stdin": "104777 3912 6740 0 0 0 293429 131801 169213",
+      "stdout": "107605 0 107605 0 0 1"
+    },
+    {
+      "id": "feature-000",
+      "kind": "feature",
+      "requirement": "purchase-approvals-business-change",
+      "stdin": "220577 59517 3996 500 0 280169 114929 23820 86833",
+      "stdout": "173309 0 0 106860 2 0"
+    },
+    {
+      "id": "feature-001",
+      "kind": "feature",
+      "requirement": "purchase-approvals-business-change",
+      "stdin": "93057 15141 198 1750 0 216013 69147 25625 119246",
+      "stdout": "91784 0 0 124229 1 0"
+    },
+    {
+      "id": "feature-002",
+      "kind": "feature",
+      "requirement": "purchase-approvals-business-change",
+      "stdin": "234476 9483 328 1000 0 112895 137460 144505 259626",
+      "stdout": "247853 0 134958 0 1 0"
+    },
+    {
+      "id": "feature-003",
+      "kind": "feature",
+      "requirement": "purchase-approvals-business-change",
+      "stdin": "91351 21548 7286 0 10000 103410 279407 20910 35066",
+      "stdout": "77089 0 0 26321 2 1"
+    },
+    {
+      "id": "feature-004",
+      "kind": "feature",
+      "requirement": "purchase-approvals-business-change",
+      "stdin": "232362 16237 9862 0 0 288846 49068 55423 195512",
+      "stdout": "225987 0 0 62859 2 0"
+    },
+    {
+      "id": "feature-005",
+      "kind": "feature",
+      "requirement": "purchase-approvals-business-change",
+      "stdin": "212557 7305 4913 500 10000 274444 192108 93094 143313",
+      "stdout": "210165 10508 0 53771 2 0"
+    },
+    {
+      "id": "feature-006",
+      "kind": "feature",
+      "requirement": "purchase-approvals-business-change",
+      "stdin": "92344 23113 3695 1750 0 47671 251434 77010 183511",
+      "stdout": "85688 0 38017 0 1 1"
+    },
+    {
+      "id": "feature-007",
+      "kind": "feature",
+      "requirement": "purchase-approvals-business-change",
+      "stdin": "57654 8425 3687 1750 10000 56605 201505 47252 73224",
+      "stdout": "52916 9260 5571 0 1 1"
+    },
+    {
+      "id": "feature-008",
+      "kind": "feature",
+      "requirement": "purchase-approvals-business-change",
+      "stdin": "76649 2834 2597 0 10000 171895 249020 69538 239088",
+      "stdout": "76412 0 0 95483 1 1"
+    },
+    {
+      "id": "feature-009",
+      "kind": "feature",
+      "requirement": "purchase-approvals-business-change",
+      "stdin": "268638 14628 1468 1750 5000 157854 289499 31253 214654",
+      "stdout": "277832 22355 142333 0 2 1"
+    },
+    {
+      "id": "feature-010",
+      "kind": "feature",
+      "requirement": "purchase-approvals-business-change",
+      "stdin": "163229 37046 4668 500 5000 80048 81139 137013 178779",
+      "stdout": "134122 3272 57346 0 0 0"
+    },
+    {
+      "id": "feature-011",
+      "kind": "feature",
+      "requirement": "purchase-approvals-business-change",
+      "stdin": "14457 1510 7031 1000 10000 134516 137012 10151 64247",
+      "stdout": "19978 1998 0 112540 1 1"
+    },
+    {
+      "id": "feature-012",
+      "kind": "feature",
+      "requirement": "purchase-approvals-business-change",
+      "stdin": "153019 14611 3404 500 0 287676 273327 131933 161048",
+      "stdout": "148903 0 0 138773 1 1"
+    },
+    {
+      "id": "feature-013",
+      "kind": "feature",
+      "requirement": "purchase-approvals-business-change",
+      "stdin": "226711 6257 2411 1750 0 199000 178506 88324 95544",
+      "stdout": "261866 0 62866 0 2 0"
+    },
+    {
+      "id": "feature-014",
+      "kind": "feature",
+      "requirement": "purchase-approvals-business-change",
+      "stdin": "45468 1078 6371 1000 0 35016 52748 81555 232732",
+      "stdout": "55837 0 20821 0 0 0"
+    },
+    {
+      "id": "feature-015",
+      "kind": "feature",
+      "requirement": "purchase-approvals-business-change",
+      "stdin": "153618 21040 4313 0 5000 78190 52730 117662 190093",
+      "stdout": "136891 0 58701 0 1 0"
+    },
+    {
+      "id": "feature-016",
+      "kind": "feature",
+      "requirement": "purchase-approvals-business-change",
+      "stdin": "92472 21610 2186 1750 0 244866 59767 49807 135928",
+      "stdout": "85831 0 0 159035 1 0"
+    },
+    {
+      "id": "feature-017",
+      "kind": "feature",
+      "requirement": "purchase-approvals-business-change",
+      "stdin": "86275 12510 9690 1000 10000 271628 14572 120633 236478",
+      "stdout": "83455 8346 0 179827 0 0"
+    },
+    {
+      "id": "feature-018",
+      "kind": "feature",
+      "requirement": "purchase-approvals-business-change",
+      "stdin": "279311 19016 3442 0 10000 223693 30512 108231 139469",
+      "stdout": "263737 0 40044 0 2 0"
+    },
+    {
+      "id": "feature-019",
+      "kind": "feature",
+      "requirement": "purchase-approvals-business-change",
+      "stdin": "223577 14991 3161 0 5000 130758 257939 112577 126577",
+      "stdout": "211747 0 80989 0 2 1"
+    },
+    {
+      "id": "feature-020",
+      "kind": "feature",
+      "requirement": "purchase-approvals-business-change",
+      "stdin": "194676 6033 4821 1750 0 34126 198909 31564 42840",
+      "stdout": "227320 0 193194 0 2 0"
+    },
+    {
+      "id": "feature-021",
+      "kind": "feature",
+      "requirement": "purchase-approvals-business-change",
+      "stdin": "114404 7331 8733 1000 10000 135896 18857 102051 224213",
+      "stdout": "115806 11581 0 8509 1 0"
+    },
+    {
+      "id": "feature-022",
+      "kind": "feature",
+      "requirement": "purchase-approvals-business-change",
+      "stdin": "44724 3603 8611 1750 0 83441 258491 16511 115698",
+      "stdout": "58435 0 0 25006 1 1"
+    },
+    {
+      "id": "feature-023",
+      "kind": "feature",
+      "requirement": "purchase-approvals-business-change",
+      "stdin": "83157 17370 1748 1000 0 264244 18786 75646 228208",
+      "stdout": "74289 0 0 189955 0 0"
+    },
+    {
+      "id": "feature-024",
+      "kind": "feature",
+      "requirement": "purchase-approvals-business-change",
+      "stdin": "145171 1904 5878 0 10000 212419 135269 126947 324415",
+      "stdout": "149145 0 0 63274 1 0"
+    },
+    {
+      "id": "feature-025",
+      "kind": "feature",
+      "requirement": "purchase-approvals-business-change",
+      "stdin": "243105 75643 3724 500 5000 115281 198829 99971 282428",
+      "stdout": "175465 4280 64464 0 1 1"
+    },
+    {
+      "id": "feature-026",
+      "kind": "feature",
+      "requirement": "purchase-approvals-business-change",
+      "stdin": "268382 17681 3464 1000 10000 163645 122115 70991 131083",
+      "stdout": "254165 25417 115937 0 2 0"
+    },
+    {
+      "id": "feature-027",
+      "kind": "feature",
+      "requirement": "purchase-approvals-business-change",
+      "stdin": "200223 20522 779 1000 5000 271862 11786 81722 95817",
+      "stdout": "189504 9024 0 73334 2 0"
+    },
+    {
+      "id": "feature-028",
+      "kind": "feature",
+      "requirement": "purchase-approvals-business-change",
+      "stdin": "208199 57028 7884 0 0 114416 243386 145151 298484",
+      "stdout": "159055 0 44639 0 1 1"
+    },
+    {
+      "id": "feature-029",
+      "kind": "feature",
+      "requirement": "purchase-approvals-business-change",
+      "stdin": "110673 25860 3612 1750 5000 203425 83998 72847 235904",
+      "stdout": "96162 7737 0 99526 1 0"
+    },
+    {
+      "id": "feature-030",
+      "kind": "feature",
+      "requirement": "purchase-approvals-business-change",
+      "stdin": "161853 48361 1417 0 10000 225508 95114 72042 235913",
+      "stdout": "114909 0 0 110599 1 0"
+    },
+    {
+      "id": "feature-031",
+      "kind": "feature",
+      "requirement": "purchase-approvals-business-change",
+      "stdin": "268724 19742 2376 500 10000 239342 29437 130513 196032",
+      "stdout": "251358 12568 24584 0 2 0"
+    },
+    {
+      "id": "feature-032",
+      "kind": "feature",
+      "requirement": "purchase-approvals-business-change",
+      "stdin": "241242 59665 5745 0 10000 210726 10602 102222 192185",
+      "stdout": "187322 0 0 23404 1 0"
+    },
+    {
+      "id": "feature-033",
+      "kind": "feature",
+      "requirement": "purchase-approvals-business-change",
+      "stdin": "73314 1610 1096 1750 5000 78597 44164 118543 151125",
+      "stdout": "79170 6370 6943 0 0 0"
+    },
+    {
+      "id": "feature-034",
+      "kind": "feature",
+      "requirement": "purchase-approvals-business-change",
+      "stdin": "235411 65069 9069 1000 5000 268734 291781 113999 193330",
+      "stdout": "188381 8971 0 71382 1 1"
+    },
+    {
+      "id": "feature-035",
+      "kind": "feature",
+      "requirement": "purchase-approvals-business-change",
+      "stdin": "245379 25385 6214 500 0 238040 135207 109982 154220",
+      "stdout": "237518 0 0 522 2 0"
+    },
+    {
+      "id": "feature-036",
+      "kind": "feature",
+      "requirement": "purchase-approvals-business-change",
+      "stdin": "216237 52199 1161 500 5000 270920 239746 46602 146594",
+      "stdout": "169329 4130 0 97461 2 1"
+    },
+    {
+      "id": "feature-037",
+      "kind": "feature",
+      "requirement": "purchase-approvals-business-change",
+      "stdin": "268034 77189 6007 0 0 287317 256024 18719 153515",
+      "stdout": "196852 0 0 90465 2 1"
+    },
+    {
+      "id": "feature-038",
+      "kind": "feature",
+      "requirement": "purchase-approvals-business-change",
+      "stdin": "198497 63534 9492 1000 10000 181759 62957 98168 174670",
+      "stdout": "144455 14446 0 22858 1 0"
+    },
+    {
+      "id": "feature-039",
+      "kind": "feature",
+      "requirement": "purchase-approvals-business-change",
+      "stdin": "128433 24401 3495 1000 5000 290543 242150 32201 188669",
+      "stdout": "112903 5377 0 172263 1 1"
+    },
+    {
+      "id": "feature-040",
+      "kind": "feature",
+      "requirement": "purchase-approvals-business-change",
+      "stdin": "251742 24581 7358 500 5000 226955 204208 103349 185343",
+      "stdout": "240382 5863 19290 0 2 0"
+    },
+    {
+      "id": "feature-041",
+      "kind": "feature",
+      "requirement": "purchase-approvals-business-change",
+      "stdin": "176061 11624 8069 1750 10000 241336 206611 90424 149632",
+      "stdout": "172506 30189 0 38641 2 1"
+    },
+    {
+      "id": "feature-042",
+      "kind": "feature",
+      "requirement": "purchase-approvals-business-change",
+      "stdin": "108110 13582 9854 1000 10000 133903 92939 80756 84915",
+      "stdout": "104382 10438 0 19083 2 0"
+    },
+    {
+      "id": "feature-043",
+      "kind": "feature",
+      "requirement": "purchase-approvals-business-change",
+      "stdin": "253981 15479 1775 1750 0 253675 270419 118495 145862",
+      "stdout": "282325 0 28650 0 2 0"
+    },
+    {
+      "id": "feature-044",
+      "kind": "feature",
+      "requirement": "purchase-approvals-business-change",
+      "stdin": "109913 11987 9953 1750 5000 277104 96854 87277 206150",
+      "stdout": "117318 9440 0 150346 1 0"
+    }
+  ],
+  "examples": [
+    {
+      "id": "public-account-receipt",
+      "kind": "feature",
+      "requirement": "purchase-approvals-business-change",
+      "stdin": "100000 10000 5000 1000 10000 50000 80000 60000 120000",
+      "stdout": "95000 9500 54500 0 1 0"
+    }
+  ]
+}

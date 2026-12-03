@@ -1,0 +1,12 @@
+{
+  "image": "sha256:e9e1bf7231cb9a6d7f38b1b5b34841ab3affb05abfad1c262675ec02f533b754",
+  "input_sha256": {
+    "public-inputs-before-oracle.json": "7ee1b0be32b6d6f257bdccac04572432c07b983dd4cc34f0378b96680094a74d",
+    "inputs/oracle/compiler_abi.py": "fde4e967ddae3667e803f14f7c6365f5f149cd1daf006c9f8e13aa4fcebbe6d2",
+    "inputs/oracle/compiler_author.py": "b7a7ac7fcb51d147b65c6cc518d9942a449f1ae0b6ec7e77ed5e1d388cd1e912",
+    "inputs/oracle/native.py": "811bc76a1c77cebaf0ce91a65b0330bea06348f99397dc8af1e4d9640f3ab5ee",
+    "inputs/oracle/legacy_author.py": "6fc3e92709b8a239cb9280b1331984be8116cf4828c098ad4e2d2454e1883c16",
+    "inputs/oracle/control_oracle.py": "bd80a86bcf74c93794aa8ea5907080b0469337b653a2a106348fc8b3cd1a8c0d"
+  },
+  "meaning": "Hand observable checks plus evaluator oracle; AST and IR share the high-level semantic kernel and are not independent executions."
+}

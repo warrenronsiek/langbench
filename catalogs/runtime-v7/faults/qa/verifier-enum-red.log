@@ -1,0 +1,32 @@
+FF                                                                       [100%]
+=================================== FAILURES ===================================
+___ test_declared_typed_ir_errors_are_wellformed_exact_observations[LENGTH] ____
+
+reason = 'LENGTH'
+
+    @pytest.mark.parametrize("reason", ["LENGTH", "OPERAND"])
+    def test_declared_typed_ir_errors_are_wellformed_exact_observations(reason):
+        module = runpy.run_path(str(SCRIPT))
+        line = "IR_ERROR " + reason
+        row = module["classify"]({"stdin": "4 data", "stdout": line}, line, module["parser"]())
+>       assert row["wellformed"] and row["passed"]
+E       assert (False)
+
+catalogs/runtime-v7/faults/qa/test_verify_faults.py:41: AssertionError
+___ test_declared_typed_ir_errors_are_wellformed_exact_observations[OPERAND] ___
+
+reason = 'OPERAND'
+
+    @pytest.mark.parametrize("reason", ["LENGTH", "OPERAND"])
+    def test_declared_typed_ir_errors_are_wellformed_exact_observations(reason):
+        module = runpy.run_path(str(SCRIPT))
+        line = "IR_ERROR " + reason
+        row = module["classify"]({"stdin": "4 data", "stdout": line}, line, module["parser"]())
+>       assert row["wellformed"] and row["passed"]
+E       assert (False)
+
+catalogs/runtime-v7/faults/qa/test_verify_faults.py:41: AssertionError
+=========================== short test summary info ============================
+FAILED catalogs/runtime-v7/faults/qa/test_verify_faults.py::test_declared_typed_ir_errors_are_wellformed_exact_observations[LENGTH]
+FAILED catalogs/runtime-v7/faults/qa/test_verify_faults.py::test_declared_typed_ir_errors_are_wellformed_exact_observations[OPERAND]
+2 failed, 6 deselected in 0.10s

@@ -1,0 +1,139 @@
+{
+  "authored_at_utc": "2026-11-01T01:27:06Z",
+  "native_feature_implementation_assigned_after_exact_baseline_freeze": true,
+  "baseline_prefix_sha256": {
+    "python": "4f7638f4b763aecbb6190ad4d4e10e5e5c1fead69790e36288e1d6117597edfe",
+    "javascript": "1517ed06530d293246ac5357d9de7c9dfee4d87c05fb9d9f5212f26e017e1e71",
+    "rust": "1daa4c76000d0d7dffcc8a1f469d8e442ae1fd078adcb778fc8cf768c7cde63c",
+    "c": "4557aad06a03290644f95e0ec494b38c73d64c0adee11913e9eaed195e11fd8f"
+  },
+  "reused_v5_authoring_input_sha256": {
+    "native.py": "811bc76a1c77cebaf0ce91a65b0330bea06348f99397dc8af1e4d9640f3ab5ee",
+    "compiler_author.py": "b7a7ac7fcb51d147b65c6cc518d9942a449f1ae0b6ec7e77ed5e1d388cd1e912",
+    "vm_author.py": "716fe85e0a961649c326b0ba86a65542c4af4ef5e3881308616123c594a988a6"
+  },
+  "independence": "New native flat mutable task machine with copied snapshots; separate persistent-control oracle source was never read. All four native languages share this one explicit-flow generator and are not independent implementations.",
+  "reuse_disclosure": "Canonical lexical ancestor analysis and version1 compiler templates are mechanically extended from compiler-v5/compiler_author.py. Static metadata/opcode validation is extended from compiler-v5/vm_author.py. NativeEmitter is reused, with readable else-if emission. The new control runtime is authored independently of the V6 oracle.",
+  "starter": "Exact frozen full three-entry-point baseline bytes plus only three documented UNSUPPORTED new endpoint stubs; no control runtime, compiler implementation, future helpers, hidden cases, annotations or guidance added to starter source.",
+  "representation": "Separate AST-entry/post tasks and decoded-IR instruction dispatch; common value/apply/wind/transfer administration. Snapshot copies task fields, operands, raw locals and W IDs. Shared value/cell/heap/binding stores, fuel, emissions, inputs and K/W counters remain live. Captured targets are immutable K handles; historical graphs are never recursively copied.",
+  "native_numeric_pool_bytes": 102740576,
+  "resource_caps": {
+    "decoded_dispatches": 4000000,
+    "values_and_private_cells": 131072,
+    "active_operands": 8192,
+    "active_tasks": 1024,
+    "active_raw_locals": 65536,
+    "cumulative_closure_captures": 8192,
+    "snapshot_task_records": 131072,
+    "snapshot_raw_locals": 8388608,
+    "snapshot_operands": 2097152,
+    "snapshot_wind_ids": 131072,
+    "k_handles": 1024,
+    "w_descriptors": 1024,
+    "active_winds": 1024,
+    "implementation_ast_binding_locations": 131072
+  },
+  "storage": "C numeric pools are static and cleared for every fresh run, avoiding stack allocation. Rust uses Vec<i64>; Python uses integer-handle arrays; new JavaScript numeric pools use zero-initialized Float64Array with all values exactly representable. Frozen baseline bytes retain their existing storage.",
+  "c_output_buffer_bytes": 262144,
+  "execution": "Generated programs and mutants execute only through DockerSandbox('langbench-runtime:control-v6'); never host execution.",
+  "model_calls": 0,
+  "nexus_writes": 0,
+  "outputs": {
+    "c/manifest.json": {
+      "sha256": "99dd942beaf7b3b423794a86f0fef037e1f8beaa8bcf7281ebb9841c20e5bcaf",
+      "bytes": 175
+    },
+    "c/reference/solution.h": {
+      "sha256": "1a1ca6b0f44ff5249331e8ffca2bac856570e5ab38bd3c8963bdb63e770ebdfe",
+      "bytes": 217822
+    },
+    "c/runner.c": {
+      "sha256": "afbb0cc08c16214820bd4013b56625aac9d45bbb8238ca38e98cbe0decc91c9d",
+      "bytes": 3755
+    },
+    "c/starter/CONTROL_API.md": {
+      "sha256": "addb25af5a9c4fd4b5689b61c7dddf2c77c91bb2139d957a0d2e1c0a56930308",
+      "bytes": 14053
+    },
+    "c/starter/TOOLCHAIN.md": {
+      "sha256": "a5c15fcc924dabb689d976f6ced786e82bf684ebd32102614b1572158b7d2788",
+      "bytes": 1916
+    },
+    "c/starter/solution.h": {
+      "sha256": "b0730f3a7c484fd543649cc9045680a12441bce86d317b841409181e3380b0b0",
+      "bytes": 111847
+    },
+    "javascript/manifest.json": {
+      "sha256": "df3e3bda559aa969f67c20d67920a961a9068e06859c7490f03025170bfba3a7",
+      "bytes": 156
+    },
+    "javascript/reference/solution.mjs": {
+      "sha256": "10b7de545d28f7a061e069b9d2d532261f8553f864bc248177ce94444a761866",
+      "bytes": 208363
+    },
+    "javascript/runner.mjs": {
+      "sha256": "0c78deea068a397b53c503ce6ccc7f487f1c293cd0fdcf9a7d7e5914b1ad565e",
+      "bytes": 1789
+    },
+    "javascript/starter/CONTROL_API.md": {
+      "sha256": "addb25af5a9c4fd4b5689b61c7dddf2c77c91bb2139d957a0d2e1c0a56930308",
+      "bytes": 14053
+    },
+    "javascript/starter/TOOLCHAIN.md": {
+      "sha256": "a5c15fcc924dabb689d976f6ced786e82bf684ebd32102614b1572158b7d2788",
+      "bytes": 1916
+    },
+    "javascript/starter/solution.mjs": {
+      "sha256": "5adfeb3548fd9ec3310679a243932e5561d3e33cdae6d6ccfe3a0aed714753b0",
+      "bytes": 109968
+    },
+    "python/manifest.json": {
+      "sha256": "da2d366b02ca807e548243e6d48cbb2d7fb1e7e18242a1fd283d496d589ebe89",
+      "bytes": 153
+    },
+    "python/reference/solution.py": {
+      "sha256": "41a9b81c19f329677241103ab773e5a117db79f57e1f921beec3395bc120df0e",
+      "bytes": 135788
+    },
+    "python/runner.py": {
+      "sha256": "67a46b07aae9dba27bd1a56e997cef6bc1bd8cc83d4ac2350adbc16cf2b9cc73",
+      "bytes": 1592
+    },
+    "python/starter/CONTROL_API.md": {
+      "sha256": "addb25af5a9c4fd4b5689b61c7dddf2c77c91bb2139d957a0d2e1c0a56930308",
+      "bytes": 14053
+    },
+    "python/starter/TOOLCHAIN.md": {
+      "sha256": "a5c15fcc924dabb689d976f6ced786e82bf684ebd32102614b1572158b7d2788",
+      "bytes": 1916
+    },
+    "python/starter/solution.py": {
+      "sha256": "833bc9adc61f21e6bfae6b7260d29bd72ab3d560e113f89cde612d2300a5729f",
+      "bytes": 56536
+    },
+    "rust/manifest.json": {
+      "sha256": "e255c2921f4f3381fea59d87d5935e5e06b00d72bd4cdc0bef2b885ac2b5f652",
+      "bytes": 184
+    },
+    "rust/reference/solution.rs": {
+      "sha256": "da8347f2c7ef50446d374582165b8d7dcab60aeda490bf6a20ae5c546553a7b0",
+      "bytes": 226565
+    },
+    "rust/runner.rs": {
+      "sha256": "a6f6353b5e3361514ba20dda7332809407813279dd576b8f9882cef071abe49d",
+      "bytes": 2514
+    },
+    "rust/starter/CONTROL_API.md": {
+      "sha256": "addb25af5a9c4fd4b5689b61c7dddf2c77c91bb2139d957a0d2e1c0a56930308",
+      "bytes": 14053
+    },
+    "rust/starter/TOOLCHAIN.md": {
+      "sha256": "a5c15fcc924dabb689d976f6ced786e82bf684ebd32102614b1572158b7d2788",
+      "bytes": 1916
+    },
+    "rust/starter/solution.rs": {
+      "sha256": "bebaef60af1bb0e58d87f4ca4d61d504fa070493c89152e98eccf23716ff97ec",
+      "bytes": 117482
+    }
+  }
+}

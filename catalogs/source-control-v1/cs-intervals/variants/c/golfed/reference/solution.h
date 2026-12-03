@@ -1,0 +1,3 @@
+#include <stdlib.h>
+#include <string.h>
+typedef struct{int f,g;}Interval;static int compare(const void*p,const void*q){const Interval*r=p,*s=q;return r->f-s->f;}long long solve(char*t){int a[130],length=0;for(char*token=strtok(t," ");token;token=strtok(NULL," "))a[length++]=atoi(token);int k=a[0],m=k;Interval b[1000],c[1000];for(int l=0;l<k;l++)b[l]=(Interval){a[1+l*2],a[2+l*2]};for(int u=k*2+2;u<length;u+=2){int d=a[u],e=a[u+1],n=0;for(int l=0;l<m;l++){int f=b[l].f,g=b[l].g;if(e<=f||d>=g)c[n++]=b[l];else{if(f<d)c[n++]=(Interval){f,d};if(e<g)c[n++]=(Interval){e,g};}}m=n;memcpy(b,c,m*sizeof(Interval));}qsort(b,m,sizeof(Interval),compare);int i=0,j=-101;for(int l=0;l<m;l++){int f=b[l].f,g=b[l].g;int o=f>j?f:j;if(g>o)i+=g-o;if(g>j)j=g;}return i;}

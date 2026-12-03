@@ -1,0 +1,17 @@
+{
+  "origin": "New user-authorized algorithmic-depth tier; synthetic authored CFG compiler maintenance tasks.",
+  "seed": 20261104,
+  "authoring": "author_ssa.py + copied self-contained native.py; generated code runs only in Docker.",
+  "legacy": "Visible fixed-point dominator/frontier/liveness implementation and API.md.",
+  "extension": "Pruned SSA, dominance-preorder renaming, complete edge operands, identity-copy folding and SCC phi quotient.",
+  "oracle_independence": "Dominator path avoidance vs native bitset meet; liveness witness-path search vs backward equations; recursive immutable renaming vs flat iterative tree walk; per-node DFS reachability/set maximal SCCs vs flat adjacency transitive closure.",
+  "input_bound": "<=3+8*(1+2+1+6)=83 tokens of small integers; C cap32768tokens/131072bytes.",
+  "storage_bound": "8blocks*4vars=32phis;<=24instructiondefs;counter<=32;version<=416<512;phi adjacency32^2;all arrays flat and bounded.",
+  "output_bound": "Legacy<=50tokens;insertedphis<=32*4+2;copyaliases<=97tokens;incomingedges<=16*4*3+32*4;instructions<=24*(4+8);counters<=5;total<1000tokens/input,<6000bytes. Whole retained stream measured before freeze.",
+  "hand_witnesses": {
+    "diamond": "Two branch definitions ofv0 require phi version3, incoming versions1and2; join read resolves3.",
+    "parameter_loop": "Loop identity-copy version2 aliases phi1; phi1 receives itself and parameter0, so both collapse to0 while original versions/counter2 remain recorded.",
+    "read_before_def": "A self-reading instruction consumes inherited/current old version, then defines a fresh one."
+  },
+  "limits": "Finite generated population, common source emission/authorship; not production-derived or an intrinsic language ranking."
+}

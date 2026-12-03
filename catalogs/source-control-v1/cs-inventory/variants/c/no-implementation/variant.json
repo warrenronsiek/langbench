@@ -1,0 +1,9 @@
+{
+  "task": "cs-inventory",
+  "language": "c",
+  "representation": "no-implementation",
+  "source": "solution.h",
+  "build": "gcc -std=c11 -O0 runner.c -o program",
+  "run": "./program",
+  "structure": "minimal-entrypoint"
+}

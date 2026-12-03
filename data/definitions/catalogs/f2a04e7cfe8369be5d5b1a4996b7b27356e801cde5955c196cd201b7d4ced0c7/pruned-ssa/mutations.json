@@ -1,0 +1,27 @@
+[
+  {
+    "id": "unpruned-placement",
+    "old": "and live_in[target] & 1 << variable != 0",
+    "new": "and variable >= 0"
+  },
+  {
+    "id": "read-after-definition",
+    "old": "read_version[instruction * 4 + variable] = end_version[block * 4 + variable]",
+    "new": "read_version[instruction * 4 + variable] = variable * 128"
+  },
+  {
+    "id": "omit-phi-cleanup",
+    "old": "if external >= 0 and multiple == 0:",
+    "new": "if external < -1 and multiple == 0:"
+  },
+  {
+    "id": "omit-copy-folding",
+    "old": "representatives[instruction_version[instruction]] = read_version[instruction * 4 + defined]",
+    "new": "representatives[instruction_version[instruction]] = instruction_version[instruction]"
+  },
+  {
+    "id": "lose-edge-slot-identity",
+    "old": "emit(slot)",
+    "new": "emit(0)"
+  }
+]

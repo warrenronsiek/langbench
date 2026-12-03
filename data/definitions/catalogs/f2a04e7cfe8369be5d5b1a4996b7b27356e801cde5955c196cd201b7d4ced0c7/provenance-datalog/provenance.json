@@ -1,0 +1,25 @@
+{
+  "origin": "fresh source-defined depth-v4 excerpt before implementing-model calls",
+  "seed": 202611041,
+  "authoring": "author_provenance.py plus self-contained native.py; generated programs run only in Docker",
+  "oracle_independence": "Set-based relational joins over counterfactual fact populations; subset enumeration/minimization, versus grounded native truth and support-antichain fixed point plus incremental hitting-set dualization.",
+  "bounds": "D<=3,P<=4,S<=14,R<=8,C<=30,body<=2,at most3newqueries; at most36atoms,216groundrules,3432minimalmasks/atom.",
+  "input_bound": "At most5+42+80+150=277 integer tokens (<2000bytes); all integer fields bounded to-3..14 except commandcount30.",
+  "output_bound": "Each newquery<=3432masks of<=5digits, at most3queries; legacy snapshot<=38tokens repeated30times; <80000bytes/line. Whole retained hidden/public streams checked separately.",
+  "storage_bound": "36*3432 proof entries; two3432-entry blocker frontiers;16384 mask flags. All atom/frontier indices use the full Sperner bound for14slots. C automatic arrays, parser and input total<2MiB; ordinary Docker memory limits unchanged.",
+  "composition_witness": "Seven duplicate pairs of distinct base tuples, conjunctively chained by six rules, yield128 seven-fact supports. Initial complete blockers are3,12,48,192,768,3072,12288. Deleting slot0 replaces blocker3 by2; every other pair remains a blocker.",
+  "dual_composition_witness": "Seven disjoint two-slot conjunctive alternatives yield seven two-fact supports and128 seven-fact blockers; replacement and retraction change the complete dual antichain.",
+  "hand_witnesses": [
+    {
+      "description": "Triangle: direct evidence4 versus two-edge evidence3; blockers5 and6; deletion preserves only path evidence3.",
+      "stdin": "3 2 4 2 4 0 0 1 0 1 2 0 0 2 -1 0 0 1 -1 -2 1 0 -1 -2 1 -1 -3 2 1 -1 -2 0 -2 -3 4 1 0 2 5 1 0 2 1 2 4 1 0 2",
+      "stdout": "E 11 2 3 4 B 11 2 5 6 D 2 E 11 1 3 F 5 1 5 10 11 14"
+    },
+    {
+      "description": "Unconditional diagonal has empty support and no blockers; an underived off-diagonal has empty blocker.",
+      "stdin": "2 2 2 2 3 0 0 1 0 0 1 1 -1 -1 0 1 -1 -2 1 0 -1 -2 4 1 0 0 5 1 0 0 5 1 1 0",
+      "stdout": "E 4 1 0 B 4 0 B 6 1 0 F 4 1 4 5 7"
+    }
+  ],
+  "limitations": "Synthetic finite corpus, shared authoring/native emitter, known mutations do not prove correctness or external language rankings."
+}

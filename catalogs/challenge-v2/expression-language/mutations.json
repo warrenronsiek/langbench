@@ -1,0 +1,8 @@
+[
+  {
+    "id": "reverse-and-short-circuit",
+    "language": "python",
+    "old": "if operator == 12 and left == 0:",
+    "new": "if operator == 12 and left != 0:"
+  }
+]

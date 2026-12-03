@@ -1,0 +1,26 @@
+[
+  {
+    "source": "results/control-v6-development/oracle-supplement-final/expected.json",
+    "target": "supplement-expected.json",
+    "sha256": "462ce3b0e6121c97556cb33b7e49827d8b0b279d8b3854cff21b0cf17e39b8e1",
+    "bytes": 20250
+  },
+  {
+    "source": "results/control-v6-development/oracle-supplement-final/witnesses-before-evaluation.json",
+    "target": "supplement-witnesses-before-evaluation.json",
+    "sha256": "36e52369ac03569bd30c7f2981340b1f5e9e6fdfccf4aef87758781137f239f8",
+    "bytes": 5850
+  },
+  {
+    "source": "results/control-v6-development/oracle-supplement-initial/witnesses-before-evaluation.json",
+    "target": "supplement-initial-hand-labels.json",
+    "sha256": "42a9bdaa849ab7b6c3a8b9144e217c6e41806e1828cc503edd7db4a175bbaba1",
+    "bytes": 5672
+  },
+  {
+    "source": "results/control-v6-development/oracle-supplement-hand-correction.json",
+    "target": "supplement-hand-correction.json",
+    "sha256": "0be27ef0957ceaad52a3c62dd462700c01c6a2dae450a0bfccc189c2759114d4",
+    "bytes": 1328
+  }
+]

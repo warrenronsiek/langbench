@@ -1,0 +1,8 @@
+{
+  "id": "internal-CR-mode4",
+  "stdin": "4 16 2\r1 2 0 1 -1 -1 0 0 3 0 0 3 0 30 0 0",
+  "stdout": "IR 2 1 2 0 1 -1 -1 0 0 3 0 0 3 0 30 0 RUN OK U F 1 T 0 H 0 K 0 W 0 A 0",
+  "origin": "Independent pre-call fixed-runner audit; hand expected before native red, then trusted oracle agreement",
+  "original_native_C_outcome": "exit139 caused by fixed-runner truncation at internal CR; repaired before implementing-model attempts",
+  "oracle_expected_equals_hand_expected": true
+}

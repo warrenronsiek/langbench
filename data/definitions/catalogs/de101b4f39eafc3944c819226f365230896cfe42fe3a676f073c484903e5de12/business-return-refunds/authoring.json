@@ -1,0 +1,22 @@
+{
+  "origin": "model-generated synthetic business maintenance excerpt",
+  "generator": "author_business_a.py",
+  "seed": 2026110702,
+  "oracle": "evaluator-only Fraction/unit-ledger calculations, distinct from emitted native integer arithmetic",
+  "hand_checked_example": {
+    "input": [
+      3,
+      2,
+      1,
+      100,
+      11,
+      1000,
+      1,
+      25
+    ],
+    "expected": "1 34 4 0 25 63"
+  },
+  "baseline_fault": "Customer care needs reliable partial returns. Repeated credit notes sometimes leave a few cents stranded, and defective-item shipping is being refunded before the whole purchase has come back. Correct these issues while preserving already correct return receipts and restocking policy.",
+  "representation": "plain domain records/helpers versus flattened, compressed expressions/identifiers; not a lexical-only rename",
+  "held_out_claim": false
+}

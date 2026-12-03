@@ -1,0 +1,204 @@
+{
+  "image": "sha256:68a14ed255183884a34c196c2816d2444b21da66117798d72dd9947726479626",
+  "variants": [
+    {
+      "variant": "prioritized-regex/c/descriptive",
+      "hidden": 140,
+      "public": 3,
+      "regressions": 40,
+      "reference_seconds": 0.11929783294908702,
+      "starter_feature_failures": 70
+    },
+    {
+      "variant": "prioritized-regex/c/short",
+      "hidden": 140,
+      "public": 3,
+      "regressions": 40,
+      "reference_seconds": 0.12237441702745855,
+      "starter_feature_failures": 70
+    },
+    {
+      "variant": "prioritized-regex/javascript/descriptive",
+      "hidden": 140,
+      "public": 3,
+      "regressions": 40,
+      "reference_seconds": 0.6177829171065241,
+      "starter_feature_failures": 70
+    },
+    {
+      "variant": "prioritized-regex/javascript/short",
+      "hidden": 140,
+      "public": 3,
+      "regressions": 40,
+      "reference_seconds": 0.6247681251261383,
+      "starter_feature_failures": 70
+    },
+    {
+      "variant": "prioritized-regex/python/descriptive",
+      "hidden": 140,
+      "public": 3,
+      "regressions": 40,
+      "reference_seconds": 0.4914935000706464,
+      "starter_feature_failures": 70
+    },
+    {
+      "variant": "prioritized-regex/python/short",
+      "hidden": 140,
+      "public": 3,
+      "regressions": 40,
+      "reference_seconds": 0.49503095797263086,
+      "starter_feature_failures": 70
+    },
+    {
+      "variant": "prioritized-regex/rust/descriptive",
+      "hidden": 140,
+      "public": 3,
+      "regressions": 40,
+      "reference_seconds": 0.1619845419190824,
+      "starter_feature_failures": 70
+    },
+    {
+      "variant": "prioritized-regex/rust/short",
+      "hidden": 140,
+      "public": 3,
+      "regressions": 40,
+      "reference_seconds": 0.1521986669395119,
+      "starter_feature_failures": 70
+    }
+  ],
+  "mutations": [
+    {
+      "id": "lazy-treated-as-greedy",
+      "killed_by": [
+        "feature-016",
+        "feature-017",
+        "feature-018",
+        "feature-052",
+        "feature-053",
+        "feature-054",
+        "feature-060",
+        "feature-082",
+        "feature-088",
+        "feature-089",
+        "feature-090"
+      ]
+    },
+    {
+      "id": "positive-assertion-does-not-commit-history",
+      "killed_by": [
+        "feature-008",
+        "feature-009",
+        "feature-010",
+        "feature-012",
+        "feature-013",
+        "feature-014",
+        "feature-024",
+        "feature-025",
+        "feature-026",
+        "feature-040",
+        "feature-041",
+        "feature-042",
+        "feature-060",
+        "feature-061",
+        "feature-062",
+        "feature-080",
+        "feature-081",
+        "feature-082",
+        "feature-088",
+        "feature-089",
+        "feature-090",
+        "feature-099"
+      ]
+    },
+    {
+      "id": "negative-assertion-inverts-success",
+      "killed_by": [
+        "feature-016",
+        "feature-017",
+        "feature-018",
+        "feature-044",
+        "feature-045",
+        "feature-046",
+        "feature-056",
+        "feature-057",
+        "feature-058",
+        "feature-059",
+        "feature-084",
+        "feature-085",
+        "feature-086",
+        "feature-092",
+        "feature-093",
+        "feature-094",
+        "feature-096"
+      ]
+    },
+    {
+      "id": "backreference-accepts-unset-as-empty",
+      "killed_by": [
+        "feature-028",
+        "feature-029",
+        "feature-030",
+        "feature-059"
+      ]
+    },
+    {
+      "id": "capture-not-restored-on-backtrack",
+      "killed_by": [
+        "feature-028",
+        "feature-029",
+        "feature-030",
+        "feature-036",
+        "feature-037",
+        "feature-038",
+        "feature-064",
+        "feature-066"
+      ]
+    },
+    {
+      "id": "full-match-accepts-prefix",
+      "killed_by": [
+        "regression-001",
+        "regression-018",
+        "feature-003",
+        "feature-023",
+        "feature-031",
+        "feature-047",
+        "feature-055",
+        "feature-063",
+        "feature-067",
+        "feature-097"
+      ]
+    },
+    {
+      "id": "history-not-restored-on-backtrack",
+      "killed_by": [
+        "feature-000",
+        "feature-006",
+        "feature-034",
+        "feature-036",
+        "feature-037",
+        "feature-038",
+        "feature-040",
+        "feature-042",
+        "feature-048",
+        "feature-061",
+        "feature-064",
+        "feature-066",
+        "feature-068",
+        "feature-069",
+        "feature-070",
+        "feature-080",
+        "feature-084",
+        "feature-086",
+        "feature-092",
+        "feature-093",
+        "feature-094"
+      ]
+    }
+  ],
+  "hand_witnesses": 5,
+  "hidden_gold_checks": 1120,
+  "public_gold_checks": 24,
+  "legacy_regression_checks": 320,
+  "baseline_equivalent": true
+}

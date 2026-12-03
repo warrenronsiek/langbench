@@ -1,0 +1,80 @@
+{
+  "origin": "deterministic synthetic authoring before challenge-v2 implementer observations",
+  "generator": "catalogs/challenge-v2/author_group_a.py",
+  "seed": 20262966,
+  "native_algorithm_shared_across_languages": true,
+  "short_naming": "whole-identifier lexical replacement; quoted text and public solve preserved",
+  "expected_result_source": "allocation_oracle",
+  "oracle_independence": "capacity/cost dynamic programming versus lexicographic full-assignment enumeration",
+  "hidden_cases": 110,
+  "public_examples": 3,
+  "public_hidden_inputs_disjoint": true,
+  "known_wrong_mutations": [
+    {
+      "mutation": "greedy-input-order",
+      "killed_cases": 22,
+      "case_ids": [
+        "feature-000",
+        "feature-002",
+        "feature-003",
+        "feature-004",
+        "feature-005",
+        "feature-006",
+        "feature-013",
+        "feature-017",
+        "feature-022",
+        "feature-027",
+        "feature-045",
+        "feature-047",
+        "feature-049",
+        "feature-053",
+        "feature-055",
+        "feature-058",
+        "feature-069",
+        "feature-075",
+        "feature-077",
+        "feature-079",
+        "feature-080",
+        "feature-085"
+      ],
+      "witnesses": [
+        {
+          "case_id": "feature-000",
+          "stdin": "3 1 5 2 3 2 1 1 9 1 1 2 8 1 1 2",
+          "expected": "17 4 | - 0 0",
+          "mutated": "3 1 | 0 - -"
+        },
+        {
+          "case_id": "feature-002",
+          "stdin": "2 2 4 1 1 5 1 3 1 2 8 1 1 1 0",
+          "expected": "13 3 | 1 0",
+          "mutated": "5 1 | 0 -"
+        }
+      ]
+    },
+    {
+      "mutation": "reverse-lex-tie",
+      "killed_cases": 2,
+      "case_ids": [
+        "feature-001",
+        "feature-005"
+      ],
+      "witnesses": [
+        {
+          "case_id": "feature-001",
+          "stdin": "1 2 4 1 1 5 1 3 1 1",
+          "expected": "5 1 | 0",
+          "mutated": "5 1 | 1"
+        },
+        {
+          "case_id": "feature-005",
+          "stdin": "8 3 20 6 6 6 0 1 7 0 2 4 10 2 7 1 3 5 20 3 7 2 4 6 0 4 7 3 5 7 10 1 7 4 6 8 20 2 7 5 7 9 0 3 7 6 8 0 10 4 7 7 9 1",
+          "expected": "70 15 | 0 0 1 - 0 0 - 2",
+          "mutated": "70 15 | - 1 0 - 0 0 - 2"
+        }
+      ]
+    }
+  ],
+  "executable_native_mutations": "mutations.json; independently Docker-graded against hidden cases by test_challenge_group_a.py",
+  "limits": "Bounded synthetic excerpts, not production-derived or a representative sample of all programs. Oracle agreement and known-wrong checks do not prove correctness for all valid inputs."
+}

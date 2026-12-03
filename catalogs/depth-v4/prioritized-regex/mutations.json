@@ -1,0 +1,37 @@
+[
+  {
+    "id": "lazy-treated-as-greedy",
+    "old": "node_greedy[node_index] == 0",
+    "new": "node_greedy[node_index] == 9"
+  },
+  {
+    "id": "positive-assertion-does-not-commit-history",
+    "old": "frame_history[frame - 1] = frame_history[frame]",
+    "new": "frame_history[frame - 1] = frame_history[frame - 1]"
+  },
+  {
+    "id": "negative-assertion-inverts-success",
+    "old": "elif terminal == 2 and positive == 0:",
+    "new": "elif terminal == 1 and positive == 0:"
+  },
+  {
+    "id": "backreference-accepts-unset-as-empty",
+    "old": "if capture_start < 0 or capture_end < capture_start:",
+    "new": "if capture_start < -9 or capture_end < capture_start:"
+  },
+  {
+    "id": "capture-not-restored-on-backtrack",
+    "old": "frame_caps[frame * 6 + capture_index] = saved_caps[slot * 6 + capture_index]",
+    "new": "frame_caps[frame * 6 + capture_index] = frame_caps[frame * 6 + capture_index]"
+  },
+  {
+    "id": "full-match-accepts-prefix",
+    "old": "mode == 1 and (cursor != text_length)",
+    "new": "mode == 9 and (cursor != text_length)"
+  },
+  {
+    "id": "history-not-restored-on-backtrack",
+    "old": "frame_history[frame] = saved_history[slot]",
+    "new": "frame_history[frame] = frame_history[frame]"
+  }
+]

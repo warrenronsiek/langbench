@@ -1,0 +1,17 @@
+{
+  "input_hold": "results/difficulty-v10-development/meshing-inputs/HOLD.json",
+  "independent_hold": "results/difficulty-v10-development/meshing-oracle/HOLD.json",
+  "independent_hold_sha256": "82d089197604aee01f820a8636dc2e14762e28a402055ce7390993205e5909e7",
+  "population": 104,
+  "expected_meshes": "Independent rational constructor, held before native new-feature implementation. Every valid alternative accepted; raw wholeline identity remains diagnostic.",
+  "private_sources": {
+    "legacy_behavior.py": "174590eb7a6f1899537ed28a5090c8ec267defe6b293eedf551c91c60bd673cc",
+    "legacy_oracle.py": "f51ab9e8007b12146cef59910086670a0b225807c486595811ff756294e50422",
+    "behavior.py": "662a417690d6a454e17889e5c6602bf1cc6bf35290f59f871c44410d9dff75e0",
+    "oracle.py": "86b74060cdd9e7970f59ec2562e56a57b83cc204a34f2714fe23bb0ca14e3d9d"
+  },
+  "nontrivial_eligibility": "Prospective V2 structural obligations: independently nonempty selected mesh with hole, multiple components, seam/bridge, collinear active boundary vertex or reflex selected boundary corner. Minimal triangles and unconstrained strictly convex disks excluded. Accuracy unchanged.",
+  "separation": "LLM-assisted and shared-workspace procedural separation, not attested isolation.",
+  "eligibility_revision": "results/difficulty-v10-development/meshing-eligibility-v2/revision.json",
+  "eligibility_sha256": "2a0278ba43b97244b282600c688b121ad8028f7cdc1c7ab324bc7317629b4b26"
+}

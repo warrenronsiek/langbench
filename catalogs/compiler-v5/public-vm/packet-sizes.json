@@ -1,0 +1,118 @@
+{
+  "scope": "Exact SourcePacket JSON only; excludes instruction templates, tool/system/host context, revisions and provider framing. Tokenizer proxy is not billed usage or the exact implementing-model tokenizer.",
+  "tokenizer": "tiktoken o200k_base",
+  "variants": [
+    {
+      "task": "closure-cells",
+      "language": "c",
+      "naming": "descriptive",
+      "public_json_bytes": 120699,
+      "o200k_base_tokens": 22939
+    },
+    {
+      "task": "closure-cells",
+      "language": "c",
+      "naming": "short",
+      "public_json_bytes": 120699,
+      "o200k_base_tokens": 22939
+    },
+    {
+      "task": "closure-cells",
+      "language": "javascript",
+      "naming": "descriptive",
+      "public_json_bytes": 118907,
+      "o200k_base_tokens": 22276
+    },
+    {
+      "task": "closure-cells",
+      "language": "javascript",
+      "naming": "short",
+      "public_json_bytes": 118907,
+      "o200k_base_tokens": 22276
+    },
+    {
+      "task": "closure-cells",
+      "language": "python",
+      "naming": "descriptive",
+      "public_json_bytes": 72059,
+      "o200k_base_tokens": 18020
+    },
+    {
+      "task": "closure-cells",
+      "language": "python",
+      "naming": "short",
+      "public_json_bytes": 72059,
+      "o200k_base_tokens": 18020
+    },
+    {
+      "task": "closure-cells",
+      "language": "rust",
+      "naming": "descriptive",
+      "public_json_bytes": 123718,
+      "o200k_base_tokens": 24126
+    },
+    {
+      "task": "closure-cells",
+      "language": "rust",
+      "naming": "short",
+      "public_json_bytes": 123718,
+      "o200k_base_tokens": 24126
+    },
+    {
+      "task": "closure-values",
+      "language": "c",
+      "naming": "descriptive",
+      "public_json_bytes": 119652,
+      "o200k_base_tokens": 22074
+    },
+    {
+      "task": "closure-values",
+      "language": "c",
+      "naming": "short",
+      "public_json_bytes": 119652,
+      "o200k_base_tokens": 22074
+    },
+    {
+      "task": "closure-values",
+      "language": "javascript",
+      "naming": "descriptive",
+      "public_json_bytes": 117860,
+      "o200k_base_tokens": 21411
+    },
+    {
+      "task": "closure-values",
+      "language": "javascript",
+      "naming": "short",
+      "public_json_bytes": 117860,
+      "o200k_base_tokens": 21411
+    },
+    {
+      "task": "closure-values",
+      "language": "python",
+      "naming": "descriptive",
+      "public_json_bytes": 71012,
+      "o200k_base_tokens": 17155
+    },
+    {
+      "task": "closure-values",
+      "language": "python",
+      "naming": "short",
+      "public_json_bytes": 71012,
+      "o200k_base_tokens": 17155
+    },
+    {
+      "task": "closure-values",
+      "language": "rust",
+      "naming": "descriptive",
+      "public_json_bytes": 122671,
+      "o200k_base_tokens": 23261
+    },
+    {
+      "task": "closure-values",
+      "language": "rust",
+      "naming": "short",
+      "public_json_bytes": 122671,
+      "o200k_base_tokens": 23261
+    }
+  ]
+}

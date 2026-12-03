@@ -1,0 +1,17 @@
+[
+  {
+    "id": "expiry-boundary",
+    "old": "expiries[reservation_index] <= now",
+    "new": "expiries[reservation_index] < now"
+  },
+  {
+    "id": "duplicate-command-reapplied",
+    "old": "if not seen_commands[command_id]:",
+    "new": "if 1:"
+  },
+  {
+    "id": "fifo-instead-of-priority",
+    "old": "priorities[candidate] < priorities[selected] or (priorities[candidate] == priorities[selected] and submitted[candidate] < submitted[selected])",
+    "new": "submitted[candidate] < submitted[selected]"
+  }
+]

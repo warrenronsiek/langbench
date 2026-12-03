@@ -1,0 +1,471 @@
+{
+  "id": "business-loyalty-redemptions",
+  "title": "Checkout loyalty reservations",
+  "domain": "business",
+  "cases": [
+    {
+      "id": "regression-000",
+      "kind": "regression",
+      "requirement": "loyalty-redemptions-legacy-policy",
+      "stdin": "91677 0 0 58676 12283 0 3954 5 5000 8321",
+      "stdout": "40 8 8321 91637 0"
+    },
+    {
+      "id": "regression-001",
+      "kind": "regression",
+      "requirement": "loyalty-redemptions-legacy-policy",
+      "stdin": "81134 0 0 45568 18273 0 8897 5 1000 6851",
+      "stdout": "4685 937 8439 76449 0"
+    },
+    {
+      "id": "regression-002",
+      "kind": "regression",
+      "requirement": "loyalty-redemptions-legacy-policy",
+      "stdin": "33488 0 0 40224 17836 0 5178 100 10000 9047",
+      "stdout": "33400 334 12324 88 0"
+    },
+    {
+      "id": "regression-003",
+      "kind": "regression",
+      "requirement": "loyalty-redemptions-legacy-policy",
+      "stdin": "4485 0 0 93368 15732 0 7026 5 10000 592",
+      "stdout": "4485 897 7809 0 0"
+    },
+    {
+      "id": "regression-004",
+      "kind": "regression",
+      "requirement": "loyalty-redemptions-legacy-policy",
+      "stdin": "10627 0 0 54188 16867 0 1711 100 1000 3080",
+      "stdout": "10600 106 15050 27 0"
+    },
+    {
+      "id": "regression-005",
+      "kind": "regression",
+      "requirement": "loyalty-redemptions-legacy-policy",
+      "stdin": "49175 0 0 25456 18938 0 5548 1 2500 7104",
+      "stdout": "3347 3347 10043 45828 0"
+    },
+    {
+      "id": "regression-006",
+      "kind": "regression",
+      "requirement": "loyalty-redemptions-legacy-policy",
+      "stdin": "90735 0 0 13364 18568 0 8738 5 5000 5337",
+      "stdout": "13360 2672 7158 77375 0"
+    },
+    {
+      "id": "regression-007",
+      "kind": "regression",
+      "requirement": "loyalty-redemptions-legacy-policy",
+      "stdin": "87799 0 0 47450 10073 0 3817 5 10000 5969",
+      "stdout": "1435 287 5969 86364 0"
+    },
+    {
+      "id": "regression-008",
+      "kind": "regression",
+      "requirement": "loyalty-redemptions-legacy-policy",
+      "stdin": "64886 0 0 64935 11264 0 7656 1 1000 2815",
+      "stdout": "360 360 3248 64526 0"
+    },
+    {
+      "id": "regression-009",
+      "kind": "regression",
+      "requirement": "loyalty-redemptions-legacy-policy",
+      "stdin": "83728 0 0 47466 16013 0 6864 10 5000 2800",
+      "stdout": "45740 4574 4575 37988 0"
+    },
+    {
+      "id": "regression-010",
+      "kind": "regression",
+      "requirement": "loyalty-redemptions-legacy-policy",
+      "stdin": "20680 0 0 8590 14639 0 4872 10 10000 5578",
+      "stdout": "8590 859 8908 12090 0"
+    },
+    {
+      "id": "regression-011",
+      "kind": "regression",
+      "requirement": "loyalty-redemptions-legacy-policy",
+      "stdin": "26573 0 0 73962 6981 0 9175 10 10000 1840",
+      "stdout": "0 0 0 26573 0"
+    },
+    {
+      "id": "regression-012",
+      "kind": "regression",
+      "requirement": "loyalty-redemptions-legacy-policy",
+      "stdin": "87315 0 0 883 13181 0 9608 1 10000 6183",
+      "stdout": "0 0 3573 87315 0"
+    },
+    {
+      "id": "regression-013",
+      "kind": "regression",
+      "requirement": "loyalty-redemptions-legacy-policy",
+      "stdin": "59555 0 0 95792 16033 0 4189 1 10000 4943",
+      "stdout": "6901 6901 4943 52654 0"
+    },
+    {
+      "id": "regression-014",
+      "kind": "regression",
+      "requirement": "loyalty-redemptions-legacy-policy",
+      "stdin": "4324 0 0 96242 17169 0 4265 1 1000 6112",
+      "stdout": "1290 1290 11614 3034 0"
+    },
+    {
+      "id": "regression-015",
+      "kind": "regression",
+      "requirement": "loyalty-redemptions-legacy-policy",
+      "stdin": "47029 0 0 16827 19088 0 9556 5 10000 8235",
+      "stdout": "6485 1297 8235 40544 0"
+    },
+    {
+      "id": "regression-016",
+      "kind": "regression",
+      "requirement": "loyalty-redemptions-legacy-policy",
+      "stdin": "48547 0 0 91655 4486 0 7026 1 2500 8818",
+      "stdout": "0 0 0 48547 0"
+    },
+    {
+      "id": "regression-017",
+      "kind": "regression",
+      "requirement": "loyalty-redemptions-legacy-policy",
+      "stdin": "28708 0 0 81417 12636 0 2352 1 2500 9103",
+      "stdout": "1181 1181 9103 27527 0"
+    },
+    {
+      "id": "regression-018",
+      "kind": "regression",
+      "requirement": "loyalty-redemptions-legacy-policy",
+      "stdin": "2064 0 0 33882 611 0 4852 100 10000 1421",
+      "stdout": "0 0 0 2064 0"
+    },
+    {
+      "id": "regression-019",
+      "kind": "regression",
+      "requirement": "loyalty-redemptions-legacy-policy",
+      "stdin": "6979 0 0 76560 2867 0 8232 1 5000 1154",
+      "stdout": "0 0 0 6979 0"
+    },
+    {
+      "id": "feature-000",
+      "kind": "feature",
+      "requirement": "loyalty-redemptions-business-change",
+      "stdin": "62658 12649 41281 8493 5482 8973 4692 1 10000 5292",
+      "stdout": "790 790 8973 20587 12649"
+    },
+    {
+      "id": "feature-001",
+      "kind": "feature",
+      "requirement": "loyalty-redemptions-business-change",
+      "stdin": "35619 4240 20687 78628 9470 12527 9114 100 10000 5601",
+      "stdout": "14900 149 12734 32 4240"
+    },
+    {
+      "id": "feature-002",
+      "kind": "feature",
+      "requirement": "loyalty-redemptions-business-change",
+      "stdin": "23172 6928 19439 98508 5064 15177 2759 10 10000 8343",
+      "stdout": "3730 373 17109 3 6928"
+    },
+    {
+      "id": "feature-003",
+      "kind": "feature",
+      "requirement": "loyalty-redemptions-business-change",
+      "stdin": "86366 44331 47538 24649 19787 9879 4201 100 2500 6570",
+      "stdout": "24600 246 25219 14228 44331"
+    },
+    {
+      "id": "feature-004",
+      "kind": "feature",
+      "requirement": "loyalty-redemptions-business-change",
+      "stdin": "78659 29320 26847 31021 2736 9920 4245 5 10000 6236",
+      "stdout": "0 0 9920 51812 29320"
+    },
+    {
+      "id": "feature-005",
+      "kind": "feature",
+      "requirement": "loyalty-redemptions-business-change",
+      "stdin": "43682 44667 30384 86754 14852 9544 2520 5 5000 2303",
+      "stdout": "13295 2659 19217 3 44667"
+    },
+    {
+      "id": "feature-006",
+      "kind": "feature",
+      "requirement": "loyalty-redemptions-business-change",
+      "stdin": "74352 21581 52109 55037 608 16899 9117 10 1000 6256",
+      "stdout": "0 0 16899 22243 21581"
+    },
+    {
+      "id": "feature-007",
+      "kind": "feature",
+      "requirement": "loyalty-redemptions-business-change",
+      "stdin": "29280 37047 24753 69523 12884 16827 5830 100 5000 5295",
+      "stdout": "4500 45 23836 27 37047"
+    },
+    {
+      "id": "feature-008",
+      "kind": "feature",
+      "requirement": "loyalty-redemptions-business-change",
+      "stdin": "39272 4505 24944 64175 18684 799 1028 1 5000 1844",
+      "stdout": "8828 8828 9627 5500 4505"
+    },
+    {
+      "id": "feature-009",
+      "kind": "feature",
+      "requirement": "loyalty-redemptions-business-change",
+      "stdin": "66814 35591 44116 53201 5941 13914 9861 1 5000 9857",
+      "stdout": "0 0 13914 22698 35591"
+    },
+    {
+      "id": "feature-010",
+      "kind": "feature",
+      "requirement": "loyalty-redemptions-business-change",
+      "stdin": "98980 12618 51197 98888 6069 7456 3668 5 2500 3818",
+      "stdout": "3000 600 9257 44783 12618"
+    },
+    {
+      "id": "feature-011",
+      "kind": "feature",
+      "requirement": "loyalty-redemptions-business-change",
+      "stdin": "86222 48526 5004 75051 3251 7312 2705 100 2500 1324",
+      "stdout": "13600 136 7722 67618 48526"
+    },
+    {
+      "id": "feature-012",
+      "kind": "feature",
+      "requirement": "loyalty-redemptions-business-change",
+      "stdin": "92441 47455 46771 5149 16380 17831 2601 100 10000 7694",
+      "stdout": "5100 51 31559 40570 47455"
+    },
+    {
+      "id": "feature-013",
+      "kind": "feature",
+      "requirement": "loyalty-redemptions-business-change",
+      "stdin": "53162 1603 28228 12603 5269 11087 7458 100 2500 3211",
+      "stdout": "0 0 11087 24934 1603"
+    },
+    {
+      "id": "feature-014",
+      "kind": "feature",
+      "requirement": "loyalty-redemptions-business-change",
+      "stdin": "36021 46522 8374 49453 6399 5774 3730 100 1000 4436",
+      "stdout": "26600 266 8177 1047 46522"
+    },
+    {
+      "id": "feature-015",
+      "kind": "feature",
+      "requirement": "loyalty-redemptions-business-change",
+      "stdin": "87683 40835 19977 34546 4068 10627 3758 1 1000 0",
+      "stdout": "31 31 10906 67675 40835"
+    },
+    {
+      "id": "feature-016",
+      "kind": "feature",
+      "requirement": "loyalty-redemptions-business-change",
+      "stdin": "50335 8227 48229 34235 5564 5989 417 100 5000 1727",
+      "stdout": "2100 21 11115 6 8227"
+    },
+    {
+      "id": "feature-017",
+      "kind": "feature",
+      "requirement": "loyalty-redemptions-business-change",
+      "stdin": "76376 35768 18424 66762 7687 8667 3457 10 2500 9445",
+      "stdout": "10570 1057 11840 47382 35768"
+    },
+    {
+      "id": "feature-018",
+      "kind": "feature",
+      "requirement": "loyalty-redemptions-business-change",
+      "stdin": "69368 14856 8065 26541 18279 10514 9886 10 2500 3198",
+      "stdout": "20980 2098 16809 40323 14856"
+    },
+    {
+      "id": "feature-019",
+      "kind": "feature",
+      "requirement": "loyalty-redemptions-business-change",
+      "stdin": "99812 39695 96585 84566 10513 336 4956 100 10000 5124",
+      "stdout": "3200 32 5861 27 39695"
+    },
+    {
+      "id": "feature-020",
+      "kind": "feature",
+      "requirement": "loyalty-redemptions-business-change",
+      "stdin": "80992 48445 34214 72439 13205 18615 927 100 2500 1196",
+      "stdout": "46700 467 30426 78 48445"
+    },
+    {
+      "id": "feature-021",
+      "kind": "feature",
+      "requirement": "loyalty-redemptions-business-change",
+      "stdin": "71719 42292 34628 53373 11864 9488 3152 10 2500 7421",
+      "stdout": "21780 2178 16022 15311 42292"
+    },
+    {
+      "id": "feature-022",
+      "kind": "feature",
+      "requirement": "loyalty-redemptions-business-change",
+      "stdin": "23615 39530 7029 74049 7440 1051 6851 5 2500 7920",
+      "stdout": "0 0 1640 16586 39530"
+    },
+    {
+      "id": "feature-023",
+      "kind": "feature",
+      "requirement": "loyalty-redemptions-business-change",
+      "stdin": "10311 23033 1687 31894 338 18898 4677 5 2500 577",
+      "stdout": "0 0 18898 8624 23033"
+    },
+    {
+      "id": "feature-024",
+      "kind": "feature",
+      "requirement": "loyalty-redemptions-business-change",
+      "stdin": "84840 4330 53734 21364 10796 11291 586 5 10000 6431",
+      "stdout": "21360 4272 17229 9746 4330"
+    },
+    {
+      "id": "feature-025",
+      "kind": "feature",
+      "requirement": "loyalty-redemptions-business-change",
+      "stdin": "82272 364 53651 95220 11856 3231 1340 1 10000 5044",
+      "stdout": "8703 8703 5044 19918 364"
+    },
+    {
+      "id": "feature-026",
+      "kind": "feature",
+      "requirement": "loyalty-redemptions-business-change",
+      "stdin": "89357 40493 59968 49451 17253 18887 4224 5 10000 9820",
+      "stdout": "29385 5877 26039 4 40493"
+    },
+    {
+      "id": "feature-027",
+      "kind": "feature",
+      "requirement": "loyalty-redemptions-business-change",
+      "stdin": "10581 20651 3015 29588 14389 4395 9199 5 1000 5634",
+      "stdout": "2595 519 9066 4971 20651"
+    },
+    {
+      "id": "feature-028",
+      "kind": "feature",
+      "requirement": "loyalty-redemptions-business-change",
+      "stdin": "38717 43012 25366 87844 1456 14396 7525 10 1000 4123",
+      "stdout": "0 0 14396 13351 43012"
+    },
+    {
+      "id": "feature-029",
+      "kind": "feature",
+      "requirement": "loyalty-redemptions-business-change",
+      "stdin": "31287 46561 9048 86548 19394 17544 9582 10 10000 2170",
+      "stdout": "22230 2223 25133 9 46561"
+    },
+    {
+      "id": "feature-030",
+      "kind": "feature",
+      "requirement": "loyalty-redemptions-business-change",
+      "stdin": "54737 45400 48641 56376 18622 7957 4070 10 5000 9003",
+      "stdout": "6090 609 21900 6 45400"
+    },
+    {
+      "id": "feature-031",
+      "kind": "feature",
+      "requirement": "loyalty-redemptions-business-change",
+      "stdin": "31095 8934 21230 28921 937 4334 9516 10 2500 6456",
+      "stdout": "0 0 4334 9865 8934"
+    },
+    {
+      "id": "feature-032",
+      "kind": "feature",
+      "requirement": "loyalty-redemptions-business-change",
+      "stdin": "75352 19537 70628 64836 19984 19988 2094 1 5000 11",
+      "stdout": "4724 4724 33154 0 19537"
+    },
+    {
+      "id": "feature-033",
+      "kind": "feature",
+      "requirement": "loyalty-redemptions-business-change",
+      "stdin": "33547 2179 5923 48510 12563 13439 2799 10 2500 8724",
+      "stdout": "24410 2441 20762 3214 2179"
+    },
+    {
+      "id": "feature-034",
+      "kind": "feature",
+      "requirement": "loyalty-redemptions-business-change",
+      "stdin": "45307 26390 45003 29537 6657 4207 8976 10 2500 8390",
+      "stdout": "0 0 4207 304 26390"
+    },
+    {
+      "id": "feature-035",
+      "kind": "feature",
+      "requirement": "loyalty-redemptions-business-change",
+      "stdin": "96353 6443 85142 61285 8269 16021 1361 1 10000 1375",
+      "stdout": "6908 6908 16021 4303 6443"
+    },
+    {
+      "id": "feature-036",
+      "kind": "feature",
+      "requirement": "loyalty-redemptions-business-change",
+      "stdin": "63160 7051 30794 51434 391 8518 5129 10 5000 2739",
+      "stdout": "0 0 8518 32366 7051"
+    },
+    {
+      "id": "feature-037",
+      "kind": "feature",
+      "requirement": "loyalty-redemptions-business-change",
+      "stdin": "58285 40817 41127 27232 5412 10665 9785 1 1000 4310",
+      "stdout": "0 0 10665 17158 40817"
+    },
+    {
+      "id": "feature-038",
+      "kind": "feature",
+      "requirement": "loyalty-redemptions-business-change",
+      "stdin": "73239 27981 21460 28934 16078 9047 5146 10 1000 9403",
+      "stdout": "10930 1093 18886 40849 27981"
+    },
+    {
+      "id": "feature-039",
+      "kind": "feature",
+      "requirement": "loyalty-redemptions-business-change",
+      "stdin": "26858 48691 14246 50567 17222 11192 9736 1 5000 9384",
+      "stdout": "3743 3743 14935 8869 48691"
+    },
+    {
+      "id": "feature-040",
+      "kind": "feature",
+      "requirement": "loyalty-redemptions-business-change",
+      "stdin": "46834 42525 20063 76005 17886 15361 7509 1 1000 3389",
+      "stdout": "1037 1037 24701 25734 42525"
+    },
+    {
+      "id": "feature-041",
+      "kind": "feature",
+      "requirement": "loyalty-redemptions-business-change",
+      "stdin": "91548 22844 78095 88529 17122 10976 9822 5 10000 4242",
+      "stdout": "13450 2690 15586 3 22844"
+    },
+    {
+      "id": "feature-042",
+      "kind": "feature",
+      "requirement": "loyalty-redemptions-business-change",
+      "stdin": "9071 16843 5011 46087 11918 12335 5056 1 5000 8932",
+      "stdout": "3431 3431 15766 629 16843"
+    },
+    {
+      "id": "feature-043",
+      "kind": "feature",
+      "requirement": "loyalty-redemptions-business-change",
+      "stdin": "39052 46895 23157 3595 6292 5123 3075 5 5000 8029",
+      "stdout": "1555 311 8029 14340 46895"
+    },
+    {
+      "id": "feature-044",
+      "kind": "feature",
+      "requirement": "loyalty-redemptions-business-change",
+      "stdin": "67070 37920 23297 44082 1148 431 6633 100 10000 2986",
+      "stdout": "0 0 431 43773 37920"
+    }
+  ],
+  "examples": [
+    {
+      "id": "public-account-receipt",
+      "kind": "feature",
+      "requirement": "loyalty-redemptions-business-change",
+      "stdin": "1000 500 200 900 10000 2000 1000 10 1000 1000",
+      "stdout": "800 80 10920 0 500"
+    }
+  ]
+}

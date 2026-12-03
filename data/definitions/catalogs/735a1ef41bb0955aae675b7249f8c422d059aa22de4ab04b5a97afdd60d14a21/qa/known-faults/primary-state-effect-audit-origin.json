@@ -1,0 +1,5 @@
+{
+  "source": "results/control-v6-development/mutant-state-effect-audit.json",
+  "sha256": "2b4d7747e864527b249b8aeff0df999e7a90d5a4c264418a074eda1343fc677c",
+  "meaning": "Root read-only stricter saved-output audit; original mutation evidence unchanged;8actual normal result/trace/heap kills; original95K-procedure survivor retained."
+}

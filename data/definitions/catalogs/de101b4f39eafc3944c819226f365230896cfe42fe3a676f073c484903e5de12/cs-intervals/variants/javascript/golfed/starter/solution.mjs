@@ -1,0 +1,1 @@
+export function solve(j){const a=j.trim().split(/\s+/).map(Number);const g=a[0];let b=[];for(let k=1;k<g*2+1;k+=2)b.push([a[k],a[k+1]]);b.sort((h,i)=>h[0]-i[0]||h[1]-i[1]);let e=0,f=-101;for(const[c,d]of b){e+=Math.max(0,d-Math.max(c,f));f=Math.max(f,d);}return e;}

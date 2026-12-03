@@ -1,0 +1,8 @@
+{
+  "task": "dependency-resolution",
+  "language": "c",
+  "naming": "descriptive",
+  "source": "solution.h",
+  "build": "gcc -std=c11 -O0 runner.c -o program",
+  "run": "./program"
+}

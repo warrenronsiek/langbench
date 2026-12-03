@@ -1,0 +1,27 @@
+{
+  "scope": "Read-only review of all19 retained direct-IR witnesses before model calls; no oracle/native answer changes or dropped cases.",
+  "source": "inputs/direct-ir-expected.json",
+  "ambiguous_case_ids": [],
+  "reasoning": "Static examples have valid complete metadata/code except their named isolated defect. Runtime cases have valid static structure; only the first executed invalid operation matters. A later unreachable bad stack state is not an earlier error. Resource limits are specified and reached before the dispatch guard in both resource examples.",
+  "cases": [
+    {"id":"snapshot-direct-value","ambiguous":false,"review":"Valid noncanonical code: immutable direct local is restored by value; visible reference remains live and ends the second pass. No IR error expected."},
+    {"id":"snapshot-shared-cell","ambiguous":false,"review":"Valid noncanonical code: boxed local restores the same private cell identity; visible reference remains live. No IR error expected."},
+    {"id":"empty","ambiguous":false,"review":"No tokens; cannot read required header. Isolated LENGTH boundary."},
+    {"id":"wrong-version","ambiguous":false,"review":"Only version1 differs from an otherwise complete valid version2 unit/RETURN program. HEADER."},
+    {"id":"truncated","ambiguous":false,"review":"Valid header but incomplete root descriptor; no later complete semantic field to validate. LENGTH."},
+    {"id":"missing-return","ambiguous":false,"review":"Complete root descriptor and valid UNIT instruction; sole static defect is absent terminal RETURN. FUNCTION."},
+    {"id":"unknown-opcode","ambiguous":false,"review":"Complete valid metadata and terminal RETURN; sole bad instruction opcode99. OPCODE."},
+    {"id":"tick-outside-node-domain","ambiguous":false,"review":"TICK argument2 is outside N2 node range0..1; other metadata/code valid. OPERAND."},
+    {"id":"trailing-token","ambiguous":false,"review":"Complete unit/RETURN program followed by one extra integer; only leftover-token LENGTH failure."},
+    {"id":"stack-underflow","ambiguous":false,"review":"First executed DROP sees an empty stack. STACK; a later RETURN is never reached."},
+    {"id":"private-cell-boxed-twice","ambiguous":false,"review":"UNIT then BOX is valid; second BOX first consumes a forbidden private-cell value. STORAGE."},
+    {"id":"private-cell-as-direct-local","ambiguous":false,"review":"Valid boxed UNIT is passed to STORE_LOCAL for a descriptor marked direct. First error STORAGE."},
+    {"id":"uninitialized-local","ambiguous":false,"review":"RAW_LOCAL0 reads declared but uninitialized direct slot. STORAGE before RETURN."},
+    {"id":"pure-self-jump","ambiguous":false,"review":"Statically valid JUMP0 loop with terminal RETURN present but unreachable. No stack/value allocation grows; only fetched-instruction GUARD is reached."},
+    {"id":"growing-active-operands","ambiguous":false,"review":"INT1/JUMP0 grows operands to8192 after fewer than17000 fetches, before value pool131072 or guard4000000. RESOURCE is unambiguous."},
+    {"id":"cumulative-value-allocation","ambiguous":false,"review":"INT1/DROP/JUMP0 keeps stack bounded while allocating values;131072 pool is reached in fewer than400000 fetches, before guard4000000. RESOURCE."},
+    {"id":"zero-fuel-no-tick","ambiguous":false,"review":"UNIT/RETURN do not charge source fuel; zero-fuel success is valid direct noncanonical IR."},
+    {"id":"zero-fuel-bind","ambiguous":false,"review":"First BIND_CHARGE spends fuel before effect and failsFUEL; not an IR structural error."},
+    {"id":"zero-fuel-tick","ambiguous":false,"review":"First valid TICK0 spends fuel and failsFUEL; not an IR structural error."}
+  ]
+}

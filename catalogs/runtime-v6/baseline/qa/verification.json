@@ -1,0 +1,50 @@
+{
+  "verified_at_utc": "2026-11-01T00:46:28.677491+00:00",
+  "purpose": "Mechanical assembly equivalence only; no new language behavior",
+  "container_image": "sha256:68a14ed255183884a34c196c2816d2444b21da66117798d72dd9947726479626",
+  "specimen_execution": "DockerSandbox('langbench-runtime:pilot') only",
+  "model_calls": 0,
+  "nexus_writes": 0,
+  "hidden_population": 64,
+  "public_population": 3,
+  "language_count": 4,
+  "fixture_comparisons": 268,
+  "derived_mode_comparisons": 536,
+  "original_and_assembled_output_lines_each": 804,
+  "cross_language_complete_outputs_equal": true,
+  "all_checks_passed": true,
+  "languages": [
+    {
+      "language": "python",
+      "fixture_passed": 67,
+      "mode0_observable_passed": 67,
+      "mode1_observable_and_differential_passed": 67,
+      "fixture_canonical_ir_passed": 43,
+      "exact_stdout_sha256": "0b562169ba24fcbadf2f074472685d3778c34619a98085e1da9127324edad128"
+    },
+    {
+      "language": "javascript",
+      "fixture_passed": 67,
+      "mode0_observable_passed": 67,
+      "mode1_observable_and_differential_passed": 67,
+      "fixture_canonical_ir_passed": 43,
+      "exact_stdout_sha256": "0b562169ba24fcbadf2f074472685d3778c34619a98085e1da9127324edad128"
+    },
+    {
+      "language": "rust",
+      "fixture_passed": 67,
+      "mode0_observable_passed": 67,
+      "mode1_observable_and_differential_passed": 67,
+      "fixture_canonical_ir_passed": 43,
+      "exact_stdout_sha256": "0b562169ba24fcbadf2f074472685d3778c34619a98085e1da9127324edad128"
+    },
+    {
+      "language": "c",
+      "fixture_passed": 67,
+      "mode0_observable_passed": 67,
+      "mode1_observable_and_differential_passed": 67,
+      "fixture_canonical_ir_passed": 43,
+      "exact_stdout_sha256": "0b562169ba24fcbadf2f074472685d3778c34619a98085e1da9127324edad128"
+    }
+  ]
+}

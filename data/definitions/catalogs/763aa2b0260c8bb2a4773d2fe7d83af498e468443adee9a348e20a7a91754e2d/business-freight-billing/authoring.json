@@ -1,0 +1,28 @@
+{
+  "origin": "model-generated synthetic business maintenance excerpt",
+  "generator": "author_business_a.py",
+  "seed": 2026110703,
+  "oracle": "evaluator-only Fraction/unit-ledger calculations, distinct from emitted native integer arithmetic",
+  "hand_checked_example": {
+    "input": [
+      2,
+      100,
+      250,
+      1000,
+      40,
+      50,
+      1500,
+      10,
+      10,
+      10,
+      500,
+      30,
+      30,
+      30
+    ],
+    "expected": "8 800 80 920 870 0"
+  },
+  "baseline_fault": "Our freight account underquotes mixed multi-parcel consignments. Correct the billable-weight assessment while preserving single-parcel quotes and the existing account minimum, fuel and remote-area policies. The customer deposit must still reconcile against the final invoice.",
+  "representation": "plain domain records/helpers versus flattened, compressed expressions/identifiers; not a lexical-only rename",
+  "held_out_claim": false
+}

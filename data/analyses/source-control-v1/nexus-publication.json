@@ -1,0 +1,135 @@
+{
+  "passed": true,
+  "download_exact": true,
+  "evidence_sha256": "2ceb2b96f643c37d63e04770aada0037791e70590f180cbfc5f76d77eca10b90",
+  "records_sha256": "33e9f136bbe1c739d1aca9b9b815a38a722041e32e065af89feda5ec8cd75a41",
+  "aggregate_records_verified": 34,
+  "lifecycle_records_verified": 8,
+  "record_ids": [
+    "langbench-2ceb2b96f643c37d63e04770-evidence",
+    "langbench-2ceb2b96f643c37d63e04770-report-change",
+    "langbench-2ceb2b96f643c37d63e04770-metric-outcomes",
+    "langbench-2ceb2b96f643c37d63e04770-metric-resources",
+    "langbench-2ceb2b96f643c37d63e04770-metric-feedback-contrast",
+    "langbench-2ceb2b96f643c37d63e04770-metric-source-contrast",
+    "langbench-2ceb2b96f643c37d63e04770-measurement-outcomes-cs-existing-raw-openrouter",
+    "langbench-2ceb2b96f643c37d63e04770-measurement-resources-cs-existing-raw-openrouter",
+    "langbench-2ceb2b96f643c37d63e04770-measurement-outcomes-cs-existing-raw-haiku",
+    "langbench-2ceb2b96f643c37d63e04770-measurement-resources-cs-existing-raw-haiku",
+    "langbench-2ceb2b96f643c37d63e04770-measurement-outcomes-cs-existing-checked-openrouter",
+    "langbench-2ceb2b96f643c37d63e04770-measurement-resources-cs-existing-checked-openrouter",
+    "langbench-2ceb2b96f643c37d63e04770-measurement-outcomes-cs-existing-checked-haiku",
+    "langbench-2ceb2b96f643c37d63e04770-measurement-resources-cs-existing-checked-haiku",
+    "langbench-2ceb2b96f643c37d63e04770-measurement-outcomes-no-implementation-raw-openrouter",
+    "langbench-2ceb2b96f643c37d63e04770-measurement-resources-no-implementation-raw-openrouter",
+    "langbench-2ceb2b96f643c37d63e04770-measurement-outcomes-no-implementation-raw-haiku",
+    "langbench-2ceb2b96f643c37d63e04770-measurement-resources-no-implementation-raw-haiku",
+    "langbench-2ceb2b96f643c37d63e04770-measurement-outcomes-no-implementation-checked-openrouter",
+    "langbench-2ceb2b96f643c37d63e04770-measurement-resources-no-implementation-checked-openrouter",
+    "langbench-2ceb2b96f643c37d63e04770-measurement-outcomes-no-implementation-checked-haiku",
+    "langbench-2ceb2b96f643c37d63e04770-measurement-resources-no-implementation-checked-haiku",
+    "langbench-2ceb2b96f643c37d63e04770-measurement-feedback-cs-existing-openrouter",
+    "langbench-2ceb2b96f643c37d63e04770-measurement-feedback-cs-existing-haiku",
+    "langbench-2ceb2b96f643c37d63e04770-measurement-feedback-no-implementation-openrouter",
+    "langbench-2ceb2b96f643c37d63e04770-measurement-feedback-no-implementation-haiku",
+    "langbench-2ceb2b96f643c37d63e04770-measurement-source-plain-raw-openrouter",
+    "langbench-2ceb2b96f643c37d63e04770-measurement-source-golfed-raw-openrouter",
+    "langbench-2ceb2b96f643c37d63e04770-measurement-source-plain-raw-haiku",
+    "langbench-2ceb2b96f643c37d63e04770-measurement-source-golfed-raw-haiku",
+    "langbench-2ceb2b96f643c37d63e04770-measurement-source-plain-checked-openrouter",
+    "langbench-2ceb2b96f643c37d63e04770-measurement-source-golfed-checked-openrouter",
+    "langbench-2ceb2b96f643c37d63e04770-measurement-source-plain-checked-haiku",
+    "langbench-2ceb2b96f643c37d63e04770-measurement-source-golfed-checked-haiku",
+    "langbench-2ceb2b96f643c37d63e04770-cs-existing-raw-openrouter-completed",
+    "langbench-2ceb2b96f643c37d63e04770-cs-existing-raw-haiku-completed",
+    "langbench-2ceb2b96f643c37d63e04770-cs-existing-checked-openrouter-completed",
+    "langbench-2ceb2b96f643c37d63e04770-cs-existing-checked-haiku-completed",
+    "langbench-2ceb2b96f643c37d63e04770-no-implementation-raw-openrouter-completed",
+    "langbench-2ceb2b96f643c37d63e04770-no-implementation-raw-haiku-completed",
+    "langbench-2ceb2b96f643c37d63e04770-no-implementation-checked-openrouter-completed",
+    "langbench-2ceb2b96f643c37d63e04770-no-implementation-checked-haiku-completed"
+  ],
+  "run_lifecycles": {
+    "langbench-6a002abf922119d1bd5fc36a-run": {
+      "initial_state": "planned",
+      "frontiers": [
+        {
+          "id": "langbench-2ceb2b96f643c37d63e04770-cs-existing-raw-openrouter-completed",
+          "state": "completed"
+        }
+      ],
+      "truncated": false
+    },
+    "langbench-f8283cd81d65333feb5f8fbb-run": {
+      "initial_state": "planned",
+      "frontiers": [
+        {
+          "id": "langbench-2ceb2b96f643c37d63e04770-cs-existing-raw-haiku-completed",
+          "state": "completed"
+        }
+      ],
+      "truncated": false
+    },
+    "langbench-46514bdef0e3392f4ce0ca8d-run": {
+      "initial_state": "planned",
+      "frontiers": [
+        {
+          "id": "langbench-2ceb2b96f643c37d63e04770-cs-existing-checked-openrouter-completed",
+          "state": "completed"
+        }
+      ],
+      "truncated": false
+    },
+    "langbench-215e31c0a6a291cb1a57ab85-run": {
+      "initial_state": "planned",
+      "frontiers": [
+        {
+          "id": "langbench-2ceb2b96f643c37d63e04770-cs-existing-checked-haiku-completed",
+          "state": "completed"
+        }
+      ],
+      "truncated": false
+    },
+    "langbench-26b74efe1fc42baac713bb08-run": {
+      "initial_state": "planned",
+      "frontiers": [
+        {
+          "id": "langbench-2ceb2b96f643c37d63e04770-no-implementation-raw-openrouter-completed",
+          "state": "completed"
+        }
+      ],
+      "truncated": false
+    },
+    "langbench-320d1d9b7469b9dee7976c07-run": {
+      "initial_state": "planned",
+      "frontiers": [
+        {
+          "id": "langbench-2ceb2b96f643c37d63e04770-no-implementation-raw-haiku-completed",
+          "state": "completed"
+        }
+      ],
+      "truncated": false
+    },
+    "langbench-6fe39e558bba5381d1183d14-run": {
+      "initial_state": "planned",
+      "frontiers": [
+        {
+          "id": "langbench-2ceb2b96f643c37d63e04770-no-implementation-checked-openrouter-completed",
+          "state": "completed"
+        }
+      ],
+      "truncated": false
+    },
+    "langbench-cbd3b5827c06cb02c83c4d7b-run": {
+      "initial_state": "planned",
+      "frontiers": [
+        {
+          "id": "langbench-2ceb2b96f643c37d63e04770-no-implementation-checked-haiku-completed",
+          "state": "completed"
+        }
+      ],
+      "truncated": false
+    }
+  },
+  "model_program_calls": 0
+}

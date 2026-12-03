@@ -1,0 +1,2 @@
+const m=Math.max,n=Math.min,h=(a,b)=>Math.floor((2*a+b)/(2*b));
+export function solve(s){let x=s.trim().split(/\s+/).map(Number);let v0=x[0];let v1=x[5];let v2=((v0+x[3])+x[4]);let v3=((v1+x[8])+x[9]);let v4=(((x[1]==0)||(x[10]==1))?1:0);let v5=(((x[2]>=x[0])&&(x[2]<=v2)&&(x[7]>=x[5])&&(x[7]<=v3)&&(v4!=0))?1:0);let v6=m(0,(v2-x[2]));let v7=m(0,(v3-x[7]));let v8=((v5!=0)?m(0,(x[11]-x[12])):0);return [v5,v6,v7,v8].join(" ")}

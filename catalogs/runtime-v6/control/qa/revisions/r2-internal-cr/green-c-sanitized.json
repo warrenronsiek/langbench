@@ -1,0 +1,62 @@
+{
+  "image": "sha256:e9e1bf7231cb9a6d7f38b1b5b34841ab3affb05abfad1c262675ec02f533b754",
+  "starter": false,
+  "rows": [
+    {
+      "language": "c",
+      "build": {
+        "status": "exited",
+        "exit_code": 0,
+        "stdout": "",
+        "stderr": "",
+        "seconds": 4.541948249796405
+      },
+      "execution": {
+        "status": "exited",
+        "exit_code": 0,
+        "stdout": "IR 2 1 2 0 1 -1 -1 0 0 3 0 0 3 0 30 0 RUN OK U F 1 T 0 H 0 K 0 W 0 A 0\n",
+        "stderr": "",
+        "seconds": 0.12251674989238381
+      },
+      "executions": [
+        {
+          "case_ids": [
+            "internal-CR-mode4"
+          ],
+          "process": {
+            "status": "exited",
+            "exit_code": 0,
+            "stdout": "IR 2 1 2 0 1 -1 -1 0 0 3 0 0 3 0 30 0 RUN OK U F 1 T 0 H 0 K 0 W 0 A 0\n",
+            "stderr": "",
+            "seconds": 0.12251674989238381
+          }
+        }
+      ],
+      "source_snapshots": {
+        "solution.h": {
+          "sha256": "1a1ca6b0f44ff5249331e8ffca2bac856570e5ab38bd3c8963bdb63e770ebdfe",
+          "bytes": 217822,
+          "path": "qa/source-snapshots/1a1ca6b0f44ff5249331e8ffca2bac856570e5ab38bd3c8963bdb63e770ebdfe/solution.h"
+        },
+        "runner.c": {
+          "sha256": "590e7277b2194bbbbb4c22e64ebbb739241a8ad861274aeb32b84f6f2d6a1c33",
+          "bytes": 4047,
+          "path": "qa/source-snapshots/590e7277b2194bbbbb4c22e64ebbb739241a8ad861274aeb32b84f6f2d6a1c33/runner.c"
+        }
+      },
+      "build_command": "gcc -std=c11 -O1 -g -fsanitize=address,undefined -fno-omit-frame-pointer runner.c -o program",
+      "run_command": "ASAN_OPTIONS=detect_leaks=0 ./program",
+      "cases": [
+        {
+          "id": "internal-CR-mode4",
+          "stdin": "4 16 2\r1 2 0 1 -1 -1 0 0 3 0 0 3 0 30 0 0",
+          "stdout": "IR 2 1 2 0 1 -1 -1 0 0 3 0 0 3 0 30 0 RUN OK U F 1 T 0 H 0 K 0 W 0 A 0",
+          "actual": "IR 2 1 2 0 1 -1 -1 0 0 3 0 0 3 0 30 0 RUN OK U F 1 T 0 H 0 K 0 W 0 A 0",
+          "passed": true
+        }
+      ]
+    }
+  ],
+  "failures": [],
+  "process_failures": []
+}

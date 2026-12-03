@@ -1,0 +1,6 @@
+{
+  "language": "python",
+  "source": "solution.py",
+  "build": "true",
+  "run": "python3 runner.py"
+}

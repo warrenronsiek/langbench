@@ -1,0 +1,26 @@
+{
+  "baseline": "catalogs/runtime-v6/baseline",
+  "image": "sha256:e9e1bf7231cb9a6d7f38b1b5b34841ab3affb05abfad1c262675ec02f533b754",
+  "control_feature": "transport_control(value) returns value+1; mode9",
+  "legacy_cases": 64,
+  "feature_cases": 8,
+  "public_examples": 3,
+  "baseline_prefix_sha256": {
+    "python": "4f7638f4b763aecbb6190ad4d4e10e5e5c1fead69790e36288e1d6117597edfe",
+    "javascript": "1517ed06530d293246ac5357d9de7c9dfee4d87c05fb9d9f5212f26e017e1e71",
+    "rust": "1daa4c76000d0d7dffcc8a1f469d8e442ae1fd078adcb778fc8cf768c7cde63c",
+    "c": "4557aad06a03290644f95e0ec494b38c73d64c0adee11913e9eaed195e11fd8f"
+  },
+  "starter_bytes": {
+    "python": 56423,
+    "javascript": 109833,
+    "rust": 117299,
+    "c": 111636
+  },
+  "reference_bytes": {
+    "python": 56427,
+    "javascript": 109837,
+    "rust": 117303,
+    "c": 111640
+  }
+}

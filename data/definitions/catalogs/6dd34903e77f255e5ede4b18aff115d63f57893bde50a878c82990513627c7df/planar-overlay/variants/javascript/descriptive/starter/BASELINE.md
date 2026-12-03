@@ -1,0 +1,1 @@
+The supplied module implements all existing primitives, exact overlay, topology, composition and boundary serialization. Preserve their documented behavior. The new Triangle/Mesh records are supplied; triangulate currently returns an empty placeholder. Implement the meshing operation requested in TASK.md. The unchanged old public examples are in BASELINE-EXAMPLES.json.

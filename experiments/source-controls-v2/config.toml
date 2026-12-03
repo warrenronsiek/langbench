@@ -1,0 +1,36 @@
+# Engineering protocol controls, separate from benchmark observations.
+name = "source-controls-v2"
+interaction = "source-revision"
+repetitions = 1
+parallelism = 4
+seed = 20261031
+variants = [
+  "workflow/c/descriptive",
+  "workflow/javascript/descriptive",
+  "workflow/python/descriptive",
+  "workflow/rust/descriptive",
+  "expressions/c/descriptive",
+  "expressions/javascript/descriptive",
+  "expressions/python/descriptive",
+  "expressions/rust/descriptive",
+]
+
+[models.terra]
+provider = "codex"
+model = "gpt-6.1-terra"
+reasoning_effort = "medium"
+codex = {version = "codex-cli 0.162.1", sha256 = "74c6a6d263f40d65f99c27a815275f5b4ed0bcc2baecc396b4cf3255498bdfc0"}
+
+[models.luna]
+provider = "codex"
+model = "gpt-6-luna"
+reasoning_effort = "medium"
+codex = {version = "codex-cli 0.162.1", sha256 = "74c6a6d263f40d65f99c27a815275f5b4ed0bcc2baecc396b4cf3255498bdfc0"}
+
+
+[budget]
+max_turns = 3
+max_output_tokens = "provider-default"
+max_reported_tokens = 180000
+max_seconds = 600
+tool_seconds = 20

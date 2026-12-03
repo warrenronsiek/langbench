@@ -1,0 +1,15 @@
+{
+  "seed": 2026103103,
+  "oracle": "offline transport-run scan and immutable per-channel accepted fragment histories; native source decodes feed chunks incrementally with bounded arrays",
+  "legacy": "native_body(False): complete visible pre-assembly wire decoder with SINGLE consumer; no pending-channel fields, switches or disabled fragments",
+  "hidden_cases": 108,
+  "public_examples": 3,
+  "wire_buffer_capacity": 38,
+  "assembly_capacity_per_channel": 128,
+  "token_capacity": 32768,
+  "answer_capacity_c": 30000,
+  "output_capacity_c": 131072,
+  "hidden_output_bytes": 17202,
+  "capacity_proof": "B<=4096 physical bytes, valid frames F<=B/6, wire errors E<=B/2, payload and completed-message bytes each<=B. Tokens<=19F+2B+4E+44<30000. Decimal chars<=62F+8B+14E+200<104000<131072. Input tokens<=4096+2*64+1=4225<32768; input bytes<18000<131072.",
+  "max_native_source_bytes": 24176
+}

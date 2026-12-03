@@ -1,0 +1,624 @@
+{
+  "id": "contextual-pattern",
+  "title": "Principal unification of scoped contextual patterns",
+  "cases": [
+    {
+      "id": "h-binder-rigid-00",
+      "kind": "feature",
+      "requirement": "principal-unification/binder-rigid",
+      "stdin": "1 6 0 0 0 1 1 0 1 1 1 3 8 0 0 1 1 2 3 4 5 1 1 0 1 0 0 0 3 0 1 0 0 0 2 2 1 1 0 0",
+      "stdout": "1 0 1 2 2 1 1 0 0"
+    },
+    {
+      "id": "h-binder-rigid-01",
+      "kind": "feature",
+      "requirement": "principal-unification/binder-rigid",
+      "stdin": "1 6 0 0 0 1 1 0 1 1 1 3 8 0 0 1 1 2 3 4 5 1 2 0 0 1 2 0 0 2 4 2 3 0 2 1 0 1 1 0 2 4 2 1 0 0 1 1 0",
+      "stdout": "1 0 1 1 0 0"
+    },
+    {
+      "id": "h-binder-rigid-02",
+      "kind": "feature",
+      "requirement": "principal-unification/binder-rigid",
+      "stdin": "1 6 0 0 0 1 1 0 1 1 1 3 8 0 0 1 1 2 3 4 5 1 1 0 1 0 0 0 0 0 2 4 2 3 0 1 1 1 0 0 0 0 0 0 2 4 2 1 1 0 1 0 0",
+      "stdout": "1 0 1 1 0 0"
+    },
+    {
+      "id": "h-binder-rigid-03",
+      "kind": "feature",
+      "requirement": "principal-unification/binder-rigid",
+      "stdin": "1 6 0 0 0 1 1 0 1 1 1 3 8 0 0 1 1 2 3 4 5 1 1 0 1 1 0 0 0 2 4 2 3 0 1 1 1 0 0 0 0 2 4 2 1 1 0 1 0 0",
+      "stdout": "1 0 1 1 0 0"
+    },
+    {
+      "id": "h-binder-rigid-04",
+      "kind": "feature",
+      "requirement": "principal-unification/binder-rigid",
+      "stdin": "1 6 0 0 0 1 1 0 1 1 1 3 8 0 0 1 1 2 3 4 5 1 1 1 1 1 1 2 5 1 0 0 3 0 1 1 2 5 1 0 0 1 1 1 1 0 0",
+      "stdout": "0"
+    },
+    {
+      "id": "h-binder-rigid-05",
+      "kind": "feature",
+      "requirement": "principal-unification/binder-rigid",
+      "stdin": "1 6 0 0 0 1 1 0 1 1 1 3 8 0 0 1 1 2 3 4 5 0 1 0 0 0 0 0 2 4 2 1 1 0 1 0 0 0 0 0 0 2 4 2 1 1 0 1 0 0",
+      "stdout": "1 0 0"
+    },
+    {
+      "id": "h-binder-rigid-06",
+      "kind": "feature",
+      "requirement": "principal-unification/binder-rigid",
+      "stdin": "1 6 0 0 0 1 1 0 1 1 1 3 8 0 0 1 1 2 3 4 5 0 1 0 0 0 0 0 2 4 2 1 1 0 1 0 0 0 0 0 0 2 4 2 1 0 0 1 1 0",
+      "stdout": "0"
+    },
+    {
+      "id": "h-binder-rigid-07",
+      "kind": "feature",
+      "requirement": "principal-unification/binder-rigid",
+      "stdin": "1 6 0 0 0 1 1 0 1 1 1 3 8 0 0 1 1 2 3 4 5 1 1 0 1 1 0 2 2 1 2 3 1 3 0 1 0 2 2 1 2 3 1 2 0 0",
+      "stdout": "1 0 1 2 0 0"
+    },
+    {
+      "id": "h-binder-rigid-08",
+      "kind": "feature",
+      "requirement": "principal-unification/binder-rigid",
+      "stdin": "001\t006\t000\t000\t000\t001\t001\t000\t001\t001\t001\t003\t008\t000\t000\t001\t001\t002\t003\t004\t005\t001\t001\t000\t001\t000\t000\t001\t000\t000\t002\t006\t002\t000\t000\t001\t002\t001\t001\t000\t000\t003\t000\t001\t000\t000\t001\t000\t000\t002\t006\t002\t000\t000\t001\t002\t001\t001\t000\t000\t001\t000\t000",
+      "stdout": "1 0 1 1 0 0"
+    },
+    {
+      "id": "h-binder-rigid-09",
+      "kind": "feature",
+      "requirement": "principal-unification/binder-rigid",
+      "stdin": "1 7 0 0 0 1 1 0 1 1 1 3 0 2 8 0 0 1 1 2 3 4 5 1 2 0 0 1 0 0 0 0 0 0 0 2 4 2 3 0 2 2 1 1 0 0 0 0 0 0 0 0 2 4 2 1 1 0 1 0 0",
+      "stdout": "1 0 1 1 0 0"
+    },
+    {
+      "id": "h-flex-rigid-pruning-00",
+      "kind": "feature",
+      "requirement": "principal-unification/flex-rigid-pruning",
+      "stdin": "1 6 0 0 0 1 1 0 1 1 1 3 8 0 0 1 1 2 3 4 5 2 1 0 2 0 0 2 2 0 0 3 0 1 1 3 1 2 1 0 2 0 0 3 1 2 0 1 2 2 1 1 0 0",
+      "stdout": "1 0 2 2 2 1 1 0 0 2 2 1 1 1 0"
+    },
+    {
+      "id": "h-flex-rigid-pruning-01",
+      "kind": "feature",
+      "requirement": "principal-unification/flex-rigid-pruning",
+      "stdin": "1 6 0 0 0 1 1 0 1 1 1 3 8 0 0 1 1 2 3 4 5 2 1 0 2 0 0 2 2 0 0 3 0 1 1 2 4 2 3 1 2 1 0 1 1 0 2 0 0 3 1 2 1 0 1 1 0",
+      "stdout": "1 0 2 2 4 2 1 0 0 1 0 0 1 1 0"
+    },
+    {
+      "id": "h-flex-rigid-pruning-02",
+      "kind": "feature",
+      "requirement": "principal-unification/flex-rigid-pruning",
+      "stdin": "1 6 0 0 0 1 1 0 1 1 1 3 8 0 0 1 1 2 3 4 5 2 1 0 2 0 0 2 2 0 0 3 0 1 1 2 4 2 3 1 2 1 0 1 1 0 2 0 0 3 1 2 1 0 1 0 0",
+      "stdout": "0"
+    },
+    {
+      "id": "h-flex-rigid-pruning-03",
+      "kind": "feature",
+      "requirement": "principal-unification/flex-rigid-pruning",
+      "stdin": "1 6 0 0 0 1 1 0 1 1 1 3 8 0 0 1 1 2 3 4 5 2 2 0 0 2 0 0 1 3 0 0 0 3 0 2 0 2 2 2 1 3 1 2 2 1",
+      "stdout": "1 1 1 0 2 2 2 1 3 0 1 0 3 0 1 1"
+    },
+    {
+      "id": "h-flex-rigid-pruning-04",
+      "kind": "feature",
+      "requirement": "principal-unification/flex-rigid-pruning",
+      "stdin": "1 6 0 0 0 1 1 0 1 1 1 3 8 0 0 1 1 2 3 4 5 2 1 1 2 1 0 2 1 1 3 0 1 0 2 5 1 0 0 3 1 2 1 0 2 1 0 3 1 2 1 0 2 0 0",
+      "stdout": "1 0 2 2 5 1 0 0 2 0 0 2 0 0"
+    },
+    {
+      "id": "h-flex-rigid-pruning-05",
+      "kind": "feature",
+      "requirement": "principal-unification/flex-rigid-pruning",
+      "stdin": "1 6 0 0 0 1 1 0 1 1 1 3 8 0 0 1 1 2 3 4 5 2 2 0 0 3 0 0 0 1 3 0 0 0 3 0 2 0 2 2 4 2 3 1 3 2 1 0 1 0 0",
+      "stdout": "1 1 2 0 0 2 2 4 2 3 0 2 0 1 1 1 0 3 0 2 2 0"
+    },
+    {
+      "id": "h-flex-rigid-pruning-06",
+      "kind": "feature",
+      "requirement": "principal-unification/flex-rigid-pruning",
+      "stdin": "1 6 0 0 0 1 1 0 1 1 1 3 8 0 0 1 1 2 3 4 5 2 2 0 0 3 0 0 0 2 3 0 0 0 3 0 2 0 2 2 4 2 3 1 3 2 1 0 1 0 0 3 0 0 0 3 1 3 0 1 2 2 4 2 1 0 0 1 2 0",
+      "stdout": "1 0 2 2 4 2 2 4 2 1 0 0 1 1 0 1 1 0 2 4 2 1 2 0 1 0 0"
+    },
+    {
+      "id": "h-flex-rigid-pruning-07",
+      "kind": "feature",
+      "requirement": "principal-unification/flex-rigid-pruning",
+      "stdin": "1 6 0 0 0 1 1 0 1 1 1 3 8 0 0 1 1 2 3 4 5 3 1 0 1 0 2 0 0 3 2 0 0 3 0 1 1 2 2 1 3 1 1 1 2 0 0 3 1 1 1 3 2 2 1 0 2 0 0 3 2 2 0 1 1 0 0",
+      "stdout": "1 0 3 2 2 1 1 0 0 1 0 0 1 1 0"
+    },
+    {
+      "id": "h-flex-rigid-pruning-08",
+      "kind": "feature",
+      "requirement": "principal-unification/flex-rigid-pruning",
+      "stdin": "001\t006\t000\t000\t000\t001\t001\t000\t001\t001\t001\t003\t008\t000\t000\t001\t001\t002\t003\t004\t005\t002\t002\t001\t000\t003\t001\t000\t000\t002\t003\t001\t000\t000\t003\t000\t002\t002\t000\t001\t002\t001\t003\t001\t003\t002\t001\t000\t003\t001\t000\t000\t003\t001\t003\t002\t001\t000\t001\t000\t000",
+      "stdout": "1 0 2 1 1 1 1 0 0 1 0 0"
+    },
+    {
+      "id": "h-flex-rigid-pruning-09",
+      "kind": "feature",
+      "requirement": "principal-unification/flex-rigid-pruning",
+      "stdin": "1 6 0 0 0 1 1 0 1 1 1 3 8 0 0 1 1 2 3 4 5 2 1 0 2 0 0 1 2 0 0 2 4 2 3 0 1 1 3 1 2 1 0 2 4 2 2 2 1 1 1 0 3 0 1 0",
+      "stdout": "1 0 2 2 2 1 1 0 0 2 2 1 1 0 0"
+    },
+    {
+      "id": "h-different-flex-intersection-00",
+      "kind": "feature",
+      "requirement": "principal-unification/different-flex-intersection",
+      "stdin": "1 6 0 0 0 1 1 0 1 1 1 3 8 0 0 1 1 2 3 4 5 2 2 0 0 2 0 0 1 3 0 0 0 3 0 2 2 1 3 1 2 1 0",
+      "stdout": "1 1 1 0 2 3 0 1 0 3 0 1 1"
+    },
+    {
+      "id": "h-different-flex-intersection-01",
+      "kind": "feature",
+      "requirement": "principal-unification/different-flex-intersection",
+      "stdin": "1 6 0 0 0 1 1 0 1 1 1 3 8 0 0 1 1 2 3 4 5 2 2 0 0 2 0 0 1 2 0 0 3 0 2 1 0 3 1 2 0 1",
+      "stdout": "1 1 2 0 0 2 3 0 2 1 0 3 0 2 0 1"
+    },
+    {
+      "id": "h-different-flex-intersection-02",
+      "kind": "feature",
+      "requirement": "principal-unification/different-flex-intersection",
+      "stdin": "1 6 0 0 0 1 1 0 1 1 1 3 8 0 0 1 1 2 3 4 5 2 1 0 1 0 1 2 0 0 3 0 1 1 3 1 1 0",
+      "stdout": "1 1 0 2 3 0 0 3 0 0"
+    },
+    {
+      "id": "h-different-flex-intersection-03",
+      "kind": "feature",
+      "requirement": "principal-unification/different-flex-intersection",
+      "stdin": "1 6 0 0 0 1 1 0 1 1 1 3 8 0 0 1 1 2 3 4 5 2 2 1 0 2 0 1 1 2 1 0 3 0 2 1 0 3 1 2 0 1",
+      "stdout": "1 1 2 1 0 2 3 0 2 1 0 3 0 2 0 1"
+    },
+    {
+      "id": "h-different-flex-intersection-04",
+      "kind": "feature",
+      "requirement": "principal-unification/different-flex-intersection",
+      "stdin": "1 6 0 0 0 1 1 0 1 1 1 3 8 0 0 1 1 2 3 4 5 2 3 0 0 0 3 0 0 0 1 4 0 0 0 0 3 0 3 3 2 1 3 1 3 0 1 2",
+      "stdout": "1 1 2 0 0 2 3 0 2 1 0 3 0 2 0 1"
+    },
+    {
+      "id": "h-different-flex-intersection-05",
+      "kind": "feature",
+      "requirement": "principal-unification/different-flex-intersection",
+      "stdin": "1 6 0 0 0 1 1 0 1 1 1 3 8 0 0 1 1 2 3 4 5 3 2 0 0 2 0 0 2 0 0 2 4 0 0 0 0 3 0 2 3 2 3 1 2 2 1 4 0 0 0 0 3 1 2 2 1 3 2 2 1 0",
+      "stdout": "1 1 0 3 3 0 0 3 0 0 3 0 0"
+    },
+    {
+      "id": "h-different-flex-intersection-06",
+      "kind": "feature",
+      "requirement": "principal-unification/different-flex-intersection",
+      "stdin": "1 6 0 0 0 1 1 0 1 1 1 3 8 0 0 1 1 2 3 4 5 3 2 1 0 2 1 0 1 0 2 3 1 0 0 3 0 2 2 1 3 1 2 2 0 3 1 0 0 3 1 2 2 0 3 2 1 0",
+      "stdout": "1 1 0 3 3 0 0 3 0 0 3 0 0"
+    },
+    {
+      "id": "h-different-flex-intersection-07",
+      "kind": "feature",
+      "requirement": "principal-unification/different-flex-intersection",
+      "stdin": "1 6 0 0 0 1 1 0 1 1 1 3 8 0 0 1 1 2 3 4 5 2 2 0 0 1 0 1 1 0 0 0 3 0 2 0 1 0 0 3 1 1 0",
+      "stdout": "1 1 1 0 2 3 0 1 1 3 0 1 0"
+    },
+    {
+      "id": "h-different-flex-intersection-08",
+      "kind": "feature",
+      "requirement": "principal-unification/different-flex-intersection",
+      "stdin": "001\t006\t000\t000\t000\t001\t001\t000\t001\t001\t001\t003\t008\t000\t000\t001\t001\t002\t003\t004\t005\t002\t002\t001\t001\t002\t001\t001\t001\t003\t001\t001\t001\t002\t005\t001\t000\t000\t003\t000\t002\t003\t002\t002\t005\t001\t000\t000\t003\t001\t002\t002\t001",
+      "stdout": "1 1 1 1 2 3 0 1 0 3 0 1 1"
+    },
+    {
+      "id": "h-different-flex-intersection-09",
+      "kind": "feature",
+      "requirement": "principal-unification/different-flex-intersection",
+      "stdin": "1 6 0 0 0 1 1 0 1 1 1 3 8 0 0 1 1 2 3 4 5 2 2 0 0 2 0 0 2 3 0 0 0 3 0 2 2 1 3 1 2 1 0 3 0 0 0 3 0 2 0 2 2 4 2 1 2 0 1 0 0",
+      "stdout": "0"
+    },
+    {
+      "id": "h-same-meta-support-00",
+      "kind": "feature",
+      "requirement": "principal-unification/same-meta-support",
+      "stdin": "1 6 0 0 0 1 1 0 1 1 1 3 8 0 0 1 1 2 3 4 5 1 2 0 0 1 2 0 0 3 0 2 1 0 3 0 2 0 1",
+      "stdout": "1 1 0 1 3 0 0"
+    },
+    {
+      "id": "h-same-meta-support-01",
+      "kind": "feature",
+      "requirement": "principal-unification/same-meta-support",
+      "stdin": "1 6 0 0 0 1 1 0 1 1 1 3 8 0 0 1 1 2 3 4 5 1 3 0 0 0 2 4 0 0 0 0 3 0 3 3 2 1 3 0 3 3 1 2 4 0 0 0 0 3 0 3 2 1 0 1 2 0",
+      "stdout": "1 0 1 1 2 0"
+    },
+    {
+      "id": "h-same-meta-support-02",
+      "kind": "feature",
+      "requirement": "principal-unification/same-meta-support",
+      "stdin": "1 6 0 0 0 1 1 0 1 1 1 3 8 0 0 1 1 2 3 4 5 1 3 0 0 0 2 4 0 0 0 0 3 0 3 3 2 1 3 0 3 3 1 2 4 0 0 0 0 3 0 3 2 1 0 1 1 0",
+      "stdout": "0"
+    },
+    {
+      "id": "h-same-meta-support-03",
+      "kind": "feature",
+      "requirement": "principal-unification/same-meta-support",
+      "stdin": "1 6 0 0 0 1 1 0 1 1 1 3 8 0 0 1 1 2 3 4 5 1 3 1 1 0 2 3 1 1 0 3 0 3 2 1 0 3 0 3 1 2 0 3 1 1 0 3 0 3 2 1 0 1 0 0",
+      "stdout": "1 0 1 1 0 0"
+    },
+    {
+      "id": "h-same-meta-support-04",
+      "kind": "feature",
+      "requirement": "principal-unification/same-meta-support",
+      "stdin": "1 6 0 0 0 1 1 0 1 1 1 3 8 0 0 1 1 2 3 4 5 1 2 0 0 2 3 0 0 0 3 0 2 2 1 3 0 2 2 0 3 0 0 0 3 0 2 1 2 2 2 1 1 1 0",
+      "stdout": "1 0 1 2 2 1 1 1 0"
+    },
+    {
+      "id": "h-same-meta-support-05",
+      "kind": "feature",
+      "requirement": "principal-unification/same-meta-support",
+      "stdin": "1 6 0 0 0 1 1 0 1 1 1 3 8 0 0 1 1 2 3 4 5 1 3 0 0 0 3 5 0 0 0 0 0 3 0 3 4 3 2 3 0 3 4 1 2 5 0 0 0 0 0 3 0 3 4 3 2 3 0 3 4 3 0 5 0 0 0 0 0 3 0 3 2 1 0 1 2 0",
+      "stdout": "1 0 1 1 2 0"
+    },
+    {
+      "id": "h-same-meta-support-06",
+      "kind": "feature",
+      "requirement": "principal-unification/same-meta-support",
+      "stdin": "1 6 0 0 0 1 1 0 1 1 1 3 8 0 0 1 1 2 3 4 5 1 3 0 0 0 3 5 0 0 0 0 0 3 0 3 4 3 2 3 0 3 1 3 2 5 0 0 0 0 0 3 0 3 4 3 2 3 0 3 4 0 2 5 0 0 0 0 0 3 0 3 2 1 0 1 0 0",
+      "stdout": "1 0 1 1 0 0"
+    },
+    {
+      "id": "h-same-meta-support-07",
+      "kind": "feature",
+      "requirement": "principal-unification/same-meta-support",
+      "stdin": "1 6 0 0 0 1 1 0 1 1 1 3 8 0 0 1 1 2 3 4 5 2 2 0 0 1 0 2 3 0 0 0 3 0 2 2 1 3 0 2 2 0 3 0 0 0 3 1 1 1 3 0 2 2 1",
+      "stdout": "1 1 0 2 3 0 0 3 0 0"
+    },
+    {
+      "id": "h-same-meta-support-08",
+      "kind": "feature",
+      "requirement": "principal-unification/same-meta-support",
+      "stdin": "001\t006\t000\t000\t000\t001\t001\t000\t001\t001\t001\t003\t008\t000\t000\t001\t001\t002\t003\t004\t005\t001\t003\t001\t000\t001\t002\t004\t001\t001\t000\t000\t003\t000\t003\t003\t001\t002\t003\t000\t003\t002\t001\t003\t004\t001\t001\t000\t000\t003\t000\t003\t003\t000\t002\t001\t000\t000",
+      "stdout": "1 0 1 1 1 0"
+    },
+    {
+      "id": "h-same-meta-support-09",
+      "kind": "feature",
+      "requirement": "principal-unification/same-meta-support",
+      "stdin": "1 6 0 0 0 1 1 0 1 1 1 3 8 0 0 1 1 2 3 4 5 1 4 0 0 0 0 2 6 0 0 0 0 0 0 3 0 4 5 4 3 2 3 0 4 5 1 3 0 6 0 0 0 0 0 0 3 0 4 1 5 0 3 2 4 2 1 1 0 1 0 0",
+      "stdout": "1 0 1 2 4 2 1 3 0 1 1 0"
+    },
+    {
+      "id": "h-aliases-occurs-scope-00",
+      "kind": "feature",
+      "requirement": "principal-unification/aliases-occurs-scope",
+      "stdin": "1 6 0 0 0 1 1 0 1 1 1 3 8 0 0 1 1 2 3 4 5 2 1 0 1 0 2 1 0 3 0 1 0 3 1 1 0 1 0 3 1 1 0 2 2 1 3 0 1 0",
+      "stdout": "0"
+    },
+    {
+      "id": "h-aliases-occurs-scope-01",
+      "kind": "feature",
+      "requirement": "principal-unification/aliases-occurs-scope",
+      "stdin": "1 6 0 0 0 1 1 0 1 1 1 3 8 0 0 1 1 2 3 4 5 2 2 0 0 2 0 0 2 2 0 0 3 0 2 1 0 3 1 2 0 1 2 0 0 3 1 2 1 0 2 4 2 3 0 2 0 1 1 1 0",
+      "stdout": "0"
+    },
+    {
+      "id": "h-aliases-occurs-scope-02",
+      "kind": "feature",
+      "requirement": "principal-unification/aliases-occurs-scope",
+      "stdin": "1 6 0 0 0 1 1 0 1 1 1 3 8 0 0 1 1 2 3 4 5 2 1 0 2 0 0 2 2 0 0 3 1 2 1 0 1 0 0 2 0 0 3 0 1 1 3 1 2 1 0",
+      "stdout": "0"
+    },
+    {
+      "id": "h-aliases-occurs-scope-03",
+      "kind": "feature",
+      "requirement": "principal-unification/aliases-occurs-scope",
+      "stdin": "1 6 0 0 0 1 1 0 1 1 1 3 8 0 0 1 1 2 3 4 5 3 2 0 0 1 0 1 0 3 2 0 0 3 0 2 1 0 3 1 1 1 2 0 0 3 1 1 1 3 2 1 1 2 0 0 3 2 1 1 2 0 0",
+      "stdout": "1 0 3 2 0 0 2 0 0 2 0 0"
+    },
+    {
+      "id": "h-aliases-occurs-scope-04",
+      "kind": "feature",
+      "requirement": "principal-unification/aliases-occurs-scope",
+      "stdin": "1 6 0 0 0 1 1 0 1 1 1 3 8 0 0 1 1 2 3 4 5 2 1 0 1 0 2 2 0 0 3 0 1 1 3 1 1 0 2 0 0 3 0 1 1 1 1 0",
+      "stdout": "0"
+    },
+    {
+      "id": "h-aliases-occurs-scope-05",
+      "kind": "feature",
+      "requirement": "principal-unification/aliases-occurs-scope",
+      "stdin": "1 6 0 0 0 1 1 0 1 1 1 3 8 0 0 1 1 2 3 4 5 2 1 1 1 1 2 1 1 3 1 1 0 1 0 1 3 0 1 0 1 1 3 0 1 0 3 1 1 0",
+      "stdout": "0"
+    },
+    {
+      "id": "h-aliases-occurs-scope-06",
+      "kind": "feature",
+      "requirement": "principal-unification/aliases-occurs-scope",
+      "stdin": "1 6 0 0 0 1 1 0 1 1 1 3 8 0 0 1 1 2 3 4 5 3 1 0 1 0 1 0 3 1 0 3 0 1 0 3 1 1 0 1 0 3 1 1 0 3 2 1 0 1 0 3 2 1 0 3 0 1 0",
+      "stdout": "1 1 1 0 3 3 0 1 0 3 0 1 0 3 0 1 0"
+    },
+    {
+      "id": "h-aliases-occurs-scope-07",
+      "kind": "feature",
+      "requirement": "principal-unification/aliases-occurs-scope",
+      "stdin": "1 6 0 0 0 1 1 0 1 1 1 3 8 0 0 1 1 2 3 4 5 2 1 0 1 0 2 1 0 3 0 1 0 2 4 2 3 1 1 0 2 0 0 1 0 3 1 1 0 2 1 0",
+      "stdout": "1 0 2 2 4 2 2 1 0 2 0 0 2 1 0"
+    },
+    {
+      "id": "h-aliases-occurs-scope-08",
+      "kind": "feature",
+      "requirement": "principal-unification/aliases-occurs-scope",
+      "stdin": "001\t006\t000\t000\t000\t001\t001\t000\t001\t001\t001\t003\t008\t000\t000\t001\t001\t002\t003\t004\t005\t002\t002\t001\t000\t002\t001\t000\t002\t002\t001\t000\t003\t001\t002\t001\t000\t002\t005\t001\t000\t000\t003\t000\t002\t002\t000\t002\t001\t000\t003\t000\t002\t001\t000\t003\t001\t002\t001\t000",
+      "stdout": "0"
+    },
+    {
+      "id": "h-aliases-occurs-scope-09",
+      "kind": "feature",
+      "requirement": "principal-unification/aliases-occurs-scope",
+      "stdin": "1 6 0 0 0 1 1 0 1 1 1 3 8 0 0 1 1 2 3 4 5 2 2 0 0 2 0 0 2 3 0 0 0 3 0 2 2 1 3 1 2 1 0 3 0 0 0 3 1 2 1 0 2 2 1 1 0 0",
+      "stdout": "0"
+    },
+    {
+      "id": "h-functional-parameters-00",
+      "kind": "feature",
+      "requirement": "principal-unification/functional-parameters",
+      "stdin": "1 6 0 0 0 1 1 0 1 1 1 3 8 0 0 1 1 2 3 4 5 1 2 1 0 1 2 1 0 3 0 2 1 0 1 1 1 1 0 0",
+      "stdout": "1 0 1 1 1 1 1 0 0"
+    },
+    {
+      "id": "h-functional-parameters-01",
+      "kind": "feature",
+      "requirement": "principal-unification/functional-parameters",
+      "stdin": "1 6 0 0 0 1 1 0 1 1 1 3 8 0 0 1 1 2 3 4 5 1 1 1 1 1 1 3 0 1 0 2 5 1 0 0 1 1 1 1 0 0",
+      "stdout": "1 0 1 2 5 1 0 0 1 1 1 1 0 0"
+    },
+    {
+      "id": "h-functional-parameters-02",
+      "kind": "feature",
+      "requirement": "principal-unification/functional-parameters",
+      "stdin": "1 6 0 0 0 1 1 0 1 1 1 3 8 0 0 1 1 2 3 4 5 1 2 1 1 1 2 1 1 3 0 2 1 0 2 5 1 0 0 1 2 1 1 1 1 1 0 0",
+      "stdout": "1 0 1 2 5 1 0 0 1 2 1 1 1 1 1 0 0"
+    },
+    {
+      "id": "h-functional-parameters-03",
+      "kind": "feature",
+      "requirement": "principal-unification/functional-parameters",
+      "stdin": "1 6 0 0 0 1 1 0 1 1 1 3 8 0 0 1 1 2 3 4 5 2 2 1 0 1 0 1 2 1 0 3 0 2 1 0 2 6 2 0 0 1 2 1 1 0 0 3 1 1 0",
+      "stdout": "1 1 1 0 2 2 6 2 0 0 1 2 1 1 0 0 3 0 1 0 3 0 1 0"
+    },
+    {
+      "id": "h-functional-parameters-04",
+      "kind": "feature",
+      "requirement": "principal-unification/functional-parameters",
+      "stdin": "1 6 0 0 0 1 1 0 1 1 1 3 8 0 0 1 1 2 3 4 5 1 2 3 1 1 2 3 1 3 0 2 1 0 1 1 1 0 0 1 1 1 1 0 0",
+      "stdout": "1 0 1 1 1 1 0 0 1 1 1 1 0 0"
+    },
+    {
+      "id": "h-functional-parameters-05",
+      "kind": "feature",
+      "requirement": "principal-unification/functional-parameters",
+      "stdin": "1 6 0 0 0 1 1 0 1 1 1 3 8 0 0 1 1 2 3 4 5 2 2 1 0 2 1 0 1 2 1 0 0 0 3 0 2 2 0 0 0 2 4 2 1 2 1 1 0 0 3 1 2 2 1",
+      "stdout": "1 1 1 1 2 2 4 2 1 1 1 1 0 0 3 0 1 1 3 0 1 1"
+    },
+    {
+      "id": "h-functional-parameters-06",
+      "kind": "feature",
+      "requirement": "principal-unification/functional-parameters",
+      "stdin": "1 6 0 0 0 1 1 0 1 1 1 3 8 0 0 1 1 2 3 4 5 2 2 0 1 2 1 0 2 2 0 1 3 0 2 1 0 3 1 2 0 1 2 0 1 3 1 2 0 1 1 0 1 1 1 0",
+      "stdout": "1 0 2 1 0 1 1 1 0 1 1 1 1 0 0"
+    },
+    {
+      "id": "h-functional-parameters-07",
+      "kind": "feature",
+      "requirement": "principal-unification/functional-parameters",
+      "stdin": "1 6 0 0 0 1 1 0 1 1 1 3 8 0 0 1 1 2 3 4 5 1 3 4 1 0 1 3 4 1 0 3 0 3 2 1 0 1 2 2 0 0 1 2 1 1 0 0 1 0 0",
+      "stdout": "1 0 1 1 2 2 0 0 1 2 1 1 0 0 1 0 0"
+    },
+    {
+      "id": "h-functional-parameters-08",
+      "kind": "feature",
+      "requirement": "principal-unification/functional-parameters",
+      "stdin": "001\t006\t000\t000\t000\t001\t001\t000\t001\t001\t001\t003\t008\t000\t000\t001\t001\t002\t003\t004\t005\t001\t001\t001\t001\t001\t001\t002\t007\t002\t000\t000\t003\t000\t001\t001\t000\t000\t001\t001\t001\t001\t000\t000\t002\t007\t002\t000\t000\t001\t001\t001\t001\t000\t000\t000\t000\t001\t001\t001\t001\t000\t000",
+      "stdout": "0"
+    },
+    {
+      "id": "h-functional-parameters-09",
+      "kind": "feature",
+      "requirement": "principal-unification/functional-parameters",
+      "stdin": "1 6 0 0 0 1 1 0 1 1 1 3 8 0 0 1 1 2 3 4 5 1 3 2 0 0 1 3 2 0 0 3 0 3 2 1 0 1 2 2 1 1 0 1 0 0",
+      "stdout": "1 0 1 1 2 2 1 1 0 1 0 0"
+    },
+    {
+      "id": "h-mixed-interactions-00",
+      "kind": "feature",
+      "requirement": "principal-unification/mixed-interactions",
+      "stdin": "1 6 0 0 0 1 1 0 1 1 1 3 8 0 0 1 1 2 3 4 5 4 2 0 0 2 0 0 1 0 0 4 3 0 0 0 3 0 2 2 1 3 1 2 1 0 3 0 0 0 3 1 2 1 0 2 4 2 1 1 0 3 2 1 0 3 0 0 0 3 2 1 0 3 3 0 3 0 0 0 3 0 2 0 2 2 4 2 1 2 0 2 0 0",
+      "stdout": "1 0 4 2 4 2 1 0 0 2 0 0 2 4 2 1 1 0 2 0 0 2 0 0 2 0 0"
+    },
+    {
+      "id": "h-mixed-interactions-01",
+      "kind": "feature",
+      "requirement": "principal-unification/mixed-interactions",
+      "stdin": "1 6 0 0 0 1 1 0 1 1 1 3 8 0 0 1 1 2 3 4 5 4 3 0 0 0 2 0 0 1 0 1 0 5 4 0 0 0 0 3 0 3 3 2 1 3 0 3 3 0 1 4 0 0 0 0 3 0 3 3 2 1 2 4 2 3 1 2 3 1 3 2 1 3 4 0 0 0 0 3 1 2 3 1 2 4 2 1 3 0 3 3 1 1 4 0 0 0 0 3 3 1 1 2 0 0 4 0 0 0 0 3 2 1 3 1 3 0",
+      "stdout": "1 0 4 2 4 2 2 4 2 1 2 0 2 0 0 1 2 0 2 4 2 1 1 0 2 0 0 1 0 0 2 0 0"
+    },
+    {
+      "id": "h-mixed-interactions-02",
+      "kind": "feature",
+      "requirement": "principal-unification/mixed-interactions",
+      "stdin": "1 6 0 0 0 1 1 0 1 1 1 3 8 0 0 1 1 2 3 4 5 4 3 0 0 0 2 0 0 1 0 1 0 5 4 0 0 0 0 3 2 1 3 2 3 1 1 3 0 4 0 0 0 0 3 3 1 1 1 1 0 4 0 0 0 0 3 1 2 3 1 2 4 2 1 3 0 3 3 1 1 4 0 0 0 0 3 0 3 3 2 1 2 4 2 3 1 2 3 1 3 2 1 3 4 0 0 0 0 3 0 3 3 2 1 3 0 3 3 0 1",
+      "stdout": "1 0 4 2 4 2 2 4 2 1 2 0 1 0 0 2 3 1 1 2 0 2 4 2 1 1 0 1 0 0 2 3 1 1 0 0 1 0 0"
+    },
+    {
+      "id": "h-mixed-interactions-03",
+      "kind": "feature",
+      "requirement": "principal-unification/mixed-interactions",
+      "stdin": "1 6 0 0 0 1 1 0 1 1 1 3 8 0 0 1 1 2 3 4 5 4 2 1 0 2 1 0 2 0 0 1 0 4 3 1 0 0 3 0 2 2 1 2 6 2 0 0 3 1 2 3 0 3 3 1 1 3 1 0 0 3 1 2 2 0 3 2 2 0 1 3 1 0 0 3 2 2 1 0 2 2 1 1 1 0 3 1 0 0 3 3 1 1 2 0 0",
+      "stdout": "1 0 4 2 6 2 0 0 2 2 1 1 0 0 2 0 0 2 2 1 1 0 0 2 2 1 1 1 0 2 0 0"
+    },
+    {
+      "id": "h-mixed-interactions-04",
+      "kind": "feature",
+      "requirement": "principal-unification/mixed-interactions",
+      "stdin": "1 6 0 0 0 1 1 0 1 1 1 3 8 0 0 1 1 2 3 4 5 4 2 0 0 2 0 0 2 0 0 1 0 4 3 0 0 0 3 0 2 2 1 3 1 2 1 0 3 0 0 0 3 1 2 1 0 3 2 2 0 1 3 0 0 0 3 2 2 0 1 2 4 2 1 1 0 3 3 1 0 3 0 0 0 3 3 1 0 1 0 0",
+      "stdout": "0"
+    },
+    {
+      "id": "h-mixed-interactions-05",
+      "kind": "feature",
+      "requirement": "principal-unification/mixed-interactions",
+      "stdin": "1 6 0 0 0 1 1 0 1 1 1 3 8 0 0 1 1 2 3 4 5 4 3 0 0 0 1 0 1 0 0 5 4 0 0 0 0 3 2 1 1 2 2 1 1 1 0 4 0 0 0 0 3 1 1 1 3 3 0 4 0 0 0 0 3 0 3 1 2 3 2 4 2 3 1 1 1 3 2 1 1 4 0 0 0 0 3 0 3 3 2 1 3 0 3 3 2 0 4 0 0 0 0 3 0 3 3 2 1 3 0 3 3 0 1",
+      "stdout": "1 1 0 4 2 4 2 3 0 0 2 2 1 1 2 0 3 0 0 2 2 1 1 0 0 3 0 0"
+    },
+    {
+      "id": "h-mixed-interactions-06",
+      "kind": "feature",
+      "requirement": "principal-unification/mixed-interactions",
+      "stdin": "1 6 0 0 0 1 1 0 1 1 1 3 8 0 0 1 1 2 3 4 5 4 3 1 1 0 2 1 0 1 0 1 1 5 4 1 1 0 0 3 0 3 3 2 1 3 0 3 2 3 1 4 1 1 0 0 3 0 3 3 2 0 2 4 2 3 2 1 0 3 1 2 3 0 4 1 1 0 0 3 1 2 3 0 3 3 1 3 4 1 1 0 0 3 3 1 3 2 0 0 4 1 1 0 0 3 2 1 0 1 0 0",
+      "stdout": "1 0 4 2 4 2 1 0 0 2 0 0 2 0 0 1 0 0 2 0 0"
+    },
+    {
+      "id": "h-mixed-interactions-07",
+      "kind": "feature",
+      "requirement": "principal-unification/mixed-interactions",
+      "stdin": "1 6 0 0 0 1 1 0 1 1 1 3 8 0 0 1 1 2 3 4 5 4 2 0 0 2 0 0 1 0 1 0 4 3 0 0 0 3 0 2 2 1 3 1 2 1 0 3 0 0 0 3 1 2 1 0 2 2 1 3 2 1 1 3 0 0 0 3 2 1 1 3 3 1 1 3 0 0 0 3 3 1 1 2 4 2 3 0 2 0 1 1 1 0",
+      "stdout": "0"
+    },
+    {
+      "id": "h-mixed-interactions-08",
+      "kind": "feature",
+      "requirement": "principal-unification/mixed-interactions",
+      "stdin": "001\t006\t000\t000\t000\t001\t001\t000\t001\t001\t001\t003\t008\t000\t000\t001\t001\t002\t003\t004\t005\t004\t001\t001\t002\t001\t000\t001\t000\t000\t004\t002\t001\t000\t003\t003\t000\t002\t001\t000\t002\t001\t000\t003\t002\t001\t000\t003\t003\t000\t002\t001\t000\t003\t001\t002\t001\t000\t001\t001\t001\t001\t000\t000\t002\t001\t000\t003\t000\t001\t001\t002\t005\t001\t000\t000\t002\t004\t002\t003\t001\t002\t002\t000\t003\t002\t001\t000",
+      "stdout": "1 0 4 2 5 1 0 0 2 4 2 1 1 1 1 0 0 2 1 0 1 1 1 1 0 0 2 1 0 2 1 0"
+    },
+    {
+      "id": "h-mixed-interactions-09",
+      "kind": "feature",
+      "requirement": "principal-unification/mixed-interactions",
+      "stdin": "1 6 0 0 0 1 1 0 1 1 1 3 8 0 0 1 1 2 3 4 5 6 6 0 0 0 0 0 0 3 0 0 0 2 0 0 1 0 0 1 0 6 6 0 0 0 0 0 0 3 0 6 5 4 3 2 1 0 2 4 2 3 1 3 0 3 5 3 2 2 2 4 6 0 0 0 0 0 0 3 1 3 0 3 5 2 4 2 3 3 1 3 3 4 0 6 0 0 0 0 0 0 3 2 2 2 4 2 2 1 3 5 1 4 6 0 0 0 0 0 0 3 3 1 3 1 3 0 6 0 0 0 0 0 0 3 4 0 2 0 0 6 0 0 0 0 0 0 3 5 1 4 1 4 0",
+      "stdout": "1 0 6 2 4 2 2 4 2 1 3 0 2 0 0 2 2 1 1 4 0 2 4 2 1 1 0 2 0 0 2 2 1 1 0 0 1 0 0 2 0 0 1 0 0"
+    },
+    {
+      "id": "h-freedom-degenerate-00",
+      "kind": "feature",
+      "requirement": "principal-unification/freedom-degenerate",
+      "stdin": "1 1 0 0 0",
+      "stdout": "1 0 0"
+    },
+    {
+      "id": "h-freedom-degenerate-01",
+      "kind": "feature",
+      "requirement": "principal-unification/freedom-degenerate",
+      "stdin": "1 1 0 1 0 0",
+      "stdout": "1 1 0 1 3 0 0"
+    },
+    {
+      "id": "h-freedom-degenerate-02",
+      "kind": "feature",
+      "requirement": "principal-unification/freedom-degenerate",
+      "stdin": "1 5 0 0 1 0 0 1 1 1 0 8 0 1 0 2 0 0 1 1 2 1 0 2 2 1 3 3 0 0 3 4 1 0 0",
+      "stdout": "1 8 0 1 0 2 0 0 1 1 2 1 0 2 2 1 3 3 0 0 3 4 1 0 8 3 0 0 3 1 1 0 3 2 2 1 0 3 3 1 0 3 4 2 1 0 3 5 2 1 0 3 6 3 2 1 0 3 7 3 2 1 0"
+    },
+    {
+      "id": "h-freedom-degenerate-03",
+      "kind": "feature",
+      "requirement": "principal-unification/freedom-degenerate",
+      "stdin": "1 6 0 0 0 1 1 0 1 1 1 3 8 0 0 1 1 2 3 4 5 2 2 0 0 1 1 1 0 2 0 0 2 0 0",
+      "stdout": "1 2 2 0 0 1 1 2 3 0 2 1 0 3 1 1 0"
+    },
+    {
+      "id": "h-freedom-degenerate-04",
+      "kind": "feature",
+      "requirement": "principal-unification/freedom-degenerate",
+      "stdin": "1 6 0 0 0 1 1 0 1 1 1 3 8 0 0 1 1 2 3 4 5 0 1 0 2 0 0 2 1 0",
+      "stdout": "0"
+    },
+    {
+      "id": "h-freedom-degenerate-05",
+      "kind": "feature",
+      "requirement": "principal-unification/freedom-degenerate",
+      "stdin": "1 12 0 0 0 1 1 0 1 1 1 3 0 2 0 6 0 7 0 8 0 9 0 10 8 0 0 1 1 2 3 4 5 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 2 4 2 1 7 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 2 4 2 1 7 0 1 0 0",
+      "stdout": "1 0 0"
+    },
+    {
+      "id": "h-freedom-degenerate-06",
+      "kind": "feature",
+      "requirement": "principal-unification/freedom-degenerate",
+      "stdin": "1 6 0 0 0 1 1 0 1 1 1 3 8 0 0 1 1 2 3 4 5 1 1 0 1 1 0 3 0 1 0 3 0 1 0",
+      "stdout": "1 1 1 0 1 3 0 1 0"
+    },
+    {
+      "id": "h-freedom-degenerate-07",
+      "kind": "feature",
+      "requirement": "principal-unification/freedom-degenerate",
+      "stdin": "1 6 0 0 0 1 1 0 1 1 1 3 8 0 0 1 1 2 3 4 5 2 1 0 0 1 1 0 3 0 1 0 3 1 0",
+      "stdout": "1 1 0 2 3 0 0 3 0 0"
+    },
+    {
+      "id": "h-freedom-degenerate-08",
+      "kind": "feature",
+      "requirement": "principal-unification/freedom-degenerate",
+      "stdin": "001\t006\t000\t000\t000\t001\t001\t000\t001\t001\t001\t003\t008\t000\t000\t001\t001\t002\t003\t004\t005\t001\t003\t001\t000\t000\t001\t003\t001\t000\t000\t003\t000\t003\t002\t001\t000\t003\t000\t003\t002\t001\t000",
+      "stdout": "1 1 3 1 0 0 1 3 0 3 2 1 0"
+    },
+    {
+      "id": "h-freedom-degenerate-09",
+      "kind": "feature",
+      "requirement": "principal-unification/freedom-degenerate",
+      "stdin": "1 6 0 0 0 1 1 0 1 1 1 3 8 0 0 1 1 2 3 4 5 3 2 0 0 2 0 0 2 0 0 1 3 0 0 0 3 0 2 2 1 3 1 2 1 0",
+      "stdout": "1 2 1 0 2 0 0 3 3 0 1 0 3 0 1 1 3 1 2 1 0"
+    }
+  ],
+  "examples": [
+    {
+      "id": "p-shape-00",
+      "kind": "feature",
+      "requirement": "principal-unification/public-interface-shapes",
+      "stdin": "1 6 0 0 0 1 1 0 1 1 1 3 8 0 0 1 1 2 3 4 5 0 1 2 0 0 2 4 2 1 1 0 1 0 0 2 4 2 1 1 0 1 0 0",
+      "stdout": "1 0 0"
+    },
+    {
+      "id": "p-shape-01",
+      "kind": "feature",
+      "requirement": "principal-unification/public-interface-shapes",
+      "stdin": "1 6 0 0 0 1 1 0 1 1 1 3 8 0 0 1 1 2 3 4 5 0 1 0 2 2 1 2 0 0 2 3 1 2 0 0",
+      "stdout": "0"
+    },
+    {
+      "id": "p-shape-02",
+      "kind": "feature",
+      "requirement": "principal-unification/public-interface-shapes",
+      "stdin": "1 6 0 0 0 1 1 0 1 1 1 3 8 0 0 1 1 2 3 4 5 1 2 0 0 0",
+      "stdout": "1 1 2 0 0 1 3 0 2 1 0"
+    },
+    {
+      "id": "p-shape-03",
+      "kind": "feature",
+      "requirement": "principal-unification/public-interface-shapes",
+      "stdin": "1 6 0 0 0 1 1 0 1 1 1 3 8 0 0 1 1 2 3 4 5 2 2 0 0 2 0 0 1 3 0 0 0 3 0 2 0 2 3 1 2 2 1",
+      "stdout": "1 1 1 0 2 3 0 1 0 3 0 1 1"
+    },
+    {
+      "id": "p-shape-04",
+      "kind": "feature",
+      "requirement": "principal-unification/public-interface-shapes",
+      "stdin": "1 6 0 0 0 1 1 0 1 1 1 3 8 0 0 1 1 2 3 4 5 1 1 0 1 1 0 3 0 1 0 2 3 1 2 2 1 1 0 0",
+      "stdout": "1 0 1 2 3 1 2 2 1 1 0 0"
+    },
+    {
+      "id": "p-shape-05",
+      "kind": "feature",
+      "requirement": "principal-unification/public-interface-shapes",
+      "stdin": "1 6 0 0 0 1 1 0 1 1 1 3 8 0 0 1 1 2 3 4 5 1 1 1 1 1 1 3 0 1 0 2 5 1 0 0 2 4 2 1 1 1 1 0 0 1 0 0",
+      "stdout": "1 0 1 2 5 1 0 0 2 4 2 1 1 1 1 0 0 1 0 0"
+    },
+    {
+      "id": "p-shape-06",
+      "kind": "feature",
+      "requirement": "principal-unification/public-interface-shapes",
+      "stdin": "1 6 0 0 0 1 1 0 1 1 1 3 8 0 0 1 1 2 3 4 5 1 3 0 0 0 1 4 0 0 0 0 3 0 3 3 2 1 3 0 3 0 2 1",
+      "stdout": "1 1 2 0 0 1 3 0 2 1 0"
+    },
+    {
+      "id": "p-shape-07",
+      "kind": "feature",
+      "requirement": "principal-unification/public-interface-shapes",
+      "stdin": "1 6 0 0 0 1 1 0 1 1 1 3 8 0 0 1 1 2 3 4 5 3 2 0 0 1 0 0 3 2 0 0 3 0 2 1 0 2 4 2 3 1 1 1 3 2 0 2 0 0 3 1 1 1 1 1 0 2 0 0 3 2 0 2 1 0",
+      "stdout": "1 0 3 2 4 2 1 1 0 2 1 0 1 0 0 2 1 0"
+    }
+  ]
+}

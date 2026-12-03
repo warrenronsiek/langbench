@@ -1,0 +1,462 @@
+{
+  "id": "cs-planner",
+  "title": "Dependency build planner",
+  "cases": [
+    {
+      "id": "regression-000",
+      "kind": "regression",
+      "requirement": "uniquely-ordered-dag",
+      "stdin": "5 4 4 2 2 0 0 3 3 1",
+      "stdout": "4 2 0 3 1"
+    },
+    {
+      "id": "regression-001",
+      "kind": "regression",
+      "requirement": "uniquely-ordered-dag",
+      "stdin": "1 0",
+      "stdout": "0"
+    },
+    {
+      "id": "regression-002",
+      "kind": "regression",
+      "requirement": "uniquely-ordered-dag",
+      "stdin": "4 3 0 3 3 1 1 2",
+      "stdout": "0 3 1 2"
+    },
+    {
+      "id": "regression-003",
+      "kind": "regression",
+      "requirement": "uniquely-ordered-dag",
+      "stdin": "5 4 1 4 4 0 0 2 2 3",
+      "stdout": "1 4 0 2 3"
+    },
+    {
+      "id": "regression-004",
+      "kind": "regression",
+      "requirement": "uniquely-ordered-dag",
+      "stdin": "6 5 3 4 4 0 0 1 1 2 2 5",
+      "stdout": "3 4 0 1 2 5"
+    },
+    {
+      "id": "regression-005",
+      "kind": "regression",
+      "requirement": "uniquely-ordered-dag",
+      "stdin": "2 1 1 0",
+      "stdout": "1 0"
+    },
+    {
+      "id": "regression-006",
+      "kind": "regression",
+      "requirement": "uniquely-ordered-dag",
+      "stdin": "7 6 1 6 6 4 4 5 5 3 3 0 0 2",
+      "stdout": "1 6 4 5 3 0 2"
+    },
+    {
+      "id": "regression-007",
+      "kind": "regression",
+      "requirement": "uniquely-ordered-dag",
+      "stdin": "7 6 6 4 4 0 0 3 3 2 2 1 1 5",
+      "stdout": "6 4 0 3 2 1 5"
+    },
+    {
+      "id": "regression-008",
+      "kind": "regression",
+      "requirement": "uniquely-ordered-dag",
+      "stdin": "6 5 4 5 5 2 2 3 3 0 0 1",
+      "stdout": "4 5 2 3 0 1"
+    },
+    {
+      "id": "regression-009",
+      "kind": "regression",
+      "requirement": "uniquely-ordered-dag",
+      "stdin": "2 1 1 0",
+      "stdout": "1 0"
+    },
+    {
+      "id": "regression-010",
+      "kind": "regression",
+      "requirement": "uniquely-ordered-dag",
+      "stdin": "6 5 4 0 0 2 2 5 5 1 1 3",
+      "stdout": "4 0 2 5 1 3"
+    },
+    {
+      "id": "regression-011",
+      "kind": "regression",
+      "requirement": "uniquely-ordered-dag",
+      "stdin": "2 1 0 1",
+      "stdout": "0 1"
+    },
+    {
+      "id": "regression-012",
+      "kind": "regression",
+      "requirement": "uniquely-ordered-dag",
+      "stdin": "4 3 1 3 3 2 2 0",
+      "stdout": "1 3 2 0"
+    },
+    {
+      "id": "feature-000",
+      "kind": "feature",
+      "requirement": "stable-order-and-cycle-detection",
+      "stdin": "4 0",
+      "stdout": "0 1 2 3"
+    },
+    {
+      "id": "feature-001",
+      "kind": "feature",
+      "requirement": "stable-order-and-cycle-detection",
+      "stdin": "5 3 1 3 3 4 4 1",
+      "stdout": "CYCLE"
+    },
+    {
+      "id": "feature-002",
+      "kind": "feature",
+      "requirement": "stable-order-and-cycle-detection",
+      "stdin": "1 1 0 0",
+      "stdout": "CYCLE"
+    },
+    {
+      "id": "feature-003",
+      "kind": "feature",
+      "requirement": "stable-order-and-cycle-detection",
+      "stdin": "4 3 1 3 0 3 1 3",
+      "stdout": "0 1 2 3"
+    },
+    {
+      "id": "feature-004",
+      "kind": "feature",
+      "requirement": "stable-order-and-cycle-detection",
+      "stdin": "4 3 0 1 1 0 2 3",
+      "stdout": "CYCLE"
+    },
+    {
+      "id": "feature-005",
+      "kind": "feature",
+      "requirement": "stable-order-and-cycle-detection",
+      "stdin": "6 3 3 5 5 3 1 4",
+      "stdout": "CYCLE"
+    },
+    {
+      "id": "feature-006",
+      "kind": "feature",
+      "requirement": "stable-order-and-cycle-detection",
+      "stdin": "7 3 5 0 1 5 0 3",
+      "stdout": "1 2 4 5 0 3 6"
+    },
+    {
+      "id": "feature-007",
+      "kind": "feature",
+      "requirement": "stable-order-and-cycle-detection",
+      "stdin": "4 0",
+      "stdout": "0 1 2 3"
+    },
+    {
+      "id": "feature-008",
+      "kind": "feature",
+      "requirement": "stable-order-and-cycle-detection",
+      "stdin": "2 10 0 0 1 1 0 0 0 1 0 1 1 0 0 0 0 1 1 1 0 0",
+      "stdout": "CYCLE"
+    },
+    {
+      "id": "feature-009",
+      "kind": "feature",
+      "requirement": "stable-order-and-cycle-detection",
+      "stdin": "5 4 1 2 3 4 1 2 1 4",
+      "stdout": "0 1 2 3 4"
+    },
+    {
+      "id": "feature-010",
+      "kind": "feature",
+      "requirement": "stable-order-and-cycle-detection",
+      "stdin": "1 1 0 0",
+      "stdout": "CYCLE"
+    },
+    {
+      "id": "feature-011",
+      "kind": "feature",
+      "requirement": "stable-order-and-cycle-detection",
+      "stdin": "6 1 1 5",
+      "stdout": "0 1 2 3 4 5"
+    },
+    {
+      "id": "feature-012",
+      "kind": "feature",
+      "requirement": "stable-order-and-cycle-detection",
+      "stdin": "3 13 1 0 1 0 1 1 2 0 1 1 1 0 2 1 0 1 0 0 1 1 1 1 2 2 1 0",
+      "stdout": "CYCLE"
+    },
+    {
+      "id": "feature-013",
+      "kind": "feature",
+      "requirement": "stable-order-and-cycle-detection",
+      "stdin": "5 8 4 4 2 0 3 0 4 1 2 1 2 1 0 1 1 2",
+      "stdout": "CYCLE"
+    },
+    {
+      "id": "feature-014",
+      "kind": "feature",
+      "requirement": "stable-order-and-cycle-detection",
+      "stdin": "6 12 5 3 3 2 2 2 0 3 2 4 1 5 2 1 5 3 5 0 2 3 1 0 4 2",
+      "stdout": "CYCLE"
+    },
+    {
+      "id": "feature-015",
+      "kind": "feature",
+      "requirement": "stable-order-and-cycle-detection",
+      "stdin": "3 8 1 2 1 2 0 2 0 0 2 1 0 0 1 1 0 1",
+      "stdout": "CYCLE"
+    },
+    {
+      "id": "feature-016",
+      "kind": "feature",
+      "requirement": "stable-order-and-cycle-detection",
+      "stdin": "1 11 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0",
+      "stdout": "CYCLE"
+    },
+    {
+      "id": "feature-017",
+      "kind": "feature",
+      "requirement": "stable-order-and-cycle-detection",
+      "stdin": "6 2 2 2 4 3",
+      "stdout": "CYCLE"
+    },
+    {
+      "id": "feature-018",
+      "kind": "feature",
+      "requirement": "stable-order-and-cycle-detection",
+      "stdin": "7 13 1 5 0 0 4 0 2 0 4 0 6 6 1 5 1 0 3 4 5 3 0 6 3 2 3 5",
+      "stdout": "CYCLE"
+    },
+    {
+      "id": "feature-019",
+      "kind": "feature",
+      "requirement": "stable-order-and-cycle-detection",
+      "stdin": "1 5 0 0 0 0 0 0 0 0 0 0",
+      "stdout": "CYCLE"
+    },
+    {
+      "id": "feature-020",
+      "kind": "feature",
+      "requirement": "stable-order-and-cycle-detection",
+      "stdin": "2 0",
+      "stdout": "0 1"
+    },
+    {
+      "id": "feature-021",
+      "kind": "feature",
+      "requirement": "stable-order-and-cycle-detection",
+      "stdin": "7 4 0 0 1 6 1 3 0 4",
+      "stdout": "CYCLE"
+    },
+    {
+      "id": "feature-022",
+      "kind": "feature",
+      "requirement": "stable-order-and-cycle-detection",
+      "stdin": "6 8 5 1 2 2 1 4 2 4 5 5 3 5 5 0 3 4",
+      "stdout": "CYCLE"
+    },
+    {
+      "id": "feature-023",
+      "kind": "feature",
+      "requirement": "stable-order-and-cycle-detection",
+      "stdin": "6 4 3 4 5 1 2 2 4 1",
+      "stdout": "CYCLE"
+    },
+    {
+      "id": "feature-024",
+      "kind": "feature",
+      "requirement": "stable-order-and-cycle-detection",
+      "stdin": "7 10 0 2 4 4 1 3 6 1 5 4 1 3 1 0 6 4 4 2 4 1",
+      "stdout": "CYCLE"
+    },
+    {
+      "id": "feature-025",
+      "kind": "feature",
+      "requirement": "stable-order-and-cycle-detection",
+      "stdin": "6 12 2 5 4 3 2 2 2 4 2 0 0 2 2 1 3 3 5 0 3 1 0 1 4 3",
+      "stdout": "CYCLE"
+    },
+    {
+      "id": "feature-026",
+      "kind": "feature",
+      "requirement": "stable-order-and-cycle-detection",
+      "stdin": "5 1 4 1",
+      "stdout": "0 2 3 4 1"
+    },
+    {
+      "id": "feature-027",
+      "kind": "feature",
+      "requirement": "stable-order-and-cycle-detection",
+      "stdin": "6 11 0 5 0 3 2 5 5 0 2 4 3 5 4 2 2 3 5 4 3 3 5 2",
+      "stdout": "CYCLE"
+    },
+    {
+      "id": "feature-028",
+      "kind": "feature",
+      "requirement": "stable-order-and-cycle-detection",
+      "stdin": "6 4 5 3 2 5 2 4 5 3",
+      "stdout": "0 1 2 4 5 3"
+    },
+    {
+      "id": "feature-029",
+      "kind": "feature",
+      "requirement": "stable-order-and-cycle-detection",
+      "stdin": "2 10 1 0 1 0 1 1 1 0 0 0 0 0 1 0 1 1 0 0 0 0",
+      "stdout": "CYCLE"
+    },
+    {
+      "id": "feature-030",
+      "kind": "feature",
+      "requirement": "stable-order-and-cycle-detection",
+      "stdin": "1 11 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0",
+      "stdout": "CYCLE"
+    },
+    {
+      "id": "feature-031",
+      "kind": "feature",
+      "requirement": "stable-order-and-cycle-detection",
+      "stdin": "4 10 3 2 0 1 2 3 3 1 3 3 2 1 3 1 0 2 0 3 2 1",
+      "stdout": "CYCLE"
+    },
+    {
+      "id": "feature-032",
+      "kind": "feature",
+      "requirement": "stable-order-and-cycle-detection",
+      "stdin": "7 12 5 1 2 4 2 1 1 0 5 0 1 4 4 0 0 0 2 4 1 4 2 2 6 3",
+      "stdout": "CYCLE"
+    },
+    {
+      "id": "feature-033",
+      "kind": "feature",
+      "requirement": "stable-order-and-cycle-detection",
+      "stdin": "4 0",
+      "stdout": "0 1 2 3"
+    },
+    {
+      "id": "feature-034",
+      "kind": "feature",
+      "requirement": "stable-order-and-cycle-detection",
+      "stdin": "7 11 6 2 6 4 2 1 6 2 0 0 5 0 5 0 2 0 0 0 2 2 6 2",
+      "stdout": "CYCLE"
+    },
+    {
+      "id": "feature-035",
+      "kind": "feature",
+      "requirement": "stable-order-and-cycle-detection",
+      "stdin": "6 6 3 5 4 4 2 4 3 4 0 4 5 5",
+      "stdout": "CYCLE"
+    },
+    {
+      "id": "feature-036",
+      "kind": "feature",
+      "requirement": "stable-order-and-cycle-detection",
+      "stdin": "3 6 2 2 1 0 1 1 0 2 1 1 2 1",
+      "stdout": "CYCLE"
+    },
+    {
+      "id": "feature-037",
+      "kind": "feature",
+      "requirement": "stable-order-and-cycle-detection",
+      "stdin": "3 6 2 1 0 1 0 2 0 1 0 2 0 1",
+      "stdout": "0 2 1"
+    },
+    {
+      "id": "feature-038",
+      "kind": "feature",
+      "requirement": "stable-order-and-cycle-detection",
+      "stdin": "4 1 2 2",
+      "stdout": "CYCLE"
+    },
+    {
+      "id": "feature-039",
+      "kind": "feature",
+      "requirement": "stable-order-and-cycle-detection",
+      "stdin": "3 13 1 2 1 1 0 0 1 0 2 0 0 0 1 1 0 2 2 2 0 0 0 2 1 1 1 1",
+      "stdout": "CYCLE"
+    },
+    {
+      "id": "feature-040",
+      "kind": "feature",
+      "requirement": "stable-order-and-cycle-detection",
+      "stdin": "1 12 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0",
+      "stdout": "CYCLE"
+    },
+    {
+      "id": "feature-041",
+      "kind": "feature",
+      "requirement": "stable-order-and-cycle-detection",
+      "stdin": "1 5 0 0 0 0 0 0 0 0 0 0",
+      "stdout": "CYCLE"
+    },
+    {
+      "id": "feature-042",
+      "kind": "feature",
+      "requirement": "stable-order-and-cycle-detection",
+      "stdin": "3 12 2 0 2 2 0 0 0 1 2 0 1 1 2 2 1 1 0 0 2 0 1 0 0 0",
+      "stdout": "CYCLE"
+    },
+    {
+      "id": "feature-043",
+      "kind": "feature",
+      "requirement": "stable-order-and-cycle-detection",
+      "stdin": "7 2 4 3 4 4",
+      "stdout": "CYCLE"
+    },
+    {
+      "id": "feature-044",
+      "kind": "feature",
+      "requirement": "stable-order-and-cycle-detection",
+      "stdin": "2 13 0 0 1 1 0 1 0 1 1 1 1 0 1 0 1 0 1 1 1 0 0 1 0 0 1 0",
+      "stdout": "CYCLE"
+    },
+    {
+      "id": "feature-045",
+      "kind": "feature",
+      "requirement": "stable-order-and-cycle-detection",
+      "stdin": "1 6 0 0 0 0 0 0 0 0 0 0 0 0",
+      "stdout": "CYCLE"
+    },
+    {
+      "id": "feature-046",
+      "kind": "feature",
+      "requirement": "stable-order-and-cycle-detection",
+      "stdin": "4 5 0 3 0 1 0 2 0 0 2 2",
+      "stdout": "CYCLE"
+    },
+    {
+      "id": "feature-047",
+      "kind": "feature",
+      "requirement": "stable-order-and-cycle-detection",
+      "stdin": "7 8 4 4 3 2 5 6 3 2 1 6 0 0 5 6 2 1",
+      "stdout": "CYCLE"
+    },
+    {
+      "id": "feature-048",
+      "kind": "feature",
+      "requirement": "stable-order-and-cycle-detection",
+      "stdin": "1 11 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0",
+      "stdout": "CYCLE"
+    },
+    {
+      "id": "feature-049",
+      "kind": "feature",
+      "requirement": "stable-order-and-cycle-detection",
+      "stdin": "2 4 1 0 0 1 1 0 1 0",
+      "stdout": "CYCLE"
+    },
+    {
+      "id": "feature-050",
+      "kind": "feature",
+      "requirement": "stable-order-and-cycle-detection",
+      "stdin": "7 9 4 5 6 5 0 4 1 6 1 6 1 5 0 2 0 0 5 1",
+      "stdout": "CYCLE"
+    },
+    {
+      "id": "feature-051",
+      "kind": "feature",
+      "requirement": "stable-order-and-cycle-detection",
+      "stdin": "7 21 0 1 0 2 0 3 0 4 0 5 0 6 1 2 1 3 1 4 1 5 1 6 2 3 2 4 2 5 2 6 3 4 3 5 3 6 4 5 4 6 5 6",
+      "stdout": "0 1 2 3 4 5 6"
+    }
+  ],
+  "domain": "cs"
+}

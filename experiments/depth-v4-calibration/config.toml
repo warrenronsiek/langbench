@@ -1,0 +1,44 @@
+# See docs/depth-v4.md; freeze before calls after fixture checks.
+name = "depth-v4-calibration"
+interaction = "source-revision"
+repetitions = 1
+parallelism = 4
+seed = 20261104
+variants = [
+  "let-polymorphism/c/descriptive",
+  "let-polymorphism/javascript/descriptive",
+  "let-polymorphism/python/descriptive",
+  "let-polymorphism/rust/descriptive",
+  "prioritized-regex/c/descriptive",
+  "prioritized-regex/javascript/descriptive",
+  "prioritized-regex/python/descriptive",
+  "prioritized-regex/rust/descriptive",
+  "provenance-datalog/c/descriptive",
+  "provenance-datalog/javascript/descriptive",
+  "provenance-datalog/python/descriptive",
+  "provenance-datalog/rust/descriptive",
+  "pruned-ssa/c/descriptive",
+  "pruned-ssa/javascript/descriptive",
+  "pruned-ssa/python/descriptive",
+  "pruned-ssa/rust/descriptive",
+]
+
+[models.terra]
+provider = "codex"
+model = "gpt-6.1-terra"
+reasoning_effort = "medium"
+codex = {version = "codex-cli 0.162.1", sha256 = "74c6a6d263f40d65f99c27a815275f5b4ed0bcc2baecc396b4cf3255498bdfc0"}
+
+[models.luna]
+provider = "codex"
+model = "gpt-6-luna"
+reasoning_effort = "medium"
+codex = {version = "codex-cli 0.162.1", sha256 = "74c6a6d263f40d65f99c27a815275f5b4ed0bcc2baecc396b4cf3255498bdfc0"}
+
+
+[budget]
+max_turns = 3
+max_output_tokens = "provider-default"
+max_reported_tokens = 180000
+max_seconds = 600
+tool_seconds = 20

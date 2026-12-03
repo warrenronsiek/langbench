@@ -1,0 +1,192 @@
+[
+  {
+    "id": "snapshot-direct-value",
+    "ir": "2 2 20 4 2 0 0 0 1 0 0 2 0 0 3 1 0 -1 -1 3 0 1 2 0 27 1 1 8 0 1 0 17 0 8 2 12 1 32 0 8 1 4 0 23 0 22 0 4 2 18 0 1 0 28 0 20 25 4 2 1 1 19 0 22 0 1 2 8 0 4 1 4 1 13 0 4 0 30 0 1 3 1 3 0 2 4 0 30 0",
+    "inputs": "0",
+    "manual_expected": "OK I 1 F 13 T 2 I 1 I 1 H 1 0 I 1 K 1 W 0 A 0",
+    "manual_derivation": "Seven charged events: capture, identity APPLY, parameter, first EMIT, K APPLY, transfer commit, second EMIT. Direct local restores1; boxed location retains2. Visible R0 flag remains1 and stops reentry. No TICK instructions.",
+    "expected": "OK I 1 F 13 T 2 I 1 I 1 H 1 0 I 1 K 1 W 0 A 0",
+    "mode4_stdin": "4 89 2 2 20 4 2 0 0 0 1 0 0 2 0 0 3 1 0 -1 -1 3 0 1 2 0 27 1 1 8 0 1 0 17 0 8 2 12 1 32 0 8 1 4 0 23 0 22 0 4 2 18 0 1 0 28 0 20 25 4 2 1 1 19 0 22 0 1 2 8 0 4 1 4 1 13 0 4 0 30 0 1 3 1 3 0 2 4 0 30 0 0",
+    "mode4_expected": "IR 2 2 20 4 2 0 0 0 1 0 0 2 0 0 3 1 0 -1 -1 3 0 1 2 0 27 1 1 8 0 1 0 17 0 8 2 12 1 32 0 8 1 4 0 23 0 22 0 4 2 18 0 1 0 28 0 20 25 4 2 1 1 19 0 22 0 1 2 8 0 4 1 4 1 13 0 4 0 30 0 1 3 1 3 0 2 4 0 30 0 RUN OK I 1 F 13 T 2 I 1 I 1 H 1 0 I 1 K 1 W 0 A 0"
+  },
+  {
+    "id": "snapshot-shared-cell",
+    "ir": "2 2 20 4 2 0 0 1 1 0 0 2 0 0 3 1 0 -1 -1 3 0 1 2 0 30 1 1 7 0 8 0 1 0 17 0 8 2 12 1 32 0 8 1 4 0 6 0 23 0 22 0 4 2 18 0 1 0 28 0 20 27 4 2 1 1 19 0 22 0 1 2 9 0 4 1 4 1 13 0 4 0 6 0 30 0 1 3 1 3 0 2 4 0 30 0",
+    "inputs": "0",
+    "manual_expected": "OK I 2 F 13 T 2 I 1 I 2 H 1 0 I 1 K 1 W 0 A 0",
+    "manual_derivation": "Seven charged events: capture, identity APPLY, parameter, first EMIT, K APPLY, transfer commit, second EMIT. Direct local restores1; boxed location retains2. Visible R0 flag remains1 and stops reentry. No TICK instructions.",
+    "expected": "OK I 2 F 13 T 2 I 1 I 2 H 1 0 I 1 K 1 W 0 A 0",
+    "mode4_stdin": "4 95 2 2 20 4 2 0 0 1 1 0 0 2 0 0 3 1 0 -1 -1 3 0 1 2 0 30 1 1 7 0 8 0 1 0 17 0 8 2 12 1 32 0 8 1 4 0 6 0 23 0 22 0 4 2 18 0 1 0 28 0 20 27 4 2 1 1 19 0 22 0 1 2 9 0 4 1 4 1 13 0 4 0 6 0 30 0 1 3 1 3 0 2 4 0 30 0 0",
+    "mode4_expected": "IR 2 2 20 4 2 0 0 1 1 0 0 2 0 0 3 1 0 -1 -1 3 0 1 2 0 30 1 1 7 0 8 0 1 0 17 0 8 2 12 1 32 0 8 1 4 0 6 0 23 0 22 0 4 2 18 0 1 0 28 0 20 27 4 2 1 1 19 0 22 0 1 2 9 0 4 1 4 1 13 0 4 0 6 0 30 0 1 3 1 3 0 2 4 0 30 0 RUN OK I 2 F 13 T 2 I 1 I 2 H 1 0 I 1 K 1 W 0 A 0"
+  },
+  {
+    "id": "empty",
+    "ir": "",
+    "inputs": "0",
+    "manual_expected": "IR_ERROR LENGTH",
+    "manual_derivation": "Single isolated static/runtime boundary of the written v2 ABI; no candidate or oracle output used to select the expected result.",
+    "expected": "IR_ERROR LENGTH",
+    "mode4_stdin": "4 0  0",
+    "mode4_expected": "IR_ERROR LENGTH"
+  },
+  {
+    "id": "wrong-version",
+    "ir": "1 2 20 0 1 -1 -1 0 0 2 3 0 30 0",
+    "inputs": "0",
+    "manual_expected": "IR_ERROR HEADER",
+    "manual_derivation": "Single isolated static/runtime boundary of the written v2 ABI; no candidate or oracle output used to select the expected result.",
+    "expected": "IR_ERROR HEADER",
+    "mode4_stdin": "4 14 1 2 20 0 1 -1 -1 0 0 2 3 0 30 0 0",
+    "mode4_expected": "IR_ERROR HEADER"
+  },
+  {
+    "id": "truncated",
+    "ir": "2 2 20 0 1 -1",
+    "inputs": "0",
+    "manual_expected": "IR_ERROR LENGTH",
+    "manual_derivation": "Single isolated static/runtime boundary of the written v2 ABI; no candidate or oracle output used to select the expected result.",
+    "expected": "IR_ERROR LENGTH",
+    "mode4_stdin": "4 6 2 2 20 0 1 -1 0",
+    "mode4_expected": "IR_ERROR LENGTH"
+  },
+  {
+    "id": "missing-return",
+    "ir": "2 2 20 0 1 -1 -1 0 0 1 3 0",
+    "inputs": "0",
+    "manual_expected": "IR_ERROR FUNCTION",
+    "manual_derivation": "Single isolated static/runtime boundary of the written v2 ABI; no candidate or oracle output used to select the expected result.",
+    "expected": "IR_ERROR FUNCTION",
+    "mode4_stdin": "4 12 2 2 20 0 1 -1 -1 0 0 1 3 0 0",
+    "mode4_expected": "IR_ERROR FUNCTION"
+  },
+  {
+    "id": "unknown-opcode",
+    "ir": "2 2 20 0 1 -1 -1 0 0 2 99 0 30 0",
+    "inputs": "0",
+    "manual_expected": "IR_ERROR OPCODE",
+    "manual_derivation": "Single isolated static/runtime boundary of the written v2 ABI; no candidate or oracle output used to select the expected result.",
+    "expected": "IR_ERROR OPCODE",
+    "mode4_stdin": "4 14 2 2 20 0 1 -1 -1 0 0 2 99 0 30 0 0",
+    "mode4_expected": "IR_ERROR OPCODE"
+  },
+  {
+    "id": "tick-outside-node-domain",
+    "ir": "2 2 20 0 1 -1 -1 0 0 3 0 2 3 0 30 0",
+    "inputs": "0",
+    "manual_expected": "IR_ERROR OPERAND",
+    "manual_derivation": "Single isolated static/runtime boundary of the written v2 ABI; no candidate or oracle output used to select the expected result.",
+    "expected": "IR_ERROR OPERAND",
+    "mode4_stdin": "4 16 2 2 20 0 1 -1 -1 0 0 3 0 2 3 0 30 0 0",
+    "mode4_expected": "IR_ERROR OPERAND"
+  },
+  {
+    "id": "trailing-token",
+    "ir": "2 2 20 0 1 -1 -1 0 0 2 3 0 30 0 0",
+    "inputs": "0",
+    "manual_expected": "IR_ERROR LENGTH",
+    "manual_derivation": "Single isolated static/runtime boundary of the written v2 ABI; no candidate or oracle output used to select the expected result.",
+    "expected": "IR_ERROR LENGTH",
+    "mode4_stdin": "4 15 2 2 20 0 1 -1 -1 0 0 2 3 0 30 0 0 0",
+    "mode4_expected": "IR_ERROR LENGTH"
+  },
+  {
+    "id": "stack-underflow",
+    "ir": "2 2 20 0 1 -1 -1 0 0 2 22 0 30 0",
+    "inputs": "0",
+    "manual_expected": "IR_ERROR STACK",
+    "manual_derivation": "Single isolated static/runtime boundary of the written v2 ABI; no candidate or oracle output used to select the expected result.",
+    "expected": "IR_ERROR STACK",
+    "mode4_stdin": "4 14 2 2 20 0 1 -1 -1 0 0 2 22 0 30 0 0",
+    "mode4_expected": "IR_ERROR STACK"
+  },
+  {
+    "id": "private-cell-boxed-twice",
+    "ir": "2 2 20 0 1 -1 -1 0 0 4 3 0 7 0 7 0 30 0",
+    "inputs": "0",
+    "manual_expected": "IR_ERROR STORAGE",
+    "manual_derivation": "Single isolated static/runtime boundary of the written v2 ABI; no candidate or oracle output used to select the expected result.",
+    "expected": "IR_ERROR STORAGE",
+    "mode4_stdin": "4 18 2 2 20 0 1 -1 -1 0 0 4 3 0 7 0 7 0 30 0 0",
+    "mode4_expected": "IR_ERROR STORAGE"
+  },
+  {
+    "id": "private-cell-as-direct-local",
+    "ir": "2 2 20 1 1 0 0 0 -1 -1 1 0 0 5 3 0 7 0 8 0 3 0 30 0",
+    "inputs": "0",
+    "manual_expected": "IR_ERROR STORAGE",
+    "manual_derivation": "Single isolated static/runtime boundary of the written v2 ABI; no candidate or oracle output used to select the expected result.",
+    "expected": "IR_ERROR STORAGE",
+    "mode4_stdin": "4 24 2 2 20 1 1 0 0 0 -1 -1 1 0 0 5 3 0 7 0 8 0 3 0 30 0 0",
+    "mode4_expected": "IR_ERROR STORAGE"
+  },
+  {
+    "id": "uninitialized-local",
+    "ir": "2 2 20 1 1 0 0 0 -1 -1 1 0 0 2 4 0 30 0",
+    "inputs": "0",
+    "manual_expected": "IR_ERROR STORAGE",
+    "manual_derivation": "Single isolated static/runtime boundary of the written v2 ABI; no candidate or oracle output used to select the expected result.",
+    "expected": "IR_ERROR STORAGE",
+    "mode4_stdin": "4 18 2 2 20 1 1 0 0 0 -1 -1 1 0 0 2 4 0 30 0 0",
+    "mode4_expected": "IR_ERROR STORAGE"
+  },
+  {
+    "id": "pure-self-jump",
+    "ir": "2 2 20 0 1 -1 -1 0 0 2 21 0 30 0",
+    "inputs": "0",
+    "manual_expected": "IR_ERROR GUARD",
+    "manual_derivation": "Single isolated static/runtime boundary of the written v2 ABI; no candidate or oracle output used to select the expected result.",
+    "expected": "IR_ERROR GUARD",
+    "mode4_stdin": "4 14 2 2 20 0 1 -1 -1 0 0 2 21 0 30 0 0",
+    "mode4_expected": "IR_ERROR GUARD"
+  },
+  {
+    "id": "growing-active-operands",
+    "ir": "2 2 20 0 1 -1 -1 0 0 3 1 1 21 0 30 0",
+    "inputs": "0",
+    "manual_expected": "IR_ERROR RESOURCE",
+    "manual_derivation": "Single isolated static/runtime boundary of the written v2 ABI; no candidate or oracle output used to select the expected result.",
+    "expected": "IR_ERROR RESOURCE",
+    "mode4_stdin": "4 16 2 2 20 0 1 -1 -1 0 0 3 1 1 21 0 30 0 0",
+    "mode4_expected": "IR_ERROR RESOURCE"
+  },
+  {
+    "id": "cumulative-value-allocation",
+    "ir": "2 2 20 0 1 -1 -1 0 0 4 1 1 22 0 21 0 30 0",
+    "inputs": "0",
+    "manual_expected": "IR_ERROR RESOURCE",
+    "manual_derivation": "Single isolated static/runtime boundary of the written v2 ABI; no candidate or oracle output used to select the expected result.",
+    "expected": "IR_ERROR RESOURCE",
+    "mode4_stdin": "4 18 2 2 20 0 1 -1 -1 0 0 4 1 1 22 0 21 0 30 0 0",
+    "mode4_expected": "IR_ERROR RESOURCE"
+  },
+  {
+    "id": "zero-fuel-no-tick",
+    "ir": "2 2 0 0 1 -1 -1 0 0 2 3 0 30 0",
+    "inputs": "0",
+    "manual_expected": "OK U F 0 T 0 H 0 K 0 W 0 A 0",
+    "manual_derivation": "Single isolated static/runtime boundary of the written v2 ABI; no candidate or oracle output used to select the expected result.",
+    "expected": "OK U F 0 T 0 H 0 K 0 W 0 A 0",
+    "mode4_stdin": "4 14 2 2 0 0 1 -1 -1 0 0 2 3 0 30 0 0",
+    "mode4_expected": "IR 2 2 0 0 1 -1 -1 0 0 2 3 0 30 0 RUN OK U F 0 T 0 H 0 K 0 W 0 A 0"
+  },
+  {
+    "id": "zero-fuel-bind",
+    "ir": "2 2 0 0 1 -1 -1 0 0 3 35 0 3 0 30 0",
+    "inputs": "0",
+    "manual_expected": "ERROR FUEL F 0 T 0 H 0 K 0 W 0 A 0",
+    "manual_derivation": "Single isolated static/runtime boundary of the written v2 ABI; no candidate or oracle output used to select the expected result.",
+    "expected": "ERROR FUEL F 0 T 0 H 0 K 0 W 0 A 0",
+    "mode4_stdin": "4 16 2 2 0 0 1 -1 -1 0 0 3 35 0 3 0 30 0 0",
+    "mode4_expected": "IR 2 2 0 0 1 -1 -1 0 0 3 35 0 3 0 30 0 RUN ERROR FUEL F 0 T 0 H 0 K 0 W 0 A 0"
+  },
+  {
+    "id": "zero-fuel-tick",
+    "ir": "2 2 0 0 1 -1 -1 0 0 3 0 0 3 0 30 0",
+    "inputs": "0",
+    "manual_expected": "ERROR FUEL F 0 T 0 H 0 K 0 W 0 A 0",
+    "manual_derivation": "Single isolated static/runtime boundary of the written v2 ABI; no candidate or oracle output used to select the expected result.",
+    "expected": "ERROR FUEL F 0 T 0 H 0 K 0 W 0 A 0",
+    "mode4_stdin": "4 16 2 2 0 0 1 -1 -1 0 0 3 0 0 3 0 30 0 0",
+    "mode4_expected": "IR 2 2 0 0 1 -1 -1 0 0 3 0 0 3 0 30 0 RUN ERROR FUEL F 0 T 0 H 0 K 0 W 0 A 0"
+  }
+]

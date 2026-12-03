@@ -1,0 +1,524 @@
+{
+  "by_stdin_sha256": {
+    "68f051442709a534dbb48e3dcdfcf27b30d48a9e6348980ff0c12ace2e7b928b": {
+      "id": "manual-empty-registry",
+      "eligible": false,
+      "reason": "legacy, empty, or unconstrained strictly convex disk"
+    },
+    "e39a55470a16d7b63f87dd88f95dd614a62d45aa72613449500e5611ccb707c0": {
+      "id": "manual-single-positive-triangle",
+      "eligible": false,
+      "reason": "legacy, empty, or unconstrained strictly convex disk"
+    },
+    "914a56b2e694021ec0d8abb7d82429804a6ee20b916d79e78e8436865c4cbb45": {
+      "id": "manual-annular-parity-layer",
+      "eligible": true,
+      "reason": "selected component has a hole; reflex selected boundary corner"
+    },
+    "dae0efd56d3c14fc1a06f083791ed62fdb469b8b3c3a61daca6f5e3658978c8b": {
+      "id": "manual-two-squares-kissing-at-origin",
+      "eligible": true,
+      "reason": "multiple selected interior components; collinear active boundary vertex"
+    },
+    "66bbb766bedde1b9a5898d25d086ce4bbb07f0333a4d3826af80c6914df79ca6": {
+      "id": "manual-xor-cross-global-hole",
+      "eligible": true,
+      "reason": "multiple selected interior components; collinear active boundary vertex"
+    },
+    "e678cd386d19c3b85e499d944d4b88bf843dfc145b8a0b95cd31643a3d7616a9": {
+      "id": "manual-collinear-boundary-vertices",
+      "eligible": true,
+      "reason": "collinear active boundary vertex"
+    },
+    "574de1f840903cc05f522a84d329029eb49edb9d7077fd8f5e3fdcfe6f4cd512": {
+      "id": "manual-roundtrip-rectangle-xor-diamond",
+      "eligible": true,
+      "reason": "multiple selected interior components; collinear active boundary vertex"
+    },
+    "0775819b5d2a31dd3a4c134b4cfb4762e66d3b438626f49758232de198eeeca6": {
+      "id": "literal-literal-selected-internal-seam",
+      "eligible": true,
+      "reason": "selected-selected atomic seam or bridge; collinear active boundary vertex"
+    },
+    "80bbfa6bb45070b90663ccc562d87c65017783f9e68183e75cc5a56d058d8544": {
+      "id": "literal-literal-dangling-selected-seam",
+      "eligible": true,
+      "reason": "selected-selected atomic seam or bridge"
+    },
+    "f779d89df418e44bf05936c654120541676eca8e882b994de042433b6aa8d75b": {
+      "id": "literal-inactive-segment-in-hole",
+      "eligible": true,
+      "reason": "selected component has a hole; reflex selected boundary corner"
+    },
+    "9a97e2f0159a872ebe2c2f9e47587d077108fb31069106699d5817c77e58a6a7": {
+      "id": "literal-square-crossing-selected-seams",
+      "eligible": true,
+      "reason": "selected-selected atomic seam or bridge; collinear active boundary vertex"
+    },
+    "005fa0006b1f75781b633e4f3646dfda2c423718401d49371300d9a5960b1212": {
+      "id": "literal-annulus-radial-seam",
+      "eligible": true,
+      "reason": "selected component has a hole; selected-selected atomic seam or bridge; collinear active boundary vertex; reflex selected boundary corner"
+    },
+    "d6c62155024ac64691fff59137afe2417aaf11a271e8c0f83ee443b36ec1cb89": {
+      "id": "literal-concave-L-with-interior-bridge",
+      "eligible": true,
+      "reason": "selected-selected atomic seam or bridge; collinear active boundary vertex; reflex selected boundary corner"
+    },
+    "7a5cc5d9a175159db0961184c0562155bd4974c1bf068ac6cb2d1a9befe341e1": {
+      "id": "literal-nested-frame-and-center-island",
+      "eligible": true,
+      "reason": "selected component has a hole; multiple selected interior components; reflex selected boundary corner"
+    },
+    "862ce08e2e48e818eed56c5495ac63b9903f2fae1395d2083170706898d06801": {
+      "id": "literal-triangle-with-floating-seam",
+      "eligible": true,
+      "reason": "selected-selected atomic seam or bridge"
+    },
+    "2fe558c5b3493995131002d99e39c493b0ca4722c2f4f6cdf691289ab04b9302": {
+      "id": "literal-coincident-registry-and-diagonal",
+      "eligible": true,
+      "reason": "selected-selected atomic seam or bridge"
+    },
+    "b6b43282373cfe65c42e955b17d17452104c00ee9a1672d3dd418dab68e111d7": {
+      "id": "literal-square-interior-four-ray-star",
+      "eligible": true,
+      "reason": "selected-selected atomic seam or bridge"
+    },
+    "59df08beb3d419e43195c3c67f88bce97c1694947580169159f9e52a46394a93": {
+      "id": "literal-disjoint-squares-inactive-connector",
+      "eligible": true,
+      "reason": "multiple selected interior components; collinear active boundary vertex"
+    },
+    "5e6eb88cf9a20c4184886b877cb82195a955d10fa1661ea4343753fc3b3e14bd": {
+      "id": "literal-triangle-point-kiss-with-collinear-split",
+      "eligible": true,
+      "reason": "multiple selected interior components; selected-selected atomic seam or bridge; collinear active boundary vertex"
+    },
+    "9773ec061428c82b5fe63e3425a3e2c13252c98575c87cee39b5b4ce23fd5232": {
+      "id": "literal-hexagon-hole-and-rational-seam-cross",
+      "eligible": true,
+      "reason": "selected component has a hole; selected-selected atomic seam or bridge; collinear active boundary vertex; reflex selected boundary corner"
+    },
+    "8892b097d900c1763946cf0b71c9640da020f6bb954eb7f27f84ff8c20d451ea": {
+      "id": "literal-inactive-triangle-segment-network",
+      "eligible": false,
+      "reason": "legacy, empty, or unconstrained strictly convex disk"
+    },
+    "e5b15b3ffb80c5dc8e314ddeae74af48a30a0cfa0d4e8d9e99a25f8edb83b8e8": {
+      "id": "literal-collinear-outer-chain-and-bent-seam",
+      "eligible": true,
+      "reason": "selected-selected atomic seam or bridge; collinear active boundary vertex"
+    },
+    "09f395c328163adfce0f3f65e6d57890d37725db22d805c12648e2bcad1bc0b3": {
+      "id": "literal-small-grid-checkerboard",
+      "eligible": true,
+      "reason": "multiple selected interior components; collinear active boundary vertex"
+    },
+    "691299ef2f1081e3b63e22b21455baaf8a7fca403dce195122ab10ecb92bb7c5": {
+      "id": "literal-small-grid-annuli-islands",
+      "eligible": true,
+      "reason": "selected component has a hole; selected-selected atomic seam or bridge; collinear active boundary vertex; reflex selected boundary corner"
+    },
+    "656d38b8ccb4ba3960cb6af60c80b4d7d15eca32ada99ced026eb4504fd77676": {
+      "id": "literal-small-grid-punctured-solid",
+      "eligible": true,
+      "reason": "selected component has a hole; selected-selected atomic seam or bridge; collinear active boundary vertex; reflex selected boundary corner"
+    },
+    "c92d1f4e9ffc7a0e56fd578c31e08f3d127bbb8af33bd679f36f1ea19f6acb9e": {
+      "id": "literal-small-grid-bridged-stripes",
+      "eligible": true,
+      "reason": "selected-selected atomic seam or bridge; collinear active boundary vertex; reflex selected boundary corner"
+    },
+    "fad5d988ce9319967c62d10230de0cd7dfa6db2eb191af72940f3ad49e130c8e": {
+      "id": "overlay-two-separated-triangles",
+      "eligible": true,
+      "reason": "multiple selected interior components"
+    },
+    "1a802b778bf6faac06252938d52579cd91d2d878b49c828ec97a2bceb4ab2150": {
+      "id": "overlay-concave-staircase",
+      "eligible": true,
+      "reason": "reflex selected boundary corner"
+    },
+    "9e56493d46c46a5a0ad8945b730fdd7e6e0efa26487cecd7c34c6a3bf969b1d0": {
+      "id": "overlay-two-holes-one-ring-layer",
+      "eligible": true,
+      "reason": "selected component has a hole; reflex selected boundary corner"
+    },
+    "1fd1cba090633f97c84631d4f4a451d0a7acfbc4c751fa3d3b10ade2d3a842f5": {
+      "id": "overlay-three-nested-rings",
+      "eligible": true,
+      "reason": "selected component has a hole; multiple selected interior components; reflex selected boundary corner"
+    },
+    "2046416318c10c5bd80ee0f636129dc0e595477c43ac4ae404f3bfb41415d663": {
+      "id": "overlay-overlapping-rings-with-canceled-source",
+      "eligible": true,
+      "reason": "multiple selected interior components"
+    },
+    "e4369f8a663436e90d7ae3f57d123ca976d4938c22a63d7a1eef3550f149311c": {
+      "id": "overlay-rectangle-triangle-intersection",
+      "eligible": false,
+      "reason": "legacy, empty, or unconstrained strictly convex disk"
+    },
+    "70350ade5ac0112d939816086c7be1fc37d6f1a35d495ddf03c40774121ca913": {
+      "id": "overlay-diamond-minus-offset-triangle",
+      "eligible": true,
+      "reason": "multiple selected interior components; collinear active boundary vertex"
+    },
+    "eab5ca0c987d4484312de9c4d083002e42e7e70785527b59e25b192f233a8e34": {
+      "id": "overlay-slanted-quad-triangle-xor",
+      "eligible": true,
+      "reason": "multiple selected interior components; collinear active boundary vertex"
+    },
+    "a53ab59cf41973084383176098b3fa829a44a64aeb047c6a523a864dd485b43f": {
+      "id": "overlay-plus-union-with-canceled-seams",
+      "eligible": true,
+      "reason": "selected-selected atomic seam or bridge; reflex selected boundary corner"
+    },
+    "7eeb57ae079af823b954a915dca45a6b083f9888e462781b9aa90369204f2368": {
+      "id": "overlay-two-layers-shared-long-edge",
+      "eligible": true,
+      "reason": "selected-selected atomic seam or bridge; reflex selected boundary corner"
+    },
+    "4ab1ccc5487338f6a961771cc5689186d17a2ac6791def9b3458245740241de0": {
+      "id": "overlay-hole-opened-by-oblique-subtraction",
+      "eligible": true,
+      "reason": "reflex selected boundary corner"
+    },
+    "9ea83b93a7694faa34c4bb61444aef3353eeb0aa11a46fc8e271cb2af0bd3b9f": {
+      "id": "overlay-three-triangle-boolean-interaction",
+      "eligible": true,
+      "reason": "multiple selected interior components; collinear active boundary vertex"
+    },
+    "4258fae85c1e89d7962263062c8fe69a19bc651b685bff7b488ff01930516897": {
+      "id": "overlay-frame-plus-oblique-inner-island",
+      "eligible": true,
+      "reason": "selected component has a hole; multiple selected interior components; reflex selected boundary corner"
+    },
+    "3f8a58321fa2d2bd29c9ab84fa0f193aa2a02146eb0a96fa57b98d502cbd54ea": {
+      "id": "overlay-concave-notch-intersected-bar",
+      "eligible": true,
+      "reason": "reflex selected boundary corner"
+    },
+    "6a3b1dc47c23cc641c0bbd3031a2ed8b5e045d088784a87ed2353af60b60927f": {
+      "id": "overlay-coincident-ring-opposite-winding-boolean",
+      "eligible": false,
+      "reason": "legacy, empty, or unconstrained strictly convex disk"
+    },
+    "80aa1c70118f082ffa713febf9ffa980fa0ec3c86a3ec102c34f8b67109c2d94": {
+      "id": "compose-empty-registry",
+      "eligible": false,
+      "reason": "legacy, empty, or unconstrained strictly convex disk"
+    },
+    "4b538c533e3a0029235269dd82b540a3a61c3d775b6ba502376f322cff6c521e": {
+      "id": "compose-literal-selected-internal-seam",
+      "eligible": true,
+      "reason": "selected-selected atomic seam or bridge; collinear active boundary vertex"
+    },
+    "de564f02f827b375e9b71d00a05e2d3e984300922b9dd226554e3bfa8364b992": {
+      "id": "compose-literal-dangling-selected-seam",
+      "eligible": false,
+      "reason": "legacy, empty, or unconstrained strictly convex disk"
+    },
+    "8f469065d8b3ec0ce2d75a967ae4e5b6ed2f2be3856f01f82e0c66ac04e02225": {
+      "id": "compose-inactive-segment-in-hole",
+      "eligible": true,
+      "reason": "multiple selected interior components; selected-selected atomic seam or bridge; collinear active boundary vertex; reflex selected boundary corner"
+    },
+    "29771810acf389f5ea4b1336d9d976a8a0723984f9b38d66a4897cbb6521dcfa": {
+      "id": "compose-square-crossing-selected-seams",
+      "eligible": true,
+      "reason": "selected-selected atomic seam or bridge; collinear active boundary vertex; reflex selected boundary corner"
+    },
+    "4fdb81ec2dc4d8de5de37441e3c0e27334c0f346de8b9313880ae59f62362934": {
+      "id": "compose-annulus-radial-seam",
+      "eligible": true,
+      "reason": "selected component has a hole; selected-selected atomic seam or bridge; collinear active boundary vertex; reflex selected boundary corner"
+    },
+    "70356960437ff73c2c9904239a72e66098517f341a65db2908fda35f868b4875": {
+      "id": "compose-concave-L-with-interior-bridge",
+      "eligible": true,
+      "reason": "multiple selected interior components; selected-selected atomic seam or bridge; collinear active boundary vertex; reflex selected boundary corner"
+    },
+    "4901e17b69f18681d680a6420b5ba51c33cfddbb9ddbac4898124f730bdb1389": {
+      "id": "compose-nested-frame-and-center-island",
+      "eligible": true,
+      "reason": "multiple selected interior components; collinear active boundary vertex; reflex selected boundary corner"
+    },
+    "f737197a7285f066d4a0d0268c66ed9c5d1a50e7e3183f2c0e4d965b23605738": {
+      "id": "compose-triangle-with-floating-seam",
+      "eligible": true,
+      "reason": "selected-selected atomic seam or bridge; reflex selected boundary corner"
+    },
+    "720caf40b27b2bb31903dc0a1d0ac0e8ca3b1aeb0cec4ace688fbc1382c5e72a": {
+      "id": "compose-coincident-registry-and-diagonal",
+      "eligible": true,
+      "reason": "selected-selected atomic seam or bridge; collinear active boundary vertex"
+    },
+    "6624b81969864eded9b88e7669bd91465cefda511dcb9ef1404095404fd6c5b5": {
+      "id": "compose-square-interior-four-ray-star",
+      "eligible": true,
+      "reason": "multiple selected interior components; selected-selected atomic seam or bridge; collinear active boundary vertex"
+    },
+    "f25adbdb6093519afa12e6c440413cfb795333d1871219fd3703dfa08608d373": {
+      "id": "compose-disjoint-squares-inactive-connector",
+      "eligible": true,
+      "reason": "multiple selected interior components; selected-selected atomic seam or bridge; collinear active boundary vertex; reflex selected boundary corner"
+    },
+    "353c83c3dd3af75f8c2255c80b4fb3c4c8c567836c54db15b89eb72b7559bd83": {
+      "id": "compose-triangle-point-kiss-with-collinear-split",
+      "eligible": true,
+      "reason": "selected-selected atomic seam or bridge; collinear active boundary vertex; reflex selected boundary corner"
+    },
+    "ccca136d196c3a3a55c136a5e8d837f863d269b405d9c5fa34875180759a9b9b": {
+      "id": "compose-hexagon-hole-and-rational-seam-cross",
+      "eligible": true,
+      "reason": "selected component has a hole; selected-selected atomic seam or bridge; collinear active boundary vertex; reflex selected boundary corner"
+    },
+    "3867903fd52c901a5cf3d2b9379f814522562e503b141c86f1ddb66f31efca7f": {
+      "id": "compose-inactive-triangle-segment-network",
+      "eligible": false,
+      "reason": "legacy, empty, or unconstrained strictly convex disk"
+    },
+    "982eb5b0de1a8b41d7b549e08aab1d76de439d97de83ce4750bb79e7bafa731e": {
+      "id": "compose-collinear-outer-chain-and-bent-seam",
+      "eligible": true,
+      "reason": "multiple selected interior components; selected-selected atomic seam or bridge; collinear active boundary vertex"
+    },
+    "7d380ad80911f02ce70271e3653a47cc314fc696dc8b46ea4598c53efedb4d3a": {
+      "id": "compose-small-grid-checkerboard",
+      "eligible": true,
+      "reason": "selected component has a hole; selected-selected atomic seam or bridge; collinear active boundary vertex; reflex selected boundary corner"
+    },
+    "7ae783bb62a5e500581440d44d75a515486c6d67e2be2968fed841499d68cb88": {
+      "id": "compose-small-grid-annuli-islands",
+      "eligible": true,
+      "reason": "multiple selected interior components; selected-selected atomic seam or bridge; collinear active boundary vertex"
+    },
+    "84d5f98957fede9572375efbebdeb5547578cd5c769cf666ac4db0eb1f5202c1": {
+      "id": "compose-small-grid-punctured-solid",
+      "eligible": true,
+      "reason": "multiple selected interior components; selected-selected atomic seam or bridge; collinear active boundary vertex"
+    },
+    "955cbd0f7655b4fe239f260c7af3fa5d20b6bea49bc11aaa7f920b0d60fa66c7": {
+      "id": "compose-small-grid-bridged-stripes",
+      "eligible": true,
+      "reason": "multiple selected interior components; selected-selected atomic seam or bridge; collinear active boundary vertex; reflex selected boundary corner"
+    },
+    "ba57158999d5d39084acf3a4bc1d5c3cf1b8c5e4ced7335ac42c5824cbcdf589": {
+      "id": "roundtrip-two-separated-triangles",
+      "eligible": false,
+      "reason": "legacy, empty, or unconstrained strictly convex disk"
+    },
+    "5d7f4c81d032c4575e65f8f948afd91f429b9589de6e111bc6ed295a3b2ac1f7": {
+      "id": "roundtrip-concave-staircase",
+      "eligible": true,
+      "reason": "multiple selected interior components; collinear active boundary vertex"
+    },
+    "a0c7c18cc960e220a8af8ab326c35dc66a8a0ab98253055a9f03f8f52f72afab": {
+      "id": "roundtrip-two-holes-one-ring-layer",
+      "eligible": true,
+      "reason": "selected component has a hole; multiple selected interior components; collinear active boundary vertex; reflex selected boundary corner"
+    },
+    "0aefd7bf4ac7e6012fe7d94a1c6ce3d355ddcf5381b3abe8e10682de2044102c": {
+      "id": "roundtrip-three-nested-rings",
+      "eligible": true,
+      "reason": "selected component has a hole; selected-selected atomic seam or bridge; reflex selected boundary corner"
+    },
+    "74c61e310e6e06524543de4aaeb6b0cc93e3c03ab5069448bf4512961eeb7935": {
+      "id": "roundtrip-overlapping-rings-with-canceled-source",
+      "eligible": true,
+      "reason": "multiple selected interior components"
+    },
+    "9ac223e173b4aa75a633858e42f7a10e458719e317de96a7d5db8c3e970f4859": {
+      "id": "roundtrip-rectangle-triangle-intersection",
+      "eligible": true,
+      "reason": "multiple selected interior components"
+    },
+    "d650511a7d837c816ffacfe074678afb3f500d96ebf1fd686102c6df83c2b78d": {
+      "id": "roundtrip-diamond-minus-offset-triangle",
+      "eligible": true,
+      "reason": "multiple selected interior components; collinear active boundary vertex"
+    },
+    "fec4ab099dd1ccb651deeae2a999797d7e00bfc935060287b54f767a6c74fae0": {
+      "id": "roundtrip-slanted-quad-triangle-xor",
+      "eligible": true,
+      "reason": "selected component has a hole; multiple selected interior components; selected-selected atomic seam or bridge; collinear active boundary vertex; reflex selected boundary corner"
+    },
+    "9ec4694a1e69e8c3a8933f43e558945a899dbe3a036221fafe9b0fa8ac897aa0": {
+      "id": "roundtrip-plus-union-with-canceled-seams",
+      "eligible": true,
+      "reason": "selected-selected atomic seam or bridge; collinear active boundary vertex; reflex selected boundary corner"
+    },
+    "edc23ab33b5c0886caae485e18cb51ba14af78fd8dcc83830796697bfd24f0b7": {
+      "id": "roundtrip-two-layers-shared-long-edge",
+      "eligible": true,
+      "reason": "multiple selected interior components"
+    },
+    "8eeff726fb0aa7703ef960680317e0ebabeeea51239009d5b3b284fa7b191548": {
+      "id": "roundtrip-hole-opened-by-oblique-subtraction",
+      "eligible": true,
+      "reason": "multiple selected interior components; selected-selected atomic seam or bridge; collinear active boundary vertex; reflex selected boundary corner"
+    },
+    "dccc2ecab15220560e34726d5a8998c48f8c15636eb67c78750fb0f1bc3ec769": {
+      "id": "roundtrip-three-triangle-boolean-interaction",
+      "eligible": true,
+      "reason": "multiple selected interior components; selected-selected atomic seam or bridge; collinear active boundary vertex; reflex selected boundary corner"
+    },
+    "b018cd75a7f4da93e17f4e25c74fb6762ae737aeff69c2247198a996f277044a": {
+      "id": "roundtrip-frame-plus-oblique-inner-island",
+      "eligible": true,
+      "reason": "multiple selected interior components"
+    },
+    "cb75771547a5a942781df71ad1388561988253a548d41a70fb070883decaf60e": {
+      "id": "roundtrip-concave-notch-intersected-bar",
+      "eligible": true,
+      "reason": "multiple selected interior components"
+    },
+    "585d00c3d5485d15496fe04156fe523eb4cc5cac3cb7e6a0b1e8fa98222470c1": {
+      "id": "roundtrip-coincident-ring-opposite-winding-boolean",
+      "eligible": true,
+      "reason": "multiple selected interior components; collinear active boundary vertex"
+    },
+    "9867e0d83f13633c2f652ad9e5825ea918de490649b32523172e16a9ace4e8f9": {
+      "id": "roundtrip-triangle-annulus",
+      "eligible": true,
+      "reason": "selected-selected atomic seam or bridge; reflex selected boundary corner"
+    },
+    "55114b6f5e2c5edfce1dd7119bf0c67bec53234d470b40302dbf9ddc56890cad": {
+      "id": "roundtrip-two-touching-rectangles",
+      "eligible": true,
+      "reason": "multiple selected interior components; collinear active boundary vertex"
+    },
+    "c36c7df36deda7e8a74e11eefc4fa042e3edcfd2a344b5c2257353aea8c905fc": {
+      "id": "roundtrip-thin-concave-chevron",
+      "eligible": true,
+      "reason": "multiple selected interior components"
+    },
+    "6e3e199a3ad8376244bdc2e02e4395b1eadeb735371e8d25092d022fc7aea5ce": {
+      "id": "roundtrip-skew-hexagon-with-triangular-hole",
+      "eligible": true,
+      "reason": "selected component has a hole; multiple selected interior components; collinear active boundary vertex; reflex selected boundary corner"
+    },
+    "7bc4e7a99846900ce476d65532d93ae5efd86320c990d44afc3ad5c6f0122849": {
+      "id": "v10-legacy-legacy-080",
+      "eligible": false,
+      "reason": "legacy, empty, or unconstrained strictly convex disk"
+    },
+    "348cabcd79e6d390bc32720a55d6e13cec27a26455b9350de629f8b6ad1c1d00": {
+      "id": "v10-legacy-legacy-081",
+      "eligible": false,
+      "reason": "legacy, empty, or unconstrained strictly convex disk"
+    },
+    "aad7fabd39b57703f71df4ebbc62df4f4568ecb0a74d4ef8e34f7125aaabd75f": {
+      "id": "v10-legacy-legacy-082",
+      "eligible": false,
+      "reason": "legacy, empty, or unconstrained strictly convex disk"
+    },
+    "2eaeeac54abc1294c6e56dac2474150780df8831d13b8f05b020758c8ee17d5d": {
+      "id": "v10-legacy-legacy-083",
+      "eligible": false,
+      "reason": "legacy, empty, or unconstrained strictly convex disk"
+    },
+    "1c76b7a448fa871bc48d2e823a8725b468dde3a9716c0752bd086d196c736a16": {
+      "id": "v10-legacy-legacy-084",
+      "eligible": false,
+      "reason": "legacy, empty, or unconstrained strictly convex disk"
+    },
+    "7923aeeb8fda3bf0fed57b03b863cf1e4d491a2ae0e890107882c78a9ebb0799": {
+      "id": "v10-legacy-legacy-085",
+      "eligible": false,
+      "reason": "legacy, empty, or unconstrained strictly convex disk"
+    },
+    "12d4ca21c314da4f7cfa06876987873708f150ee9b32904159119a6f3fa2dea0": {
+      "id": "v10-legacy-legacy-086",
+      "eligible": false,
+      "reason": "legacy, empty, or unconstrained strictly convex disk"
+    },
+    "c0ef13dab69710d2a288237b0c1b1b501d6fbbdccf96422f5e0560c00803a96c": {
+      "id": "v10-legacy-legacy-087",
+      "eligible": false,
+      "reason": "legacy, empty, or unconstrained strictly convex disk"
+    },
+    "8599dd16312bb574bddf9c215a55c7dbabb3b337758bf96ba9e2411740324263": {
+      "id": "v10-legacy-legacy-088",
+      "eligible": false,
+      "reason": "legacy, empty, or unconstrained strictly convex disk"
+    },
+    "036659a015c5879ed0ce4c4f4a7f6e0f92636c7fdba500dc7f118309b05170d7": {
+      "id": "v10-legacy-legacy-089",
+      "eligible": false,
+      "reason": "legacy, empty, or unconstrained strictly convex disk"
+    },
+    "176fc20eced528c8072d623afb0bd2d2db23058b7fa75e0e8e7c24be8463ce86": {
+      "id": "v10-legacy-legacy-090",
+      "eligible": false,
+      "reason": "legacy, empty, or unconstrained strictly convex disk"
+    },
+    "60023c8c83a00460cd76b0352a110015da751c7a8389d8d50739aa957e547d9e": {
+      "id": "v10-legacy-legacy-091",
+      "eligible": false,
+      "reason": "legacy, empty, or unconstrained strictly convex disk"
+    },
+    "c7a16d16553e26887e7f8359cab8a99727f4ec7f0d9fb4a7e4e5fcde1ec3bc1b": {
+      "id": "v10-legacy-legacy-092",
+      "eligible": false,
+      "reason": "legacy, empty, or unconstrained strictly convex disk"
+    },
+    "9340e03846ca49cdc1934e4f715a5dfcf0f03ea49e5b35c2b1378feb03d7eb02": {
+      "id": "v10-legacy-legacy-093",
+      "eligible": false,
+      "reason": "legacy, empty, or unconstrained strictly convex disk"
+    },
+    "54fc0c775215e098afe4500b5738b3755c41d6119b5d76682061bfbb004e6e29": {
+      "id": "v10-legacy-legacy-094",
+      "eligible": false,
+      "reason": "legacy, empty, or unconstrained strictly convex disk"
+    },
+    "e0d40c93e5b0355155fb0ff98409d8383c39717b7e350d227bfdd4ad66b8b757": {
+      "id": "v10-legacy-legacy-095",
+      "eligible": false,
+      "reason": "legacy, empty, or unconstrained strictly convex disk"
+    },
+    "e9c60bec8a3de5a805ec1c1f9e384ba16b215a07a2ca42458b02ec9dfc561188": {
+      "id": "public-literal-small-triangle-interior-seam",
+      "eligible": true,
+      "reason": "selected-selected atomic seam or bridge"
+    },
+    "5a3e3bff996e75c61fe55036fc359147d9c850ce126c12034c7383b96ee81e6c": {
+      "id": "public-literal-small-frame-radial-seam",
+      "eligible": true,
+      "reason": "selected component has a hole; selected-selected atomic seam or bridge; collinear active boundary vertex; reflex selected boundary corner"
+    },
+    "af824081f559011de82233264dbbf296442e1e591301cc238045824b24442162": {
+      "id": "public-overlay-small-concave-step",
+      "eligible": true,
+      "reason": "reflex selected boundary corner"
+    },
+    "b2014f6f501ff55132bc5e274797ad0fad18f0e3288e09ecc549903eb890f819": {
+      "id": "public-overlay-small-oblique-overlap",
+      "eligible": true,
+      "reason": "multiple selected interior components; collinear active boundary vertex"
+    },
+    "9ef84483db5817d2be21a717b5ac2f24e3f7c7a62a18d789a57673a9823dfe8d": {
+      "id": "public-compose-small-triangle-interior-seam",
+      "eligible": true,
+      "reason": "selected-selected atomic seam or bridge; collinear active boundary vertex; reflex selected boundary corner"
+    },
+    "1e89f61271ac1de787501d7a670248d08c0ac619c13dded2b545e9b2a91c7d5a": {
+      "id": "public-compose-small-frame-radial-seam",
+      "eligible": true,
+      "reason": "selected-selected atomic seam or bridge; collinear active boundary vertex; reflex selected boundary corner"
+    },
+    "f383c2d2fcc661a26d4dc6a478f96e3fa28e9c380e94ec0f75432e23c66e1f50": {
+      "id": "public-roundtrip-small-concave-step",
+      "eligible": true,
+      "reason": "multiple selected interior components"
+    },
+    "85e27b88bc0f2f3c45b2a48e70b4e433d7f0f8e4827c4665ccae6c9208a98d76": {
+      "id": "public-roundtrip-small-oblique-overlap",
+      "eligible": true,
+      "reason": "multiple selected interior components; collinear active boundary vertex"
+    }
+  }
+}

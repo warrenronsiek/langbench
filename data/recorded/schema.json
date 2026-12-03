@@ -1,0 +1,4236 @@
+{
+  "attempts": {
+    "$defs": {
+      "Attempt": {
+        "additionalProperties": false,
+        "properties": {
+          "domain": {
+            "anyOf": [
+              {
+                "$ref": "#/$defs/ProblemDomain"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null
+          },
+          "id": {
+            "title": "Id",
+            "type": "string"
+          },
+          "model": {
+            "title": "Model",
+            "type": "string"
+          },
+          "repetition": {
+            "title": "Repetition",
+            "type": "integer"
+          },
+          "variant": {
+            "title": "Variant",
+            "type": "string"
+          }
+        },
+        "required": [
+          "id",
+          "variant",
+          "model",
+          "repetition"
+        ],
+        "title": "Attempt",
+        "type": "object"
+      },
+      "GradeMeasurement": {
+        "additionalProperties": false,
+        "properties": {
+          "build": {
+            "$ref": "#/$defs/ProcessMeasurement"
+          },
+          "execution": {
+            "anyOf": [
+              {
+                "$ref": "#/$defs/ProcessMeasurement"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "passed_cases": {
+            "title": "Passed Cases",
+            "type": "integer"
+          },
+          "protocol_error_present": {
+            "title": "Protocol Error Present",
+            "type": "boolean"
+          },
+          "source_correct": {
+            "title": "Source Correct",
+            "type": "boolean"
+          },
+          "total_cases": {
+            "title": "Total Cases",
+            "type": "integer"
+          }
+        },
+        "required": [
+          "build",
+          "execution",
+          "protocol_error_present",
+          "total_cases",
+          "passed_cases",
+          "source_correct"
+        ],
+        "title": "GradeMeasurement",
+        "type": "object"
+      },
+      "ProblemDomain": {
+        "enum": [
+          "cs",
+          "business"
+        ],
+        "title": "ProblemDomain",
+        "type": "string"
+      },
+      "ProcessMeasurement": {
+        "additionalProperties": false,
+        "properties": {
+          "diagnostic_bytes": {
+            "title": "Diagnostic Bytes",
+            "type": "integer"
+          },
+          "exit_code": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Exit Code"
+          },
+          "output_bytes": {
+            "title": "Output Bytes",
+            "type": "integer"
+          },
+          "seconds": {
+            "title": "Seconds",
+            "type": "number"
+          },
+          "status": {
+            "title": "Status",
+            "type": "string"
+          }
+        },
+        "required": [
+          "status",
+          "exit_code",
+          "seconds",
+          "output_bytes",
+          "diagnostic_bytes"
+        ],
+        "title": "ProcessMeasurement",
+        "type": "object"
+      }
+    },
+    "additionalProperties": false,
+    "properties": {
+      "accepted_turns": {
+        "title": "Accepted Turns",
+        "type": "integer"
+      },
+      "attempt": {
+        "$ref": "#/$defs/Attempt"
+      },
+      "catalog_digest": {
+        "title": "Catalog Digest",
+        "type": "string"
+      },
+      "cost_usd": {
+        "anyOf": [
+          {
+            "type": "number"
+          },
+          {
+            "type": "string"
+          },
+          {
+            "type": "null"
+          }
+        ],
+        "title": "Cost Usd"
+      },
+      "error_present": {
+        "title": "Error Present",
+        "type": "boolean"
+      },
+      "grade": {
+        "anyOf": [
+          {
+            "$ref": "#/$defs/GradeMeasurement"
+          },
+          {
+            "type": "null"
+          }
+        ]
+      },
+      "harness_digest": {
+        "title": "Harness Digest",
+        "type": "string"
+      },
+      "image": {
+        "title": "Image",
+        "type": "string"
+      },
+      "implementation_seconds": {
+        "title": "Implementation Seconds",
+        "type": "number"
+      },
+      "infrastructure_seconds": {
+        "anyOf": [
+          {
+            "type": "number"
+          },
+          {
+            "type": "null"
+          }
+        ],
+        "title": "Infrastructure Seconds"
+      },
+      "known_cost_usd": {
+        "anyOf": [
+          {
+            "type": "number"
+          },
+          {
+            "type": "string"
+          },
+          {
+            "type": "null"
+          }
+        ],
+        "title": "Known Cost Usd"
+      },
+      "known_tokens": {
+        "anyOf": [
+          {
+            "type": "integer"
+          },
+          {
+            "type": "null"
+          }
+        ],
+        "title": "Known Tokens"
+      },
+      "observation_id": {
+        "title": "Observation Id",
+        "type": "string"
+      },
+      "plan_sha256s": {
+        "items": {
+          "type": "string"
+        },
+        "title": "Plan Sha256S",
+        "type": "array"
+      },
+      "prompt_digest": {
+        "title": "Prompt Digest",
+        "type": "string"
+      },
+      "result_sha256": {
+        "title": "Result Sha256",
+        "type": "string"
+      },
+      "source_aliases": {
+        "items": {
+          "type": "string"
+        },
+        "title": "Source Aliases",
+        "type": "array"
+      },
+      "source_digest": {
+        "anyOf": [
+          {
+            "type": "string"
+          },
+          {
+            "type": "null"
+          }
+        ],
+        "title": "Source Digest"
+      },
+      "started_at": {
+        "title": "Started At",
+        "type": "string"
+      },
+      "status": {
+        "title": "Status",
+        "type": "string"
+      },
+      "tool_calls": {
+        "title": "Tool Calls",
+        "type": "integer"
+      },
+      "total_tokens": {
+        "anyOf": [
+          {
+            "type": "integer"
+          },
+          {
+            "type": "null"
+          }
+        ],
+        "title": "Total Tokens"
+      }
+    },
+    "required": [
+      "observation_id",
+      "result_sha256",
+      "source_aliases",
+      "plan_sha256s",
+      "attempt",
+      "started_at",
+      "image",
+      "catalog_digest",
+      "harness_digest",
+      "prompt_digest",
+      "source_digest",
+      "status",
+      "error_present",
+      "accepted_turns",
+      "tool_calls",
+      "implementation_seconds",
+      "infrastructure_seconds",
+      "grade",
+      "total_tokens",
+      "cost_usd",
+      "known_tokens",
+      "known_cost_usd"
+    ],
+    "title": "AttemptMeasurement",
+    "type": "object"
+  },
+  "cases": {
+    "additionalProperties": false,
+    "properties": {
+      "actual": {
+        "anyOf": [
+          {
+            "type": "string"
+          },
+          {
+            "type": "null"
+          }
+        ],
+        "title": "Actual"
+      },
+      "expected": {
+        "title": "Expected",
+        "type": "string"
+      },
+      "id": {
+        "title": "Id",
+        "type": "string"
+      },
+      "kind": {
+        "title": "Kind",
+        "type": "string"
+      },
+      "ordinal": {
+        "title": "Ordinal",
+        "type": "integer"
+      },
+      "owner": {
+        "title": "Owner",
+        "type": "string"
+      },
+      "passed": {
+        "title": "Passed",
+        "type": "boolean"
+      },
+      "requirement": {
+        "title": "Requirement",
+        "type": "string"
+      }
+    },
+    "required": [
+      "id",
+      "kind",
+      "requirement",
+      "expected",
+      "actual",
+      "passed",
+      "owner",
+      "ordinal"
+    ],
+    "title": "CaseMeasurement",
+    "type": "object"
+  },
+  "checks": {
+    "$defs": {
+      "ProcessMeasurement": {
+        "additionalProperties": false,
+        "properties": {
+          "diagnostic_bytes": {
+            "title": "Diagnostic Bytes",
+            "type": "integer"
+          },
+          "exit_code": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Exit Code"
+          },
+          "output_bytes": {
+            "title": "Output Bytes",
+            "type": "integer"
+          },
+          "seconds": {
+            "title": "Seconds",
+            "type": "number"
+          },
+          "status": {
+            "title": "Status",
+            "type": "string"
+          }
+        },
+        "required": [
+          "status",
+          "exit_code",
+          "seconds",
+          "output_bytes",
+          "diagnostic_bytes"
+        ],
+        "title": "ProcessMeasurement",
+        "type": "object"
+      }
+    },
+    "additionalProperties": false,
+    "properties": {
+      "after_turn": {
+        "title": "After Turn",
+        "type": "integer"
+      },
+      "build": {
+        "$ref": "#/$defs/ProcessMeasurement"
+      },
+      "ordinal": {
+        "title": "Ordinal",
+        "type": "integer"
+      },
+      "owner": {
+        "title": "Owner",
+        "type": "string"
+      },
+      "source_sha256": {
+        "title": "Source Sha256",
+        "type": "string"
+      }
+    },
+    "required": [
+      "owner",
+      "ordinal",
+      "after_turn",
+      "source_sha256",
+      "build"
+    ],
+    "title": "CheckMeasurement",
+    "type": "object"
+  },
+  "closures": {
+    "$defs": {
+      "FileDigest": {
+        "additionalProperties": false,
+        "properties": {
+          "bytes": {
+            "title": "Bytes",
+            "type": "integer"
+          },
+          "path": {
+            "title": "Path",
+            "type": "string"
+          },
+          "sha256": {
+            "title": "Sha256",
+            "type": "string"
+          }
+        },
+        "required": [
+          "path",
+          "sha256",
+          "bytes"
+        ],
+        "title": "FileDigest",
+        "type": "object"
+      }
+    },
+    "properties": {
+      "all_invocations_closed": {
+        "anyOf": [
+          {
+            "type": "boolean"
+          },
+          {
+            "type": "null"
+          }
+        ],
+        "default": null,
+        "title": "All Invocations Closed"
+      },
+      "archived": {
+        "anyOf": [
+          {
+            "type": "integer"
+          },
+          {
+            "type": "null"
+          }
+        ],
+        "default": null,
+        "title": "Archived"
+      },
+      "complete": {
+        "anyOf": [
+          {
+            "type": "boolean"
+          },
+          {
+            "type": "null"
+          }
+        ],
+        "default": null,
+        "title": "Complete"
+      },
+      "finished_at": {
+        "anyOf": [
+          {
+            "type": "string"
+          },
+          {
+            "type": "null"
+          }
+        ],
+        "default": null,
+        "title": "Finished At"
+      },
+      "key_usage_delta_usd": {
+        "anyOf": [
+          {
+            "type": "number"
+          },
+          {
+            "type": "string"
+          },
+          {
+            "type": "null"
+          }
+        ],
+        "default": null,
+        "title": "Key Usage Delta Usd"
+      },
+      "pending": {
+        "title": "Pending",
+        "type": "integer"
+      },
+      "recorded": {
+        "title": "Recorded",
+        "type": "integer"
+      },
+      "run_id": {
+        "anyOf": [
+          {
+            "type": "string"
+          },
+          {
+            "type": "null"
+          }
+        ],
+        "default": null,
+        "title": "Run Id"
+      },
+      "scheduled": {
+        "title": "Scheduled",
+        "type": "integer"
+      },
+      "source": {
+        "$ref": "#/$defs/FileDigest"
+      },
+      "state": {
+        "anyOf": [
+          {
+            "type": "string"
+          },
+          {
+            "type": "null"
+          }
+        ],
+        "default": null,
+        "title": "State"
+      },
+      "statuses": {
+        "anyOf": [
+          {
+            "additionalProperties": {
+              "type": "integer"
+            },
+            "type": "object"
+          },
+          {
+            "type": "null"
+          }
+        ],
+        "default": null,
+        "title": "Statuses"
+      }
+    },
+    "required": [
+      "scheduled",
+      "recorded",
+      "pending",
+      "source"
+    ],
+    "title": "ClosureMeasurement",
+    "type": "object"
+  },
+  "judges": {
+    "$defs": {
+      "CodexRuntime": {
+        "additionalProperties": false,
+        "properties": {
+          "sha256": {
+            "pattern": "^[0-9a-f]{64}$",
+            "title": "Sha256",
+            "type": "string"
+          },
+          "version": {
+            "minLength": 1,
+            "title": "Version",
+            "type": "string"
+          }
+        },
+        "required": [
+          "version",
+          "sha256"
+        ],
+        "title": "CodexRuntime",
+        "type": "object"
+      },
+      "FileDigest": {
+        "additionalProperties": false,
+        "properties": {
+          "bytes": {
+            "title": "Bytes",
+            "type": "integer"
+          },
+          "path": {
+            "title": "Path",
+            "type": "string"
+          },
+          "sha256": {
+            "title": "Sha256",
+            "type": "string"
+          }
+        },
+        "required": [
+          "path",
+          "sha256",
+          "bytes"
+        ],
+        "title": "FileDigest",
+        "type": "object"
+      },
+      "OpenRouterRouting": {
+        "additionalProperties": false,
+        "properties": {
+          "allow_fallbacks": {
+            "const": false,
+            "default": false,
+            "title": "Allow Fallbacks",
+            "type": "boolean"
+          },
+          "only": {
+            "items": {
+              "type": "string"
+            },
+            "maxItems": 1,
+            "minItems": 1,
+            "title": "Only",
+            "type": "array"
+          },
+          "quantizations": {
+            "default": [],
+            "items": {
+              "enum": [
+                "int4",
+                "int8",
+                "fp4",
+                "mxfp4",
+                "nvfp4",
+                "fp6",
+                "fp8",
+                "mxfp8",
+                "fp16",
+                "bf16",
+                "fp32",
+                "unknown"
+              ],
+              "type": "string"
+            },
+            "title": "Quantizations",
+            "type": "array"
+          },
+          "require_parameters": {
+            "const": true,
+            "default": true,
+            "title": "Require Parameters",
+            "type": "boolean"
+          }
+        },
+        "required": [
+          "only"
+        ],
+        "title": "OpenRouterRouting",
+        "type": "object"
+      },
+      "Pricing": {
+        "additionalProperties": false,
+        "properties": {
+          "as_of": {
+            "title": "As Of",
+            "type": "string"
+          },
+          "cache_write_per_million": {
+            "anyOf": [
+              {
+                "minimum": 0.0,
+                "type": "number"
+              },
+              {
+                "type": "string"
+              }
+            ],
+            "title": "Cache Write Per Million"
+          },
+          "cached_input_per_million": {
+            "anyOf": [
+              {
+                "minimum": 0.0,
+                "type": "number"
+              },
+              {
+                "type": "string"
+              }
+            ],
+            "title": "Cached Input Per Million"
+          },
+          "input_per_million": {
+            "anyOf": [
+              {
+                "minimum": 0.0,
+                "type": "number"
+              },
+              {
+                "type": "string"
+              }
+            ],
+            "title": "Input Per Million"
+          },
+          "output_per_million": {
+            "anyOf": [
+              {
+                "minimum": 0.0,
+                "type": "number"
+              },
+              {
+                "type": "string"
+              }
+            ],
+            "title": "Output Per Million"
+          }
+        },
+        "required": [
+          "input_per_million",
+          "cached_input_per_million",
+          "cache_write_per_million",
+          "output_per_million",
+          "as_of"
+        ],
+        "title": "Pricing",
+        "type": "object"
+      },
+      "RecoveryPolicy": {
+        "additionalProperties": false,
+        "properties": {
+          "initial_backoff_seconds": {
+            "default": 2,
+            "exclusiveMinimum": 0,
+            "title": "Initial Backoff Seconds",
+            "type": "number"
+          },
+          "max_backoff_seconds": {
+            "default": 60,
+            "exclusiveMinimum": 0,
+            "title": "Max Backoff Seconds",
+            "type": "number"
+          },
+          "request_seconds": {
+            "default": 60,
+            "exclusiveMinimum": 0,
+            "title": "Request Seconds",
+            "type": "number"
+          },
+          "route_parallelism": {
+            "default": 2,
+            "maximum": 8,
+            "minimum": 1,
+            "title": "Route Parallelism",
+            "type": "integer"
+          },
+          "strategy": {
+            "const": "until-success",
+            "default": "until-success",
+            "title": "Strategy",
+            "type": "string"
+          }
+        },
+        "title": "RecoveryPolicy",
+        "type": "object"
+      },
+      "ReviewInput": {
+        "properties": {
+          "requirement": {
+            "title": "Requirement",
+            "type": "string"
+          },
+          "verdict": {
+            "enum": [
+              "met",
+              "partial",
+              "missing",
+              "uncertain"
+            ],
+            "title": "Verdict",
+            "type": "string"
+          }
+        },
+        "required": [
+          "requirement",
+          "verdict"
+        ],
+        "title": "ReviewInput",
+        "type": "object"
+      },
+      "SafeModel": {
+        "additionalProperties": false,
+        "properties": {
+          "endpoint": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Endpoint"
+          },
+          "model": {
+            "title": "Model",
+            "type": "string"
+          },
+          "openrouter": {
+            "anyOf": [
+              {
+                "$ref": "#/$defs/OpenRouterRouting"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "pricing": {
+            "anyOf": [
+              {
+                "$ref": "#/$defs/Pricing"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "provider": {
+            "title": "Provider",
+            "type": "string"
+          },
+          "reasoning_effort": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Reasoning Effort"
+          },
+          "recovery": {
+            "anyOf": [
+              {
+                "$ref": "#/$defs/RecoveryPolicy"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "runtime": {
+            "anyOf": [
+              {
+                "$ref": "#/$defs/CodexRuntime"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          }
+        },
+        "required": [
+          "provider",
+          "model",
+          "endpoint",
+          "reasoning_effort",
+          "pricing",
+          "runtime",
+          "openrouter",
+          "recovery"
+        ],
+        "title": "SafeModel",
+        "type": "object"
+      }
+    },
+    "additionalProperties": false,
+    "properties": {
+      "contradicts_executable_grade": {
+        "anyOf": [
+          {
+            "type": "boolean"
+          },
+          {
+            "type": "null"
+          }
+        ],
+        "title": "Contradicts Executable Grade"
+      },
+      "cost_usd": {
+        "anyOf": [
+          {
+            "type": "number"
+          },
+          {
+            "type": "string"
+          },
+          {
+            "type": "null"
+          }
+        ],
+        "title": "Cost Usd"
+      },
+      "limitations_count": {
+        "anyOf": [
+          {
+            "type": "integer"
+          },
+          {
+            "type": "null"
+          }
+        ],
+        "title": "Limitations Count"
+      },
+      "model": {
+        "$ref": "#/$defs/SafeModel"
+      },
+      "requirements": {
+        "items": {
+          "$ref": "#/$defs/ReviewInput"
+        },
+        "title": "Requirements",
+        "type": "array"
+      },
+      "source": {
+        "$ref": "#/$defs/FileDigest"
+      },
+      "status": {
+        "title": "Status",
+        "type": "string"
+      }
+    },
+    "required": [
+      "source",
+      "model",
+      "status",
+      "requirements",
+      "limitations_count",
+      "contradicts_executable_grade",
+      "cost_usd"
+    ],
+    "title": "JudgeMeasurement",
+    "type": "object"
+  },
+  "lineage": {
+    "$defs": {
+      "FileDigest": {
+        "additionalProperties": false,
+        "properties": {
+          "bytes": {
+            "title": "Bytes",
+            "type": "integer"
+          },
+          "path": {
+            "title": "Path",
+            "type": "string"
+          },
+          "sha256": {
+            "title": "Sha256",
+            "type": "string"
+          }
+        },
+        "required": [
+          "path",
+          "sha256",
+          "bytes"
+        ],
+        "title": "FileDigest",
+        "type": "object"
+      }
+    },
+    "additionalProperties": false,
+    "properties": {
+      "child_attempt_id": {
+        "anyOf": [
+          {
+            "type": "string"
+          },
+          {
+            "type": "null"
+          }
+        ],
+        "title": "Child Attempt Id"
+      },
+      "logical_slot_id": {
+        "anyOf": [
+          {
+            "type": "string"
+          },
+          {
+            "type": "null"
+          }
+        ],
+        "title": "Logical Slot Id"
+      },
+      "observation_id": {
+        "anyOf": [
+          {
+            "type": "string"
+          },
+          {
+            "type": "null"
+          }
+        ],
+        "title": "Observation Id"
+      },
+      "parent_attempt_id": {
+        "anyOf": [
+          {
+            "type": "string"
+          },
+          {
+            "type": "null"
+          }
+        ],
+        "title": "Parent Attempt Id"
+      },
+      "pointer": {
+        "title": "Pointer",
+        "type": "string"
+      },
+      "result_sha256": {
+        "anyOf": [
+          {
+            "type": "string"
+          },
+          {
+            "type": "null"
+          }
+        ],
+        "title": "Result Sha256"
+      },
+      "role": {
+        "title": "Role",
+        "type": "string"
+      },
+      "source": {
+        "$ref": "#/$defs/FileDigest"
+      },
+      "source_epoch": {
+        "anyOf": [
+          {
+            "type": "string"
+          },
+          {
+            "type": "null"
+          }
+        ],
+        "title": "Source Epoch"
+      },
+      "source_harness_digest": {
+        "anyOf": [
+          {
+            "type": "string"
+          },
+          {
+            "type": "null"
+          }
+        ],
+        "title": "Source Harness Digest"
+      },
+      "source_plan_sha256": {
+        "anyOf": [
+          {
+            "type": "string"
+          },
+          {
+            "type": "null"
+          }
+        ],
+        "title": "Source Plan Sha256"
+      },
+      "trace_prefix_requests": {
+        "anyOf": [
+          {
+            "type": "integer"
+          },
+          {
+            "type": "null"
+          }
+        ],
+        "title": "Trace Prefix Requests"
+      }
+    },
+    "required": [
+      "source",
+      "pointer",
+      "role",
+      "child_attempt_id",
+      "parent_attempt_id",
+      "logical_slot_id",
+      "observation_id",
+      "source_epoch",
+      "result_sha256",
+      "source_plan_sha256",
+      "source_harness_digest",
+      "trace_prefix_requests"
+    ],
+    "title": "LineageMeasurement",
+    "type": "object"
+  },
+  "native-events": {
+    "$defs": {
+      "NativeModelUsage": {
+        "properties": {
+          "cacheCreationInputTokens": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Cachecreationinputtokens"
+          },
+          "cacheReadInputTokens": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Cachereadinputtokens"
+          },
+          "contextWindow": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Contextwindow"
+          },
+          "costUSD": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Costusd"
+          },
+          "inputTokens": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Inputtokens"
+          },
+          "maxOutputTokens": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Maxoutputtokens"
+          },
+          "outputTokens": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Outputtokens"
+          },
+          "thinkingTokens": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Thinkingtokens"
+          }
+        },
+        "title": "NativeModelUsage",
+        "type": "object"
+      },
+      "TokenDetails": {
+        "properties": {
+          "cache_write_tokens": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Cache Write Tokens"
+          },
+          "cached_tokens": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Cached Tokens"
+          },
+          "reasoning_tokens": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Reasoning Tokens"
+          }
+        },
+        "title": "TokenDetails",
+        "type": "object"
+      },
+      "WireUsage": {
+        "properties": {
+          "cache_creation_input_tokens": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Cache Creation Input Tokens"
+          },
+          "cache_read_input_tokens": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Cache Read Input Tokens"
+          },
+          "cost": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Cost"
+          },
+          "input_tokens": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Input Tokens"
+          },
+          "input_tokens_details": {
+            "anyOf": [
+              {
+                "$ref": "#/$defs/TokenDetails"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null
+          },
+          "output_tokens": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Output Tokens"
+          },
+          "output_tokens_details": {
+            "anyOf": [
+              {
+                "$ref": "#/$defs/TokenDetails"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null
+          },
+          "total_tokens": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Total Tokens"
+          }
+        },
+        "title": "WireUsage",
+        "type": "object"
+      }
+    },
+    "additionalProperties": false,
+    "properties": {
+      "cli_estimated_usd": {
+        "anyOf": [
+          {
+            "type": "number"
+          },
+          {
+            "type": "string"
+          },
+          {
+            "type": "null"
+          }
+        ],
+        "title": "Cli Estimated Usd"
+      },
+      "duration_api_ms": {
+        "anyOf": [
+          {
+            "type": "number"
+          },
+          {
+            "type": "null"
+          }
+        ],
+        "title": "Duration Api Ms"
+      },
+      "duration_ms": {
+        "anyOf": [
+          {
+            "type": "number"
+          },
+          {
+            "type": "null"
+          }
+        ],
+        "title": "Duration Ms"
+      },
+      "event_ordinal": {
+        "title": "Event Ordinal",
+        "type": "integer"
+      },
+      "is_error": {
+        "anyOf": [
+          {
+            "type": "boolean"
+          },
+          {
+            "type": "null"
+          }
+        ],
+        "title": "Is Error"
+      },
+      "layer": {
+        "enum": [
+          "assistant",
+          "result"
+        ],
+        "title": "Layer",
+        "type": "string"
+      },
+      "message_id_sha256": {
+        "anyOf": [
+          {
+            "type": "string"
+          },
+          {
+            "type": "null"
+          }
+        ],
+        "title": "Message Id Sha256"
+      },
+      "model_usage": {
+        "anyOf": [
+          {
+            "additionalProperties": {
+              "$ref": "#/$defs/NativeModelUsage"
+            },
+            "type": "object"
+          },
+          {
+            "type": "null"
+          }
+        ],
+        "title": "Model Usage"
+      },
+      "num_turns": {
+        "anyOf": [
+          {
+            "type": "integer"
+          },
+          {
+            "type": "null"
+          }
+        ],
+        "title": "Num Turns"
+      },
+      "owner": {
+        "title": "Owner",
+        "type": "string"
+      },
+      "reported_model": {
+        "anyOf": [
+          {
+            "type": "string"
+          },
+          {
+            "type": "null"
+          }
+        ],
+        "title": "Reported Model"
+      },
+      "request_ordinal": {
+        "title": "Request Ordinal",
+        "type": "integer"
+      },
+      "trace_sha256": {
+        "title": "Trace Sha256",
+        "type": "string"
+      },
+      "ttft_ms": {
+        "anyOf": [
+          {
+            "type": "number"
+          },
+          {
+            "type": "null"
+          }
+        ],
+        "title": "Ttft Ms"
+      },
+      "usage": {
+        "anyOf": [
+          {
+            "$ref": "#/$defs/WireUsage"
+          },
+          {
+            "type": "null"
+          }
+        ]
+      }
+    },
+    "required": [
+      "owner",
+      "trace_sha256",
+      "request_ordinal",
+      "event_ordinal",
+      "layer",
+      "message_id_sha256",
+      "reported_model",
+      "usage",
+      "cli_estimated_usd",
+      "is_error",
+      "num_turns",
+      "duration_ms",
+      "duration_api_ms",
+      "ttft_ms",
+      "model_usage"
+    ],
+    "title": "NativeMeasurement",
+    "type": "object"
+  },
+  "native-processes": {
+    "$defs": {
+      "FileDigest": {
+        "additionalProperties": false,
+        "properties": {
+          "bytes": {
+            "title": "Bytes",
+            "type": "integer"
+          },
+          "path": {
+            "title": "Path",
+            "type": "string"
+          },
+          "sha256": {
+            "title": "Sha256",
+            "type": "string"
+          }
+        },
+        "required": [
+          "path",
+          "sha256",
+          "bytes"
+        ],
+        "title": "FileDigest",
+        "type": "object"
+      },
+      "ProcessMeasurement": {
+        "additionalProperties": false,
+        "properties": {
+          "diagnostic_bytes": {
+            "title": "Diagnostic Bytes",
+            "type": "integer"
+          },
+          "exit_code": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Exit Code"
+          },
+          "output_bytes": {
+            "title": "Output Bytes",
+            "type": "integer"
+          },
+          "seconds": {
+            "title": "Seconds",
+            "type": "number"
+          },
+          "status": {
+            "title": "Status",
+            "type": "string"
+          }
+        },
+        "required": [
+          "status",
+          "exit_code",
+          "seconds",
+          "output_bytes",
+          "diagnostic_bytes"
+        ],
+        "title": "ProcessMeasurement",
+        "type": "object"
+      }
+    },
+    "additionalProperties": false,
+    "properties": {
+      "process": {
+        "$ref": "#/$defs/ProcessMeasurement"
+      },
+      "source": {
+        "$ref": "#/$defs/FileDigest"
+      }
+    },
+    "required": [
+      "source",
+      "process"
+    ],
+    "title": "NativeProcessMeasurement",
+    "type": "object"
+  },
+  "pending": {
+    "$defs": {
+      "Attempt": {
+        "additionalProperties": false,
+        "properties": {
+          "domain": {
+            "anyOf": [
+              {
+                "$ref": "#/$defs/ProblemDomain"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null
+          },
+          "id": {
+            "title": "Id",
+            "type": "string"
+          },
+          "model": {
+            "title": "Model",
+            "type": "string"
+          },
+          "repetition": {
+            "title": "Repetition",
+            "type": "integer"
+          },
+          "variant": {
+            "title": "Variant",
+            "type": "string"
+          }
+        },
+        "required": [
+          "id",
+          "variant",
+          "model",
+          "repetition"
+        ],
+        "title": "Attempt",
+        "type": "object"
+      },
+      "FileDigest": {
+        "additionalProperties": false,
+        "properties": {
+          "bytes": {
+            "title": "Bytes",
+            "type": "integer"
+          },
+          "path": {
+            "title": "Path",
+            "type": "string"
+          },
+          "sha256": {
+            "title": "Sha256",
+            "type": "string"
+          }
+        },
+        "required": [
+          "path",
+          "sha256",
+          "bytes"
+        ],
+        "title": "FileDigest",
+        "type": "object"
+      },
+      "ProblemDomain": {
+        "enum": [
+          "cs",
+          "business"
+        ],
+        "title": "ProblemDomain",
+        "type": "string"
+      }
+    },
+    "properties": {
+      "attempt": {
+        "$ref": "#/$defs/Attempt"
+      },
+      "catalog_digest": {
+        "anyOf": [
+          {
+            "type": "string"
+          },
+          {
+            "type": "null"
+          }
+        ],
+        "default": null,
+        "title": "Catalog Digest"
+      },
+      "harness_digest": {
+        "anyOf": [
+          {
+            "type": "string"
+          },
+          {
+            "type": "null"
+          }
+        ],
+        "default": null,
+        "title": "Harness Digest"
+      },
+      "implementation_seconds": {
+        "title": "Implementation Seconds",
+        "type": "number"
+      },
+      "infrastructure_seconds": {
+        "anyOf": [
+          {
+            "type": "number"
+          },
+          {
+            "type": "null"
+          }
+        ],
+        "default": null,
+        "title": "Infrastructure Seconds"
+      },
+      "source": {
+        "$ref": "#/$defs/FileDigest"
+      },
+      "started_at": {
+        "title": "Started At",
+        "type": "string"
+      }
+    },
+    "required": [
+      "attempt",
+      "started_at",
+      "implementation_seconds",
+      "source"
+    ],
+    "title": "PendingMeasurement",
+    "type": "object"
+  },
+  "plans": {
+    "$defs": {
+      "Budget": {
+        "additionalProperties": false,
+        "properties": {
+          "max_output_tokens": {
+            "anyOf": [
+              {
+                "minimum": 1,
+                "type": "integer"
+              },
+              {
+                "const": "provider-default",
+                "type": "string"
+              }
+            ],
+            "default": 4096,
+            "title": "Max Output Tokens"
+          },
+          "max_reported_tokens": {
+            "default": 60000,
+            "minimum": 1,
+            "title": "Max Reported Tokens",
+            "type": "integer"
+          },
+          "max_seconds": {
+            "default": 240,
+            "exclusiveMinimum": 0,
+            "title": "Max Seconds",
+            "type": "number"
+          },
+          "max_turns": {
+            "default": 12,
+            "maximum": 100,
+            "minimum": 1,
+            "title": "Max Turns",
+            "type": "integer"
+          },
+          "program_seconds": {
+            "default": 10,
+            "exclusiveMinimum": 0,
+            "maximum": 60,
+            "title": "Program Seconds",
+            "type": "number"
+          },
+          "runtime_output_bytes": {
+            "default": 131072,
+            "maximum": 1048576,
+            "minimum": 1,
+            "title": "Runtime Output Bytes",
+            "type": "integer"
+          },
+          "tool_seconds": {
+            "default": 20,
+            "exclusiveMinimum": 0,
+            "title": "Tool Seconds",
+            "type": "number"
+          }
+        },
+        "title": "Budget",
+        "type": "object"
+      },
+      "CodexRuntime": {
+        "additionalProperties": false,
+        "properties": {
+          "sha256": {
+            "pattern": "^[0-9a-f]{64}$",
+            "title": "Sha256",
+            "type": "string"
+          },
+          "version": {
+            "minLength": 1,
+            "title": "Version",
+            "type": "string"
+          }
+        },
+        "required": [
+          "version",
+          "sha256"
+        ],
+        "title": "CodexRuntime",
+        "type": "object"
+      },
+      "Configuration": {
+        "additionalProperties": false,
+        "properties": {
+          "budget": {
+            "$ref": "#/$defs/Budget"
+          },
+          "completion": {
+            "title": "Completion",
+            "type": "string"
+          },
+          "interaction": {
+            "title": "Interaction",
+            "type": "string"
+          },
+          "models": {
+            "additionalProperties": {
+              "$ref": "#/$defs/SafeModel"
+            },
+            "title": "Models",
+            "type": "object"
+          },
+          "name": {
+            "title": "Name",
+            "type": "string"
+          },
+          "parallelism": {
+            "title": "Parallelism",
+            "type": "integer"
+          },
+          "repetitions": {
+            "title": "Repetitions",
+            "type": "integer"
+          },
+          "seed": {
+            "title": "Seed",
+            "type": "integer"
+          },
+          "variants": {
+            "items": {
+              "type": "string"
+            },
+            "title": "Variants",
+            "type": "array"
+          }
+        },
+        "required": [
+          "name",
+          "interaction",
+          "completion",
+          "models",
+          "repetitions",
+          "parallelism",
+          "seed",
+          "variants",
+          "budget"
+        ],
+        "title": "Configuration",
+        "type": "object"
+      },
+      "OpenRouterRouting": {
+        "additionalProperties": false,
+        "properties": {
+          "allow_fallbacks": {
+            "const": false,
+            "default": false,
+            "title": "Allow Fallbacks",
+            "type": "boolean"
+          },
+          "only": {
+            "items": {
+              "type": "string"
+            },
+            "maxItems": 1,
+            "minItems": 1,
+            "title": "Only",
+            "type": "array"
+          },
+          "quantizations": {
+            "default": [],
+            "items": {
+              "enum": [
+                "int4",
+                "int8",
+                "fp4",
+                "mxfp4",
+                "nvfp4",
+                "fp6",
+                "fp8",
+                "mxfp8",
+                "fp16",
+                "bf16",
+                "fp32",
+                "unknown"
+              ],
+              "type": "string"
+            },
+            "title": "Quantizations",
+            "type": "array"
+          },
+          "require_parameters": {
+            "const": true,
+            "default": true,
+            "title": "Require Parameters",
+            "type": "boolean"
+          }
+        },
+        "required": [
+          "only"
+        ],
+        "title": "OpenRouterRouting",
+        "type": "object"
+      },
+      "Pricing": {
+        "additionalProperties": false,
+        "properties": {
+          "as_of": {
+            "title": "As Of",
+            "type": "string"
+          },
+          "cache_write_per_million": {
+            "anyOf": [
+              {
+                "minimum": 0.0,
+                "type": "number"
+              },
+              {
+                "type": "string"
+              }
+            ],
+            "title": "Cache Write Per Million"
+          },
+          "cached_input_per_million": {
+            "anyOf": [
+              {
+                "minimum": 0.0,
+                "type": "number"
+              },
+              {
+                "type": "string"
+              }
+            ],
+            "title": "Cached Input Per Million"
+          },
+          "input_per_million": {
+            "anyOf": [
+              {
+                "minimum": 0.0,
+                "type": "number"
+              },
+              {
+                "type": "string"
+              }
+            ],
+            "title": "Input Per Million"
+          },
+          "output_per_million": {
+            "anyOf": [
+              {
+                "minimum": 0.0,
+                "type": "number"
+              },
+              {
+                "type": "string"
+              }
+            ],
+            "title": "Output Per Million"
+          }
+        },
+        "required": [
+          "input_per_million",
+          "cached_input_per_million",
+          "cache_write_per_million",
+          "output_per_million",
+          "as_of"
+        ],
+        "title": "Pricing",
+        "type": "object"
+      },
+      "RecoveryPolicy": {
+        "additionalProperties": false,
+        "properties": {
+          "initial_backoff_seconds": {
+            "default": 2,
+            "exclusiveMinimum": 0,
+            "title": "Initial Backoff Seconds",
+            "type": "number"
+          },
+          "max_backoff_seconds": {
+            "default": 60,
+            "exclusiveMinimum": 0,
+            "title": "Max Backoff Seconds",
+            "type": "number"
+          },
+          "request_seconds": {
+            "default": 60,
+            "exclusiveMinimum": 0,
+            "title": "Request Seconds",
+            "type": "number"
+          },
+          "route_parallelism": {
+            "default": 2,
+            "maximum": 8,
+            "minimum": 1,
+            "title": "Route Parallelism",
+            "type": "integer"
+          },
+          "strategy": {
+            "const": "until-success",
+            "default": "until-success",
+            "title": "Strategy",
+            "type": "string"
+          }
+        },
+        "title": "RecoveryPolicy",
+        "type": "object"
+      },
+      "SafeModel": {
+        "additionalProperties": false,
+        "properties": {
+          "endpoint": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Endpoint"
+          },
+          "model": {
+            "title": "Model",
+            "type": "string"
+          },
+          "openrouter": {
+            "anyOf": [
+              {
+                "$ref": "#/$defs/OpenRouterRouting"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "pricing": {
+            "anyOf": [
+              {
+                "$ref": "#/$defs/Pricing"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "provider": {
+            "title": "Provider",
+            "type": "string"
+          },
+          "reasoning_effort": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Reasoning Effort"
+          },
+          "recovery": {
+            "anyOf": [
+              {
+                "$ref": "#/$defs/RecoveryPolicy"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "runtime": {
+            "anyOf": [
+              {
+                "$ref": "#/$defs/CodexRuntime"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          }
+        },
+        "required": [
+          "provider",
+          "model",
+          "endpoint",
+          "reasoning_effort",
+          "pricing",
+          "runtime",
+          "openrouter",
+          "recovery"
+        ],
+        "title": "SafeModel",
+        "type": "object"
+      }
+    },
+    "additionalProperties": false,
+    "properties": {
+      "catalog_digest": {
+        "title": "Catalog Digest",
+        "type": "string"
+      },
+      "config": {
+        "$ref": "#/$defs/Configuration"
+      },
+      "harness_digest": {
+        "title": "Harness Digest",
+        "type": "string"
+      },
+      "image": {
+        "title": "Image",
+        "type": "string"
+      },
+      "plan_sha256": {
+        "title": "Plan Sha256",
+        "type": "string"
+      },
+      "source_aliases": {
+        "items": {
+          "type": "string"
+        },
+        "title": "Source Aliases",
+        "type": "array"
+      }
+    },
+    "required": [
+      "plan_sha256",
+      "source_aliases",
+      "config",
+      "image",
+      "catalog_digest",
+      "harness_digest"
+    ],
+    "title": "PlanMeasurement",
+    "type": "object"
+  },
+  "projections": {
+    "$defs": {
+      "AccountingMeasurement": {
+        "properties": {
+          "accepted_requests": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Accepted Requests"
+          },
+          "billed_usd": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Billed Usd"
+          },
+          "cache_write_tokens": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Cache Write Tokens"
+          },
+          "cached_input_tokens": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Cached Input Tokens"
+          },
+          "cli_estimated_usd": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Cli Estimated Usd"
+          },
+          "input_tokens": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Input Tokens"
+          },
+          "known_tokens": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Known Tokens"
+          },
+          "known_tokens_lower_bound": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Known Tokens Lower Bound"
+          },
+          "output_tokens": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Output Tokens"
+          },
+          "reported_charge_subtotal": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Reported Charge Subtotal"
+          },
+          "reported_model_messages": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Reported Model Messages"
+          },
+          "requests": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Requests"
+          },
+          "trace_available": {
+            "anyOf": [
+              {
+                "type": "boolean"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Trace Available"
+          },
+          "unavailable_estimate_requests": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Unavailable Estimate Requests"
+          },
+          "unavailable_message_id_requests": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Unavailable Message Id Requests"
+          },
+          "unavailable_request_charges": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Unavailable Request Charges"
+          },
+          "unavailable_token_requests": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Unavailable Token Requests"
+          },
+          "unavailable_usage_requests": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Unavailable Usage Requests"
+          }
+        },
+        "title": "AccountingMeasurement",
+        "type": "object"
+      },
+      "CountMeasurement": {
+        "properties": {
+          "passed": {
+            "title": "Passed",
+            "type": "integer"
+          },
+          "total": {
+            "title": "Total",
+            "type": "integer"
+          }
+        },
+        "required": [
+          "passed",
+          "total"
+        ],
+        "title": "CountMeasurement",
+        "type": "object"
+      },
+      "FileDigest": {
+        "additionalProperties": false,
+        "properties": {
+          "bytes": {
+            "title": "Bytes",
+            "type": "integer"
+          },
+          "path": {
+            "title": "Path",
+            "type": "string"
+          },
+          "sha256": {
+            "title": "Sha256",
+            "type": "string"
+          }
+        },
+        "required": [
+          "path",
+          "sha256",
+          "bytes"
+        ],
+        "title": "FileDigest",
+        "type": "object"
+      },
+      "ProjectionInput": {
+        "properties": {
+          "accounting": {
+            "anyOf": [
+              {
+                "$ref": "#/$defs/AccountingMeasurement"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null
+          },
+          "api_accounting": {
+            "anyOf": [
+              {
+                "$ref": "#/$defs/AccountingMeasurement"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null
+          },
+          "arm": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Arm"
+          },
+          "cli_accounting": {
+            "anyOf": [
+              {
+                "$ref": "#/$defs/AccountingMeasurement"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null
+          },
+          "compilation_checks": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Compilation Checks"
+          },
+          "diagnostic_parent_id": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Diagnostic Parent Id"
+          },
+          "domain": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Domain"
+          },
+          "failed_compilation_checks": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Failed Compilation Checks"
+          },
+          "feature_checks": {
+            "anyOf": [
+              {
+                "$ref": "#/$defs/CountMeasurement"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null
+          },
+          "feedback": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Feedback"
+          },
+          "final_revision_compiled": {
+            "anyOf": [
+              {
+                "type": "boolean"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Final Revision Compiled"
+          },
+          "final_source_compiled": {
+            "anyOf": [
+              {
+                "type": "boolean"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Final Source Compiled"
+          },
+          "graded": {
+            "title": "Graded",
+            "type": "boolean"
+          },
+          "id": {
+            "title": "Id",
+            "type": "string"
+          },
+          "implementation_seconds": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Implementation Seconds"
+          },
+          "infrastructure_seconds": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Infrastructure Seconds"
+          },
+          "language": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Language"
+          },
+          "last_compilation_passed": {
+            "anyOf": [
+              {
+                "type": "boolean"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Last Compilation Passed"
+          },
+          "model": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Model"
+          },
+          "normal_correct": {
+            "anyOf": [
+              {
+                "type": "boolean"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Normal Correct"
+          },
+          "pending_state_sha256": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Pending State Sha256"
+          },
+          "plan_slot_id": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Plan Slot Id"
+          },
+          "program_outcome": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Program Outcome"
+          },
+          "recorded": {
+            "title": "Recorded",
+            "type": "boolean"
+          },
+          "regression_checks": {
+            "anyOf": [
+              {
+                "$ref": "#/$defs/CountMeasurement"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null
+          },
+          "repetition": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Repetition"
+          },
+          "representation": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Representation"
+          },
+          "result_sha256": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Result Sha256"
+          },
+          "source_correct": {
+            "anyOf": [
+              {
+                "type": "boolean"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Source Correct"
+          },
+          "source_epoch": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Source Epoch"
+          },
+          "source_harness_digest": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Source Harness Digest"
+          },
+          "source_sha256": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Source Sha256"
+          },
+          "status": {
+            "title": "Status",
+            "type": "string"
+          },
+          "supplemental_grade_sha256": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Supplemental Grade Sha256"
+          },
+          "task": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Task"
+          }
+        },
+        "required": [
+          "id",
+          "recorded",
+          "graded",
+          "status"
+        ],
+        "title": "ProjectionInput",
+        "type": "object"
+      }
+    },
+    "additionalProperties": false,
+    "properties": {
+      "measurement": {
+        "$ref": "#/$defs/ProjectionInput"
+      },
+      "ordinal": {
+        "title": "Ordinal",
+        "type": "integer"
+      },
+      "source": {
+        "$ref": "#/$defs/FileDigest"
+      }
+    },
+    "required": [
+      "source",
+      "ordinal",
+      "measurement"
+    ],
+    "title": "ProjectionMeasurement",
+    "type": "object"
+  },
+  "requests": {
+    "$defs": {
+      "RecoveryInput": {
+        "properties": {
+          "attempt": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Attempt"
+          },
+          "delay_seconds": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Delay Seconds"
+          },
+          "request_seconds": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Request Seconds"
+          }
+        },
+        "title": "RecoveryInput",
+        "type": "object"
+      },
+      "TokenDetails": {
+        "properties": {
+          "cache_write_tokens": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Cache Write Tokens"
+          },
+          "cached_tokens": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Cached Tokens"
+          },
+          "reasoning_tokens": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Reasoning Tokens"
+          }
+        },
+        "title": "TokenDetails",
+        "type": "object"
+      },
+      "TransportFailure": {
+        "enum": [
+          "ConnectTimeout",
+          "ReadTimeout",
+          "WriteTimeout",
+          "PoolTimeout",
+          "TimeoutException",
+          "ConnectError",
+          "ReadError",
+          "WriteError",
+          "CloseError",
+          "NetworkError",
+          "RemoteProtocolError",
+          "LocalProtocolError",
+          "ProtocolError",
+          "ProxyError",
+          "UnsupportedProtocol",
+          "TransportError",
+          "HTTPError",
+          "other"
+        ],
+        "title": "TransportFailure",
+        "type": "string"
+      },
+      "WireUsage": {
+        "properties": {
+          "cache_creation_input_tokens": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Cache Creation Input Tokens"
+          },
+          "cache_read_input_tokens": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Cache Read Input Tokens"
+          },
+          "cost": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Cost"
+          },
+          "input_tokens": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Input Tokens"
+          },
+          "input_tokens_details": {
+            "anyOf": [
+              {
+                "$ref": "#/$defs/TokenDetails"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null
+          },
+          "output_tokens": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Output Tokens"
+          },
+          "output_tokens_details": {
+            "anyOf": [
+              {
+                "$ref": "#/$defs/TokenDetails"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null
+          },
+          "total_tokens": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Total Tokens"
+          }
+        },
+        "title": "WireUsage",
+        "type": "object"
+      }
+    },
+    "additionalProperties": false,
+    "properties": {
+      "ordinal": {
+        "title": "Ordinal",
+        "type": "integer"
+      },
+      "output_token_cap": {
+        "anyOf": [
+          {
+            "type": "integer"
+          },
+          {
+            "type": "null"
+          }
+        ],
+        "title": "Output Token Cap"
+      },
+      "owner": {
+        "title": "Owner",
+        "type": "string"
+      },
+      "process_exit_code": {
+        "anyOf": [
+          {
+            "type": "integer"
+          },
+          {
+            "type": "null"
+          }
+        ],
+        "title": "Process Exit Code"
+      },
+      "recovery": {
+        "anyOf": [
+          {
+            "$ref": "#/$defs/RecoveryInput"
+          },
+          {
+            "type": "null"
+          }
+        ]
+      },
+      "reported_model": {
+        "anyOf": [
+          {
+            "type": "string"
+          },
+          {
+            "type": "null"
+          }
+        ],
+        "title": "Reported Model"
+      },
+      "request_sha256": {
+        "title": "Request Sha256",
+        "type": "string"
+      },
+      "requested_model": {
+        "anyOf": [
+          {
+            "type": "string"
+          },
+          {
+            "type": "null"
+          }
+        ],
+        "title": "Requested Model"
+      },
+      "response_status": {
+        "anyOf": [
+          {
+            "type": "string"
+          },
+          {
+            "type": "null"
+          }
+        ],
+        "title": "Response Status"
+      },
+      "retry_after_seconds": {
+        "anyOf": [
+          {
+            "type": "number"
+          },
+          {
+            "type": "null"
+          }
+        ],
+        "title": "Retry After Seconds"
+      },
+      "route_wait_seconds": {
+        "anyOf": [
+          {
+            "type": "number"
+          },
+          {
+            "type": "null"
+          }
+        ],
+        "title": "Route Wait Seconds"
+      },
+      "status_code": {
+        "anyOf": [
+          {
+            "type": "integer"
+          },
+          {
+            "type": "null"
+          }
+        ],
+        "title": "Status Code"
+      },
+      "trace_sha256": {
+        "title": "Trace Sha256",
+        "type": "string"
+      },
+      "transport": {
+        "enum": [
+          "api",
+          "native-cli",
+          "codex-turn"
+        ],
+        "title": "Transport",
+        "type": "string"
+      },
+      "transport_error_kind": {
+        "anyOf": [
+          {
+            "$ref": "#/$defs/TransportFailure"
+          },
+          {
+            "type": "null"
+          }
+        ]
+      },
+      "transport_error_present": {
+        "title": "Transport Error Present",
+        "type": "boolean"
+      },
+      "usage": {
+        "anyOf": [
+          {
+            "$ref": "#/$defs/WireUsage"
+          },
+          {
+            "type": "null"
+          }
+        ]
+      }
+    },
+    "required": [
+      "owner",
+      "trace_sha256",
+      "ordinal",
+      "request_sha256",
+      "transport",
+      "requested_model",
+      "reported_model",
+      "response_status",
+      "status_code",
+      "transport_error_present",
+      "transport_error_kind",
+      "route_wait_seconds",
+      "retry_after_seconds",
+      "recovery",
+      "usage",
+      "output_token_cap",
+      "process_exit_code"
+    ],
+    "title": "RequestMeasurement",
+    "type": "object"
+  },
+  "runs": {
+    "$defs": {
+      "CodexRuntime": {
+        "additionalProperties": false,
+        "properties": {
+          "sha256": {
+            "pattern": "^[0-9a-f]{64}$",
+            "title": "Sha256",
+            "type": "string"
+          },
+          "version": {
+            "minLength": 1,
+            "title": "Version",
+            "type": "string"
+          }
+        },
+        "required": [
+          "version",
+          "sha256"
+        ],
+        "title": "CodexRuntime",
+        "type": "object"
+      },
+      "FileDigest": {
+        "additionalProperties": false,
+        "properties": {
+          "bytes": {
+            "title": "Bytes",
+            "type": "integer"
+          },
+          "path": {
+            "title": "Path",
+            "type": "string"
+          },
+          "sha256": {
+            "title": "Sha256",
+            "type": "string"
+          }
+        },
+        "required": [
+          "path",
+          "sha256",
+          "bytes"
+        ],
+        "title": "FileDigest",
+        "type": "object"
+      },
+      "OpenRouterRouting": {
+        "additionalProperties": false,
+        "properties": {
+          "allow_fallbacks": {
+            "const": false,
+            "default": false,
+            "title": "Allow Fallbacks",
+            "type": "boolean"
+          },
+          "only": {
+            "items": {
+              "type": "string"
+            },
+            "maxItems": 1,
+            "minItems": 1,
+            "title": "Only",
+            "type": "array"
+          },
+          "quantizations": {
+            "default": [],
+            "items": {
+              "enum": [
+                "int4",
+                "int8",
+                "fp4",
+                "mxfp4",
+                "nvfp4",
+                "fp6",
+                "fp8",
+                "mxfp8",
+                "fp16",
+                "bf16",
+                "fp32",
+                "unknown"
+              ],
+              "type": "string"
+            },
+            "title": "Quantizations",
+            "type": "array"
+          },
+          "require_parameters": {
+            "const": true,
+            "default": true,
+            "title": "Require Parameters",
+            "type": "boolean"
+          }
+        },
+        "required": [
+          "only"
+        ],
+        "title": "OpenRouterRouting",
+        "type": "object"
+      },
+      "Pricing": {
+        "additionalProperties": false,
+        "properties": {
+          "as_of": {
+            "title": "As Of",
+            "type": "string"
+          },
+          "cache_write_per_million": {
+            "anyOf": [
+              {
+                "minimum": 0.0,
+                "type": "number"
+              },
+              {
+                "type": "string"
+              }
+            ],
+            "title": "Cache Write Per Million"
+          },
+          "cached_input_per_million": {
+            "anyOf": [
+              {
+                "minimum": 0.0,
+                "type": "number"
+              },
+              {
+                "type": "string"
+              }
+            ],
+            "title": "Cached Input Per Million"
+          },
+          "input_per_million": {
+            "anyOf": [
+              {
+                "minimum": 0.0,
+                "type": "number"
+              },
+              {
+                "type": "string"
+              }
+            ],
+            "title": "Input Per Million"
+          },
+          "output_per_million": {
+            "anyOf": [
+              {
+                "minimum": 0.0,
+                "type": "number"
+              },
+              {
+                "type": "string"
+              }
+            ],
+            "title": "Output Per Million"
+          }
+        },
+        "required": [
+          "input_per_million",
+          "cached_input_per_million",
+          "cache_write_per_million",
+          "output_per_million",
+          "as_of"
+        ],
+        "title": "Pricing",
+        "type": "object"
+      },
+      "RecoveryPolicy": {
+        "additionalProperties": false,
+        "properties": {
+          "initial_backoff_seconds": {
+            "default": 2,
+            "exclusiveMinimum": 0,
+            "title": "Initial Backoff Seconds",
+            "type": "number"
+          },
+          "max_backoff_seconds": {
+            "default": 60,
+            "exclusiveMinimum": 0,
+            "title": "Max Backoff Seconds",
+            "type": "number"
+          },
+          "request_seconds": {
+            "default": 60,
+            "exclusiveMinimum": 0,
+            "title": "Request Seconds",
+            "type": "number"
+          },
+          "route_parallelism": {
+            "default": 2,
+            "maximum": 8,
+            "minimum": 1,
+            "title": "Route Parallelism",
+            "type": "integer"
+          },
+          "strategy": {
+            "const": "until-success",
+            "default": "until-success",
+            "title": "Strategy",
+            "type": "string"
+          }
+        },
+        "title": "RecoveryPolicy",
+        "type": "object"
+      },
+      "RunArm": {
+        "properties": {
+          "label": {
+            "title": "Label",
+            "type": "string"
+          },
+          "plan": {
+            "title": "Plan",
+            "type": "string"
+          },
+          "scheduled": {
+            "title": "Scheduled",
+            "type": "integer"
+          }
+        },
+        "required": [
+          "label",
+          "plan",
+          "scheduled"
+        ],
+        "title": "RunArm",
+        "type": "object"
+      },
+      "SafeModel": {
+        "additionalProperties": false,
+        "properties": {
+          "endpoint": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Endpoint"
+          },
+          "model": {
+            "title": "Model",
+            "type": "string"
+          },
+          "openrouter": {
+            "anyOf": [
+              {
+                "$ref": "#/$defs/OpenRouterRouting"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "pricing": {
+            "anyOf": [
+              {
+                "$ref": "#/$defs/Pricing"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "provider": {
+            "title": "Provider",
+            "type": "string"
+          },
+          "reasoning_effort": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Reasoning Effort"
+          },
+          "recovery": {
+            "anyOf": [
+              {
+                "$ref": "#/$defs/RecoveryPolicy"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "runtime": {
+            "anyOf": [
+              {
+                "$ref": "#/$defs/CodexRuntime"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          }
+        },
+        "required": [
+          "provider",
+          "model",
+          "endpoint",
+          "reasoning_effort",
+          "pricing",
+          "runtime",
+          "openrouter",
+          "recovery"
+        ],
+        "title": "SafeModel",
+        "type": "object"
+      }
+    },
+    "additionalProperties": false,
+    "properties": {
+      "api_spend_limit": {
+        "anyOf": [
+          {
+            "type": "number"
+          },
+          {
+            "type": "string"
+          },
+          {
+            "type": "null"
+          }
+        ],
+        "title": "Api Spend Limit"
+      },
+      "arms": {
+        "items": {
+          "$ref": "#/$defs/RunArm"
+        },
+        "title": "Arms",
+        "type": "array"
+      },
+      "catalog_name": {
+        "title": "Catalog Name",
+        "type": "string"
+      },
+      "historical_instruments": {
+        "additionalProperties": {
+          "$ref": "#/$defs/SafeModel"
+        },
+        "title": "Historical Instruments",
+        "type": "object"
+      },
+      "image": {
+        "anyOf": [
+          {
+            "type": "string"
+          },
+          {
+            "type": "null"
+          }
+        ],
+        "title": "Image"
+      },
+      "publication": {
+        "const": "local",
+        "title": "Publication",
+        "type": "string"
+      },
+      "recipe": {
+        "title": "Recipe",
+        "type": "string"
+      },
+      "run_id": {
+        "title": "Run Id",
+        "type": "string"
+      },
+      "runner_sha256": {
+        "anyOf": [
+          {
+            "type": "string"
+          },
+          {
+            "type": "null"
+          }
+        ],
+        "title": "Runner Sha256"
+      },
+      "source": {
+        "$ref": "#/$defs/FileDigest"
+      },
+      "started_at": {
+        "title": "Started At",
+        "type": "string"
+      },
+      "subscription_runtime": {
+        "enum": [
+          "pinned",
+          "installed"
+        ],
+        "title": "Subscription Runtime",
+        "type": "string"
+      },
+      "workers": {
+        "title": "Workers",
+        "type": "integer"
+      }
+    },
+    "required": [
+      "source",
+      "run_id",
+      "recipe",
+      "publication",
+      "started_at",
+      "catalog_name",
+      "image",
+      "workers",
+      "subscription_runtime",
+      "arms",
+      "historical_instruments",
+      "api_spend_limit",
+      "runner_sha256"
+    ],
+    "title": "RunMeasurement",
+    "type": "object"
+  },
+  "saved-grades": {
+    "$defs": {
+      "FileDigest": {
+        "additionalProperties": false,
+        "properties": {
+          "bytes": {
+            "title": "Bytes",
+            "type": "integer"
+          },
+          "path": {
+            "title": "Path",
+            "type": "string"
+          },
+          "sha256": {
+            "title": "Sha256",
+            "type": "string"
+          }
+        },
+        "required": [
+          "path",
+          "sha256",
+          "bytes"
+        ],
+        "title": "FileDigest",
+        "type": "object"
+      },
+      "GradeMeasurement": {
+        "additionalProperties": false,
+        "properties": {
+          "build": {
+            "$ref": "#/$defs/ProcessMeasurement"
+          },
+          "execution": {
+            "anyOf": [
+              {
+                "$ref": "#/$defs/ProcessMeasurement"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "passed_cases": {
+            "title": "Passed Cases",
+            "type": "integer"
+          },
+          "protocol_error_present": {
+            "title": "Protocol Error Present",
+            "type": "boolean"
+          },
+          "source_correct": {
+            "title": "Source Correct",
+            "type": "boolean"
+          },
+          "total_cases": {
+            "title": "Total Cases",
+            "type": "integer"
+          }
+        },
+        "required": [
+          "build",
+          "execution",
+          "protocol_error_present",
+          "total_cases",
+          "passed_cases",
+          "source_correct"
+        ],
+        "title": "GradeMeasurement",
+        "type": "object"
+      },
+      "ProcessMeasurement": {
+        "additionalProperties": false,
+        "properties": {
+          "diagnostic_bytes": {
+            "title": "Diagnostic Bytes",
+            "type": "integer"
+          },
+          "exit_code": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Exit Code"
+          },
+          "output_bytes": {
+            "title": "Output Bytes",
+            "type": "integer"
+          },
+          "seconds": {
+            "title": "Seconds",
+            "type": "number"
+          },
+          "status": {
+            "title": "Status",
+            "type": "string"
+          }
+        },
+        "required": [
+          "status",
+          "exit_code",
+          "seconds",
+          "output_bytes",
+          "diagnostic_bytes"
+        ],
+        "title": "ProcessMeasurement",
+        "type": "object"
+      }
+    },
+    "additionalProperties": false,
+    "properties": {
+      "attempt_id": {
+        "anyOf": [
+          {
+            "type": "string"
+          },
+          {
+            "type": "null"
+          }
+        ],
+        "title": "Attempt Id"
+      },
+      "grade": {
+        "$ref": "#/$defs/GradeMeasurement"
+      },
+      "kind": {
+        "enum": [
+          "public-revision",
+          "saved-grade"
+        ],
+        "title": "Kind",
+        "type": "string"
+      },
+      "owner": {
+        "title": "Owner",
+        "type": "string"
+      },
+      "source": {
+        "$ref": "#/$defs/FileDigest"
+      }
+    },
+    "required": [
+      "owner",
+      "source",
+      "attempt_id",
+      "kind",
+      "grade"
+    ],
+    "title": "SavedGradeMeasurement",
+    "type": "object"
+  },
+  "saved-processes": {
+    "$defs": {
+      "FileDigest": {
+        "additionalProperties": false,
+        "properties": {
+          "bytes": {
+            "title": "Bytes",
+            "type": "integer"
+          },
+          "path": {
+            "title": "Path",
+            "type": "string"
+          },
+          "sha256": {
+            "title": "Sha256",
+            "type": "string"
+          }
+        },
+        "required": [
+          "path",
+          "sha256",
+          "bytes"
+        ],
+        "title": "FileDigest",
+        "type": "object"
+      },
+      "ProcessMeasurement": {
+        "additionalProperties": false,
+        "properties": {
+          "diagnostic_bytes": {
+            "title": "Diagnostic Bytes",
+            "type": "integer"
+          },
+          "exit_code": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Exit Code"
+          },
+          "output_bytes": {
+            "title": "Output Bytes",
+            "type": "integer"
+          },
+          "seconds": {
+            "title": "Seconds",
+            "type": "number"
+          },
+          "status": {
+            "title": "Status",
+            "type": "string"
+          }
+        },
+        "required": [
+          "status",
+          "exit_code",
+          "seconds",
+          "output_bytes",
+          "diagnostic_bytes"
+        ],
+        "title": "ProcessMeasurement",
+        "type": "object"
+      }
+    },
+    "additionalProperties": false,
+    "properties": {
+      "attempt_id": {
+        "anyOf": [
+          {
+            "type": "string"
+          },
+          {
+            "type": "null"
+          }
+        ],
+        "title": "Attempt Id"
+      },
+      "process": {
+        "$ref": "#/$defs/ProcessMeasurement"
+      },
+      "source": {
+        "$ref": "#/$defs/FileDigest"
+      }
+    },
+    "required": [
+      "source",
+      "attempt_id",
+      "process"
+    ],
+    "title": "SavedProcessMeasurement",
+    "type": "object"
+  },
+  "slots": {
+    "$defs": {
+      "Attempt": {
+        "additionalProperties": false,
+        "properties": {
+          "domain": {
+            "anyOf": [
+              {
+                "$ref": "#/$defs/ProblemDomain"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null
+          },
+          "id": {
+            "title": "Id",
+            "type": "string"
+          },
+          "model": {
+            "title": "Model",
+            "type": "string"
+          },
+          "repetition": {
+            "title": "Repetition",
+            "type": "integer"
+          },
+          "variant": {
+            "title": "Variant",
+            "type": "string"
+          }
+        },
+        "required": [
+          "id",
+          "variant",
+          "model",
+          "repetition"
+        ],
+        "title": "Attempt",
+        "type": "object"
+      },
+      "ProblemDomain": {
+        "enum": [
+          "cs",
+          "business"
+        ],
+        "title": "ProblemDomain",
+        "type": "string"
+      }
+    },
+    "additionalProperties": false,
+    "properties": {
+      "attempt": {
+        "$ref": "#/$defs/Attempt"
+      },
+      "ordinal": {
+        "title": "Ordinal",
+        "type": "integer"
+      },
+      "plan_sha256": {
+        "title": "Plan Sha256",
+        "type": "string"
+      },
+      "result_versions": {
+        "items": {
+          "type": "string"
+        },
+        "title": "Result Versions",
+        "type": "array"
+      },
+      "state": {
+        "enum": [
+          "recorded-versions",
+          "lineage-only",
+          "no-local-result"
+        ],
+        "title": "State",
+        "type": "string"
+      }
+    },
+    "required": [
+      "plan_sha256",
+      "ordinal",
+      "attempt",
+      "result_versions",
+      "state"
+    ],
+    "title": "SlotMeasurement",
+    "type": "object"
+  },
+  "sources": {
+    "additionalProperties": false,
+    "properties": {
+      "bytes": {
+        "title": "Bytes",
+        "type": "integer"
+      },
+      "path": {
+        "title": "Path",
+        "type": "string"
+      },
+      "sha256": {
+        "title": "Sha256",
+        "type": "string"
+      }
+    },
+    "required": [
+      "path",
+      "sha256",
+      "bytes"
+    ],
+    "title": "FileDigest",
+    "type": "object"
+  },
+  "trace-snapshots": {
+    "$defs": {
+      "FileDigest": {
+        "additionalProperties": false,
+        "properties": {
+          "bytes": {
+            "title": "Bytes",
+            "type": "integer"
+          },
+          "path": {
+            "title": "Path",
+            "type": "string"
+          },
+          "sha256": {
+            "title": "Sha256",
+            "type": "string"
+          }
+        },
+        "required": [
+          "path",
+          "sha256",
+          "bytes"
+        ],
+        "title": "FileDigest",
+        "type": "object"
+      }
+    },
+    "additionalProperties": false,
+    "properties": {
+      "owner": {
+        "title": "Owner",
+        "type": "string"
+      },
+      "source": {
+        "$ref": "#/$defs/FileDigest"
+      }
+    },
+    "required": [
+      "owner",
+      "source"
+    ],
+    "title": "TraceMeasurement",
+    "type": "object"
+  },
+  "turns": {
+    "$defs": {
+      "AcceptedUsage": {
+        "properties": {
+          "cache_write_input": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Cache Write Input"
+          },
+          "cached_input": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Cached Input"
+          },
+          "input": {
+            "title": "Input",
+            "type": "integer"
+          },
+          "output": {
+            "title": "Output",
+            "type": "integer"
+          },
+          "reasoning_output": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Reasoning Output"
+          }
+        },
+        "required": [
+          "input",
+          "output"
+        ],
+        "title": "AcceptedUsage",
+        "type": "object"
+      }
+    },
+    "additionalProperties": false,
+    "properties": {
+      "cumulative_tokens": {
+        "anyOf": [
+          {
+            "type": "integer"
+          },
+          {
+            "type": "null"
+          }
+        ],
+        "title": "Cumulative Tokens"
+      },
+      "infrastructure_seconds": {
+        "anyOf": [
+          {
+            "type": "number"
+          },
+          {
+            "type": "null"
+          }
+        ],
+        "title": "Infrastructure Seconds"
+      },
+      "ordinal": {
+        "title": "Ordinal",
+        "type": "integer"
+      },
+      "owner": {
+        "title": "Owner",
+        "type": "string"
+      },
+      "termination": {
+        "anyOf": [
+          {
+            "type": "string"
+          },
+          {
+            "type": "null"
+          }
+        ],
+        "title": "Termination"
+      },
+      "usage": {
+        "anyOf": [
+          {
+            "$ref": "#/$defs/AcceptedUsage"
+          },
+          {
+            "type": "null"
+          }
+        ]
+      }
+    },
+    "required": [
+      "owner",
+      "ordinal",
+      "usage",
+      "termination",
+      "cumulative_tokens",
+      "infrastructure_seconds"
+    ],
+    "title": "TurnMeasurement",
+    "type": "object"
+  }
+}

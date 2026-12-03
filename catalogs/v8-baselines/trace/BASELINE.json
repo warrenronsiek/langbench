@@ -1,0 +1,63 @@
+{
+  "id": "trace-legacy-v1",
+  "api": "solve(packet) -> numeric line",
+  "contract": "CONTRACT.md",
+  "api_document": "API.md",
+  "toolchains": "TOOLCHAIN.md",
+  "limits": {
+    "instructions_total": 96,
+    "functions": 8,
+    "registers_per_frame": 32,
+    "active_frames": 16,
+    "heap_objects": 128,
+    "instruction_budget": 2048,
+    "globals": 8,
+    "arguments": 8
+  },
+  "artifacts": {
+    "API.md": {
+      "sha256": "adf465804fcc40f1968e17b3feada319296623f010201c795447955b7bf8a708",
+      "bytes": 2743
+    },
+    "CONTRACT.md": {
+      "sha256": "160391af6d7433a5f6aeb91d30a2f84a17ff60ebfb5a4eea86485101464b8c41",
+      "bytes": 6161
+    },
+    "TOOLCHAIN.md": {
+      "sha256": "4ace188da7efd01cdfc5aa4fc6abf90eda07e0b8f03b70e20d3aab449b082077",
+      "bytes": 576
+    },
+    "c/runner.c": {
+      "sha256": "94af4e7a8fa39e788d954c7fe84df9b804f1b13e24ead94d3baecca04d678198",
+      "bytes": 220
+    },
+    "c/solution.h": {
+      "sha256": "24c5f079190018b08365d283413bc765e863cbfd9344af1a83272f1f750a1921",
+      "bytes": 10996
+    },
+    "javascript/runner.mjs": {
+      "sha256": "ebf98060e41680e3cf194eeb62cb490fbf8926464a9edae6ac10d655b45f0ee5",
+      "bytes": 187
+    },
+    "javascript/solution.mjs": {
+      "sha256": "1221cfb3344535f3200d52c649101478bfeadd1230bbdd5f49b5f385a95be9d6",
+      "bytes": 7596
+    },
+    "python/runner.py": {
+      "sha256": "6d16811736b1b62f0abbaee7b8bb33e05d800763e5af07a07eb4d0faa107a828",
+      "bytes": 85
+    },
+    "python/solution.py": {
+      "sha256": "72f9dab731a179f81698f368a9310f16dfc92490db28d0fbe6a9c45f70e98372",
+      "bytes": 7972
+    },
+    "rust/runner.rs": {
+      "sha256": "3ca7dcedfae43ccfc3f97e172c9503a3f6c1edfb409cc54485b4b7080aca50cc",
+      "bytes": 166
+    },
+    "rust/solution.rs": {
+      "sha256": "8665651a3e7a42e2f41234e355eb578d6c3e6458cab63a31809fd9efd514bd79",
+      "bytes": 11055
+    }
+  }
+}

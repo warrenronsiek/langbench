@@ -1,0 +1,632 @@
+{
+  "kind": "exact_working_v7_baseline",
+  "frozen_at_utc": "2026-11-01T02:22:18.095101+00:00",
+  "source": "Exact fully working final V6 references and fixed public runtime files from the prior immutable V6 definition archive",
+  "independence": "Independent extraction and byte comparisons, not an independent semantic implementation",
+  "prior_definition": {
+    "kind": "frozen_v6_definition_dependency",
+    "archive_path": "results/control-v6-calibration/_definition/nexus-evidence.zip",
+    "sha256": "a6a38c78998df009578b315dff45d7a65d096cc58be87dcff3b6a742247fce1e",
+    "bytes": 12898306,
+    "run_id": "langbench-a6a38c78998df009578b315d-run",
+    "occurred_at": "2026-11-01T01:51:11.326905+00:00",
+    "receipt_path": "results/control-v6-calibration/_definition/nexus-plan.json",
+    "receipt_sha256": "67ef65b344bf68c5a8a7ed82d4bebe3e42c46c57b6fb3199f2a39712bb516501",
+    "image": "sha256:e9e1bf7231cb9a6d7f38b1b5b34841ab3affb05abfad1c262675ec02f533b754",
+    "catalog_digest": "735a1ef41bb0955aae675b7249f8c422d059aa22de4ab04b5a97afdd60d14a21",
+    "harness_digest": "0122c024f5fc1552d2e704ededfb43db98fb6ad9f3add9ad828f78c224f73c5d",
+    "existing_validation": {
+      "archive_member": "tasks/qa/verification-final.json",
+      "sha256": "ebe6d534c1d8e19889a6d91422adf9233f8a093212a02977bf906c0f061aa2bd",
+      "status": "passed",
+      "hidden_cases": 300,
+      "public_examples": 8,
+      "languages": 4
+    },
+    "verified_archive_members": [
+      "tasks/qa/public-packets/c.json",
+      "tasks/qa/public-packets/javascript.json",
+      "tasks/qa/public-packets/python.json",
+      "tasks/qa/public-packets/rust.json",
+      "tasks/reentrant-control/contract.md",
+      "tasks/reentrant-control/provenance.json",
+      "tasks/reentrant-control/task.json",
+      "tasks/reentrant-control/variants/c/descriptive/reference/solution.h",
+      "tasks/reentrant-control/variants/c/descriptive/starter/API.md",
+      "tasks/reentrant-control/variants/c/descriptive/starter/COMPILER_ABI.md",
+      "tasks/reentrant-control/variants/c/descriptive/starter/CONTROL_API.md",
+      "tasks/reentrant-control/variants/c/descriptive/starter/TOOLCHAIN.md",
+      "tasks/reentrant-control/variants/c/descriptive/starter/VM_API.md",
+      "tasks/reentrant-control/variants/c/descriptive/starter/runner.c",
+      "tasks/reentrant-control/variants/c/descriptive/variant.json",
+      "tasks/reentrant-control/variants/javascript/descriptive/reference/solution.mjs",
+      "tasks/reentrant-control/variants/javascript/descriptive/starter/API.md",
+      "tasks/reentrant-control/variants/javascript/descriptive/starter/COMPILER_ABI.md",
+      "tasks/reentrant-control/variants/javascript/descriptive/starter/CONTROL_API.md",
+      "tasks/reentrant-control/variants/javascript/descriptive/starter/TOOLCHAIN.md",
+      "tasks/reentrant-control/variants/javascript/descriptive/starter/VM_API.md",
+      "tasks/reentrant-control/variants/javascript/descriptive/starter/runner.mjs",
+      "tasks/reentrant-control/variants/javascript/descriptive/variant.json",
+      "tasks/reentrant-control/variants/python/descriptive/reference/solution.py",
+      "tasks/reentrant-control/variants/python/descriptive/starter/API.md",
+      "tasks/reentrant-control/variants/python/descriptive/starter/COMPILER_ABI.md",
+      "tasks/reentrant-control/variants/python/descriptive/starter/CONTROL_API.md",
+      "tasks/reentrant-control/variants/python/descriptive/starter/TOOLCHAIN.md",
+      "tasks/reentrant-control/variants/python/descriptive/starter/VM_API.md",
+      "tasks/reentrant-control/variants/python/descriptive/starter/runner.py",
+      "tasks/reentrant-control/variants/python/descriptive/variant.json",
+      "tasks/reentrant-control/variants/rust/descriptive/reference/solution.rs",
+      "tasks/reentrant-control/variants/rust/descriptive/starter/API.md",
+      "tasks/reentrant-control/variants/rust/descriptive/starter/COMPILER_ABI.md",
+      "tasks/reentrant-control/variants/rust/descriptive/starter/CONTROL_API.md",
+      "tasks/reentrant-control/variants/rust/descriptive/starter/TOOLCHAIN.md",
+      "tasks/reentrant-control/variants/rust/descriptive/starter/VM_API.md",
+      "tasks/reentrant-control/variants/rust/descriptive/starter/runner.rs",
+      "tasks/reentrant-control/variants/rust/descriptive/variant.json"
+    ]
+  },
+  "source_and_runner_edits": [],
+  "semantic_changes": [],
+  "copied_inputs": {
+    "evaluator/task.json": {
+      "path": "catalogs/runtime-v7/baseline/evaluator/task.json",
+      "sha256": "8b1371337000c9e08e24f59f92442c7a410b9dd9a6e23216fdb3f611f3982434",
+      "bytes": 178421,
+      "archive_member": "tasks/reentrant-control/task.json",
+      "workspace_path": "catalogs/control-v6/reentrant-control/task.json",
+      "workspace_byteexact": true
+    },
+    "evaluator/v6-contract.md": {
+      "path": "catalogs/runtime-v7/baseline/evaluator/v6-contract.md",
+      "sha256": "c7240604922d7df21ce9a217bff9a073b4d30be3924e80501782d15895296bab",
+      "bytes": 1947,
+      "archive_member": "tasks/reentrant-control/contract.md",
+      "workspace_path": "catalogs/control-v6/reentrant-control/contract.md",
+      "workspace_byteexact": true
+    },
+    "evaluator/v6-provenance.json": {
+      "path": "catalogs/runtime-v7/baseline/evaluator/v6-provenance.json",
+      "sha256": "5d74d06f8d3d2c4be515b4eb2a47e4e3270a3938f2a32f6a401fbc6244855197",
+      "bytes": 6737,
+      "archive_member": "tasks/reentrant-control/provenance.json",
+      "workspace_path": "catalogs/control-v6/reentrant-control/provenance.json",
+      "workspace_byteexact": true
+    },
+    "python/solution.py": {
+      "path": "catalogs/runtime-v7/baseline/python/solution.py",
+      "sha256": "41a9b81c19f329677241103ab773e5a117db79f57e1f921beec3395bc120df0e",
+      "bytes": 135788,
+      "archive_member": "tasks/reentrant-control/variants/python/descriptive/reference/solution.py",
+      "workspace_path": "catalogs/control-v6/reentrant-control/variants/python/descriptive/reference/solution.py",
+      "workspace_byteexact": true
+    },
+    "python/runner.py": {
+      "path": "catalogs/runtime-v7/baseline/python/runner.py",
+      "sha256": "67a46b07aae9dba27bd1a56e997cef6bc1bd8cc83d4ac2350adbc16cf2b9cc73",
+      "bytes": 1592,
+      "archive_member": "tasks/reentrant-control/variants/python/descriptive/starter/runner.py",
+      "workspace_path": "catalogs/control-v6/reentrant-control/variants/python/descriptive/starter/runner.py",
+      "workspace_byteexact": true
+    },
+    "python/API.md": {
+      "path": "catalogs/runtime-v7/baseline/python/API.md",
+      "sha256": "8334cf850dbdc7d363a2dd514737232f1e15b54beb323bdcb83b7c43f75d0d41",
+      "bytes": 6193,
+      "archive_member": "tasks/reentrant-control/variants/python/descriptive/starter/API.md",
+      "workspace_path": "catalogs/control-v6/reentrant-control/variants/python/descriptive/starter/API.md",
+      "workspace_byteexact": true
+    },
+    "python/COMPILER_ABI.md": {
+      "path": "catalogs/runtime-v7/baseline/python/COMPILER_ABI.md",
+      "sha256": "4417389e20012e9303fc3704265b0955eae164ad2f442db708a1bcfa905b8a55",
+      "bytes": 10346,
+      "archive_member": "tasks/reentrant-control/variants/python/descriptive/starter/COMPILER_ABI.md",
+      "workspace_path": "catalogs/control-v6/reentrant-control/variants/python/descriptive/starter/COMPILER_ABI.md",
+      "workspace_byteexact": true
+    },
+    "python/CONTROL_API.md": {
+      "path": "catalogs/runtime-v7/baseline/python/CONTROL_API.md",
+      "sha256": "addb25af5a9c4fd4b5689b61c7dddf2c77c91bb2139d957a0d2e1c0a56930308",
+      "bytes": 14053,
+      "archive_member": "tasks/reentrant-control/variants/python/descriptive/starter/CONTROL_API.md",
+      "workspace_path": "catalogs/control-v6/reentrant-control/variants/python/descriptive/starter/CONTROL_API.md",
+      "workspace_byteexact": true
+    },
+    "python/TOOLCHAIN.md": {
+      "path": "catalogs/runtime-v7/baseline/python/TOOLCHAIN.md",
+      "sha256": "a5c15fcc924dabb689d976f6ced786e82bf684ebd32102614b1572158b7d2788",
+      "bytes": 1916,
+      "archive_member": "tasks/reentrant-control/variants/python/descriptive/starter/TOOLCHAIN.md",
+      "workspace_path": "catalogs/control-v6/reentrant-control/variants/python/descriptive/starter/TOOLCHAIN.md",
+      "workspace_byteexact": true
+    },
+    "python/VM_API.md": {
+      "path": "catalogs/runtime-v7/baseline/python/VM_API.md",
+      "sha256": "860f5cc6dd02faf7e020f7103f474aa9cf6dc150cad89be7d7042dc4bd07a7c4",
+      "bytes": 5432,
+      "archive_member": "tasks/reentrant-control/variants/python/descriptive/starter/VM_API.md",
+      "workspace_path": "catalogs/control-v6/reentrant-control/variants/python/descriptive/starter/VM_API.md",
+      "workspace_byteexact": true
+    },
+    "evaluator/variants/python/variant.json": {
+      "path": "catalogs/runtime-v7/baseline/evaluator/variants/python/variant.json",
+      "sha256": "bfa11604884ed166544e17ae6c040f9bb4345b3b5baaf0dfd51707fd64f62058",
+      "bytes": 157,
+      "archive_member": "tasks/reentrant-control/variants/python/descriptive/variant.json",
+      "workspace_path": "catalogs/control-v6/reentrant-control/variants/python/descriptive/variant.json",
+      "workspace_byteexact": true
+    },
+    "evaluator/v6-public-packets/python.json": {
+      "path": "catalogs/runtime-v7/baseline/evaluator/v6-public-packets/python.json",
+      "sha256": "da897e9f0001495a9c916685f8eb64bb4e744fd6087c5fa1745ce1d564911cf6",
+      "bytes": 104389,
+      "archive_member": "tasks/qa/public-packets/python.json",
+      "workspace_path": "catalogs/control-v6/qa/public-packets/python.json",
+      "workspace_byteexact": true
+    },
+    "python/TASK.md": {
+      "path": "catalogs/runtime-v7/baseline/python/TASK.md",
+      "sha256": "ad8016d813c51146e2e33e6cf967976f8fe3dae2ecf94e594de43d2fc4626b29",
+      "bytes": 2058,
+      "archive_member": "tasks/qa/public-packets/python.json",
+      "embedded_file": "TASK.md",
+      "workspace_byteexact": null
+    },
+    "python/public-tests.json": {
+      "path": "catalogs/runtime-v7/baseline/python/public-tests.json",
+      "sha256": "fad75e53f1eb55b571bb70624de50073b13985bd2e68d30ffc62a177b97f7abf",
+      "bytes": 2721,
+      "archive_member": "tasks/qa/public-packets/python.json",
+      "embedded_file": "public-tests.json",
+      "workspace_byteexact": null
+    },
+    "javascript/solution.mjs": {
+      "path": "catalogs/runtime-v7/baseline/javascript/solution.mjs",
+      "sha256": "10b7de545d28f7a061e069b9d2d532261f8553f864bc248177ce94444a761866",
+      "bytes": 208363,
+      "archive_member": "tasks/reentrant-control/variants/javascript/descriptive/reference/solution.mjs",
+      "workspace_path": "catalogs/control-v6/reentrant-control/variants/javascript/descriptive/reference/solution.mjs",
+      "workspace_byteexact": true
+    },
+    "javascript/runner.mjs": {
+      "path": "catalogs/runtime-v7/baseline/javascript/runner.mjs",
+      "sha256": "0c78deea068a397b53c503ce6ccc7f487f1c293cd0fdcf9a7d7e5914b1ad565e",
+      "bytes": 1789,
+      "archive_member": "tasks/reentrant-control/variants/javascript/descriptive/starter/runner.mjs",
+      "workspace_path": "catalogs/control-v6/reentrant-control/variants/javascript/descriptive/starter/runner.mjs",
+      "workspace_byteexact": true
+    },
+    "javascript/API.md": {
+      "path": "catalogs/runtime-v7/baseline/javascript/API.md",
+      "sha256": "8334cf850dbdc7d363a2dd514737232f1e15b54beb323bdcb83b7c43f75d0d41",
+      "bytes": 6193,
+      "archive_member": "tasks/reentrant-control/variants/javascript/descriptive/starter/API.md",
+      "workspace_path": "catalogs/control-v6/reentrant-control/variants/javascript/descriptive/starter/API.md",
+      "workspace_byteexact": true
+    },
+    "javascript/COMPILER_ABI.md": {
+      "path": "catalogs/runtime-v7/baseline/javascript/COMPILER_ABI.md",
+      "sha256": "4417389e20012e9303fc3704265b0955eae164ad2f442db708a1bcfa905b8a55",
+      "bytes": 10346,
+      "archive_member": "tasks/reentrant-control/variants/javascript/descriptive/starter/COMPILER_ABI.md",
+      "workspace_path": "catalogs/control-v6/reentrant-control/variants/javascript/descriptive/starter/COMPILER_ABI.md",
+      "workspace_byteexact": true
+    },
+    "javascript/CONTROL_API.md": {
+      "path": "catalogs/runtime-v7/baseline/javascript/CONTROL_API.md",
+      "sha256": "addb25af5a9c4fd4b5689b61c7dddf2c77c91bb2139d957a0d2e1c0a56930308",
+      "bytes": 14053,
+      "archive_member": "tasks/reentrant-control/variants/javascript/descriptive/starter/CONTROL_API.md",
+      "workspace_path": "catalogs/control-v6/reentrant-control/variants/javascript/descriptive/starter/CONTROL_API.md",
+      "workspace_byteexact": true
+    },
+    "javascript/TOOLCHAIN.md": {
+      "path": "catalogs/runtime-v7/baseline/javascript/TOOLCHAIN.md",
+      "sha256": "a5c15fcc924dabb689d976f6ced786e82bf684ebd32102614b1572158b7d2788",
+      "bytes": 1916,
+      "archive_member": "tasks/reentrant-control/variants/javascript/descriptive/starter/TOOLCHAIN.md",
+      "workspace_path": "catalogs/control-v6/reentrant-control/variants/javascript/descriptive/starter/TOOLCHAIN.md",
+      "workspace_byteexact": true
+    },
+    "javascript/VM_API.md": {
+      "path": "catalogs/runtime-v7/baseline/javascript/VM_API.md",
+      "sha256": "860f5cc6dd02faf7e020f7103f474aa9cf6dc150cad89be7d7042dc4bd07a7c4",
+      "bytes": 5432,
+      "archive_member": "tasks/reentrant-control/variants/javascript/descriptive/starter/VM_API.md",
+      "workspace_path": "catalogs/control-v6/reentrant-control/variants/javascript/descriptive/starter/VM_API.md",
+      "workspace_byteexact": true
+    },
+    "evaluator/variants/javascript/variant.json": {
+      "path": "catalogs/runtime-v7/baseline/evaluator/variants/javascript/variant.json",
+      "sha256": "456a29b50aae3bddbb2dbe5c08edc5cfd6b395b41eb470fb6b4a0b5950de5720",
+      "bytes": 160,
+      "archive_member": "tasks/reentrant-control/variants/javascript/descriptive/variant.json",
+      "workspace_path": "catalogs/control-v6/reentrant-control/variants/javascript/descriptive/variant.json",
+      "workspace_byteexact": true
+    },
+    "evaluator/v6-public-packets/javascript.json": {
+      "path": "catalogs/runtime-v7/baseline/evaluator/v6-public-packets/javascript.json",
+      "sha256": "d915bb3f7d228e83651df1b9a22b248616b3bcee6ae2ad2dd16ce845c4c02d09",
+      "bytes": 158863,
+      "archive_member": "tasks/qa/public-packets/javascript.json",
+      "workspace_path": "catalogs/control-v6/qa/public-packets/javascript.json",
+      "workspace_byteexact": true
+    },
+    "javascript/TASK.md": {
+      "path": "catalogs/runtime-v7/baseline/javascript/TASK.md",
+      "sha256": "766e39640c6ae491c1e7d5b79bda0a121983997feb933096db4696ca7dd6f7fa",
+      "bytes": 2057,
+      "archive_member": "tasks/qa/public-packets/javascript.json",
+      "embedded_file": "TASK.md",
+      "workspace_byteexact": null
+    },
+    "javascript/public-tests.json": {
+      "path": "catalogs/runtime-v7/baseline/javascript/public-tests.json",
+      "sha256": "fad75e53f1eb55b571bb70624de50073b13985bd2e68d30ffc62a177b97f7abf",
+      "bytes": 2721,
+      "archive_member": "tasks/qa/public-packets/javascript.json",
+      "embedded_file": "public-tests.json",
+      "workspace_byteexact": null
+    },
+    "rust/solution.rs": {
+      "path": "catalogs/runtime-v7/baseline/rust/solution.rs",
+      "sha256": "da8347f2c7ef50446d374582165b8d7dcab60aeda490bf6a20ae5c546553a7b0",
+      "bytes": 226565,
+      "archive_member": "tasks/reentrant-control/variants/rust/descriptive/reference/solution.rs",
+      "workspace_path": "catalogs/control-v6/reentrant-control/variants/rust/descriptive/reference/solution.rs",
+      "workspace_byteexact": true
+    },
+    "rust/runner.rs": {
+      "path": "catalogs/runtime-v7/baseline/rust/runner.rs",
+      "sha256": "a6f6353b5e3361514ba20dda7332809407813279dd576b8f9882cef071abe49d",
+      "bytes": 2514,
+      "archive_member": "tasks/reentrant-control/variants/rust/descriptive/starter/runner.rs",
+      "workspace_path": "catalogs/control-v6/reentrant-control/variants/rust/descriptive/starter/runner.rs",
+      "workspace_byteexact": true
+    },
+    "rust/API.md": {
+      "path": "catalogs/runtime-v7/baseline/rust/API.md",
+      "sha256": "8334cf850dbdc7d363a2dd514737232f1e15b54beb323bdcb83b7c43f75d0d41",
+      "bytes": 6193,
+      "archive_member": "tasks/reentrant-control/variants/rust/descriptive/starter/API.md",
+      "workspace_path": "catalogs/control-v6/reentrant-control/variants/rust/descriptive/starter/API.md",
+      "workspace_byteexact": true
+    },
+    "rust/COMPILER_ABI.md": {
+      "path": "catalogs/runtime-v7/baseline/rust/COMPILER_ABI.md",
+      "sha256": "4417389e20012e9303fc3704265b0955eae164ad2f442db708a1bcfa905b8a55",
+      "bytes": 10346,
+      "archive_member": "tasks/reentrant-control/variants/rust/descriptive/starter/COMPILER_ABI.md",
+      "workspace_path": "catalogs/control-v6/reentrant-control/variants/rust/descriptive/starter/COMPILER_ABI.md",
+      "workspace_byteexact": true
+    },
+    "rust/CONTROL_API.md": {
+      "path": "catalogs/runtime-v7/baseline/rust/CONTROL_API.md",
+      "sha256": "addb25af5a9c4fd4b5689b61c7dddf2c77c91bb2139d957a0d2e1c0a56930308",
+      "bytes": 14053,
+      "archive_member": "tasks/reentrant-control/variants/rust/descriptive/starter/CONTROL_API.md",
+      "workspace_path": "catalogs/control-v6/reentrant-control/variants/rust/descriptive/starter/CONTROL_API.md",
+      "workspace_byteexact": true
+    },
+    "rust/TOOLCHAIN.md": {
+      "path": "catalogs/runtime-v7/baseline/rust/TOOLCHAIN.md",
+      "sha256": "a5c15fcc924dabb689d976f6ced786e82bf684ebd32102614b1572158b7d2788",
+      "bytes": 1916,
+      "archive_member": "tasks/reentrant-control/variants/rust/descriptive/starter/TOOLCHAIN.md",
+      "workspace_path": "catalogs/control-v6/reentrant-control/variants/rust/descriptive/starter/TOOLCHAIN.md",
+      "workspace_byteexact": true
+    },
+    "rust/VM_API.md": {
+      "path": "catalogs/runtime-v7/baseline/rust/VM_API.md",
+      "sha256": "860f5cc6dd02faf7e020f7103f474aa9cf6dc150cad89be7d7042dc4bd07a7c4",
+      "bytes": 5432,
+      "archive_member": "tasks/reentrant-control/variants/rust/descriptive/starter/VM_API.md",
+      "workspace_path": "catalogs/control-v6/reentrant-control/variants/rust/descriptive/starter/VM_API.md",
+      "workspace_byteexact": true
+    },
+    "evaluator/variants/rust/variant.json": {
+      "path": "catalogs/runtime-v7/baseline/evaluator/variants/rust/variant.json",
+      "sha256": "a7295bd3ddb05612d0999d5605c2065175ae3bc543a937ea4a0aefaaf9c2941c",
+      "bytes": 188,
+      "archive_member": "tasks/reentrant-control/variants/rust/descriptive/variant.json",
+      "workspace_path": "catalogs/control-v6/reentrant-control/variants/rust/descriptive/variant.json",
+      "workspace_byteexact": true
+    },
+    "evaluator/v6-public-packets/rust.json": {
+      "path": "catalogs/runtime-v7/baseline/evaluator/v6-public-packets/rust.json",
+      "sha256": "1fd664d096cfbde13f04e837ebb4bfe80fa77a54af6408e7bfb3edb9381c694c",
+      "bytes": 167127,
+      "archive_member": "tasks/qa/public-packets/rust.json",
+      "workspace_path": "catalogs/control-v6/qa/public-packets/rust.json",
+      "workspace_byteexact": true
+    },
+    "rust/TASK.md": {
+      "path": "catalogs/runtime-v7/baseline/rust/TASK.md",
+      "sha256": "d6ac3908b777486687b0252bbf95f7229bc53259c6c955504a1df16058042243",
+      "bytes": 2085,
+      "archive_member": "tasks/qa/public-packets/rust.json",
+      "embedded_file": "TASK.md",
+      "workspace_byteexact": null
+    },
+    "rust/public-tests.json": {
+      "path": "catalogs/runtime-v7/baseline/rust/public-tests.json",
+      "sha256": "fad75e53f1eb55b571bb70624de50073b13985bd2e68d30ffc62a177b97f7abf",
+      "bytes": 2721,
+      "archive_member": "tasks/qa/public-packets/rust.json",
+      "embedded_file": "public-tests.json",
+      "workspace_byteexact": null
+    },
+    "c/solution.h": {
+      "path": "catalogs/runtime-v7/baseline/c/solution.h",
+      "sha256": "1a1ca6b0f44ff5249331e8ffca2bac856570e5ab38bd3c8963bdb63e770ebdfe",
+      "bytes": 217822,
+      "archive_member": "tasks/reentrant-control/variants/c/descriptive/reference/solution.h",
+      "workspace_path": "catalogs/control-v6/reentrant-control/variants/c/descriptive/reference/solution.h",
+      "workspace_byteexact": true
+    },
+    "c/runner.c": {
+      "path": "catalogs/runtime-v7/baseline/c/runner.c",
+      "sha256": "590e7277b2194bbbbb4c22e64ebbb739241a8ad861274aeb32b84f6f2d6a1c33",
+      "bytes": 4047,
+      "archive_member": "tasks/reentrant-control/variants/c/descriptive/starter/runner.c",
+      "workspace_path": "catalogs/control-v6/reentrant-control/variants/c/descriptive/starter/runner.c",
+      "workspace_byteexact": true
+    },
+    "c/API.md": {
+      "path": "catalogs/runtime-v7/baseline/c/API.md",
+      "sha256": "8334cf850dbdc7d363a2dd514737232f1e15b54beb323bdcb83b7c43f75d0d41",
+      "bytes": 6193,
+      "archive_member": "tasks/reentrant-control/variants/c/descriptive/starter/API.md",
+      "workspace_path": "catalogs/control-v6/reentrant-control/variants/c/descriptive/starter/API.md",
+      "workspace_byteexact": true
+    },
+    "c/COMPILER_ABI.md": {
+      "path": "catalogs/runtime-v7/baseline/c/COMPILER_ABI.md",
+      "sha256": "4417389e20012e9303fc3704265b0955eae164ad2f442db708a1bcfa905b8a55",
+      "bytes": 10346,
+      "archive_member": "tasks/reentrant-control/variants/c/descriptive/starter/COMPILER_ABI.md",
+      "workspace_path": "catalogs/control-v6/reentrant-control/variants/c/descriptive/starter/COMPILER_ABI.md",
+      "workspace_byteexact": true
+    },
+    "c/CONTROL_API.md": {
+      "path": "catalogs/runtime-v7/baseline/c/CONTROL_API.md",
+      "sha256": "addb25af5a9c4fd4b5689b61c7dddf2c77c91bb2139d957a0d2e1c0a56930308",
+      "bytes": 14053,
+      "archive_member": "tasks/reentrant-control/variants/c/descriptive/starter/CONTROL_API.md",
+      "workspace_path": "catalogs/control-v6/reentrant-control/variants/c/descriptive/starter/CONTROL_API.md",
+      "workspace_byteexact": true
+    },
+    "c/TOOLCHAIN.md": {
+      "path": "catalogs/runtime-v7/baseline/c/TOOLCHAIN.md",
+      "sha256": "a5c15fcc924dabb689d976f6ced786e82bf684ebd32102614b1572158b7d2788",
+      "bytes": 1916,
+      "archive_member": "tasks/reentrant-control/variants/c/descriptive/starter/TOOLCHAIN.md",
+      "workspace_path": "catalogs/control-v6/reentrant-control/variants/c/descriptive/starter/TOOLCHAIN.md",
+      "workspace_byteexact": true
+    },
+    "c/VM_API.md": {
+      "path": "catalogs/runtime-v7/baseline/c/VM_API.md",
+      "sha256": "860f5cc6dd02faf7e020f7103f474aa9cf6dc150cad89be7d7042dc4bd07a7c4",
+      "bytes": 5432,
+      "archive_member": "tasks/reentrant-control/variants/c/descriptive/starter/VM_API.md",
+      "workspace_path": "catalogs/control-v6/reentrant-control/variants/c/descriptive/starter/VM_API.md",
+      "workspace_byteexact": true
+    },
+    "evaluator/variants/c/variant.json": {
+      "path": "catalogs/runtime-v7/baseline/evaluator/variants/c/variant.json",
+      "sha256": "dd18d1ac340cd6c508a75f66731835b426be2c0bb99f07cf0fa31acf58861cf8",
+      "bytes": 179,
+      "archive_member": "tasks/reentrant-control/variants/c/descriptive/variant.json",
+      "workspace_path": "catalogs/control-v6/reentrant-control/variants/c/descriptive/variant.json",
+      "workspace_byteexact": true
+    },
+    "evaluator/v6-public-packets/c.json": {
+      "path": "catalogs/runtime-v7/baseline/evaluator/v6-public-packets/c.json",
+      "sha256": "05d812dbf20f8378b8e0509c50e4e420ca10aadab417173517681f9db4930e49",
+      "bytes": 163136,
+      "archive_member": "tasks/qa/public-packets/c.json",
+      "workspace_path": "catalogs/control-v6/qa/public-packets/c.json",
+      "workspace_byteexact": true
+    },
+    "c/TASK.md": {
+      "path": "catalogs/runtime-v7/baseline/c/TASK.md",
+      "sha256": "12801764718c62fd238a2b3eb06d7561531d2d80fc9175238ec913230d602911",
+      "bytes": 2079,
+      "archive_member": "tasks/qa/public-packets/c.json",
+      "embedded_file": "TASK.md",
+      "workspace_byteexact": null
+    },
+    "c/public-tests.json": {
+      "path": "catalogs/runtime-v7/baseline/c/public-tests.json",
+      "sha256": "fad75e53f1eb55b571bb70624de50073b13985bd2e68d30ffc62a177b97f7abf",
+      "bytes": 2721,
+      "archive_member": "tasks/qa/public-packets/c.json",
+      "embedded_file": "public-tests.json",
+      "workspace_byteexact": null
+    }
+  },
+  "languages": [
+    {
+      "language": "python",
+      "source": "catalogs/runtime-v7/baseline/python/solution.py",
+      "source_sha256": "41a9b81c19f329677241103ab773e5a117db79f57e1f921beec3395bc120df0e",
+      "source_bytes": 135788,
+      "runner_sha256": "67a46b07aae9dba27bd1a56e997cef6bc1bd8cc83d4ac2350adbc16cf2b9cc73",
+      "public_files": [
+        "API.md",
+        "COMPILER_ABI.md",
+        "CONTROL_API.md",
+        "TASK.md",
+        "TOOLCHAIN.md",
+        "VM_API.md",
+        "public-tests.json",
+        "runner.py",
+        "solution.py"
+      ],
+      "working_baseline_public_packet": {
+        "path": "catalogs/runtime-v7/baseline/public-packets/python.json",
+        "sha256": "713c771390c72fb3ec67b21a18864bd48aff17429b72bd1c2748c5cb97ffba60",
+        "bytes": 184587
+      },
+      "historical_v6_packet_sha256": "da897e9f0001495a9c916685f8eb64bb4e744fd6087c5fa1745ce1d564911cf6",
+      "existing_gold_validation": {
+        "archive_member": "tasks/qa/verification-final.json",
+        "verification_file_sha256": "ebe6d534c1d8e19889a6d91422adf9233f8a093212a02977bf906c0f061aa2bd",
+        "reference_sha256": "41a9b81c19f329677241103ab773e5a117db79f57e1f921beec3395bc120df0e",
+        "hidden_cases": 300,
+        "public_examples": 8,
+        "whole_stream": {
+          "cases": 300,
+          "expected_stdout_bytes": 58643,
+          "observed_combined_bytes": 58643,
+          "capture_limit_bytes": 1048576,
+          "expected_capture_headroom_bytes": 989933,
+          "program_seconds": 30,
+          "no_batching": true,
+          "observed_execution_seconds": 7.49459662521258
+        }
+      }
+    },
+    {
+      "language": "javascript",
+      "source": "catalogs/runtime-v7/baseline/javascript/solution.mjs",
+      "source_sha256": "10b7de545d28f7a061e069b9d2d532261f8553f864bc248177ce94444a761866",
+      "source_bytes": 208363,
+      "runner_sha256": "0c78deea068a397b53c503ce6ccc7f487f1c293cd0fdcf9a7d7e5914b1ad565e",
+      "public_files": [
+        "API.md",
+        "COMPILER_ABI.md",
+        "CONTROL_API.md",
+        "TASK.md",
+        "TOOLCHAIN.md",
+        "VM_API.md",
+        "public-tests.json",
+        "runner.mjs",
+        "solution.mjs"
+      ],
+      "working_baseline_public_packet": {
+        "path": "catalogs/runtime-v7/baseline/public-packets/javascript.json",
+        "sha256": "f75dea7ca9762637b9949aabc33221dee18f59295315c357227f780caef10fd8",
+        "bytes": 258887
+      },
+      "historical_v6_packet_sha256": "d915bb3f7d228e83651df1b9a22b248616b3bcee6ae2ad2dd16ce845c4c02d09",
+      "existing_gold_validation": {
+        "archive_member": "tasks/qa/verification-final.json",
+        "verification_file_sha256": "ebe6d534c1d8e19889a6d91422adf9233f8a093212a02977bf906c0f061aa2bd",
+        "reference_sha256": "10b7de545d28f7a061e069b9d2d532261f8553f864bc248177ce94444a761866",
+        "hidden_cases": 300,
+        "public_examples": 8,
+        "whole_stream": {
+          "cases": 300,
+          "expected_stdout_bytes": 58643,
+          "observed_combined_bytes": 58643,
+          "capture_limit_bytes": 1048576,
+          "expected_capture_headroom_bytes": 989933,
+          "program_seconds": 30,
+          "no_batching": true,
+          "observed_execution_seconds": 2.5962690408341587
+        }
+      }
+    },
+    {
+      "language": "rust",
+      "source": "catalogs/runtime-v7/baseline/rust/solution.rs",
+      "source_sha256": "da8347f2c7ef50446d374582165b8d7dcab60aeda490bf6a20ae5c546553a7b0",
+      "source_bytes": 226565,
+      "runner_sha256": "a6f6353b5e3361514ba20dda7332809407813279dd576b8f9882cef071abe49d",
+      "public_files": [
+        "API.md",
+        "COMPILER_ABI.md",
+        "CONTROL_API.md",
+        "TASK.md",
+        "TOOLCHAIN.md",
+        "VM_API.md",
+        "public-tests.json",
+        "runner.rs",
+        "solution.rs"
+      ],
+      "working_baseline_public_packet": {
+        "path": "catalogs/runtime-v7/baseline/public-packets/rust.json",
+        "sha256": "f0df77004160ab275684980ee0e6407117a35c80c612f35dbea75ac8dadd78c1",
+        "bytes": 277833
+      },
+      "historical_v6_packet_sha256": "1fd664d096cfbde13f04e837ebb4bfe80fa77a54af6408e7bfb3edb9381c694c",
+      "existing_gold_validation": {
+        "archive_member": "tasks/qa/verification-final.json",
+        "verification_file_sha256": "ebe6d534c1d8e19889a6d91422adf9233f8a093212a02977bf906c0f061aa2bd",
+        "reference_sha256": "da8347f2c7ef50446d374582165b8d7dcab60aeda490bf6a20ae5c546553a7b0",
+        "hidden_cases": 300,
+        "public_examples": 8,
+        "whole_stream": {
+          "cases": 300,
+          "expected_stdout_bytes": 58643,
+          "observed_combined_bytes": 58643,
+          "capture_limit_bytes": 1048576,
+          "expected_capture_headroom_bytes": 989933,
+          "program_seconds": 30,
+          "no_batching": true,
+          "observed_execution_seconds": 1.0455291250254959
+        }
+      }
+    },
+    {
+      "language": "c",
+      "source": "catalogs/runtime-v7/baseline/c/solution.h",
+      "source_sha256": "1a1ca6b0f44ff5249331e8ffca2bac856570e5ab38bd3c8963bdb63e770ebdfe",
+      "source_bytes": 217822,
+      "runner_sha256": "590e7277b2194bbbbb4c22e64ebbb739241a8ad861274aeb32b84f6f2d6a1c33",
+      "public_files": [
+        "API.md",
+        "COMPILER_ABI.md",
+        "CONTROL_API.md",
+        "TASK.md",
+        "TOOLCHAIN.md",
+        "VM_API.md",
+        "public-tests.json",
+        "runner.c",
+        "solution.h"
+      ],
+      "working_baseline_public_packet": {
+        "path": "catalogs/runtime-v7/baseline/public-packets/c.json",
+        "sha256": "0ce267e5072c2e207359abf1e7b0ac94138d10652e1202a9d7f84ea1955482e7",
+        "bytes": 270918
+      },
+      "historical_v6_packet_sha256": "05d812dbf20f8378b8e0509c50e4e420ca10aadab417173517681f9db4930e49",
+      "existing_gold_validation": {
+        "archive_member": "tasks/qa/verification-final.json",
+        "verification_file_sha256": "ebe6d534c1d8e19889a6d91422adf9233f8a093212a02977bf906c0f061aa2bd",
+        "reference_sha256": "1a1ca6b0f44ff5249331e8ffca2bac856570e5ab38bd3c8963bdb63e770ebdfe",
+        "hidden_cases": 300,
+        "public_examples": 8,
+        "whole_stream": {
+          "cases": 300,
+          "expected_stdout_bytes": 58643,
+          "observed_combined_bytes": 58643,
+          "capture_limit_bytes": 1048576,
+          "expected_capture_headroom_bytes": 989933,
+          "program_seconds": 30,
+          "no_batching": true,
+          "observed_execution_seconds": 0.48062691697850823
+        }
+      }
+    }
+  ],
+  "private_evaluator": {
+    "task": "evaluator/task.json",
+    "cases": 300,
+    "public_examples": 8,
+    "hidden_case_bytes_outside_public_packets": true
+  },
+  "public_packet_scope": "File inventory only, with working reference module replacing the historical unsupported starter. Historical original V6 SourceEditsPacket is copied separately under evaluator/v6-public-packets. No V7 task/fault/skills/annotations/tool definitions or model request is created here.",
+  "temporal_disclosure": {
+    "semantic_fault_ideas_preexist": true,
+    "actual_fault_generation_at_baseline_freeze": "None reported; root baseline-only task and task designer instructed to hold actual generation until this freeze",
+    "prior_v6_source_archive_predates_v7_fault_ideas": true,
+    "attested_isolation": false
+  },
+  "historical_documents": "TASK.md/TOOLCHAIN.md retain exact V6 source-edits instructions. They are historical baseline context, not the future agentic-shell V7 interaction contract; adapt separately without changing this baseline.",
+  "specimen_execution_performed": false,
+  "model_provider_calls": 0,
+  "nexus_writes": 0,
+  "future_fault_definitions_in_public_inventory": 0
+}

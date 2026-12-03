@@ -1,0 +1,16 @@
+{
+  "method": "Trusted direct source-AST semantics over named row environments/actual group lists, independent of target compiler. Inputs held before derivation;104/504 expectations held before first native fixture output read.30root+34separate-author hand results;128independentSQLitetotal-fragment comparisons. All504firstnative mathresults agree,87CARDINALITY. Shared-workspace procedural author separation, not formal proof or attestation.",
+  "oracle_source_sha256": "e111e842d236ed2e01cf7491d19b70b4c2e5b21e9f21224ade028a103e0c62a3",
+  "answers_sha256": "fc52fb2ed99bd5d6d7b413e207575d8eb04813ae32eb26ced36b9bb9947999b1",
+  "input_hold_sha256": "f0e1859c77d58669a7e7b47ff0480e07046b51d67431438cc4b4f643e2f1d61d",
+  "manual_hold_sha256": "8299f05bf217d402d90822e5e2423879ae75cd6b81ea6e979a6699337096ba5d",
+  "source_audit_hold_sha256": "24785a4e6071d8bfb8aa5460c3d657aa1ec6cae96a0a369b0063fb665a773c5d",
+  "checker_audit_hold_sha256": "eaf4985d27aba59e711eb3267e7e2767490f11584b98b6914da258e1f75f0f3d",
+  "native_source_sha256": "2f5371831bde408e50797748b53809c062ebd2e4640d13a483ca63177ec41a4d",
+  "native_hold_sha256": "a691e845d1647f525d23896dd2f74c5fdcb3c2fbbfeee6d4e46f8e97a1f87725",
+  "runtime_hold_sha256": "0b4b16e317a9898f590f72f49d2b9b804e3fe00f6c05fd9e2f1e005030ad8693",
+  "production_hold_sha256": "778a96de7f3e5667817d74a619193378bca03f5c870525dd5e3374b9f9343ab6",
+  "checker_sha256": "305feffeab4d0d89da379e2cb2642d69af6979446812dc15115eae1b00593030",
+  "eligibility_sha256": "70abc0cabdffd8e86bcf7744c4c2d2852e36843840322fea20db269eb80552aa",
+  "primary_calls_at_publication": 0
+}

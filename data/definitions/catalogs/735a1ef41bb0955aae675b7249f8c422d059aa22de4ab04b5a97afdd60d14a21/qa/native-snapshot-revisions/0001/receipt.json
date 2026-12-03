@@ -1,0 +1,26 @@
+{
+  "reason": "Independent precall valid internal-ASCII-CR mode4 audit exposed C fixed-runner exit139; R2 preserves rawIR while retaining old-mode preprocessing. Previous runner/native metadata retained; no implementing-model score changed.",
+  "changed": [
+    {
+      "target": "native/c/runner.c",
+      "previous_sha256": "afbb0cc08c16214820bd4013b56625aac9d45bbb8238ca38e98cbe0decc91c9d",
+      "revised_sha256": "590e7277b2194bbbbb4c22e64ebbb739241a8ad861274aeb32b84f6f2d6a1c33"
+    },
+    {
+      "target": "native-provenance.json",
+      "previous_sha256": "c4dd6478dd32a2fd3cc8dc630c71d2e7ec8acdd8e68f57bd418536f66adac171",
+      "revised_sha256": "67a8d4b8c858bed55db45cfb2b65902adb64fbaba170e1ce9b70cec8046c26d7"
+    },
+    {
+      "target": "native-output-hashes.json",
+      "previous_sha256": "7f62f8f669839f8b2d9f69aa50fbc9f4d9721ee5d95591c74a7777e9962488e1",
+      "revised_sha256": "945a469b07dcde094789f48c002a285bbc365d23cbfc139774ad4521a2c74eab"
+    },
+    {
+      "target": "native-author.py",
+      "previous_sha256": "9ba4c36a2c05980db307f91ea42e5c6e0217b01a2aa58a039de0075453f2be3b",
+      "revised_sha256": "ec004acb55b881a4644b4eda9eb49036821d42244922dbd13a48c3b1765ceb75"
+    }
+  ],
+  "scope": "Precall native/public input correction; previous manifest and every changed old input retained. No implementing-model result rescored."
+}

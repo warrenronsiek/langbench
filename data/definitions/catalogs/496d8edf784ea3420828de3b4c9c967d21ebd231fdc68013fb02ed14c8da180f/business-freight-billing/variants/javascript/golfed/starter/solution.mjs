@@ -1,0 +1,1 @@
+export function solve(s){let x=s.trim().split(/\s+/).map(Number),k=0,a=0,d=0;for(let i=6;i<x.length;i+=4){a+=x[i];d+=Math.ceil(x[i+1]*x[i+2]*x[i+3]/5);}k=Math.ceil(Math.max(a,d)/1000);let b=Math.max(x[2],k*x[1]),f=Math.floor((2*b*x[3]+10000)/20000),t=b+f+x[4];return [k,b,f,t,Math.max(0,t-x[5]),Math.max(0,x[5]-t)].join(" ")}

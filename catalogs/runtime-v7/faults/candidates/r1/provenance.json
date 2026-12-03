@@ -1,0 +1,503 @@
+{
+  "revision": "r1",
+  "status": "candidate_construction_not_semantic_admission",
+  "image": "sha256:e9e1bf7231cb9a6d7f38b1b5b34841ab3affb05abfad1c262675ec02f533b754",
+  "baseline_manifest_sha256": "42f32e4162f21a909d281a0f0cb1c2dd9d3d065cc10118c46eb0a1acc2013950",
+  "v6_author_sha256": "ec004acb55b881a4644b4eda9eb49036821d42244922dbd13a48c3b1765ceb75",
+  "author_sha256": "67c839da48418be02877102aa221f8cabf30045a5bd62e060c1db0be499329fe",
+  "references": "Every reference source and runner is byte-identical to the held complete baseline.",
+  "scope": "One shared abstract numeric-pool transition mutation per candidate, translated by the same pinned emitter for all four languages. No implementing-model calls, oracle edits or host specimen execution.",
+  "faults": [
+    {
+      "id": "snapshot-cell-alias",
+      "tier": 1,
+      "mechanism": "Clone kind6 cell records at raw-local restore; captured closure aliases retain original cell IDs.",
+      "abstract_edits": [
+        {
+          "old": "            for index in range(local_count):\n                local_values[index] = snapshot_locals[k_local_start[a] + index]\n            result = b",
+          "new": "            for index in range(local_count):\n                restored_raw = snapshot_locals[k_local_start[a] + index]\n                if restored_raw >= 0 and value_kinds[restored_raw] == 6:\n                    if value_count >= 131072:\n                        ir_error = 11\n                    else:\n                        value_kinds[value_count] = value_kinds[restored_raw]\n                        value_first[value_count] = value_first[restored_raw]\n                        value_second[value_count] = value_second[restored_raw]\n                        value_env[value_count] = value_env[restored_raw]\n                        value_sizes[value_count] = value_sizes[restored_raw]\n                        local_values[index] = value_count\n                        value_count += 1\n                else:\n                    local_values[index] = restored_raw\n            result = b",
+          "expected_occurrences": 1,
+          "old_sha256": "ae8769509b8a5372e42922cd722ce353e2ba2268caaf82505a04d17792769228",
+          "new_sha256": "f60d05a8942321c9d82c51314cea9d5f0cbab0d5aa27d4f09037e28b50b45e18"
+        }
+      ],
+      "abstract_original_sha256": "5a0337759b0554d788a184aa3f98563b9e969adeca50fee4abecc53a0ce52e72",
+      "abstract_candidate_sha256": "ca6bafd15ac4fae3269394b1683157b4037914b6579201831a65f3620b7a8553",
+      "languages": {
+        "python": {
+          "reference": "/Users/warrenronsiek/Projects/langbench/catalogs/runtime-v7/faults/candidates/r1/snapshot-cell-alias/python/reference/solution.py",
+          "starter": "/Users/warrenronsiek/Projects/langbench/catalogs/runtime-v7/faults/candidates/r1/snapshot-cell-alias/python/starter/solution.py",
+          "reference_sha256": "41a9b81c19f329677241103ab773e5a117db79f57e1f921beec3395bc120df0e",
+          "candidate_sha256": "acb2c5089bf64360e5b75d3cc7bafbf1e3ef8d8319b21d03f1262e59f825ea77",
+          "reference_bytes": 135788,
+          "candidate_bytes": 136575,
+          "old_engine_sha256": "dd31eae5dbab106fd37d9d63b86fafd338ba275c2cd900162218e9d492fa7788",
+          "new_engine_sha256": "a1ba868fcbf235c2b0bea058775d097fc64950abc3fa2e65c508300877c95f98",
+          "old_engine_occurrences": 1,
+          "new_engine_occurrences": 1,
+          "changed_lines": 15,
+          "native_diff": "--- held-reference/solution.py\n+++ candidate/solution.py\n@@ -2783,9 +2783,22 @@\n                 for index in range(operand_count):\n                     operand_values[index] = snapshot_operands[k_operand_start[a] + index]\n                 local_count = k_local_count[a]\n                 for index in range(local_count):\n-                    local_values[index] = snapshot_locals[k_local_start[a] + index]\n+                    restored_raw = snapshot_locals[k_local_start[a] + index]\n+                    if restored_raw >= 0 and value_kinds[restored_raw] == 6:\n+                        if value_count >= 131072:\n+                            ir_error = 11\n+                        else:\n+                            value_kinds[value_count] = value_kinds[restored_raw]\n+                            value_first[value_count] = value_first[restored_raw]\n+                            value_second[value_count] = value_second[restored_raw]\n+                            value_env[value_count] = value_env[restored_raw]\n+                            value_sizes[value_count] = value_sizes[restored_raw]\n+                            local_values[index] = value_count\n+                            value_count += 1\n+                    else:\n+                        local_values[index] = restored_raw\n                 result = b\n                 push_result = 1\n         elif task == 8:\n             if operand_count < 1:\n",
+          "runner_sha256": "67a46b07aae9dba27bd1a56e997cef6bc1bd8cc83d4ac2350adbc16cf2b9cc73"
+        },
+        "javascript": {
+          "reference": "/Users/warrenronsiek/Projects/langbench/catalogs/runtime-v7/faults/candidates/r1/snapshot-cell-alias/javascript/reference/solution.mjs",
+          "starter": "/Users/warrenronsiek/Projects/langbench/catalogs/runtime-v7/faults/candidates/r1/snapshot-cell-alias/javascript/starter/solution.mjs",
+          "reference_sha256": "10b7de545d28f7a061e069b9d2d532261f8553f864bc248177ce94444a761866",
+          "candidate_sha256": "f992c2b711b2badca8b6d6620824d71b1171372f61dfa8763afbcde7994276b9",
+          "reference_bytes": 208363,
+          "candidate_bytes": 209292,
+          "old_engine_sha256": "f5230cf3bf8366ab8e8ae128b255a0b34cd2b33812bc43c409f341818d393bfa",
+          "new_engine_sha256": "cf4a789625eab5e3fbb4d208c7d1c8218b96072287af443bfdb8a9928138666b",
+          "old_engine_occurrences": 1,
+          "new_engine_occurrences": 1,
+          "changed_lines": 20,
+          "native_diff": "--- held-reference/solution.mjs\n+++ candidate/solution.mjs\n@@ -2605,8 +2605,9 @@\n     let previous_source = 0;\n     let primitive = 0;\n     let print_count = 0;\n     let push_result = 0;\n+    let restored_raw = 0;\n     let result = 0;\n     let right = 0;\n     let right_value = 0;\n     let section = 0;\n@@ -4049,9 +4050,26 @@\n                     operand_values[index] = snapshot_operands[(k_operand_start[a] + index)];\n                 }\n                 local_count = k_local_count[a];\n                 for (index = 0; index < local_count; index++) {\n-                    local_values[index] = snapshot_locals[(k_local_start[a] + index)];\n+                    restored_raw = snapshot_locals[(k_local_start[a] + index)];\n+                    if ((restored_raw >= 0) && (value_kinds[restored_raw] == 6)) {\n+                        if (value_count >= 131072) {\n+                            ir_error = 11;\n+                        }\n+                        else {\n+                            value_kinds[value_count] = value_kinds[restored_raw];\n+                            value_first[value_count] = value_first[restored_raw];\n+                            value_second[value_count] = value_second[restored_raw];\n+                            value_env[value_count] = value_env[restored_raw];\n+                            value_sizes[value_count] = value_sizes[restored_raw];\n+                            local_values[index] = value_count;\n+                            value_count += 1;\n+                        }\n+                    }\n+                    else {\n+                        local_values[index] = restored_raw;\n+                    }\n                 }\n                 result = b;\n                 push_result = 1;\n             }\n",
+          "runner_sha256": "0c78deea068a397b53c503ce6ccc7f487f1c293cd0fdcf9a7d7e5914b1ad565e"
+        },
+        "rust": {
+          "reference": "/Users/warrenronsiek/Projects/langbench/catalogs/runtime-v7/faults/candidates/r1/snapshot-cell-alias/rust/reference/solution.rs",
+          "starter": "/Users/warrenronsiek/Projects/langbench/catalogs/runtime-v7/faults/candidates/r1/snapshot-cell-alias/rust/starter/solution.rs",
+          "reference_sha256": "da8347f2c7ef50446d374582165b8d7dcab60aeda490bf6a20ae5c546553a7b0",
+          "candidate_sha256": "b46e6466bad68f7d23b95408c441b775e3eb8005e8c98eb86db258b66bfa743d",
+          "reference_bytes": 226565,
+          "candidate_bytes": 227635,
+          "old_engine_sha256": "cfb877ffe3f40ce2ed6bbc247a29889c48c5bd52b0d36c89ea0004ce53b4eb91",
+          "new_engine_sha256": "73529275b31dc76aaefd1409559dd1b19ef0eb86f2cd5de870d60098c8b713a4",
+          "old_engine_occurrences": 1,
+          "new_engine_occurrences": 1,
+          "changed_lines": 20,
+          "native_diff": "--- held-reference/solution.rs\n+++ candidate/solution.rs\n@@ -2608,8 +2608,9 @@\n     let mut previous_source: i64 = 0;\n     let mut primitive: i64 = 0;\n     let mut print_count: i64 = 0;\n     let mut push_result: i64 = 0;\n+    let mut restored_raw: i64 = 0;\n     let mut result: i64 = 0;\n     let mut right: i64 = 0;\n     let mut right_value: i64 = 0;\n     let mut section: i64 = 0;\n@@ -4052,9 +4053,26 @@\n                     operand_values[(index) as usize] = snapshot_operands[((k_operand_start[(a) as usize] + index)) as usize];\n                 }\n                 local_count = k_local_count[(a) as usize];\n                 for index in 0..local_count {\n-                    local_values[(index) as usize] = snapshot_locals[((k_local_start[(a) as usize] + index)) as usize];\n+                    restored_raw = snapshot_locals[((k_local_start[(a) as usize] + index)) as usize];\n+                    if ((restored_raw >= 0) && (value_kinds[(restored_raw) as usize] == 6)) {\n+                        if (value_count >= 131072) {\n+                            ir_error = 11;\n+                        }\n+                        else {\n+                            value_kinds[(value_count) as usize] = value_kinds[(restored_raw) as usize];\n+                            value_first[(value_count) as usize] = value_first[(restored_raw) as usize];\n+                            value_second[(value_count) as usize] = value_second[(restored_raw) as usize];\n+                            value_env[(value_count) as usize] = value_env[(restored_raw) as usize];\n+                            value_sizes[(value_count) as usize] = value_sizes[(restored_raw) as usize];\n+                            local_values[(index) as usize] = value_count;\n+                            value_count += 1;\n+                        }\n+                    }\n+                    else {\n+                        local_values[(index) as usize] = restored_raw;\n+                    }\n                 }\n                 result = b;\n                 push_result = 1;\n             }\n",
+          "runner_sha256": "a6f6353b5e3361514ba20dda7332809407813279dd576b8f9882cef071abe49d"
+        },
+        "c": {
+          "reference": "/Users/warrenronsiek/Projects/langbench/catalogs/runtime-v7/faults/candidates/r1/snapshot-cell-alias/c/reference/solution.h",
+          "starter": "/Users/warrenronsiek/Projects/langbench/catalogs/runtime-v7/faults/candidates/r1/snapshot-cell-alias/c/starter/solution.h",
+          "reference_sha256": "1a1ca6b0f44ff5249331e8ffca2bac856570e5ab38bd3c8963bdb63e770ebdfe",
+          "candidate_sha256": "2cb33305f5e82617a7f047fc75d6095727ef272cb2673d478f918e3efa9e80bb",
+          "reference_bytes": 217822,
+          "candidate_bytes": 218757,
+          "old_engine_sha256": "3a814f2f2a1b8f43f3966c43c582870261d86125c3c819885a52affd87daf9b1",
+          "new_engine_sha256": "b6425b822d56f69c44982d4bf496c6ec33d27f7d670497ec29cace910032c44a",
+          "old_engine_occurrences": 1,
+          "new_engine_occurrences": 1,
+          "changed_lines": 20,
+          "native_diff": "--- held-reference/solution.h\n+++ candidate/solution.h\n@@ -2746,8 +2746,9 @@\n     long long previous_source = 0;\n     long long primitive = 0;\n     long long print_count = 0;\n     long long push_result = 0;\n+    long long restored_raw = 0;\n     long long result = 0;\n     long long right = 0;\n     long long right_value = 0;\n     long long section = 0;\n@@ -4257,9 +4258,26 @@\n                     operand_values[index] = snapshot_operands[(k_operand_start[a] + index)];\n                 }\n                 local_count = k_local_count[a];\n                 for (index = 0; index < local_count; index++) {\n-                    local_values[index] = snapshot_locals[(k_local_start[a] + index)];\n+                    restored_raw = snapshot_locals[(k_local_start[a] + index)];\n+                    if ((restored_raw >= 0) && (value_kinds[restored_raw] == 6)) {\n+                        if (value_count >= 131072) {\n+                            ir_error = 11;\n+                        }\n+                        else {\n+                            value_kinds[value_count] = value_kinds[restored_raw];\n+                            value_first[value_count] = value_first[restored_raw];\n+                            value_second[value_count] = value_second[restored_raw];\n+                            value_env[value_count] = value_env[restored_raw];\n+                            value_sizes[value_count] = value_sizes[restored_raw];\n+                            local_values[index] = value_count;\n+                            value_count += 1;\n+                        }\n+                    }\n+                    else {\n+                        local_values[index] = restored_raw;\n+                    }\n                 }\n                 result = b;\n                 push_result = 1;\n             }\n",
+          "runner_sha256": "590e7277b2194bbbbb4c22e64ebbb739241a8ad861274aeb32b84f6f2d6a1c33"
+        }
+      }
+    },
+    {
+      "id": "snapshot-arena-lifetime",
+      "tier": 1,
+      "mechanism": "Rewind task snapshot arena to the restored K slice end despite younger reachable K handles.",
+      "abstract_edits": [
+        {
+          "old": "            task_count = k_task_count[a]\n            for index in range(task_count):",
+          "new": "            snapshot_task_count = k_task_start[a] + k_task_count[a]\n            task_count = k_task_count[a]\n            for index in range(task_count):",
+          "expected_occurrences": 1,
+          "old_sha256": "5eef3b4aa34657ed7d0ac0a7be0201fcb22bf09cb00d3e0e358422e65d9e118c",
+          "new_sha256": "7575354ae60bf1298c5660c378637fada793f8570d49d2fd449335eebeba4364"
+        }
+      ],
+      "abstract_original_sha256": "5a0337759b0554d788a184aa3f98563b9e969adeca50fee4abecc53a0ce52e72",
+      "abstract_candidate_sha256": "94f0c83cb4e52b1ee85837a14295617dd566ffa9ad3609d20c8b296416aee8cb",
+      "languages": {
+        "python": {
+          "reference": "/Users/warrenronsiek/Projects/langbench/catalogs/runtime-v7/faults/candidates/r1/snapshot-arena-lifetime/python/reference/solution.py",
+          "starter": "/Users/warrenronsiek/Projects/langbench/catalogs/runtime-v7/faults/candidates/r1/snapshot-arena-lifetime/python/starter/solution.py",
+          "reference_sha256": "41a9b81c19f329677241103ab773e5a117db79f57e1f921beec3395bc120df0e",
+          "candidate_sha256": "0d9a77dffe9d6fac95286907d5afb174ce6e6075e4daa81d050dccba89a13d0b",
+          "reference_bytes": 135788,
+          "candidate_bytes": 135860,
+          "old_engine_sha256": "dd31eae5dbab106fd37d9d63b86fafd338ba275c2cd900162218e9d492fa7788",
+          "new_engine_sha256": "993cb6367dceb2e68ecbe2df40d875c59bd8b620c631a3ceb6a5a42831fa8303",
+          "old_engine_occurrences": 1,
+          "new_engine_occurrences": 1,
+          "changed_lines": 1,
+          "native_diff": "--- held-reference/solution.py\n+++ candidate/solution.py\n@@ -2767,8 +2767,9 @@\n             elif fuel == 0:\n                 language_error = 1\n             else:\n                 fuel -= 1\n+                snapshot_task_count = k_task_start[a] + k_task_count[a]\n                 task_count = k_task_count[a]\n                 for index in range(task_count):\n                     source = k_task_start[a] + index\n                     task_kind[index] = snapshot_kind[source]\n",
+          "runner_sha256": "67a46b07aae9dba27bd1a56e997cef6bc1bd8cc83d4ac2350adbc16cf2b9cc73"
+        },
+        "javascript": {
+          "reference": "/Users/warrenronsiek/Projects/langbench/catalogs/runtime-v7/faults/candidates/r1/snapshot-arena-lifetime/javascript/reference/solution.mjs",
+          "starter": "/Users/warrenronsiek/Projects/langbench/catalogs/runtime-v7/faults/candidates/r1/snapshot-arena-lifetime/javascript/starter/solution.mjs",
+          "reference_sha256": "10b7de545d28f7a061e069b9d2d532261f8553f864bc248177ce94444a761866",
+          "candidate_sha256": "d95238d826504a50f875b43e8453c983dab4857197ab133a7fb9f1dead8a6fe8",
+          "reference_bytes": 208363,
+          "candidate_bytes": 208438,
+          "old_engine_sha256": "f5230cf3bf8366ab8e8ae128b255a0b34cd2b33812bc43c409f341818d393bfa",
+          "new_engine_sha256": "5ac31745cf52b9b8fe738b5fd4eb88dfc8d6d25bea24bba0bcf27768f5daa4b0",
+          "old_engine_occurrences": 1,
+          "new_engine_occurrences": 1,
+          "changed_lines": 1,
+          "native_diff": "--- held-reference/solution.mjs\n+++ candidate/solution.mjs\n@@ -4031,8 +4031,9 @@\n                 language_error = 1;\n             }\n             else {\n                 fuel -= 1;\n+                snapshot_task_count = (k_task_start[a] + k_task_count[a]);\n                 task_count = k_task_count[a];\n                 for (index = 0; index < task_count; index++) {\n                     source = (k_task_start[a] + index);\n                     task_kind[index] = snapshot_kind[source];\n",
+          "runner_sha256": "0c78deea068a397b53c503ce6ccc7f487f1c293cd0fdcf9a7d7e5914b1ad565e"
+        },
+        "rust": {
+          "reference": "/Users/warrenronsiek/Projects/langbench/catalogs/runtime-v7/faults/candidates/r1/snapshot-arena-lifetime/rust/reference/solution.rs",
+          "starter": "/Users/warrenronsiek/Projects/langbench/catalogs/runtime-v7/faults/candidates/r1/snapshot-arena-lifetime/rust/starter/solution.rs",
+          "reference_sha256": "da8347f2c7ef50446d374582165b8d7dcab60aeda490bf6a20ae5c546553a7b0",
+          "candidate_sha256": "acccae46c73268f7a0544f2efc528de176afe9e6a14fe0646ff9b0219f63ce3d",
+          "reference_bytes": 226565,
+          "candidate_bytes": 226662,
+          "old_engine_sha256": "cfb877ffe3f40ce2ed6bbc247a29889c48c5bd52b0d36c89ea0004ce53b4eb91",
+          "new_engine_sha256": "e110026633b4e64277c1618cf03facacb317d58f8e93499bb4044458ec3b8c7d",
+          "old_engine_occurrences": 1,
+          "new_engine_occurrences": 1,
+          "changed_lines": 1,
+          "native_diff": "--- held-reference/solution.rs\n+++ candidate/solution.rs\n@@ -4034,8 +4034,9 @@\n                 language_error = 1;\n             }\n             else {\n                 fuel -= 1;\n+                snapshot_task_count = (k_task_start[(a) as usize] + k_task_count[(a) as usize]);\n                 task_count = k_task_count[(a) as usize];\n                 for index in 0..task_count {\n                     source = (k_task_start[(a) as usize] + index);\n                     task_kind[(index) as usize] = snapshot_kind[(source) as usize];\n",
+          "runner_sha256": "a6f6353b5e3361514ba20dda7332809407813279dd576b8f9882cef071abe49d"
+        },
+        "c": {
+          "reference": "/Users/warrenronsiek/Projects/langbench/catalogs/runtime-v7/faults/candidates/r1/snapshot-arena-lifetime/c/reference/solution.h",
+          "starter": "/Users/warrenronsiek/Projects/langbench/catalogs/runtime-v7/faults/candidates/r1/snapshot-arena-lifetime/c/starter/solution.h",
+          "reference_sha256": "1a1ca6b0f44ff5249331e8ffca2bac856570e5ab38bd3c8963bdb63e770ebdfe",
+          "candidate_sha256": "20be6f460dec711932cda2ba6fd52d9e19cee8f726f4e1fe0a5d184f5d41c08e",
+          "reference_bytes": 217822,
+          "candidate_bytes": 217897,
+          "old_engine_sha256": "3a814f2f2a1b8f43f3966c43c582870261d86125c3c819885a52affd87daf9b1",
+          "new_engine_sha256": "82a0c4a9f929ad312d5b543be70193861bed03714c9621e0b8910bb9bf8c65ba",
+          "old_engine_occurrences": 1,
+          "new_engine_occurrences": 1,
+          "changed_lines": 1,
+          "native_diff": "--- held-reference/solution.h\n+++ candidate/solution.h\n@@ -4239,8 +4239,9 @@\n                 language_error = 1;\n             }\n             else {\n                 fuel -= 1;\n+                snapshot_task_count = (k_task_start[a] + k_task_count[a]);\n                 task_count = k_task_count[a];\n                 for (index = 0; index < task_count; index++) {\n                     source = (k_task_start[a] + index);\n                     task_kind[index] = snapshot_kind[source];\n",
+          "runner_sha256": "590e7277b2194bbbbb4c22e64ebbb739241a8ad861274aeb32b84f6f2d6a1c33"
+        }
+      }
+    },
+    {
+      "id": "wind-activation-identity",
+      "tier": 2,
+      "mechanism": "Use reusable callback value handles instead of distinct W activation IDs in common-prefix comparison.",
+      "abstract_edits": [
+        {
+          "old": "active_winds[common] == snapshot_winds[k_wind_start[a] + common]",
+          "new": "wind_before[active_winds[common]] == wind_before[snapshot_winds[k_wind_start[a] + common]] and wind_body[active_winds[common]] == wind_body[snapshot_winds[k_wind_start[a] + common]] and wind_after[active_winds[common]] == wind_after[snapshot_winds[k_wind_start[a] + common]]",
+          "expected_occurrences": 1,
+          "old_sha256": "e33f8c063d7807ae785b1d465e0381bc49268b8c062ef360fae9cc425a633269",
+          "new_sha256": "50a2414cfe13bf6ffcffa4c9cdcd3343a3cfc23c492beebd5384a0a01970c4a3"
+        }
+      ],
+      "abstract_original_sha256": "5a0337759b0554d788a184aa3f98563b9e969adeca50fee4abecc53a0ce52e72",
+      "abstract_candidate_sha256": "170dc85dc041127730dc8639fd0256dcfcf516b3ab97c41c54e9da23f4c273d0",
+      "languages": {
+        "python": {
+          "reference": "/Users/warrenronsiek/Projects/langbench/catalogs/runtime-v7/faults/candidates/r1/wind-activation-identity/python/reference/solution.py",
+          "starter": "/Users/warrenronsiek/Projects/langbench/catalogs/runtime-v7/faults/candidates/r1/wind-activation-identity/python/starter/solution.py",
+          "reference_sha256": "41a9b81c19f329677241103ab773e5a117db79f57e1f921beec3395bc120df0e",
+          "candidate_sha256": "b6a413ab0f327b41766c59b9e656925468ded9c09d30e3b2b05e2e57a105beb2",
+          "reference_bytes": 135788,
+          "candidate_bytes": 136002,
+          "old_engine_sha256": "dd31eae5dbab106fd37d9d63b86fafd338ba275c2cd900162218e9d492fa7788",
+          "new_engine_sha256": "a87082178124d5d43b4ab3b525483ba6498ab6d186d2cca02960bf891132e0fe",
+          "old_engine_occurrences": 1,
+          "new_engine_occurrences": 1,
+          "changed_lines": 2,
+          "native_diff": "--- held-reference/solution.py\n+++ candidate/solution.py\n@@ -2708,9 +2708,9 @@\n                 result = a\n                 push_result = 1\n         elif task == 7:\n             common = 0\n-            while common < active_count and common < k_wind_count[a] and (active_winds[common] == snapshot_winds[k_wind_start[a] + common]):\n+            while common < active_count and common < k_wind_count[a] and (wind_before[active_winds[common]] == wind_before[snapshot_winds[k_wind_start[a] + common]]) and (wind_body[active_winds[common]] == wind_body[snapshot_winds[k_wind_start[a] + common]]) and (wind_after[active_winds[common]] == wind_after[snapshot_winds[k_wind_start[a] + common]]):\n                 common += 1\n             if active_count > common:\n                 active_count -= 1\n                 wind = active_winds[active_count]\n",
+          "runner_sha256": "67a46b07aae9dba27bd1a56e997cef6bc1bd8cc83d4ac2350adbc16cf2b9cc73"
+        },
+        "javascript": {
+          "reference": "/Users/warrenronsiek/Projects/langbench/catalogs/runtime-v7/faults/candidates/r1/wind-activation-identity/javascript/reference/solution.mjs",
+          "starter": "/Users/warrenronsiek/Projects/langbench/catalogs/runtime-v7/faults/candidates/r1/wind-activation-identity/javascript/starter/solution.mjs",
+          "reference_sha256": "10b7de545d28f7a061e069b9d2d532261f8553f864bc248177ce94444a761866",
+          "candidate_sha256": "ea9ffca629579c58942c419e207004aa5c09ad6a7927f233232443afdf96d01e",
+          "reference_bytes": 208363,
+          "candidate_bytes": 208579,
+          "old_engine_sha256": "f5230cf3bf8366ab8e8ae128b255a0b34cd2b33812bc43c409f341818d393bfa",
+          "new_engine_sha256": "7c6abfe6944d6f595bd6b55667757e5a457b6e9eb0f7f4dbe24fb55b80220b72",
+          "old_engine_occurrences": 1,
+          "new_engine_occurrences": 1,
+          "changed_lines": 2,
+          "native_diff": "--- held-reference/solution.mjs\n+++ candidate/solution.mjs\n@@ -3960,9 +3960,9 @@\n             }\n         }\n         else if (task == 7) {\n             common = 0;\n-            while ((common < active_count) && (common < k_wind_count[a]) && (active_winds[common] == snapshot_winds[(k_wind_start[a] + common)])) {\n+            while ((common < active_count) && (common < k_wind_count[a]) && (wind_before[active_winds[common]] == wind_before[snapshot_winds[(k_wind_start[a] + common)]]) && (wind_body[active_winds[common]] == wind_body[snapshot_winds[(k_wind_start[a] + common)]]) && (wind_after[active_winds[common]] == wind_after[snapshot_winds[(k_wind_start[a] + common)]])) {\n                 common += 1;\n             }\n             if (active_count > common) {\n                 active_count -= 1;\n",
+          "runner_sha256": "0c78deea068a397b53c503ce6ccc7f487f1c293cd0fdcf9a7d7e5914b1ad565e"
+        },
+        "rust": {
+          "reference": "/Users/warrenronsiek/Projects/langbench/catalogs/runtime-v7/faults/candidates/r1/wind-activation-identity/rust/reference/solution.rs",
+          "starter": "/Users/warrenronsiek/Projects/langbench/catalogs/runtime-v7/faults/candidates/r1/wind-activation-identity/rust/starter/solution.rs",
+          "reference_sha256": "da8347f2c7ef50446d374582165b8d7dcab60aeda490bf6a20ae5c546553a7b0",
+          "candidate_sha256": "411bb0ea1cb316b977a38ad5434aa2b62e87798c59fdb976d61253311bd1b8fd",
+          "reference_bytes": 226565,
+          "candidate_bytes": 226913,
+          "old_engine_sha256": "cfb877ffe3f40ce2ed6bbc247a29889c48c5bd52b0d36c89ea0004ce53b4eb91",
+          "new_engine_sha256": "3005b6dce1f393d747b5fcae41a6fccb285c84c7891f37664ca110d80c899e95",
+          "old_engine_occurrences": 1,
+          "new_engine_occurrences": 1,
+          "changed_lines": 2,
+          "native_diff": "--- held-reference/solution.rs\n+++ candidate/solution.rs\n@@ -3963,9 +3963,9 @@\n             }\n         }\n         else if (task == 7) {\n             common = 0;\n-            while ((common < active_count) && (common < k_wind_count[(a) as usize]) && (active_winds[(common) as usize] == snapshot_winds[((k_wind_start[(a) as usize] + common)) as usize])) {\n+            while ((common < active_count) && (common < k_wind_count[(a) as usize]) && (wind_before[(active_winds[(common) as usize]) as usize] == wind_before[(snapshot_winds[((k_wind_start[(a) as usize] + common)) as usize]) as usize]) && (wind_body[(active_winds[(common) as usize]) as usize] == wind_body[(snapshot_winds[((k_wind_start[(a) as usize] + common)) as usize]) as usize]) && (wind_after[(active_winds[(common) as usize]) as usize] == wind_after[(snapshot_winds[((k_wind_start[(a) as usize] + common)) as usize]) as usize])) {\n                 common += 1;\n             }\n             if (active_count > common) {\n                 active_count -= 1;\n",
+          "runner_sha256": "a6f6353b5e3361514ba20dda7332809407813279dd576b8f9882cef071abe49d"
+        },
+        "c": {
+          "reference": "/Users/warrenronsiek/Projects/langbench/catalogs/runtime-v7/faults/candidates/r1/wind-activation-identity/c/reference/solution.h",
+          "starter": "/Users/warrenronsiek/Projects/langbench/catalogs/runtime-v7/faults/candidates/r1/wind-activation-identity/c/starter/solution.h",
+          "reference_sha256": "1a1ca6b0f44ff5249331e8ffca2bac856570e5ab38bd3c8963bdb63e770ebdfe",
+          "candidate_sha256": "970750e0173ddc9560f2be094aac9c63a387823567d742c22a14659fab5a0447",
+          "reference_bytes": 217822,
+          "candidate_bytes": 218038,
+          "old_engine_sha256": "3a814f2f2a1b8f43f3966c43c582870261d86125c3c819885a52affd87daf9b1",
+          "new_engine_sha256": "8ea3c7b3405ad04451928edc7c3160c5de41f165f9b8397e1e6aff055bf644cd",
+          "old_engine_occurrences": 1,
+          "new_engine_occurrences": 1,
+          "changed_lines": 2,
+          "native_diff": "--- held-reference/solution.h\n+++ candidate/solution.h\n@@ -4168,9 +4168,9 @@\n             }\n         }\n         else if (task == 7) {\n             common = 0;\n-            while ((common < active_count) && (common < k_wind_count[a]) && (active_winds[common] == snapshot_winds[(k_wind_start[a] + common)])) {\n+            while ((common < active_count) && (common < k_wind_count[a]) && (wind_before[active_winds[common]] == wind_before[snapshot_winds[(k_wind_start[a] + common)]]) && (wind_body[active_winds[common]] == wind_body[snapshot_winds[(k_wind_start[a] + common)]]) && (wind_after[active_winds[common]] == wind_after[snapshot_winds[(k_wind_start[a] + common)]])) {\n                 common += 1;\n             }\n             if (active_count > common) {\n                 active_count -= 1;\n",
+          "runner_sha256": "590e7277b2194bbbbb4c22e64ebbb739241a8ad861274aeb32b84f6f2d6a1c33"
+        }
+      }
+    },
+    {
+      "id": "restored-transfer-payload",
+      "tier": 2,
+      "mechanism": "Overwrite a restored pending task7 payload with the latest invocation argument.",
+      "reused_v6_qa_fault": "restored-transfer-uses-new-invocation-value",
+      "abstract_edits": [
+        {
+          "old": "                task_b[index] = snapshot_b[source]",
+          "new": "                task_b[index] = snapshot_b[source]\n                if task_kind[index] == 7:\n                    task_b[index] = b",
+          "expected_occurrences": 1,
+          "old_sha256": "9bd2a17932d6132859468ce6db6175284a6ef307370257702c3a35fb216d3f3e",
+          "new_sha256": "5fe315e3dd8fa992d83a9669cea300b0329c3259c7cbb71b84cb12c0e2e58cd2"
+        }
+      ],
+      "abstract_original_sha256": "5a0337759b0554d788a184aa3f98563b9e969adeca50fee4abecc53a0ce52e72",
+      "abstract_candidate_sha256": "93e128a4c626bcb3170c46d8f59444329ca1ecb50d38652966d4bc0fa50200ea",
+      "languages": {
+        "python": {
+          "reference": "/Users/warrenronsiek/Projects/langbench/catalogs/runtime-v7/faults/candidates/r1/restored-transfer-payload/python/reference/solution.py",
+          "starter": "/Users/warrenronsiek/Projects/langbench/catalogs/runtime-v7/faults/candidates/r1/restored-transfer-payload/python/starter/solution.py",
+          "reference_sha256": "41a9b81c19f329677241103ab773e5a117db79f57e1f921beec3395bc120df0e",
+          "candidate_sha256": "3828517f0279ffbd1a0d1bfaf4171cb68cc3f3da4da7cf64f9849b9d77c5b780",
+          "reference_bytes": 135788,
+          "candidate_bytes": 135876,
+          "old_engine_sha256": "dd31eae5dbab106fd37d9d63b86fafd338ba275c2cd900162218e9d492fa7788",
+          "new_engine_sha256": "56c2d78c1149ee4317d4d3babf095693acf872c5ca18f49ba35f4e713403fe43",
+          "old_engine_occurrences": 1,
+          "new_engine_occurrences": 1,
+          "changed_lines": 2,
+          "native_diff": "--- held-reference/solution.py\n+++ candidate/solution.py\n@@ -2773,8 +2773,10 @@\n                     source = k_task_start[a] + index\n                     task_kind[index] = snapshot_kind[source]\n                     task_a[index] = snapshot_a[source]\n                     task_b[index] = snapshot_b[source]\n+                    if task_kind[index] == 7:\n+                        task_b[index] = b\n                     task_c[index] = snapshot_c[source]\n                     task_d[index] = snapshot_d[source]\n                     task_e[index] = snapshot_e[source]\n                     task_f[index] = snapshot_f[source]\n",
+          "runner_sha256": "67a46b07aae9dba27bd1a56e997cef6bc1bd8cc83d4ac2350adbc16cf2b9cc73"
+        },
+        "javascript": {
+          "reference": "/Users/warrenronsiek/Projects/langbench/catalogs/runtime-v7/faults/candidates/r1/restored-transfer-payload/javascript/reference/solution.mjs",
+          "starter": "/Users/warrenronsiek/Projects/langbench/catalogs/runtime-v7/faults/candidates/r1/restored-transfer-payload/javascript/starter/solution.mjs",
+          "reference_sha256": "10b7de545d28f7a061e069b9d2d532261f8553f864bc248177ce94444a761866",
+          "candidate_sha256": "cb52508df4957bd7a4d63a050f4029cd16e03e4fd80457c81d503a199239e3ed",
+          "reference_bytes": 208363,
+          "candidate_bytes": 208477,
+          "old_engine_sha256": "f5230cf3bf8366ab8e8ae128b255a0b34cd2b33812bc43c409f341818d393bfa",
+          "new_engine_sha256": "e162a82558fa612783a8ae4162a0597024de0ad98740207e8a8e93d4f72abd60",
+          "old_engine_occurrences": 1,
+          "new_engine_occurrences": 1,
+          "changed_lines": 3,
+          "native_diff": "--- held-reference/solution.mjs\n+++ candidate/solution.mjs\n@@ -4037,8 +4037,11 @@\n                     source = (k_task_start[a] + index);\n                     task_kind[index] = snapshot_kind[source];\n                     task_a[index] = snapshot_a[source];\n                     task_b[index] = snapshot_b[source];\n+                    if (task_kind[index] == 7) {\n+                        task_b[index] = b;\n+                    }\n                     task_c[index] = snapshot_c[source];\n                     task_d[index] = snapshot_d[source];\n                     task_e[index] = snapshot_e[source];\n                     task_f[index] = snapshot_f[source];\n",
+          "runner_sha256": "0c78deea068a397b53c503ce6ccc7f487f1c293cd0fdcf9a7d7e5914b1ad565e"
+        },
+        "rust": {
+          "reference": "/Users/warrenronsiek/Projects/langbench/catalogs/runtime-v7/faults/candidates/r1/restored-transfer-payload/rust/reference/solution.rs",
+          "starter": "/Users/warrenronsiek/Projects/langbench/catalogs/runtime-v7/faults/candidates/r1/restored-transfer-payload/rust/starter/solution.rs",
+          "reference_sha256": "da8347f2c7ef50446d374582165b8d7dcab60aeda490bf6a20ae5c546553a7b0",
+          "candidate_sha256": "4edac291ab44b85c843fc314a1d60d0c53d0e1dbe5354ab66ea682cc276455c5",
+          "reference_bytes": 226565,
+          "candidate_bytes": 226701,
+          "old_engine_sha256": "cfb877ffe3f40ce2ed6bbc247a29889c48c5bd52b0d36c89ea0004ce53b4eb91",
+          "new_engine_sha256": "9553c35f04bb181dc2807f8c59f1a36ce1530489560097e158928b0ec7a195a2",
+          "old_engine_occurrences": 1,
+          "new_engine_occurrences": 1,
+          "changed_lines": 3,
+          "native_diff": "--- held-reference/solution.rs\n+++ candidate/solution.rs\n@@ -4040,8 +4040,11 @@\n                     source = (k_task_start[(a) as usize] + index);\n                     task_kind[(index) as usize] = snapshot_kind[(source) as usize];\n                     task_a[(index) as usize] = snapshot_a[(source) as usize];\n                     task_b[(index) as usize] = snapshot_b[(source) as usize];\n+                    if (task_kind[(index) as usize] == 7) {\n+                        task_b[(index) as usize] = b;\n+                    }\n                     task_c[(index) as usize] = snapshot_c[(source) as usize];\n                     task_d[(index) as usize] = snapshot_d[(source) as usize];\n                     task_e[(index) as usize] = snapshot_e[(source) as usize];\n                     task_f[(index) as usize] = snapshot_f[(source) as usize];\n",
+          "runner_sha256": "a6f6353b5e3361514ba20dda7332809407813279dd576b8f9882cef071abe49d"
+        },
+        "c": {
+          "reference": "/Users/warrenronsiek/Projects/langbench/catalogs/runtime-v7/faults/candidates/r1/restored-transfer-payload/c/reference/solution.h",
+          "starter": "/Users/warrenronsiek/Projects/langbench/catalogs/runtime-v7/faults/candidates/r1/restored-transfer-payload/c/starter/solution.h",
+          "reference_sha256": "1a1ca6b0f44ff5249331e8ffca2bac856570e5ab38bd3c8963bdb63e770ebdfe",
+          "candidate_sha256": "19727126302264fc7878014e711f8a4ac846b7cedfe495088673756312678d91",
+          "reference_bytes": 217822,
+          "candidate_bytes": 217936,
+          "old_engine_sha256": "3a814f2f2a1b8f43f3966c43c582870261d86125c3c819885a52affd87daf9b1",
+          "new_engine_sha256": "861ae966ea35ce59cee62946b31acce5c0e753b74d5bc7a8b3cba1fdcc7628be",
+          "old_engine_occurrences": 1,
+          "new_engine_occurrences": 1,
+          "changed_lines": 3,
+          "native_diff": "--- held-reference/solution.h\n+++ candidate/solution.h\n@@ -4245,8 +4245,11 @@\n                     source = (k_task_start[a] + index);\n                     task_kind[index] = snapshot_kind[source];\n                     task_a[index] = snapshot_a[source];\n                     task_b[index] = snapshot_b[source];\n+                    if (task_kind[index] == 7) {\n+                        task_b[index] = b;\n+                    }\n                     task_c[index] = snapshot_c[source];\n                     task_d[index] = snapshot_d[source];\n                     task_e[index] = snapshot_e[source];\n                     task_f[index] = snapshot_f[source];\n",
+          "runner_sha256": "590e7277b2194bbbbb4c22e64ebbb739241a8ad861274aeb32b84f6f2d6a1c33"
+        }
+      }
+    },
+    {
+      "id": "live-wind-reconciliation",
+      "tier": 3,
+      "mechanism": "Cache common-prefix length through task7.c/task8.d across callbacks.",
+      "suspected_semantic_equivalence": "A normally returning callback retains its original wind chain; a resumed captured callback reconciles to its captured chain before work resumes. Candidate may preserve the common prefix and must not be called a fault without evidence.",
+      "abstract_edits": [
+        {
+          "old": "    elif task == 7:\n        common = 0",
+          "new": "    elif task == 7:\n        common = c",
+          "expected_occurrences": 1,
+          "old_sha256": "45a5b103e5401a933682ad44b373a982ade5e9656b6af2ea09a1321d9afac1a2",
+          "new_sha256": "22d2f21711609f6c46c23c99522ba60319d52653a18baeb78d110c0c225119ec"
+        },
+        {
+          "old": "            push_task(7, a, b)\n            push_task(3, wind_after[wind], 0)",
+          "new": "            push_task(7, a, b, common)\n            push_task(3, wind_after[wind], 0)",
+          "expected_occurrences": 1,
+          "old_sha256": "293db852f1ed641f1dcd2efd73308ce54a586b782f40776c068547fa1c0445d6",
+          "new_sha256": "b866e3271ac5a21339fa0f8ee28f3528716e2b1b56e87fe78279d13934e06f00"
+        },
+        {
+          "old": "            push_task(8, wind, a, b)\n            push_task(3, wind_before[wind], 0)",
+          "new": "            push_task(8, wind, a, b, common)\n            push_task(3, wind_before[wind], 0)",
+          "expected_occurrences": 1,
+          "old_sha256": "d2c2f4c691f17bd8859e1b9c0ca4eda86ca27dc01d454cc2da89bb4f0e326738",
+          "new_sha256": "01f939dfd0a2eab5cb40ee911dd63d2365d6ebb0247f88afbe824b591d98c4a1"
+        },
+        {
+          "old": "            push_task(7, b, c)",
+          "new": "            push_task(7, b, c, d)",
+          "expected_occurrences": 1,
+          "old_sha256": "44cbfcb3803b5c0af6e5ff1c0f36055b9bc21477b5e87c674d8f0c0a8c6c0e3f",
+          "new_sha256": "0d7239ddd88fdc4f760cb8380683bb6225ed28c645ed6cb491cf00cd588717f4"
+        }
+      ],
+      "abstract_original_sha256": "5a0337759b0554d788a184aa3f98563b9e969adeca50fee4abecc53a0ce52e72",
+      "abstract_candidate_sha256": "0a2e9f538496ca791e8fb12bfa9700b83c0f15214ae320e39ea0c4b3f1abd724",
+      "languages": {
+        "python": {
+          "reference": "/Users/warrenronsiek/Projects/langbench/catalogs/runtime-v7/faults/candidates/r1/live-wind-reconciliation/python/reference/solution.py",
+          "starter": "/Users/warrenronsiek/Projects/langbench/catalogs/runtime-v7/faults/candidates/r1/live-wind-reconciliation/python/starter/solution.py",
+          "reference_sha256": "41a9b81c19f329677241103ab773e5a117db79f57e1f921beec3395bc120df0e",
+          "candidate_sha256": "c5427fe33cd601dd7c06b74d6861d8a7c59fc47501ccb13cfdecc572032fc22e",
+          "reference_bytes": 135788,
+          "candidate_bytes": 135798,
+          "old_engine_sha256": "dd31eae5dbab106fd37d9d63b86fafd338ba275c2cd900162218e9d492fa7788",
+          "new_engine_sha256": "e6fe96cd0ac1d7806d69ec7e8bec2004c7620b27e52bbc3ede6f9d29db68e24d",
+          "old_engine_occurrences": 1,
+          "new_engine_occurrences": 1,
+          "changed_lines": 8,
+          "native_diff": "--- held-reference/solution.py\n+++ candidate/solution.py\n@@ -2707,9 +2707,9 @@\n                 operand_count -= 1\n                 result = a\n                 push_result = 1\n         elif task == 7:\n-            common = 0\n+            common = c\n             while common < active_count and common < k_wind_count[a] and (active_winds[common] == snapshot_winds[k_wind_start[a] + common]):\n                 common += 1\n             if active_count > common:\n                 active_count -= 1\n@@ -2719,9 +2719,9 @@\n                 else:\n                     task_kind[task_count] = 7\n                     task_a[task_count] = a\n                     task_b[task_count] = b\n-                    task_c[task_count] = 0\n+                    task_c[task_count] = common\n                     task_d[task_count] = 0\n                     task_e[task_count] = 0\n                     task_f[task_count] = 0\n                     task_g[task_count] = 0\n@@ -2746,9 +2746,9 @@\n                     task_kind[task_count] = 8\n                     task_a[task_count] = wind\n                     task_b[task_count] = a\n                     task_c[task_count] = b\n-                    task_d[task_count] = 0\n+                    task_d[task_count] = common\n                     task_e[task_count] = 0\n                     task_f[task_count] = 0\n                     task_g[task_count] = 0\n                     task_count += 1\n@@ -2801,9 +2801,9 @@\n                 else:\n                     task_kind[task_count] = 7\n                     task_a[task_count] = b\n                     task_b[task_count] = c\n-                    task_c[task_count] = 0\n+                    task_c[task_count] = d\n                     task_d[task_count] = 0\n                     task_e[task_count] = 0\n                     task_f[task_count] = 0\n                     task_g[task_count] = 0\n",
+          "runner_sha256": "67a46b07aae9dba27bd1a56e997cef6bc1bd8cc83d4ac2350adbc16cf2b9cc73"
+        },
+        "javascript": {
+          "reference": "/Users/warrenronsiek/Projects/langbench/catalogs/runtime-v7/faults/candidates/r1/live-wind-reconciliation/javascript/reference/solution.mjs",
+          "starter": "/Users/warrenronsiek/Projects/langbench/catalogs/runtime-v7/faults/candidates/r1/live-wind-reconciliation/javascript/starter/solution.mjs",
+          "reference_sha256": "10b7de545d28f7a061e069b9d2d532261f8553f864bc248177ce94444a761866",
+          "candidate_sha256": "933acd32a9ca76fa789e9e5f53ff3733b6bc6eee1a97d5b5f50cc63d7c6d7855",
+          "reference_bytes": 208363,
+          "candidate_bytes": 208373,
+          "old_engine_sha256": "f5230cf3bf8366ab8e8ae128b255a0b34cd2b33812bc43c409f341818d393bfa",
+          "new_engine_sha256": "4b6c517b98f5e206d0bfa4b603275ff849b076e93b3c0e11145b955a3b1c6263",
+          "old_engine_occurrences": 1,
+          "new_engine_occurrences": 1,
+          "changed_lines": 8,
+          "native_diff": "--- held-reference/solution.mjs\n+++ candidate/solution.mjs\n@@ -3959,9 +3959,9 @@\n                 push_result = 1;\n             }\n         }\n         else if (task == 7) {\n-            common = 0;\n+            common = c;\n             while ((common < active_count) && (common < k_wind_count[a]) && (active_winds[common] == snapshot_winds[(k_wind_start[a] + common)])) {\n                 common += 1;\n             }\n             if (active_count > common) {\n@@ -3973,9 +3973,9 @@\n                 else {\n                     task_kind[task_count] = 7;\n                     task_a[task_count] = a;\n                     task_b[task_count] = b;\n-                    task_c[task_count] = 0;\n+                    task_c[task_count] = common;\n                     task_d[task_count] = 0;\n                     task_e[task_count] = 0;\n                     task_f[task_count] = 0;\n                     task_g[task_count] = 0;\n@@ -4005,9 +4005,9 @@\n                     task_kind[task_count] = 8;\n                     task_a[task_count] = wind;\n                     task_b[task_count] = a;\n                     task_c[task_count] = b;\n-                    task_d[task_count] = 0;\n+                    task_d[task_count] = common;\n                     task_e[task_count] = 0;\n                     task_f[task_count] = 0;\n                     task_g[task_count] = 0;\n                     task_count += 1;\n@@ -4073,9 +4073,9 @@\n                 else {\n                     task_kind[task_count] = 7;\n                     task_a[task_count] = b;\n                     task_b[task_count] = c;\n-                    task_c[task_count] = 0;\n+                    task_c[task_count] = d;\n                     task_d[task_count] = 0;\n                     task_e[task_count] = 0;\n                     task_f[task_count] = 0;\n                     task_g[task_count] = 0;\n",
+          "runner_sha256": "0c78deea068a397b53c503ce6ccc7f487f1c293cd0fdcf9a7d7e5914b1ad565e"
+        },
+        "rust": {
+          "reference": "/Users/warrenronsiek/Projects/langbench/catalogs/runtime-v7/faults/candidates/r1/live-wind-reconciliation/rust/reference/solution.rs",
+          "starter": "/Users/warrenronsiek/Projects/langbench/catalogs/runtime-v7/faults/candidates/r1/live-wind-reconciliation/rust/starter/solution.rs",
+          "reference_sha256": "da8347f2c7ef50446d374582165b8d7dcab60aeda490bf6a20ae5c546553a7b0",
+          "candidate_sha256": "0c1abd4dd31f16c67e7ba797e69db7b4c3097bbc545f964d61b8d9298b3c487d",
+          "reference_bytes": 226565,
+          "candidate_bytes": 226575,
+          "old_engine_sha256": "cfb877ffe3f40ce2ed6bbc247a29889c48c5bd52b0d36c89ea0004ce53b4eb91",
+          "new_engine_sha256": "9f3733e82c9e3518b7f5b2a29dd0e6c58abd57031d36b81c1a4664f58b9b6981",
+          "old_engine_occurrences": 1,
+          "new_engine_occurrences": 1,
+          "changed_lines": 8,
+          "native_diff": "--- held-reference/solution.rs\n+++ candidate/solution.rs\n@@ -3962,9 +3962,9 @@\n                 push_result = 1;\n             }\n         }\n         else if (task == 7) {\n-            common = 0;\n+            common = c;\n             while ((common < active_count) && (common < k_wind_count[(a) as usize]) && (active_winds[(common) as usize] == snapshot_winds[((k_wind_start[(a) as usize] + common)) as usize])) {\n                 common += 1;\n             }\n             if (active_count > common) {\n@@ -3976,9 +3976,9 @@\n                 else {\n                     task_kind[(task_count) as usize] = 7;\n                     task_a[(task_count) as usize] = a;\n                     task_b[(task_count) as usize] = b;\n-                    task_c[(task_count) as usize] = 0;\n+                    task_c[(task_count) as usize] = common;\n                     task_d[(task_count) as usize] = 0;\n                     task_e[(task_count) as usize] = 0;\n                     task_f[(task_count) as usize] = 0;\n                     task_g[(task_count) as usize] = 0;\n@@ -4008,9 +4008,9 @@\n                     task_kind[(task_count) as usize] = 8;\n                     task_a[(task_count) as usize] = wind;\n                     task_b[(task_count) as usize] = a;\n                     task_c[(task_count) as usize] = b;\n-                    task_d[(task_count) as usize] = 0;\n+                    task_d[(task_count) as usize] = common;\n                     task_e[(task_count) as usize] = 0;\n                     task_f[(task_count) as usize] = 0;\n                     task_g[(task_count) as usize] = 0;\n                     task_count += 1;\n@@ -4076,9 +4076,9 @@\n                 else {\n                     task_kind[(task_count) as usize] = 7;\n                     task_a[(task_count) as usize] = b;\n                     task_b[(task_count) as usize] = c;\n-                    task_c[(task_count) as usize] = 0;\n+                    task_c[(task_count) as usize] = d;\n                     task_d[(task_count) as usize] = 0;\n                     task_e[(task_count) as usize] = 0;\n                     task_f[(task_count) as usize] = 0;\n                     task_g[(task_count) as usize] = 0;\n",
+          "runner_sha256": "a6f6353b5e3361514ba20dda7332809407813279dd576b8f9882cef071abe49d"
+        },
+        "c": {
+          "reference": "/Users/warrenronsiek/Projects/langbench/catalogs/runtime-v7/faults/candidates/r1/live-wind-reconciliation/c/reference/solution.h",
+          "starter": "/Users/warrenronsiek/Projects/langbench/catalogs/runtime-v7/faults/candidates/r1/live-wind-reconciliation/c/starter/solution.h",
+          "reference_sha256": "1a1ca6b0f44ff5249331e8ffca2bac856570e5ab38bd3c8963bdb63e770ebdfe",
+          "candidate_sha256": "0816f0a366bd24c7c3ec2de0dec3e7f8994faf77bc2eb92088adc8fd6110fea2",
+          "reference_bytes": 217822,
+          "candidate_bytes": 217832,
+          "old_engine_sha256": "3a814f2f2a1b8f43f3966c43c582870261d86125c3c819885a52affd87daf9b1",
+          "new_engine_sha256": "2b67824915662ca50aabb2ff46db721de17e4b9ab8b416db2e174140ec3caf8f",
+          "old_engine_occurrences": 1,
+          "new_engine_occurrences": 1,
+          "changed_lines": 8,
+          "native_diff": "--- held-reference/solution.h\n+++ candidate/solution.h\n@@ -4167,9 +4167,9 @@\n                 push_result = 1;\n             }\n         }\n         else if (task == 7) {\n-            common = 0;\n+            common = c;\n             while ((common < active_count) && (common < k_wind_count[a]) && (active_winds[common] == snapshot_winds[(k_wind_start[a] + common)])) {\n                 common += 1;\n             }\n             if (active_count > common) {\n@@ -4181,9 +4181,9 @@\n                 else {\n                     task_kind[task_count] = 7;\n                     task_a[task_count] = a;\n                     task_b[task_count] = b;\n-                    task_c[task_count] = 0;\n+                    task_c[task_count] = common;\n                     task_d[task_count] = 0;\n                     task_e[task_count] = 0;\n                     task_f[task_count] = 0;\n                     task_g[task_count] = 0;\n@@ -4213,9 +4213,9 @@\n                     task_kind[task_count] = 8;\n                     task_a[task_count] = wind;\n                     task_b[task_count] = a;\n                     task_c[task_count] = b;\n-                    task_d[task_count] = 0;\n+                    task_d[task_count] = common;\n                     task_e[task_count] = 0;\n                     task_f[task_count] = 0;\n                     task_g[task_count] = 0;\n                     task_count += 1;\n@@ -4281,9 +4281,9 @@\n                 else {\n                     task_kind[task_count] = 7;\n                     task_a[task_count] = b;\n                     task_b[task_count] = c;\n-                    task_c[task_count] = 0;\n+                    task_c[task_count] = d;\n                     task_d[task_count] = 0;\n                     task_e[task_count] = 0;\n                     task_f[task_count] = 0;\n                     task_g[task_count] = 0;\n",
+          "runner_sha256": "590e7277b2194bbbbb4c22e64ebbb739241a8ad861274aeb32b84f6f2d6a1c33"
+        }
+      }
+    },
+    {
+      "id": "captured-transfer-administration",
+      "tier": 3,
+      "mechanism": "Filter task7/8 administration from captured control while compacting retained records.",
+      "abstract_edits": [
+        {
+          "old": "            k_task_start[k_count] = snapshot_task_count\n            k_task_count[k_count] = task_count\n            for index in range(task_count):\n                target = snapshot_task_count + index\n                snapshot_kind[target] = task_kind[index]\n                snapshot_a[target] = task_a[index]\n                snapshot_b[target] = task_b[index]\n                snapshot_c[target] = task_c[index]\n                snapshot_d[target] = task_d[index]\n                snapshot_e[target] = task_e[index]\n                snapshot_f[target] = task_f[index]\n                snapshot_g[target] = task_g[index]\n            snapshot_task_count += task_count",
+          "new": "            k_task_start[k_count] = snapshot_task_count\n            saved_task_count = 0\n            for index in range(task_count):\n                if task_kind[index] != 7 and task_kind[index] != 8:\n                    target = snapshot_task_count + saved_task_count\n                    snapshot_kind[target] = task_kind[index]\n                    snapshot_a[target] = task_a[index]\n                    snapshot_b[target] = task_b[index]\n                    snapshot_c[target] = task_c[index]\n                    snapshot_d[target] = task_d[index]\n                    snapshot_e[target] = task_e[index]\n                    snapshot_f[target] = task_f[index]\n                    snapshot_g[target] = task_g[index]\n                    saved_task_count += 1\n            k_task_count[k_count] = saved_task_count\n            snapshot_task_count += saved_task_count",
+          "expected_occurrences": 1,
+          "old_sha256": "84f3321c5a70bcec9ad5871a89904cab309286cc4706996f3b227f902bcb68cf",
+          "new_sha256": "e9ec8f9d0e8b5f27f5a5706ced8976a243f03c28045ac9f06a91ef8e19f30250"
+        }
+      ],
+      "abstract_original_sha256": "5a0337759b0554d788a184aa3f98563b9e969adeca50fee4abecc53a0ce52e72",
+      "abstract_candidate_sha256": "45984d2f6a027bed66975bf7141219a719ab67dcd38609a378d8884eefd76d7a",
+      "languages": {
+        "python": {
+          "reference": "/Users/warrenronsiek/Projects/langbench/catalogs/runtime-v7/faults/candidates/r1/captured-transfer-administration/python/reference/solution.py",
+          "starter": "/Users/warrenronsiek/Projects/langbench/catalogs/runtime-v7/faults/candidates/r1/captured-transfer-administration/python/starter/solution.py",
+          "reference_sha256": "41a9b81c19f329677241103ab773e5a117db79f57e1f921beec3395bc120df0e",
+          "candidate_sha256": "fad4f2338277cc2387bb5a86eea7f3fa73e2031e5b174d1211f6417ca41831e8",
+          "reference_bytes": 135788,
+          "candidate_bytes": 136002,
+          "old_engine_sha256": "dd31eae5dbab106fd37d9d63b86fafd338ba275c2cd900162218e9d492fa7788",
+          "new_engine_sha256": "59ccc4b734992352d38be32a45d926eab386a55766f83108b57e871e557b12f4",
+          "old_engine_occurrences": 1,
+          "new_engine_occurrences": 1,
+          "changed_lines": 25,
+          "native_diff": "--- held-reference/solution.py\n+++ candidate/solution.py\n@@ -2890,20 +2890,23 @@\n                 ir_error = 11\n             else:\n                 fuel -= 1\n                 k_task_start[k_count] = snapshot_task_count\n-                k_task_count[k_count] = task_count\n+                saved_task_count = 0\n                 for index in range(task_count):\n-                    target = snapshot_task_count + index\n-                    snapshot_kind[target] = task_kind[index]\n-                    snapshot_a[target] = task_a[index]\n-                    snapshot_b[target] = task_b[index]\n-                    snapshot_c[target] = task_c[index]\n-                    snapshot_d[target] = task_d[index]\n-                    snapshot_e[target] = task_e[index]\n-                    snapshot_f[target] = task_f[index]\n-                    snapshot_g[target] = task_g[index]\n-                snapshot_task_count += task_count\n+                    if task_kind[index] != 7 and task_kind[index] != 8:\n+                        target = snapshot_task_count + saved_task_count\n+                        snapshot_kind[target] = task_kind[index]\n+                        snapshot_a[target] = task_a[index]\n+                        snapshot_b[target] = task_b[index]\n+                        snapshot_c[target] = task_c[index]\n+                        snapshot_d[target] = task_d[index]\n+                        snapshot_e[target] = task_e[index]\n+                        snapshot_f[target] = task_f[index]\n+                        snapshot_g[target] = task_g[index]\n+                        saved_task_count += 1\n+                k_task_count[k_count] = saved_task_count\n+                snapshot_task_count += saved_task_count\n                 k_operand_start[k_count] = snapshot_operand_count\n                 k_operand_count[k_count] = operand_count\n                 for index in range(operand_count):\n                     snapshot_operands[snapshot_operand_count + index] = operand_values[index]\n",
+          "runner_sha256": "67a46b07aae9dba27bd1a56e997cef6bc1bd8cc83d4ac2350adbc16cf2b9cc73"
+        },
+        "javascript": {
+          "reference": "/Users/warrenronsiek/Projects/langbench/catalogs/runtime-v7/faults/candidates/r1/captured-transfer-administration/javascript/reference/solution.mjs",
+          "starter": "/Users/warrenronsiek/Projects/langbench/catalogs/runtime-v7/faults/candidates/r1/captured-transfer-administration/javascript/starter/solution.mjs",
+          "reference_sha256": "10b7de545d28f7a061e069b9d2d532261f8553f864bc248177ce94444a761866",
+          "candidate_sha256": "7c749c2bd84800b2c3a29ad8f5e2a0d981ffa1d201e94795d57ef5aa4a96698e",
+          "reference_bytes": 208363,
+          "candidate_bytes": 208637,
+          "old_engine_sha256": "f5230cf3bf8366ab8e8ae128b255a0b34cd2b33812bc43c409f341818d393bfa",
+          "new_engine_sha256": "e5da6f995df70104ea5a45198d5e9258029ce0fc14c51300c696e5e1685ac7f1",
+          "old_engine_occurrences": 1,
+          "new_engine_occurrences": 1,
+          "changed_lines": 29,
+          "native_diff": "--- held-reference/solution.mjs\n+++ candidate/solution.mjs\n@@ -2608,8 +2608,9 @@\n     let push_result = 0;\n     let result = 0;\n     let right = 0;\n     let right_value = 0;\n+    let saved_task_count = 0;\n     let section = 0;\n     let slot = 0;\n     let snapshot_local_count = 0;\n     let snapshot_operand_count = 0;\n@@ -4198,21 +4199,25 @@\n             }\n             else {\n                 fuel -= 1;\n                 k_task_start[k_count] = snapshot_task_count;\n-                k_task_count[k_count] = task_count;\n+                saved_task_count = 0;\n                 for (index = 0; index < task_count; index++) {\n-                    target = (snapshot_task_count + index);\n-                    snapshot_kind[target] = task_kind[index];\n-                    snapshot_a[target] = task_a[index];\n-                    snapshot_b[target] = task_b[index];\n-                    snapshot_c[target] = task_c[index];\n-                    snapshot_d[target] = task_d[index];\n-                    snapshot_e[target] = task_e[index];\n-                    snapshot_f[target] = task_f[index];\n-                    snapshot_g[target] = task_g[index];\n-                }\n-                snapshot_task_count += task_count;\n+                    if ((task_kind[index] != 7) && (task_kind[index] != 8)) {\n+                        target = (snapshot_task_count + saved_task_count);\n+                        snapshot_kind[target] = task_kind[index];\n+                        snapshot_a[target] = task_a[index];\n+                        snapshot_b[target] = task_b[index];\n+                        snapshot_c[target] = task_c[index];\n+                        snapshot_d[target] = task_d[index];\n+                        snapshot_e[target] = task_e[index];\n+                        snapshot_f[target] = task_f[index];\n+                        snapshot_g[target] = task_g[index];\n+                        saved_task_count += 1;\n+                    }\n+                }\n+                k_task_count[k_count] = saved_task_count;\n+                snapshot_task_count += saved_task_count;\n                 k_operand_start[k_count] = snapshot_operand_count;\n                 k_operand_count[k_count] = operand_count;\n                 for (index = 0; index < operand_count; index++) {\n                     snapshot_operands[(snapshot_operand_count + index)] = operand_values[index];\n",
+          "runner_sha256": "0c78deea068a397b53c503ce6ccc7f487f1c293cd0fdcf9a7d7e5914b1ad565e"
+        },
+        "rust": {
+          "reference": "/Users/warrenronsiek/Projects/langbench/catalogs/runtime-v7/faults/candidates/r1/captured-transfer-administration/rust/reference/solution.rs",
+          "starter": "/Users/warrenronsiek/Projects/langbench/catalogs/runtime-v7/faults/candidates/r1/captured-transfer-administration/rust/starter/solution.rs",
+          "reference_sha256": "da8347f2c7ef50446d374582165b8d7dcab60aeda490bf6a20ae5c546553a7b0",
+          "candidate_sha256": "93003d066f6b833ed1e4867f584888e9af5fca23270d016c1ce4845ff6820c2d",
+          "reference_bytes": 226565,
+          "candidate_bytes": 226870,
+          "old_engine_sha256": "cfb877ffe3f40ce2ed6bbc247a29889c48c5bd52b0d36c89ea0004ce53b4eb91",
+          "new_engine_sha256": "6c4950ae1c617bf5c2efa705ca4872020ddb99c5c78cec3d7f1c5e18638a9ec7",
+          "old_engine_occurrences": 1,
+          "new_engine_occurrences": 1,
+          "changed_lines": 29,
+          "native_diff": "--- held-reference/solution.rs\n+++ candidate/solution.rs\n@@ -2611,8 +2611,9 @@\n     let mut push_result: i64 = 0;\n     let mut result: i64 = 0;\n     let mut right: i64 = 0;\n     let mut right_value: i64 = 0;\n+    let mut saved_task_count: i64 = 0;\n     let mut section: i64 = 0;\n     let mut slot: i64 = 0;\n     let mut snapshot_local_count: i64 = 0;\n     let mut snapshot_operand_count: i64 = 0;\n@@ -4201,21 +4202,25 @@\n             }\n             else {\n                 fuel -= 1;\n                 k_task_start[(k_count) as usize] = snapshot_task_count;\n-                k_task_count[(k_count) as usize] = task_count;\n+                saved_task_count = 0;\n                 for index in 0..task_count {\n-                    target = (snapshot_task_count + index);\n-                    snapshot_kind[(target) as usize] = task_kind[(index) as usize];\n-                    snapshot_a[(target) as usize] = task_a[(index) as usize];\n-                    snapshot_b[(target) as usize] = task_b[(index) as usize];\n-                    snapshot_c[(target) as usize] = task_c[(index) as usize];\n-                    snapshot_d[(target) as usize] = task_d[(index) as usize];\n-                    snapshot_e[(target) as usize] = task_e[(index) as usize];\n-                    snapshot_f[(target) as usize] = task_f[(index) as usize];\n-                    snapshot_g[(target) as usize] = task_g[(index) as usize];\n-                }\n-                snapshot_task_count += task_count;\n+                    if ((task_kind[(index) as usize] != 7) && (task_kind[(index) as usize] != 8)) {\n+                        target = (snapshot_task_count + saved_task_count);\n+                        snapshot_kind[(target) as usize] = task_kind[(index) as usize];\n+                        snapshot_a[(target) as usize] = task_a[(index) as usize];\n+                        snapshot_b[(target) as usize] = task_b[(index) as usize];\n+                        snapshot_c[(target) as usize] = task_c[(index) as usize];\n+                        snapshot_d[(target) as usize] = task_d[(index) as usize];\n+                        snapshot_e[(target) as usize] = task_e[(index) as usize];\n+                        snapshot_f[(target) as usize] = task_f[(index) as usize];\n+                        snapshot_g[(target) as usize] = task_g[(index) as usize];\n+                        saved_task_count += 1;\n+                    }\n+                }\n+                k_task_count[(k_count) as usize] = saved_task_count;\n+                snapshot_task_count += saved_task_count;\n                 k_operand_start[(k_count) as usize] = snapshot_operand_count;\n                 k_operand_count[(k_count) as usize] = operand_count;\n                 for index in 0..operand_count {\n                     snapshot_operands[((snapshot_operand_count + index)) as usize] = operand_values[(index) as usize];\n",
+          "runner_sha256": "a6f6353b5e3361514ba20dda7332809407813279dd576b8f9882cef071abe49d"
+        },
+        "c": {
+          "reference": "/Users/warrenronsiek/Projects/langbench/catalogs/runtime-v7/faults/candidates/r1/captured-transfer-administration/c/reference/solution.h",
+          "starter": "/Users/warrenronsiek/Projects/langbench/catalogs/runtime-v7/faults/candidates/r1/captured-transfer-administration/c/starter/solution.h",
+          "reference_sha256": "1a1ca6b0f44ff5249331e8ffca2bac856570e5ab38bd3c8963bdb63e770ebdfe",
+          "candidate_sha256": "ca091ef3c3903262b54320e2a71b4258f3383bce7a693e67d7e05bfa1cb0d9f4",
+          "reference_bytes": 217822,
+          "candidate_bytes": 218102,
+          "old_engine_sha256": "3a814f2f2a1b8f43f3966c43c582870261d86125c3c819885a52affd87daf9b1",
+          "new_engine_sha256": "c919a3969b7df142666a9f0c788badf83e8eabdd7cc402202cd5a91905df9d3c",
+          "old_engine_occurrences": 1,
+          "new_engine_occurrences": 1,
+          "changed_lines": 29,
+          "native_diff": "--- held-reference/solution.h\n+++ candidate/solution.h\n@@ -2749,8 +2749,9 @@\n     long long push_result = 0;\n     long long result = 0;\n     long long right = 0;\n     long long right_value = 0;\n+    long long saved_task_count = 0;\n     long long section = 0;\n     long long slot = 0;\n     long long snapshot_local_count = 0;\n     long long snapshot_operand_count = 0;\n@@ -4406,21 +4407,25 @@\n             }\n             else {\n                 fuel -= 1;\n                 k_task_start[k_count] = snapshot_task_count;\n-                k_task_count[k_count] = task_count;\n+                saved_task_count = 0;\n                 for (index = 0; index < task_count; index++) {\n-                    target = (snapshot_task_count + index);\n-                    snapshot_kind[target] = task_kind[index];\n-                    snapshot_a[target] = task_a[index];\n-                    snapshot_b[target] = task_b[index];\n-                    snapshot_c[target] = task_c[index];\n-                    snapshot_d[target] = task_d[index];\n-                    snapshot_e[target] = task_e[index];\n-                    snapshot_f[target] = task_f[index];\n-                    snapshot_g[target] = task_g[index];\n-                }\n-                snapshot_task_count += task_count;\n+                    if ((task_kind[index] != 7) && (task_kind[index] != 8)) {\n+                        target = (snapshot_task_count + saved_task_count);\n+                        snapshot_kind[target] = task_kind[index];\n+                        snapshot_a[target] = task_a[index];\n+                        snapshot_b[target] = task_b[index];\n+                        snapshot_c[target] = task_c[index];\n+                        snapshot_d[target] = task_d[index];\n+                        snapshot_e[target] = task_e[index];\n+                        snapshot_f[target] = task_f[index];\n+                        snapshot_g[target] = task_g[index];\n+                        saved_task_count += 1;\n+                    }\n+                }\n+                k_task_count[k_count] = saved_task_count;\n+                snapshot_task_count += saved_task_count;\n                 k_operand_start[k_count] = snapshot_operand_count;\n                 k_operand_count[k_count] = operand_count;\n                 for (index = 0; index < operand_count; index++) {\n                     snapshot_operands[(snapshot_operand_count + index)] = operand_values[index];\n",
+          "runner_sha256": "590e7277b2194bbbbb4c22e64ebbb739241a8ad861274aeb32b84f6f2d6a1c33"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,471 @@
+{
+  "id": "business-vehicle-quotes",
+  "title": "Vehicle quote funding reconciliation",
+  "domain": "business",
+  "cases": [
+    {
+      "id": "regression-000",
+      "kind": "regression",
+      "requirement": "vehicle-quotes-legacy-policy",
+      "stdin": "201500 16649 43450 14556 0 20754 1250 25851 1",
+      "stdout": "-14556 170295 21287 153229 0"
+    },
+    {
+      "id": "regression-001",
+      "kind": "regression",
+      "requirement": "vehicle-quotes-legacy-policy",
+      "stdin": "2281300 78767 39183 160168 0 1643699 1000 26043 1",
+      "stdout": "-160168 2042365 204237 589763 0"
+    },
+    {
+      "id": "regression-002",
+      "kind": "regression",
+      "requirement": "vehicle-quotes-legacy-policy",
+      "stdin": "2143500 33562 87059 757961 0 2125006 1000 26282 1",
+      "stdout": "-757961 1351977 135198 0 698608"
+    },
+    {
+      "id": "regression-003",
+      "kind": "regression",
+      "requirement": "vehicle-quotes-legacy-policy",
+      "stdin": "34000 6409 10675 15302 0 146146 1250 33515 0",
+      "stdout": "-15302 27591 3449 0 107568"
+    },
+    {
+      "id": "regression-004",
+      "kind": "regression",
+      "requirement": "vehicle-quotes-legacy-policy",
+      "stdin": "2166000 365579 72815 477308 0 723472 500 20411 1",
+      "stdout": "-477308 1323113 66156 613393 0"
+    },
+    {
+      "id": "regression-005",
+      "kind": "regression",
+      "requirement": "vehicle-quotes-legacy-policy",
+      "stdin": "1094800 51282 69253 145175 0 654671 1000 47319 1",
+      "stdout": "-145175 898343 89834 311572 0"
+    },
+    {
+      "id": "regression-006",
+      "kind": "regression",
+      "requirement": "vehicle-quotes-legacy-policy",
+      "stdin": "4690400 921885 62558 329311 0 2823389 500 5681 0",
+      "stdout": "-329311 3768515 188426 747364 0"
+    },
+    {
+      "id": "regression-007",
+      "kind": "regression",
+      "requirement": "vehicle-quotes-legacy-policy",
+      "stdin": "2881000 483146 45531 423071 0 2441483 1000 2267 0",
+      "stdout": "-423071 2397854 239785 0 270179"
+    },
+    {
+      "id": "regression-008",
+      "kind": "regression",
+      "requirement": "vehicle-quotes-legacy-policy",
+      "stdin": "2752600 44605 23258 138014 0 810445 1250 30986 0",
+      "stdout": "-138014 2707995 338499 2105763 0"
+    },
+    {
+      "id": "regression-009",
+      "kind": "regression",
+      "requirement": "vehicle-quotes-legacy-policy",
+      "stdin": "2903100 451922 51346 702663 0 2290549 500 32268 1",
+      "stdout": "-702663 1748515 87426 0 473686"
+    },
+    {
+      "id": "regression-010",
+      "kind": "regression",
+      "requirement": "vehicle-quotes-legacy-policy",
+      "stdin": "3357900 606511 2107 355021 0 337288 1250 26325 0",
+      "stdout": "-355021 2751389 343924 2427222 0"
+    },
+    {
+      "id": "regression-011",
+      "kind": "regression",
+      "requirement": "vehicle-quotes-legacy-policy",
+      "stdin": "2193800 325302 51230 752335 0 291121 1000 33297 1",
+      "stdout": "-752335 1116163 111616 918725 0"
+    },
+    {
+      "id": "regression-012",
+      "kind": "regression",
+      "requirement": "vehicle-quotes-legacy-policy",
+      "stdin": "2128600 356067 36674 170533 0 1374070 500 34607 0",
+      "stdout": "-170533 1772533 88627 314490 0"
+    },
+    {
+      "id": "regression-013",
+      "kind": "regression",
+      "requirement": "vehicle-quotes-legacy-policy",
+      "stdin": "4203800 646136 66945 2051021 0 3756667 500 10073 0",
+      "stdout": "-2051021 3557664 177883 0 2129013"
+    },
+    {
+      "id": "regression-014",
+      "kind": "regression",
+      "requirement": "vehicle-quotes-legacy-policy",
+      "stdin": "3176800 165491 10664 1123171 0 907107 1000 40855 0",
+      "stdout": "-1123171 3011309 301131 1312353 0"
+    },
+    {
+      "id": "regression-015",
+      "kind": "regression",
+      "requirement": "vehicle-quotes-legacy-policy",
+      "stdin": "1111800 179287 38780 410799 0 590151 500 34384 1",
+      "stdout": "-410799 521714 26086 0 46747"
+    },
+    {
+      "id": "regression-016",
+      "kind": "regression",
+      "requirement": "vehicle-quotes-legacy-policy",
+      "stdin": "2480200 325265 23684 531349 0 962067 1250 30260 1",
+      "stdout": "-531349 1623586 202948 871043 0"
+    },
+    {
+      "id": "regression-017",
+      "kind": "regression",
+      "requirement": "vehicle-quotes-legacy-policy",
+      "stdin": "2302900 150958 82500 849620 0 44585 1250 47687 0",
+      "stdout": "-849620 2151942 268993 1491917 0"
+    },
+    {
+      "id": "regression-018",
+      "kind": "regression",
+      "requirement": "vehicle-quotes-legacy-policy",
+      "stdin": "2578800 179472 98114 1255950 0 1228780 500 11678 1",
+      "stdout": "-1255950 1143378 57169 0 114669"
+    },
+    {
+      "id": "regression-019",
+      "kind": "regression",
+      "requirement": "vehicle-quotes-legacy-policy",
+      "stdin": "220000 40341 79492 33121 0 417359 1000 31095 0",
+      "stdout": "-33121 179659 17966 0 301252"
+    },
+    {
+      "id": "feature-000",
+      "kind": "feature",
+      "requirement": "vehicle-quotes-business-change",
+      "stdin": "884400 173629 75450 63759 513742 920638 1250 31667 1",
+      "stdout": "449983 647012 80877 277210 0"
+    },
+    {
+      "id": "feature-001",
+      "kind": "feature",
+      "requirement": "vehicle-quotes-business-change",
+      "stdin": "4771900 660366 16067 1667312 2948348 2293496 500 10317 1",
+      "stdout": "1281036 2444222 122211 3215535 0"
+    },
+    {
+      "id": "feature-002",
+      "kind": "feature",
+      "requirement": "vehicle-quotes-business-change",
+      "stdin": "4688100 107308 96397 957185 4118906 3999888 1000 21269 1",
+      "stdout": "3161721 3623607 362361 4029858 0"
+    },
+    {
+      "id": "feature-003",
+      "kind": "feature",
+      "requirement": "vehicle-quotes-business-change",
+      "stdin": "3067600 217761 52900 430085 2002883 2439361 500 46490 1",
+      "stdout": "1572798 2419754 120988 2097854 0"
+    },
+    {
+      "id": "feature-004",
+      "kind": "feature",
+      "requirement": "vehicle-quotes-business-change",
+      "stdin": "4838700 739660 66377 2250991 975526 3273324 1000 49229 0",
+      "stdout": "-1275465 4099040 409904 0 56993"
+    },
+    {
+      "id": "feature-005",
+      "kind": "feature",
+      "requirement": "vehicle-quotes-business-change",
+      "stdin": "1536700 201831 33377 530130 108391 404241 500 19513 0",
+      "stdout": "-421739 1334869 66743 561768 0"
+    },
+    {
+      "id": "feature-006",
+      "kind": "feature",
+      "requirement": "vehicle-quotes-business-change",
+      "stdin": "999400 35050 57886 334282 434870 19577 500 1389 0",
+      "stdout": "100588 964350 48218 1037082 0"
+    },
+    {
+      "id": "feature-007",
+      "kind": "feature",
+      "requirement": "vehicle-quotes-business-change",
+      "stdin": "4293500 741992 34413 1329313 2735707 1712970 1000 36332 0",
+      "stdout": "1406394 3551508 355151 3602002 0"
+    },
+    {
+      "id": "feature-008",
+      "kind": "feature",
+      "requirement": "vehicle-quotes-business-change",
+      "stdin": "4393900 636339 95224 12145 232063 2971909 0 38089 0",
+      "stdout": "219918 3757561 0 948435 0"
+    },
+    {
+      "id": "feature-009",
+      "kind": "feature",
+      "requirement": "vehicle-quotes-business-change",
+      "stdin": "839000 69266 28868 172718 636894 102365 1250 22545 0",
+      "stdout": "464176 769734 96217 1221439 0"
+    },
+    {
+      "id": "feature-010",
+      "kind": "feature",
+      "requirement": "vehicle-quotes-business-change",
+      "stdin": "4981300 95821 6707 35335 4772638 3214204 1000 49650 0",
+      "stdout": "4737303 4885479 488548 6940069 0"
+    },
+    {
+      "id": "feature-011",
+      "kind": "feature",
+      "requirement": "vehicle-quotes-business-change",
+      "stdin": "3346900 338262 55205 163886 952525 1042239 1000 76 1",
+      "stdout": "788639 2844752 284475 2984384 0"
+    },
+    {
+      "id": "feature-012",
+      "kind": "feature",
+      "requirement": "vehicle-quotes-business-change",
+      "stdin": "1378000 257076 44256 643839 222182 42865 1250 30184 0",
+      "stdout": "-421657 1120924 140116 782446 0"
+    },
+    {
+      "id": "feature-013",
+      "kind": "feature",
+      "requirement": "vehicle-quotes-business-change",
+      "stdin": "358200 1594 26878 34433 95926 197732 0 33049 1",
+      "stdout": "61493 322173 0 226538 0"
+    },
+    {
+      "id": "feature-014",
+      "kind": "feature",
+      "requirement": "vehicle-quotes-business-change",
+      "stdin": "3958100 594521 17139 794254 2014734 3883505 1000 10874 1",
+      "stdout": "1220480 2569325 256933 951222 0"
+    },
+    {
+      "id": "feature-015",
+      "kind": "feature",
+      "requirement": "vehicle-quotes-business-change",
+      "stdin": "98100 17747 98406 34442 79871 3831 0 34482 1",
+      "stdout": "45429 45911 0 58027 0"
+    },
+    {
+      "id": "feature-016",
+      "kind": "feature",
+      "requirement": "vehicle-quotes-business-change",
+      "stdin": "4573900 665845 7857 1869203 989901 4417767 1000 34169 1",
+      "stdout": "-879302 2038852 203885 0 1158817"
+    },
+    {
+      "id": "feature-017",
+      "kind": "feature",
+      "requirement": "vehicle-quotes-business-change",
+      "stdin": "2080500 168446 30684 310042 646843 527301 0 44576 0",
+      "stdout": "336801 1912054 0 1735446 0"
+    },
+    {
+      "id": "feature-018",
+      "kind": "feature",
+      "requirement": "vehicle-quotes-business-change",
+      "stdin": "2624900 478925 86326 254330 309882 1438317 1000 15189 0",
+      "stdout": "55552 2145975 214598 906671 0"
+    },
+    {
+      "id": "feature-019",
+      "kind": "feature",
+      "requirement": "vehicle-quotes-business-change",
+      "stdin": "4798500 12571 23916 1951632 4484882 3325671 1000 32659 1",
+      "stdout": "2533250 2834297 283430 4285681 0"
+    },
+    {
+      "id": "feature-020",
+      "kind": "feature",
+      "requirement": "vehicle-quotes-business-change",
+      "stdin": "3498300 501449 64055 1680968 1187352 81603 500 39788 1",
+      "stdout": "-493616 1315883 65794 2463159 0"
+    },
+    {
+      "id": "feature-021",
+      "kind": "feature",
+      "requirement": "vehicle-quotes-business-change",
+      "stdin": "418100 8768 97048 15718 175220 252085 500 42000 0",
+      "stdout": "159502 409332 20467 282168 0"
+    },
+    {
+      "id": "feature-022",
+      "kind": "feature",
+      "requirement": "vehicle-quotes-business-change",
+      "stdin": "4806400 106 86456 1867577 4736643 2752021 1250 11032 1",
+      "stdout": "2869066 2938717 367340 5215255 0"
+    },
+    {
+      "id": "feature-023",
+      "kind": "feature",
+      "requirement": "vehicle-quotes-business-change",
+      "stdin": "1615600 192073 75782 609750 1079515 87703 500 22377 0",
+      "stdout": "469765 1423527 71176 1823360 0"
+    },
+    {
+      "id": "feature-024",
+      "kind": "feature",
+      "requirement": "vehicle-quotes-business-change",
+      "stdin": "424200 45464 46594 104922 401993 220043 500 8861 1",
+      "stdout": "297071 273814 13691 431722 0"
+    },
+    {
+      "id": "feature-025",
+      "kind": "feature",
+      "requirement": "vehicle-quotes-business-change",
+      "stdin": "2537700 177309 452 1111632 1930092 1074035 1000 23444 1",
+      "stdout": "818460 1248759 124876 2252684 0"
+    },
+    {
+      "id": "feature-026",
+      "kind": "feature",
+      "requirement": "vehicle-quotes-business-change",
+      "stdin": "2972300 313034 97119 292509 2517084 563011 1000 28542 1",
+      "stdout": "2224575 2366757 236676 4488929 0"
+    },
+    {
+      "id": "feature-027",
+      "kind": "feature",
+      "requirement": "vehicle-quotes-business-change",
+      "stdin": "1471100 235784 73417 695310 284974 1493755 0 45009 1",
+      "stdout": "-410336 540006 0 0 697183"
+    },
+    {
+      "id": "feature-028",
+      "kind": "feature",
+      "requirement": "vehicle-quotes-business-change",
+      "stdin": "1747800 23856 65340 622342 517020 894413 500 14548 1",
+      "stdout": "-105322 1101602 55080 728497 0"
+    },
+    {
+      "id": "feature-029",
+      "kind": "feature",
+      "requirement": "vehicle-quotes-business-change",
+      "stdin": "2516900 470312 27653 335441 2250146 125583 1000 27467 1",
+      "stdout": "1914705 1711147 171115 4006639 0"
+    },
+    {
+      "id": "feature-030",
+      "kind": "feature",
+      "requirement": "vehicle-quotes-business-change",
+      "stdin": "2326700 256676 72632 916819 1305087 1318984 500 9683 0",
+      "stdout": "388268 2070024 103501 1179860 0"
+    },
+    {
+      "id": "feature-031",
+      "kind": "feature",
+      "requirement": "vehicle-quotes-business-change",
+      "stdin": "4504100 567849 60304 1308803 1891221 2821965 500 29498 1",
+      "stdout": "582418 2627448 131372 1797270 0"
+    },
+    {
+      "id": "feature-032",
+      "kind": "feature",
+      "requirement": "vehicle-quotes-business-change",
+      "stdin": "3895100 289282 84222 1761596 3888373 1611926 1250 42803 0",
+      "stdout": "2126777 3605818 450727 4529977 0"
+    },
+    {
+      "id": "feature-033",
+      "kind": "feature",
+      "requirement": "vehicle-quotes-business-change",
+      "stdin": "215500 16538 95738 45795 83050 324403 1250 40836 1",
+      "stdout": "37255 153167 19146 0 123942"
+    },
+    {
+      "id": "feature-034",
+      "kind": "feature",
+      "requirement": "vehicle-quotes-business-change",
+      "stdin": "4134000 250593 79579 1122146 1545026 1283150 0 10237 0",
+      "stdout": "422880 3883407 0 2953795 0"
+    },
+    {
+      "id": "feature-035",
+      "kind": "feature",
+      "requirement": "vehicle-quotes-business-change",
+      "stdin": "3434500 300497 30666 466936 1256200 1508326 0 17150 0",
+      "stdout": "789264 3134003 0 2401425 0"
+    },
+    {
+      "id": "feature-036",
+      "kind": "feature",
+      "requirement": "vehicle-quotes-business-change",
+      "stdin": "4618900 723143 35523 1539992 3389312 1673265 1250 3199 1",
+      "stdout": "1849320 2355765 294471 4333959 0"
+    },
+    {
+      "id": "feature-037",
+      "kind": "feature",
+      "requirement": "vehicle-quotes-business-change",
+      "stdin": "2963200 314853 19096 225952 1974582 2177901 0 21344 0",
+      "stdout": "1748630 2648347 0 2221324 0"
+    },
+    {
+      "id": "feature-038",
+      "kind": "feature",
+      "requirement": "vehicle-quotes-business-change",
+      "stdin": "2698300 213703 58646 1234035 1976498 2186494 500 30486 1",
+      "stdout": "742463 1250562 62528 1074934 0"
+    },
+    {
+      "id": "feature-039",
+      "kind": "feature",
+      "requirement": "vehicle-quotes-business-change",
+      "stdin": "318400 5852 43816 98073 44675 119212 0 24506 1",
+      "stdout": "-53398 214475 0 120628 0"
+    },
+    {
+      "id": "feature-040",
+      "kind": "feature",
+      "requirement": "vehicle-quotes-business-change",
+      "stdin": "1052100 196730 25600 234490 348625 333361 0 8847 1",
+      "stdout": "114135 620880 0 619391 0"
+    },
+    {
+      "id": "feature-041",
+      "kind": "feature",
+      "requirement": "vehicle-quotes-business-change",
+      "stdin": "1028500 117520 2934 108406 470571 351387 1250 5134 1",
+      "stdout": "362165 802574 100322 1024280 0"
+    },
+    {
+      "id": "feature-042",
+      "kind": "feature",
+      "requirement": "vehicle-quotes-business-change",
+      "stdin": "4111700 661227 78418 1421047 2861350 4121904 0 45780 1",
+      "stdout": "1440303 2029426 0 736234 0"
+    },
+    {
+      "id": "feature-043",
+      "kind": "feature",
+      "requirement": "vehicle-quotes-business-change",
+      "stdin": "4760600 262010 6986 1679866 3025383 3330213 500 44185 1",
+      "stdout": "1345517 2818724 140936 2692029 0"
+    },
+    {
+      "id": "feature-044",
+      "kind": "feature",
+      "requirement": "vehicle-quotes-business-change",
+      "stdin": "4671200 28589 69183 29094 547669 4336327 1000 14531 0",
+      "stdout": "518575 4642611 464261 1234468 0"
+    }
+  ],
+  "examples": [
+    {
+      "id": "public-business-receipt",
+      "kind": "feature",
+      "requirement": "vehicle-quotes-business-change",
+      "stdin": "2000000 100000 50000 600000 800000 100000 1000 20000 1",
+      "stdout": "200000 1300000 130000 2100000 0"
+    }
+  ]
+}

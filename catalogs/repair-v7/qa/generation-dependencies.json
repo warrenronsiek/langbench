@@ -1,0 +1,278 @@
+{
+  "purpose": "Exact external generation inputs; grading source/cases/public material is already self-contained in this catalog",
+  "restoration": "Restore listed archive members at project-relative paths, then run author.py --check. Native provenance may retain historical absolute origin strings; author resolves current relative member paths.",
+  "baseline_archive": "langbench-control-v7-baseline-3a74ab8eec15ea7cdf26bb86",
+  "construction_validation": "Fault/compound/witness/fixture construction inputs and raw evidence are archived once externally; look up the content hashes below. Publication receipts live outside this catalog and are not asserted here.",
+  "members": [
+    {
+      "path": "catalogs/runtime-v7/baseline/c/API.md",
+      "sha256": "8334cf850dbdc7d363a2dd514737232f1e15b54beb323bdcb83b7c43f75d0d41",
+      "bytes": 6193
+    },
+    {
+      "path": "catalogs/runtime-v7/baseline/c/COMPILER_ABI.md",
+      "sha256": "4417389e20012e9303fc3704265b0955eae164ad2f442db708a1bcfa905b8a55",
+      "bytes": 10346
+    },
+    {
+      "path": "catalogs/runtime-v7/baseline/c/CONTROL_API.md",
+      "sha256": "addb25af5a9c4fd4b5689b61c7dddf2c77c91bb2139d957a0d2e1c0a56930308",
+      "bytes": 14053
+    },
+    {
+      "path": "catalogs/runtime-v7/baseline/c/VM_API.md",
+      "sha256": "860f5cc6dd02faf7e020f7103f474aa9cf6dc150cad89be7d7042dc4bd07a7c4",
+      "bytes": 5432
+    },
+    {
+      "path": "catalogs/runtime-v7/baseline/c/runner.c",
+      "sha256": "590e7277b2194bbbbb4c22e64ebbb739241a8ad861274aeb32b84f6f2d6a1c33",
+      "bytes": 4047
+    },
+    {
+      "path": "catalogs/runtime-v7/baseline/c/solution.h",
+      "sha256": "1a1ca6b0f44ff5249331e8ffca2bac856570e5ab38bd3c8963bdb63e770ebdfe",
+      "bytes": 217822
+    },
+    {
+      "path": "catalogs/runtime-v7/baseline/evaluator/task.json",
+      "sha256": "8b1371337000c9e08e24f59f92442c7a410b9dd9a6e23216fdb3f611f3982434",
+      "bytes": 178421
+    },
+    {
+      "path": "catalogs/runtime-v7/baseline/javascript/API.md",
+      "sha256": "8334cf850dbdc7d363a2dd514737232f1e15b54beb323bdcb83b7c43f75d0d41",
+      "bytes": 6193
+    },
+    {
+      "path": "catalogs/runtime-v7/baseline/javascript/COMPILER_ABI.md",
+      "sha256": "4417389e20012e9303fc3704265b0955eae164ad2f442db708a1bcfa905b8a55",
+      "bytes": 10346
+    },
+    {
+      "path": "catalogs/runtime-v7/baseline/javascript/CONTROL_API.md",
+      "sha256": "addb25af5a9c4fd4b5689b61c7dddf2c77c91bb2139d957a0d2e1c0a56930308",
+      "bytes": 14053
+    },
+    {
+      "path": "catalogs/runtime-v7/baseline/javascript/VM_API.md",
+      "sha256": "860f5cc6dd02faf7e020f7103f474aa9cf6dc150cad89be7d7042dc4bd07a7c4",
+      "bytes": 5432
+    },
+    {
+      "path": "catalogs/runtime-v7/baseline/javascript/runner.mjs",
+      "sha256": "0c78deea068a397b53c503ce6ccc7f487f1c293cd0fdcf9a7d7e5914b1ad565e",
+      "bytes": 1789
+    },
+    {
+      "path": "catalogs/runtime-v7/baseline/javascript/solution.mjs",
+      "sha256": "10b7de545d28f7a061e069b9d2d532261f8553f864bc248177ce94444a761866",
+      "bytes": 208363
+    },
+    {
+      "path": "catalogs/runtime-v7/baseline/python/API.md",
+      "sha256": "8334cf850dbdc7d363a2dd514737232f1e15b54beb323bdcb83b7c43f75d0d41",
+      "bytes": 6193
+    },
+    {
+      "path": "catalogs/runtime-v7/baseline/python/COMPILER_ABI.md",
+      "sha256": "4417389e20012e9303fc3704265b0955eae164ad2f442db708a1bcfa905b8a55",
+      "bytes": 10346
+    },
+    {
+      "path": "catalogs/runtime-v7/baseline/python/CONTROL_API.md",
+      "sha256": "addb25af5a9c4fd4b5689b61c7dddf2c77c91bb2139d957a0d2e1c0a56930308",
+      "bytes": 14053
+    },
+    {
+      "path": "catalogs/runtime-v7/baseline/python/VM_API.md",
+      "sha256": "860f5cc6dd02faf7e020f7103f474aa9cf6dc150cad89be7d7042dc4bd07a7c4",
+      "bytes": 5432
+    },
+    {
+      "path": "catalogs/runtime-v7/baseline/python/runner.py",
+      "sha256": "67a46b07aae9dba27bd1a56e997cef6bc1bd8cc83d4ac2350adbc16cf2b9cc73",
+      "bytes": 1592
+    },
+    {
+      "path": "catalogs/runtime-v7/baseline/python/solution.py",
+      "sha256": "41a9b81c19f329677241103ab773e5a117db79f57e1f921beec3395bc120df0e",
+      "bytes": 135788
+    },
+    {
+      "path": "catalogs/runtime-v7/baseline/rust/API.md",
+      "sha256": "8334cf850dbdc7d363a2dd514737232f1e15b54beb323bdcb83b7c43f75d0d41",
+      "bytes": 6193
+    },
+    {
+      "path": "catalogs/runtime-v7/baseline/rust/COMPILER_ABI.md",
+      "sha256": "4417389e20012e9303fc3704265b0955eae164ad2f442db708a1bcfa905b8a55",
+      "bytes": 10346
+    },
+    {
+      "path": "catalogs/runtime-v7/baseline/rust/CONTROL_API.md",
+      "sha256": "addb25af5a9c4fd4b5689b61c7dddf2c77c91bb2139d957a0d2e1c0a56930308",
+      "bytes": 14053
+    },
+    {
+      "path": "catalogs/runtime-v7/baseline/rust/VM_API.md",
+      "sha256": "860f5cc6dd02faf7e020f7103f474aa9cf6dc150cad89be7d7042dc4bd07a7c4",
+      "bytes": 5432
+    },
+    {
+      "path": "catalogs/runtime-v7/baseline/rust/runner.rs",
+      "sha256": "a6f6353b5e3361514ba20dda7332809407813279dd576b8f9882cef071abe49d",
+      "bytes": 2514
+    },
+    {
+      "path": "catalogs/runtime-v7/baseline/rust/solution.rs",
+      "sha256": "da8347f2c7ef50446d374582165b8d7dcab60aeda490bf6a20ae5c546553a7b0",
+      "bytes": 226565
+    },
+    {
+      "path": "catalogs/runtime-v7/compounds/r3/callback-extent-lifetime/main/c/solution.h",
+      "sha256": "e0770e315d3f7dafcfd89d492e20e49c0f609c199c392e5b7f63a6b5146be166",
+      "bytes": 218057
+    },
+    {
+      "path": "catalogs/runtime-v7/compounds/r3/callback-extent-lifetime/main/javascript/solution.mjs",
+      "sha256": "1fd98d871e3f23c113cd71509d28a9cf8e0fb2841c0e3a4f8dc95afad89d9692",
+      "bytes": 208598
+    },
+    {
+      "path": "catalogs/runtime-v7/compounds/r3/callback-extent-lifetime/main/python/solution.py",
+      "sha256": "b806de230e80906cbd51546e06ccd1bbdf6128202473a44da1ec57d90e06bd62",
+      "bytes": 135975
+    },
+    {
+      "path": "catalogs/runtime-v7/compounds/r3/callback-extent-lifetime/main/rust/solution.rs",
+      "sha256": "7475c2db4fd497790f5234dac57127e64c4c8a38689d6bdd5db7bd35f9b06bc1",
+      "bytes": 226844
+    },
+    {
+      "path": "catalogs/runtime-v7/compounds/r3/captured-transfer-administration/main/c/solution.h",
+      "sha256": "3f9fd714f213ddf6276c8090ddf6775b894196c031ca77fc02b01aac493dd980",
+      "bytes": 219253
+    },
+    {
+      "path": "catalogs/runtime-v7/compounds/r3/captured-transfer-administration/main/javascript/solution.mjs",
+      "sha256": "5af5474dd21360ab8c7a444c8247baabed3527a3d4ed8687cdb503ad94ab57be",
+      "bytes": 209782
+    },
+    {
+      "path": "catalogs/runtime-v7/compounds/r3/captured-transfer-administration/main/python/solution.py",
+      "sha256": "15ddef670d9ef5d11260b67e5bfd5ebbe2ed022130bd1eceaf094e0afb8a1c23",
+      "bytes": 137003
+    },
+    {
+      "path": "catalogs/runtime-v7/compounds/r3/captured-transfer-administration/main/rust/solution.rs",
+      "sha256": "b70037f7b83beaa1506a17e71eb83408f038c26a9aa9083f323277dd0eacb535",
+      "bytes": 228288
+    },
+    {
+      "path": "catalogs/runtime-v7/compounds/r3/provenance.json",
+      "sha256": "0988707bd9bb096531b765b726d071334a25eec8bfc4889998e879a03b23f79b",
+      "bytes": 346201
+    },
+    {
+      "path": "catalogs/runtime-v7/compounds/r3/restored-transfer-payload/main/c/solution.h",
+      "sha256": "32f066cc573da0270408304904643d7ad5e7759cc368281a402d8e47ee278343",
+      "bytes": 218216
+    },
+    {
+      "path": "catalogs/runtime-v7/compounds/r3/restored-transfer-payload/main/javascript/solution.mjs",
+      "sha256": "ef4df1ded8927a680a785b8a0eab26328485511920898a4c66b150c0118a185f",
+      "bytes": 208751
+    },
+    {
+      "path": "catalogs/runtime-v7/compounds/r3/restored-transfer-payload/main/python/solution.py",
+      "sha256": "c1d558adce4391b04e5067219ba0b37739cbae45a4154915c8984c20ab48902a",
+      "bytes": 136090
+    },
+    {
+      "path": "catalogs/runtime-v7/compounds/r3/restored-transfer-payload/main/rust/solution.rs",
+      "sha256": "6a5547b49deca8686826f71c3c3a7b16f903f7ad5e48c5902ddb3b2c1103ce36",
+      "bytes": 227006
+    },
+    {
+      "path": "catalogs/runtime-v7/compounds/r3/snapshot-arena-lifetime/main/c/solution.h",
+      "sha256": "20be6f460dec711932cda2ba6fd52d9e19cee8f726f4e1fe0a5d184f5d41c08e",
+      "bytes": 217897
+    },
+    {
+      "path": "catalogs/runtime-v7/compounds/r3/snapshot-arena-lifetime/main/javascript/solution.mjs",
+      "sha256": "d95238d826504a50f875b43e8453c983dab4857197ab133a7fb9f1dead8a6fe8",
+      "bytes": 208438
+    },
+    {
+      "path": "catalogs/runtime-v7/compounds/r3/snapshot-arena-lifetime/main/python/solution.py",
+      "sha256": "0d9a77dffe9d6fac95286907d5afb174ce6e6075e4daa81d050dccba89a13d0b",
+      "bytes": 135860
+    },
+    {
+      "path": "catalogs/runtime-v7/compounds/r3/snapshot-arena-lifetime/main/rust/solution.rs",
+      "sha256": "acccae46c73268f7a0544f2efc528de176afe9e6a14fe0646ff9b0219f63ce3d",
+      "bytes": 226662
+    },
+    {
+      "path": "catalogs/runtime-v7/compounds/r3/snapshot-cell-alias/main/c/solution.h",
+      "sha256": "2cb33305f5e82617a7f047fc75d6095727ef272cb2673d478f918e3efa9e80bb",
+      "bytes": 218757
+    },
+    {
+      "path": "catalogs/runtime-v7/compounds/r3/snapshot-cell-alias/main/javascript/solution.mjs",
+      "sha256": "f992c2b711b2badca8b6d6620824d71b1171372f61dfa8763afbcde7994276b9",
+      "bytes": 209292
+    },
+    {
+      "path": "catalogs/runtime-v7/compounds/r3/snapshot-cell-alias/main/python/solution.py",
+      "sha256": "acb2c5089bf64360e5b75d3cc7bafbf1e3ef8d8319b21d03f1262e59f825ea77",
+      "bytes": 136575
+    },
+    {
+      "path": "catalogs/runtime-v7/compounds/r3/snapshot-cell-alias/main/rust/solution.rs",
+      "sha256": "b46e6466bad68f7d23b95408c441b775e3eb8005e8c98eb86db258b66bfa743d",
+      "bytes": 227635
+    },
+    {
+      "path": "catalogs/runtime-v7/compounds/r3/wind-activation-identity/main/c/solution.h",
+      "sha256": "036bfa6c32070db419d0ab86a3a773226bed23752edb0f9c6d0af3844d5124ef",
+      "bytes": 218084
+    },
+    {
+      "path": "catalogs/runtime-v7/compounds/r3/wind-activation-identity/main/javascript/solution.mjs",
+      "sha256": "134e7d8dc639e11f7ff300ea884e0344ab102942eb1c8ae30f7c9c035c8a2964",
+      "bytes": 208625
+    },
+    {
+      "path": "catalogs/runtime-v7/compounds/r3/wind-activation-identity/main/python/solution.py",
+      "sha256": "3e728f92ea8a7f27fd55f9b684eded78a064df17b79b57f837cd34952fecbd49",
+      "bytes": 136029
+    },
+    {
+      "path": "catalogs/runtime-v7/compounds/r3/wind-activation-identity/main/rust/solution.rs",
+      "sha256": "e4c7fdc3d89f4d85f08725b16714f11d66e3fb9580d3ac80b4e5c20362b98835",
+      "bytes": 226959
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/qa/hold-r2-six-validated.json",
+      "sha256": "912da97f2c682dab8222fc50321b2da7d3ea62e02efc3f23f68f4e6edb16fd64",
+      "bytes": 86713
+    },
+    {
+      "path": "results/control-v7-development/baseline-manifest.json",
+      "sha256": "42f32e4162f21a909d281a0f0cb1c2dd9d3d065cc10118c46eb0a1acc2013950",
+      "bytes": 15138
+    },
+    {
+      "path": "results/control-v7-development/witnesses/hold-manifest.json",
+      "sha256": "8694307324b79287b24783ec40ffb141feb10d949267ee9435ba3e509099089e",
+      "bytes": 4284
+    },
+    {
+      "path": "results/control-v7-development/witnesses/packets-compound-draft1.json",
+      "sha256": "e7065abfd078190d04d525fae7cd67e6915f14dd9d8b7063d87e46fd73229c01",
+      "bytes": 253018
+    }
+  ]
+}

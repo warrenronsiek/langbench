@@ -1,0 +1,26 @@
+# See docs/maintenance-v3.md; freeze before calls after fixture checks.
+name = "maintenance-v3-replication"
+interaction = "source-revision"
+repetitions = 3
+parallelism = 4
+seed = 20261103
+
+[models.terra]
+provider = "codex"
+model = "gpt-6.1-terra"
+reasoning_effort = "medium"
+codex = {version = "codex-cli 0.162.1", sha256 = "74c6a6d263f40d65f99c27a815275f5b4ed0bcc2baecc396b4cf3255498bdfc0"}
+
+[models.luna]
+provider = "codex"
+model = "gpt-6-luna"
+reasoning_effort = "medium"
+codex = {version = "codex-cli 0.162.1", sha256 = "74c6a6d263f40d65f99c27a815275f5b4ed0bcc2baecc396b4cf3255498bdfc0"}
+
+
+[budget]
+max_turns = 3
+max_output_tokens = "provider-default"
+max_reported_tokens = 180000
+max_seconds = 600
+tool_seconds = 20

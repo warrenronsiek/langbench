@@ -1,0 +1,8 @@
+{
+  "behavior": "Polymorphic identity instantiated separately at integer and Boolean",
+  "command": "docker run --rm -i --network none --memory 768m --cpus 1 --read-only -v /Users/warrenronsiek/Projects/langbench/catalogs/depth-v4/let-polymorphism/qa/red:/workspace:ro -w /workspace langbench-runtime:pilot python3 runner.py < catalogs/depth-v4/let-polymorphism/qa/red/input.txt",
+  "red": "E",
+  "expected": "T 5 1 2",
+  "baseline_source": "baseline-solution.py.txt",
+  "green_source": "solution.py"
+}

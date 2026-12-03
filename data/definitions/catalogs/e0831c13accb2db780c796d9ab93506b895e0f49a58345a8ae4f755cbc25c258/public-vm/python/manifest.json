@@ -1,0 +1,8 @@
+{
+  "task": "fixed-compiler-vm",
+  "language": "python",
+  "naming": "descriptive",
+  "source": "vm.py",
+  "build": "",
+  "run": "python3 runner.py"
+}

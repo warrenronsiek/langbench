@@ -1,0 +1,1 @@
+pub fn solve(c:&str)->String{let a:Vec<i64> =c.split_whitespace().map(|b|b.parse().unwrap()).collect();let d=a[2]as usize;let mut e=Vec::new();let mut f=Vec::new();for g in 0..d{let l=a[3+g*3];let h=a[4+g*3];let i=a[5+g*3];if l==0{e.push(i);}else{let mut j=0;for&k in&e{j+=k;}f.push(j.to_string());}}if f.is_empty(){"EMPTY".into()}else{f.join(" ")}}

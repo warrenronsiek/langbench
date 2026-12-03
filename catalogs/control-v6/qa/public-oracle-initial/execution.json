@@ -1,0 +1,7 @@
+{
+  "status": "exited",
+  "exit_code": 0,
+  "stdout": "{\"status\": \"passed\", \"public_cases\": 8, \"manual_observables_agree\": true}\n",
+  "stderr": "",
+  "seconds": 0.1961631670128554
+}

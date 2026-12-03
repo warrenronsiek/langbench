@@ -1,0 +1,4 @@
+reentrant-control/c/descriptive PASS whole300 +8public; starter64legacy/236unsupported
+reentrant-control/javascript/descriptive PASS whole300 +8public; starter64legacy/236unsupported
+reentrant-control/python/descriptive PASS whole300 +8public; starter64legacy/236unsupported
+reentrant-control/rust/descriptive PASS whole300 +8public; starter64legacy/236unsupported

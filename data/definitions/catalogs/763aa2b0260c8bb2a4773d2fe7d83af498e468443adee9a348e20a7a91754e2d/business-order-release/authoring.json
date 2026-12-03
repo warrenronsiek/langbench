@@ -1,0 +1,28 @@
+{
+  "origin": "model-generated synthetic business maintenance excerpt",
+  "generator": "author_business_b.py",
+  "shared_renderer": "author_business_a.py:account_source; pure native source emission, not oracle execution",
+  "seed": 2026110803,
+  "oracle": "independent rational-cent and account eligibility calculations; generated native programs never execute on host",
+  "hand_checked_example": {
+    "input": [
+      50000,
+      10000,
+      5000,
+      5000,
+      30000,
+      60000,
+      40000,
+      4000,
+      1000,
+      10000,
+      0,
+      0,
+      0
+    ],
+    "expected": "30000 30000 35000 0 5000"
+  },
+  "baseline_fault": "Warehouse orders are being cleared against payments that finance has not posted. Correct the credit exposure used for release without changing captured-order deposits, dispute treatment or manual holds. Preserve releases when there are no pending payments.",
+  "representation": "domain records/helpers versus flattened and compressed expressions; not lexical renaming alone",
+  "held_out_claim": false
+}

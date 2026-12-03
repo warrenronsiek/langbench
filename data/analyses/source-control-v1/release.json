@@ -1,0 +1,47 @@
+{
+  "passed": true,
+  "study_sha256": "ce4e49e533804266ad69a10b5da99567ef7197c5ed241b0d078d6c19d429b5bf",
+  "controller_sha256": "67047916bd88ed42bbc3d82f5ed4eb904dc34118e6fdabf585d9e1276bd66008",
+  "matrix_sha256": "f3b4536464d2a78d9d0983d92cc2844ca0700504a8019e8fb1ed04cdb662d4ca",
+  "analysis_sha256": "0ad71d40cc375c1817938412fb08b00fdc88d818224eaa804fdc210e3967c98f",
+  "monitor_sha256": "50147eb27c0e943c2f60762843dc46335ebc18cfa7d366982573c5538b7f4715",
+  "guard_sha256": "1e53e358ad225670fe574cdb7a0b78359f214d7f87ccd7e079cd2f1b46d99b81",
+  "baseline_sha256": "b86217d874b3ec1e037ea8790b0956e7f701c3850ed5efcdb2967b7ff589c903",
+  "runtime_sha256": "21b9605e577a3e7afe2daa67f7ed2f708bd129b44f5ec41cbab34bfa3b1e4273",
+  "spend_prefix_bytes": 923765,
+  "spend_prefix_sha256": "f88ee7a46e7885f68372595016ee4cf62fac7f3c4545e6e115c70cc3107b08d2",
+  "arms": {
+    "cs-existing-raw-openrouter": {
+      "plan_sha256": "963a2dd6bc1033cdfad5cd9a00d366986ebc4827738e981d90ef2c67dd914329",
+      "definition_sha256": "57b856d6cbe3c1416dca9c91935e70088b5639aec9579e22de5a2748a356c991"
+    },
+    "cs-existing-raw-haiku": {
+      "plan_sha256": "029458d52d35b27b6f49b6a09c20d210e82b05b2548e3e00f1cb213995cb35a5",
+      "definition_sha256": "4a23ddc408e09e2a2772108e9e934d64636d9eba085bea2d0d1e27e1fb8315e2"
+    },
+    "cs-existing-checked-openrouter": {
+      "plan_sha256": "257e3c64b0dabc5a34de2b1e66764470070933e36cd63e44c8951a8237d73533",
+      "definition_sha256": "f689b1d3cc16d64d1fd463438939a4ed4191e548643c662f845bec8c9765bdfb"
+    },
+    "cs-existing-checked-haiku": {
+      "plan_sha256": "58bd345666970c5c0cfc5b5f38856433a7e5901406838348d0969a1cc404d2ad",
+      "definition_sha256": "a1bb73f0df11c2a3c125b605546722a94a6d70bb7faaa64d9bf9b90bd89c6fea"
+    },
+    "no-implementation-raw-openrouter": {
+      "plan_sha256": "436e03d1580e37af68bb93d73d1dea31f10e7d7d9441ce837c92548a41104f94",
+      "definition_sha256": "cd84daf863ea36393d3b05ed1f6cd5bae18117b725d996da1c0843217bf9da1d"
+    },
+    "no-implementation-raw-haiku": {
+      "plan_sha256": "70827fd733a717a530c1ad0f23cfc50f5cedca742f9bd20aa3a3ecd621beb5e1",
+      "definition_sha256": "3034dd42e9869a01e7e6ac6b671069b8c10d992401e179a069bd0b8b803ef36c"
+    },
+    "no-implementation-checked-openrouter": {
+      "plan_sha256": "e307ede8b7d6808f34a935572981970712a601f4db7b913fe21bc38e95dcd91b",
+      "definition_sha256": "3fef719aa66565f097cdb9eae337616bb947d3a3c31eaf90239674bda551f1e3"
+    },
+    "no-implementation-checked-haiku": {
+      "plan_sha256": "915c607d58e4101b6ec9d9dcc5bc343195ec74c93974e3df0fd2be87a6e91ff8",
+      "definition_sha256": "07cd61a3079c64ecb91f148a07e76b4bfa2e7f729788606434af96e1b7e95a9f"
+    }
+  }
+}

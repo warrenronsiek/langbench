@@ -1,0 +1,114 @@
+[
+  {
+    "id": "abortive-result",
+    "program": "10 300 0 10 -1 -1 -1 0 1 -1 -1 -1 17 0 1 -1 -1 3 0 -1 -1 -1 0 7 -1 -1 -1 5 0 3 4 -1 16 0 2 5 -1 4 0 6 -1 -1 24 0 7 -1 -1 18 0 0 8 -1",
+    "inputs": "0",
+    "expected": "OK I 17 F 284 T 1 I 1 H 0 K 1 W 0 A 0",
+    "origin": "root-authored synthetic hand trace, contract draft1",
+    "manual_derivation": "CALLCC invocation abandons its call site and supplies7 to pendingADD;16events."
+  },
+  {
+    "id": "returned-k",
+    "program": "3 300 3 0 -1 -1 -1 4 0 0 -1 -1 24 0 1 -1 -1",
+    "inputs": "0",
+    "expected": "OK K 0 F 294 T 0 H 0 K 1 W 0 A 0",
+    "origin": "root-authored synthetic hand trace, contract draft1",
+    "manual_derivation": "Captureidentity0 survives ordinary return;6events."
+  },
+  {
+    "id": "capture-before-typecheck",
+    "program": "2 300 0 5 -1 -1 -1 24 0 0 -1 -1",
+    "inputs": "0",
+    "expected": "ERROR TYPE F 296 T 0 H 0 K 1 W 0 A 0",
+    "origin": "root-authored synthetic hand trace, contract draft1",
+    "manual_derivation": "ASTcc,integer,capture,APPLY; K allocated before noncallable error."
+  },
+  {
+    "id": "ordinary-wind",
+    "program": "10 300 0 1 -1 -1 -1 17 0 0 -1 -1 4 0 1 -1 -1 0 2 -1 -1 -1 17 0 3 -1 -1 4 0 4 -1 -1 0 3 -1 -1 -1 17 0 6 -1 -1 4 0 7 -1 -1 25 0 2 5 8",
+    "inputs": "0",
+    "expected": "OK I 2 F 280 T 3 I 1 I 2 I 3 H 0 K 0 W 1 A 0",
+    "origin": "root-authored synthetic hand trace, contract draft1",
+    "manual_derivation": "WIND+3lambdas+Walloc=5; each callback5events; bodyresult retained."
+  },
+  {
+    "id": "eager-wind-operands",
+    "program": "6 300 0 0 -1 -1 -1 0 2 -1 -1 -1 17 0 1 -1 -1 0 3 -1 -1 -1 17 0 3 -1 -1 25 0 0 2 4",
+    "inputs": "0",
+    "expected": "ERROR TYPE F 290 T 2 I 2 I 3 H 0 K 0 W 1 A 0",
+    "origin": "root-authored synthetic hand trace, contract draft1",
+    "manual_derivation": "All3operands complete before Walloc and before-APPLY type check;10events."
+  },
+  {
+    "id": "fatal-active-body",
+    "program": "10 300 0 1 -1 -1 -1 17 0 0 -1 -1 4 0 1 -1 -1 0 0 -1 -1 -1 23 0 3 -1 -1 4 0 4 -1 -1 0 3 -1 -1 -1 17 0 6 -1 -1 4 0 7 -1 -1 25 0 2 5 8",
+    "inputs": "0",
+    "expected": "ERROR TYPE F 286 T 1 I 1 H 0 K 0 W 1 A 1 0",
+    "origin": "root-authored synthetic hand trace, contract draft1",
+    "manual_derivation": "5setup+5before+4body events; fatalTYPE leavesW0 active, noaftercleanup."
+  },
+  {
+    "id": "missing-input",
+    "program": "1 300 26 3 -1 -1 -1",
+    "inputs": "0",
+    "expected": "ERROR INPUT F 299 T 0 H 0 K 0 W 0 A 0",
+    "origin": "root-authored synthetic hand trace, contract draft1",
+    "manual_derivation": "Missing INPUT fails after its sole ASTentry."
+  },
+  {
+    "id": "multishot-live-unclosed-binding",
+    "program": "24 300 2 0 -1 -1 -1 0 0 -1 -1 -1 3 2 -1 -1 -1 7 0 2 -1 -1 0 20 -1 -1 -1 16 0 3 4 -1 4 2 5 -1 -1 24 0 6 -1 -1 3 1 -1 -1 -1 0 1 -1 -1 -1 18 0 8 9 -1 7 1 10 -1 -1 3 1 -1 -1 -1 0 3 -1 -1 -1 21 0 12 13 -1 3 0 -1 -1 -1 3 1 -1 -1 -1 5 0 15 16 -1 3 1 -1 -1 -1 15 0 14 17 18 16 0 11 19 -1 16 0 7 20 -1 6 1 1 21 -1 6 0 0 22 -1",
+    "inputs": "0",
+    "expected": "OK I 3 F 246 T 0 H 0 K 1 W 0 A 0",
+    "origin": "root-authored synthetic hand trace, contract draft1",
+    "manual_derivation": "Prefix16events, two14event loops then10event finish. Binder1 assignedbut never captured by source lambda; K must share its location, not rollback."
+  },
+  {
+    "id": "reenter-same-wind-multishot",
+    "program": "32 300 2 0 -1 -1 -1 0 0 -1 -1 -1 0 10 -1 -1 -1 17 0 2 -1 -1 4 3 3 -1 -1 3 2 -1 -1 -1 7 0 5 -1 -1 0 20 -1 -1 -1 16 0 6 7 -1 4 2 8 -1 -1 24 0 9 -1 -1 4 3 10 -1 -1 0 30 -1 -1 -1 17 0 12 -1 -1 4 3 13 -1 -1 25 0 4 11 14 3 1 -1 -1 -1 0 1 -1 -1 -1 18 0 16 17 -1 7 1 18 -1 -1 3 1 -1 -1 -1 0 3 -1 -1 -1 21 0 20 21 -1 3 0 -1 -1 -1 3 1 -1 -1 -1 5 0 23 24 -1 3 1 -1 -1 -1 15 0 22 25 26 16 0 19 27 -1 16 0 15 28 -1 6 1 1 29 -1 6 0 0 30 -1",
+    "inputs": "0",
+    "expected": "OK I 3 F 209 T 6 I 10 I 30 I 10 I 30 I 10 I 30 H 0 K 1 W 1 A 0",
+    "origin": "root-authored synthetic hand trace, contract draft1",
+    "manual_derivation": "Prefixthroughnormalafter33events; each repeat adds14+5before+5after;finaltail10 =>91events. ReentrykeepsW0 and replaysbefore/after."
+  },
+  {
+    "id": "escape-before-body-typecheck",
+    "program": "11 300 3 0 -1 -1 -1 0 7 -1 -1 -1 5 0 0 1 -1 4 1 2 -1 -1 0 8 -1 -1 -1 0 3 -1 -1 -1 17 0 5 -1 -1 4 1 6 -1 -1 25 0 3 4 7 4 0 8 -1 -1 24 0 9 -1 -1",
+    "inputs": "0",
+    "expected": "OK I 7 F 283 T 0 H 0 K 1 W 1 A 0",
+    "origin": "root-authored synthetic hook hand trace before evaluating these cases",
+    "manual_derivation": "5outercc+5windsetup+7beforeevents. Escape prevents both bodytypecheck andafter;Wallocatedbeforebefore,neveractivated."
+  },
+  {
+    "id": "escape-normal-after-abandons-return",
+    "program": "18 300 0 10 -1 -1 -1 17 0 0 -1 -1 4 1 1 -1 -1 0 7 -1 -1 -1 4 1 3 -1 -1 0 30 -1 -1 -1 17 0 5 -1 -1 3 0 -1 -1 -1 0 9 -1 -1 -1 5 0 7 8 -1 16 0 6 9 -1 4 1 10 -1 -1 25 0 2 4 11 0 40 -1 -1 -1 17 0 13 -1 -1 16 0 12 14 -1 4 0 15 -1 -1 24 0 16 -1 -1",
+    "inputs": "0",
+    "expected": "OK I 9 F 270 T 2 I 10 I 30 H 0 K 1 W 1 A 0",
+    "origin": "root-authored synthetic hook hand trace before evaluating these cases",
+    "manual_derivation": "5outercc+1seq+5windsetup+5before+3body+11after=30. Newtransfer abandonsnormalwindreturnandpendingemit40."
+  },
+  {
+    "id": "reentrant-before-abandons-enter-transfer",
+    "program": "37 300 2 0 -1 -1 -1 1 1 -1 -1 -1 3 2 -1 -1 -1 0 10 -1 -1 -1 17 0 3 -1 -1 3 0 -1 -1 -1 0 90 -1 -1 -1 5 0 5 6 -1 15 0 2 4 7 4 3 8 -1 -1 3 4 -1 -1 -1 7 1 10 -1 -1 3 0 -1 -1 -1 0 20 -1 -1 -1 5 0 12 13 -1 16 0 11 14 -1 4 4 15 -1 -1 24 0 16 -1 -1 4 3 17 -1 -1 0 30 -1 -1 -1 17 0 19 -1 -1 4 3 20 -1 -1 25 0 9 18 21 4 0 22 -1 -1 24 0 23 -1 -1 3 2 -1 -1 -1 1 0 -1 -1 -1 7 2 26 -1 -1 3 1 -1 -1 -1 0 7 -1 -1 -1 5 0 28 29 -1 16 0 27 30 -1 0 99 -1 -1 -1 15 0 25 31 32 16 0 24 33 -1 6 2 1 34 -1 6 1 0 35 -1",
+    "inputs": "0",
+    "expected": "OK I 99 F 235 T 2 I 10 I 30 H 0 K 2 W 1 A 0",
+    "origin": "root-authored synthetic hook hand trace before evaluating these cases",
+    "manual_derivation": "7prefix+5outercc+5windsetup+7before+14body+6exit=44;tail9,reentrybefore8,newcommit1,tailfalse3 =>65. BeforeinvokesK0 while enteringK1;W0isnotinstalledandtheolderpendingtransferisabandoned."
+  },
+  {
+    "id": "capture-after-restores-pending-transfer",
+    "program": "34 300 2 0 -1 -1 -1 1 1 -1 -1 -1 0 10 -1 -1 -1 17 0 2 -1 -1 4 3 3 -1 -1 3 0 -1 -1 -1 0 20 -1 -1 -1 5 0 5 6 -1 4 3 7 -1 -1 3 4 -1 -1 -1 7 1 9 -1 -1 0 0 -1 -1 -1 16 0 10 11 -1 4 4 12 -1 -1 24 0 13 -1 -1 0 30 -1 -1 -1 17 0 15 -1 -1 16 0 14 16 -1 4 3 17 -1 -1 25 0 4 8 18 4 0 19 -1 -1 24 0 20 -1 -1 3 2 -1 -1 -1 1 0 -1 -1 -1 7 2 23 -1 -1 3 1 -1 -1 -1 0 7 -1 -1 -1 5 0 25 26 -1 16 0 24 27 -1 3 5 -1 -1 -1 15 0 22 28 29 6 5 21 30 -1 6 2 1 31 -1 6 1 0 32 -1",
+    "inputs": "0",
+    "expected": "OK I 20 F 237 T 3 I 10 I 30 I 30 H 0 K 2 W 1 A 0",
+    "origin": "root-authored synthetic hook hand trace before evaluating these cases",
+    "manual_derivation": "7prefix+5outercc+5windsetup+5before+6body+12afterprefix+3emit+1commit+1letbind+9tail+1resumecommit+3emit+1restoredcommit+1letbind+3tailfalse=63. SavedafterK restores pending K0transfer withitsoriginalvalue20, not its ownnewargument7."
+  },
+  {
+    "id": "capture-before-retains-allocated-wid",
+    "program": "30 300 2 0 -1 -1 -1 1 1 -1 -1 -1 3 4 -1 -1 -1 7 1 2 -1 -1 0 0 -1 -1 -1 16 0 3 4 -1 4 4 5 -1 -1 24 0 6 -1 -1 0 10 -1 -1 -1 17 0 8 -1 -1 16 0 7 9 -1 4 3 10 -1 -1 0 20 -1 -1 -1 4 3 12 -1 -1 0 30 -1 -1 -1 17 0 14 -1 -1 4 3 15 -1 -1 25 0 11 13 16 3 2 -1 -1 -1 1 0 -1 -1 -1 7 2 19 -1 -1 3 1 -1 -1 -1 0 7 -1 -1 -1 5 0 21 22 -1 16 0 20 23 -1 3 5 -1 -1 -1 15 0 18 24 25 6 5 17 26 -1 6 2 1 27 -1 6 1 0 28 -1",
+    "inputs": "0",
+    "expected": "OK I 20 F 239 T 4 I 10 I 30 I 10 I 30 H 0 K 1 W 1 A 0",
+    "origin": "root-authored synthetic hook hand trace before evaluating these cases",
+    "manual_derivation": "7prefix+5windsetup+12beforeprefix+3emit+3body+5after+1letbind+9tail+1resumecommit+3emit+3body+5after+1letbind+3tailfalse=61. Resumingcapturedpre-entrycallbackactivatessameW0;noallocationreplay."
+  }
+]

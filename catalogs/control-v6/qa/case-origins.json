@@ -1,0 +1,2102 @@
+[
+  {
+    "id": "legacy-regression-000",
+    "input_artifact": "inputs/legacy-task.json",
+    "source_case_id": "regression-000",
+    "origin": "Exact inherited V5 closure-cells input and expected output; original role regression",
+    "mode": "0"
+  },
+  {
+    "id": "legacy-regression-001",
+    "input_artifact": "inputs/legacy-task.json",
+    "source_case_id": "regression-001",
+    "origin": "Exact inherited V5 closure-cells input and expected output; original role regression",
+    "mode": "0"
+  },
+  {
+    "id": "legacy-regression-002",
+    "input_artifact": "inputs/legacy-task.json",
+    "source_case_id": "regression-002",
+    "origin": "Exact inherited V5 closure-cells input and expected output; original role regression",
+    "mode": "0"
+  },
+  {
+    "id": "legacy-regression-003",
+    "input_artifact": "inputs/legacy-task.json",
+    "source_case_id": "regression-003",
+    "origin": "Exact inherited V5 closure-cells input and expected output; original role regression",
+    "mode": "0"
+  },
+  {
+    "id": "legacy-regression-004",
+    "input_artifact": "inputs/legacy-task.json",
+    "source_case_id": "regression-004",
+    "origin": "Exact inherited V5 closure-cells input and expected output; original role regression",
+    "mode": "0"
+  },
+  {
+    "id": "legacy-regression-005",
+    "input_artifact": "inputs/legacy-task.json",
+    "source_case_id": "regression-005",
+    "origin": "Exact inherited V5 closure-cells input and expected output; original role regression",
+    "mode": "0"
+  },
+  {
+    "id": "legacy-regression-006",
+    "input_artifact": "inputs/legacy-task.json",
+    "source_case_id": "regression-006",
+    "origin": "Exact inherited V5 closure-cells input and expected output; original role regression",
+    "mode": "0"
+  },
+  {
+    "id": "legacy-regression-007",
+    "input_artifact": "inputs/legacy-task.json",
+    "source_case_id": "regression-007",
+    "origin": "Exact inherited V5 closure-cells input and expected output; original role regression",
+    "mode": "0"
+  },
+  {
+    "id": "legacy-regression-008",
+    "input_artifact": "inputs/legacy-task.json",
+    "source_case_id": "regression-008",
+    "origin": "Exact inherited V5 closure-cells input and expected output; original role regression",
+    "mode": "0"
+  },
+  {
+    "id": "legacy-regression-009",
+    "input_artifact": "inputs/legacy-task.json",
+    "source_case_id": "regression-009",
+    "origin": "Exact inherited V5 closure-cells input and expected output; original role regression",
+    "mode": "0"
+  },
+  {
+    "id": "legacy-regression-010",
+    "input_artifact": "inputs/legacy-task.json",
+    "source_case_id": "regression-010",
+    "origin": "Exact inherited V5 closure-cells input and expected output; original role regression",
+    "mode": "0"
+  },
+  {
+    "id": "legacy-regression-011",
+    "input_artifact": "inputs/legacy-task.json",
+    "source_case_id": "regression-011",
+    "origin": "Exact inherited V5 closure-cells input and expected output; original role regression",
+    "mode": "0"
+  },
+  {
+    "id": "legacy-regression-012",
+    "input_artifact": "inputs/legacy-task.json",
+    "source_case_id": "regression-012",
+    "origin": "Exact inherited V5 closure-cells input and expected output; original role regression",
+    "mode": "0"
+  },
+  {
+    "id": "legacy-regression-013",
+    "input_artifact": "inputs/legacy-task.json",
+    "source_case_id": "regression-013",
+    "origin": "Exact inherited V5 closure-cells input and expected output; original role regression",
+    "mode": "0"
+  },
+  {
+    "id": "legacy-regression-014",
+    "input_artifact": "inputs/legacy-task.json",
+    "source_case_id": "regression-014",
+    "origin": "Exact inherited V5 closure-cells input and expected output; original role regression",
+    "mode": "0"
+  },
+  {
+    "id": "legacy-regression-015",
+    "input_artifact": "inputs/legacy-task.json",
+    "source_case_id": "regression-015",
+    "origin": "Exact inherited V5 closure-cells input and expected output; original role regression",
+    "mode": "0"
+  },
+  {
+    "id": "legacy-regression-016",
+    "input_artifact": "inputs/legacy-task.json",
+    "source_case_id": "regression-016",
+    "origin": "Exact inherited V5 closure-cells input and expected output; original role regression",
+    "mode": "0"
+  },
+  {
+    "id": "legacy-regression-017",
+    "input_artifact": "inputs/legacy-task.json",
+    "source_case_id": "regression-017",
+    "origin": "Exact inherited V5 closure-cells input and expected output; original role regression",
+    "mode": "0"
+  },
+  {
+    "id": "legacy-regression-018",
+    "input_artifact": "inputs/legacy-task.json",
+    "source_case_id": "regression-018",
+    "origin": "Exact inherited V5 closure-cells input and expected output; original role regression",
+    "mode": "0"
+  },
+  {
+    "id": "legacy-regression-019",
+    "input_artifact": "inputs/legacy-task.json",
+    "source_case_id": "regression-019",
+    "origin": "Exact inherited V5 closure-cells input and expected output; original role regression",
+    "mode": "0"
+  },
+  {
+    "id": "legacy-regression-020",
+    "input_artifact": "inputs/legacy-task.json",
+    "source_case_id": "regression-020",
+    "origin": "Exact inherited V5 closure-cells input and expected output; original role regression",
+    "mode": "0"
+  },
+  {
+    "id": "legacy-regression-021",
+    "input_artifact": "inputs/legacy-task.json",
+    "source_case_id": "regression-021",
+    "origin": "Exact inherited V5 closure-cells input and expected output; original role regression",
+    "mode": "0"
+  },
+  {
+    "id": "legacy-regression-022",
+    "input_artifact": "inputs/legacy-task.json",
+    "source_case_id": "regression-022",
+    "origin": "Exact inherited V5 closure-cells input and expected output; original role regression",
+    "mode": "0"
+  },
+  {
+    "id": "legacy-regression-023",
+    "input_artifact": "inputs/legacy-task.json",
+    "source_case_id": "regression-023",
+    "origin": "Exact inherited V5 closure-cells input and expected output; original role regression",
+    "mode": "0"
+  },
+  {
+    "id": "legacy-feature-000",
+    "input_artifact": "inputs/legacy-task.json",
+    "source_case_id": "feature-000",
+    "origin": "Exact inherited V5 closure-cells input and expected output; original role feature",
+    "mode": "1"
+  },
+  {
+    "id": "legacy-feature-001",
+    "input_artifact": "inputs/legacy-task.json",
+    "source_case_id": "feature-001",
+    "origin": "Exact inherited V5 closure-cells input and expected output; original role feature",
+    "mode": "1"
+  },
+  {
+    "id": "legacy-feature-002",
+    "input_artifact": "inputs/legacy-task.json",
+    "source_case_id": "feature-002",
+    "origin": "Exact inherited V5 closure-cells input and expected output; original role feature",
+    "mode": "1"
+  },
+  {
+    "id": "legacy-feature-003",
+    "input_artifact": "inputs/legacy-task.json",
+    "source_case_id": "feature-003",
+    "origin": "Exact inherited V5 closure-cells input and expected output; original role feature",
+    "mode": "1"
+  },
+  {
+    "id": "legacy-feature-004",
+    "input_artifact": "inputs/legacy-task.json",
+    "source_case_id": "feature-004",
+    "origin": "Exact inherited V5 closure-cells input and expected output; original role feature",
+    "mode": "1"
+  },
+  {
+    "id": "legacy-feature-005",
+    "input_artifact": "inputs/legacy-task.json",
+    "source_case_id": "feature-005",
+    "origin": "Exact inherited V5 closure-cells input and expected output; original role feature",
+    "mode": "1"
+  },
+  {
+    "id": "legacy-feature-006",
+    "input_artifact": "inputs/legacy-task.json",
+    "source_case_id": "feature-006",
+    "origin": "Exact inherited V5 closure-cells input and expected output; original role feature",
+    "mode": "1"
+  },
+  {
+    "id": "legacy-feature-007",
+    "input_artifact": "inputs/legacy-task.json",
+    "source_case_id": "feature-007",
+    "origin": "Exact inherited V5 closure-cells input and expected output; original role feature",
+    "mode": "1"
+  },
+  {
+    "id": "legacy-feature-008",
+    "input_artifact": "inputs/legacy-task.json",
+    "source_case_id": "feature-008",
+    "origin": "Exact inherited V5 closure-cells input and expected output; original role feature",
+    "mode": "1"
+  },
+  {
+    "id": "legacy-feature-009",
+    "input_artifact": "inputs/legacy-task.json",
+    "source_case_id": "feature-009",
+    "origin": "Exact inherited V5 closure-cells input and expected output; original role feature",
+    "mode": "1"
+  },
+  {
+    "id": "legacy-feature-010",
+    "input_artifact": "inputs/legacy-task.json",
+    "source_case_id": "feature-010",
+    "origin": "Exact inherited V5 closure-cells input and expected output; original role feature",
+    "mode": "1"
+  },
+  {
+    "id": "legacy-feature-011",
+    "input_artifact": "inputs/legacy-task.json",
+    "source_case_id": "feature-011",
+    "origin": "Exact inherited V5 closure-cells input and expected output; original role feature",
+    "mode": "1"
+  },
+  {
+    "id": "legacy-feature-012",
+    "input_artifact": "inputs/legacy-task.json",
+    "source_case_id": "feature-012",
+    "origin": "Exact inherited V5 closure-cells input and expected output; original role feature",
+    "mode": "1"
+  },
+  {
+    "id": "legacy-feature-013",
+    "input_artifact": "inputs/legacy-task.json",
+    "source_case_id": "feature-013",
+    "origin": "Exact inherited V5 closure-cells input and expected output; original role feature",
+    "mode": "1"
+  },
+  {
+    "id": "legacy-feature-014",
+    "input_artifact": "inputs/legacy-task.json",
+    "source_case_id": "feature-014",
+    "origin": "Exact inherited V5 closure-cells input and expected output; original role feature",
+    "mode": "1"
+  },
+  {
+    "id": "legacy-feature-015",
+    "input_artifact": "inputs/legacy-task.json",
+    "source_case_id": "feature-015",
+    "origin": "Exact inherited V5 closure-cells input and expected output; original role feature",
+    "mode": "1"
+  },
+  {
+    "id": "legacy-feature-016",
+    "input_artifact": "inputs/legacy-task.json",
+    "source_case_id": "feature-016",
+    "origin": "Exact inherited V5 closure-cells input and expected output; original role feature",
+    "mode": "1"
+  },
+  {
+    "id": "legacy-feature-017",
+    "input_artifact": "inputs/legacy-task.json",
+    "source_case_id": "feature-017",
+    "origin": "Exact inherited V5 closure-cells input and expected output; original role feature",
+    "mode": "1"
+  },
+  {
+    "id": "legacy-feature-018",
+    "input_artifact": "inputs/legacy-task.json",
+    "source_case_id": "feature-018",
+    "origin": "Exact inherited V5 closure-cells input and expected output; original role feature",
+    "mode": "1"
+  },
+  {
+    "id": "legacy-feature-019",
+    "input_artifact": "inputs/legacy-task.json",
+    "source_case_id": "feature-019",
+    "origin": "Exact inherited V5 closure-cells input and expected output; original role feature",
+    "mode": "1"
+  },
+  {
+    "id": "legacy-feature-020",
+    "input_artifact": "inputs/legacy-task.json",
+    "source_case_id": "feature-020",
+    "origin": "Exact inherited V5 closure-cells input and expected output; original role feature",
+    "mode": "1"
+  },
+  {
+    "id": "legacy-feature-021",
+    "input_artifact": "inputs/legacy-task.json",
+    "source_case_id": "feature-021",
+    "origin": "Exact inherited V5 closure-cells input and expected output; original role feature",
+    "mode": "1"
+  },
+  {
+    "id": "legacy-feature-022",
+    "input_artifact": "inputs/legacy-task.json",
+    "source_case_id": "feature-022",
+    "origin": "Exact inherited V5 closure-cells input and expected output; original role feature",
+    "mode": "1"
+  },
+  {
+    "id": "legacy-feature-023",
+    "input_artifact": "inputs/legacy-task.json",
+    "source_case_id": "feature-023",
+    "origin": "Exact inherited V5 closure-cells input and expected output; original role feature",
+    "mode": "1"
+  },
+  {
+    "id": "legacy-feature-024",
+    "input_artifact": "inputs/legacy-task.json",
+    "source_case_id": "feature-024",
+    "origin": "Exact inherited V5 closure-cells input and expected output; original role feature",
+    "mode": "1"
+  },
+  {
+    "id": "legacy-feature-025",
+    "input_artifact": "inputs/legacy-task.json",
+    "source_case_id": "feature-025",
+    "origin": "Exact inherited V5 closure-cells input and expected output; original role feature",
+    "mode": "1"
+  },
+  {
+    "id": "legacy-feature-026",
+    "input_artifact": "inputs/legacy-task.json",
+    "source_case_id": "feature-026",
+    "origin": "Exact inherited V5 closure-cells input and expected output; original role feature",
+    "mode": "1"
+  },
+  {
+    "id": "legacy-feature-027",
+    "input_artifact": "inputs/legacy-task.json",
+    "source_case_id": "feature-027",
+    "origin": "Exact inherited V5 closure-cells input and expected output; original role feature",
+    "mode": "1"
+  },
+  {
+    "id": "legacy-feature-028",
+    "input_artifact": "inputs/legacy-task.json",
+    "source_case_id": "feature-028",
+    "origin": "Exact inherited V5 closure-cells input and expected output; original role feature",
+    "mode": "1"
+  },
+  {
+    "id": "legacy-feature-029",
+    "input_artifact": "inputs/legacy-task.json",
+    "source_case_id": "feature-029",
+    "origin": "Exact inherited V5 closure-cells input and expected output; original role feature",
+    "mode": "1"
+  },
+  {
+    "id": "legacy-feature-030",
+    "input_artifact": "inputs/legacy-task.json",
+    "source_case_id": "feature-030",
+    "origin": "Exact inherited V5 closure-cells input and expected output; original role feature",
+    "mode": "1"
+  },
+  {
+    "id": "legacy-feature-031",
+    "input_artifact": "inputs/legacy-task.json",
+    "source_case_id": "feature-031",
+    "origin": "Exact inherited V5 closure-cells input and expected output; original role feature",
+    "mode": "1"
+  },
+  {
+    "id": "legacy-feature-032",
+    "input_artifact": "inputs/legacy-task.json",
+    "source_case_id": "feature-032",
+    "origin": "Exact inherited V5 closure-cells input and expected output; original role feature",
+    "mode": "1"
+  },
+  {
+    "id": "legacy-feature-033",
+    "input_artifact": "inputs/legacy-task.json",
+    "source_case_id": "feature-033",
+    "origin": "Exact inherited V5 closure-cells input and expected output; original role feature",
+    "mode": "1"
+  },
+  {
+    "id": "legacy-feature-034",
+    "input_artifact": "inputs/legacy-task.json",
+    "source_case_id": "feature-034",
+    "origin": "Exact inherited V5 closure-cells input and expected output; original role feature",
+    "mode": "1"
+  },
+  {
+    "id": "legacy-feature-035",
+    "input_artifact": "inputs/legacy-task.json",
+    "source_case_id": "feature-035",
+    "origin": "Exact inherited V5 closure-cells input and expected output; original role feature",
+    "mode": "1"
+  },
+  {
+    "id": "legacy-feature-036",
+    "input_artifact": "inputs/legacy-task.json",
+    "source_case_id": "feature-036",
+    "origin": "Exact inherited V5 closure-cells input and expected output; original role feature",
+    "mode": "1"
+  },
+  {
+    "id": "legacy-feature-037",
+    "input_artifact": "inputs/legacy-task.json",
+    "source_case_id": "feature-037",
+    "origin": "Exact inherited V5 closure-cells input and expected output; original role feature",
+    "mode": "1"
+  },
+  {
+    "id": "legacy-feature-038",
+    "input_artifact": "inputs/legacy-task.json",
+    "source_case_id": "feature-038",
+    "origin": "Exact inherited V5 closure-cells input and expected output; original role feature",
+    "mode": "1"
+  },
+  {
+    "id": "legacy-feature-039",
+    "input_artifact": "inputs/legacy-task.json",
+    "source_case_id": "feature-039",
+    "origin": "Exact inherited V5 closure-cells input and expected output; original role feature",
+    "mode": "1"
+  },
+  {
+    "id": "ast-abortive-result",
+    "input_artifact": "inputs/inventory-expected.json",
+    "source_case_id": "abortive-result",
+    "origin": "root-authored synthetic hand trace, contract draft1",
+    "mode": "2"
+  },
+  {
+    "id": "compiled-abortive-result",
+    "input_artifact": "inputs/inventory-expected.json",
+    "source_case_id": "abortive-result",
+    "origin": "root-authored synthetic hand trace, contract draft1",
+    "mode": "3"
+  },
+  {
+    "id": "ast-returned-k",
+    "input_artifact": "inputs/inventory-expected.json",
+    "source_case_id": "returned-k",
+    "origin": "root-authored synthetic hand trace, contract draft1",
+    "mode": "2"
+  },
+  {
+    "id": "compiled-returned-k",
+    "input_artifact": "inputs/inventory-expected.json",
+    "source_case_id": "returned-k",
+    "origin": "root-authored synthetic hand trace, contract draft1",
+    "mode": "3"
+  },
+  {
+    "id": "ast-capture-before-typecheck",
+    "input_artifact": "inputs/inventory-expected.json",
+    "source_case_id": "capture-before-typecheck",
+    "origin": "root-authored synthetic hand trace, contract draft1",
+    "mode": "2"
+  },
+  {
+    "id": "compiled-capture-before-typecheck",
+    "input_artifact": "inputs/inventory-expected.json",
+    "source_case_id": "capture-before-typecheck",
+    "origin": "root-authored synthetic hand trace, contract draft1",
+    "mode": "3"
+  },
+  {
+    "id": "ast-ordinary-wind",
+    "input_artifact": "inputs/inventory-expected.json",
+    "source_case_id": "ordinary-wind",
+    "origin": "root-authored synthetic hand trace, contract draft1",
+    "mode": "2"
+  },
+  {
+    "id": "compiled-ordinary-wind",
+    "input_artifact": "inputs/inventory-expected.json",
+    "source_case_id": "ordinary-wind",
+    "origin": "root-authored synthetic hand trace, contract draft1",
+    "mode": "3"
+  },
+  {
+    "id": "ast-eager-wind-operands",
+    "input_artifact": "inputs/inventory-expected.json",
+    "source_case_id": "eager-wind-operands",
+    "origin": "root-authored synthetic hand trace, contract draft1",
+    "mode": "2"
+  },
+  {
+    "id": "compiled-eager-wind-operands",
+    "input_artifact": "inputs/inventory-expected.json",
+    "source_case_id": "eager-wind-operands",
+    "origin": "root-authored synthetic hand trace, contract draft1",
+    "mode": "3"
+  },
+  {
+    "id": "ast-fatal-active-body",
+    "input_artifact": "inputs/inventory-expected.json",
+    "source_case_id": "fatal-active-body",
+    "origin": "root-authored synthetic hand trace, contract draft1",
+    "mode": "2"
+  },
+  {
+    "id": "compiled-fatal-active-body",
+    "input_artifact": "inputs/inventory-expected.json",
+    "source_case_id": "fatal-active-body",
+    "origin": "root-authored synthetic hand trace, contract draft1",
+    "mode": "3"
+  },
+  {
+    "id": "ast-missing-input",
+    "input_artifact": "inputs/inventory-expected.json",
+    "source_case_id": "missing-input",
+    "origin": "root-authored synthetic hand trace, contract draft1",
+    "mode": "2"
+  },
+  {
+    "id": "compiled-missing-input",
+    "input_artifact": "inputs/inventory-expected.json",
+    "source_case_id": "missing-input",
+    "origin": "root-authored synthetic hand trace, contract draft1",
+    "mode": "3"
+  },
+  {
+    "id": "ast-multishot-live-unclosed-binding",
+    "input_artifact": "inputs/inventory-expected.json",
+    "source_case_id": "multishot-live-unclosed-binding",
+    "origin": "root-authored synthetic hand trace, contract draft1",
+    "mode": "2"
+  },
+  {
+    "id": "compiled-multishot-live-unclosed-binding",
+    "input_artifact": "inputs/inventory-expected.json",
+    "source_case_id": "multishot-live-unclosed-binding",
+    "origin": "root-authored synthetic hand trace, contract draft1",
+    "mode": "3"
+  },
+  {
+    "id": "ast-reenter-same-wind-multishot",
+    "input_artifact": "inputs/inventory-expected.json",
+    "source_case_id": "reenter-same-wind-multishot",
+    "origin": "root-authored synthetic hand trace, contract draft1",
+    "mode": "2"
+  },
+  {
+    "id": "compiled-reenter-same-wind-multishot",
+    "input_artifact": "inputs/inventory-expected.json",
+    "source_case_id": "reenter-same-wind-multishot",
+    "origin": "root-authored synthetic hand trace, contract draft1",
+    "mode": "3"
+  },
+  {
+    "id": "ast-escape-before-body-typecheck",
+    "input_artifact": "inputs/inventory-expected.json",
+    "source_case_id": "escape-before-body-typecheck",
+    "origin": "root-authored synthetic hook hand trace before evaluating these cases",
+    "mode": "2"
+  },
+  {
+    "id": "compiled-escape-before-body-typecheck",
+    "input_artifact": "inputs/inventory-expected.json",
+    "source_case_id": "escape-before-body-typecheck",
+    "origin": "root-authored synthetic hook hand trace before evaluating these cases",
+    "mode": "3"
+  },
+  {
+    "id": "ast-escape-normal-after-abandons-return",
+    "input_artifact": "inputs/inventory-expected.json",
+    "source_case_id": "escape-normal-after-abandons-return",
+    "origin": "root-authored synthetic hook hand trace before evaluating these cases",
+    "mode": "2"
+  },
+  {
+    "id": "compiled-escape-normal-after-abandons-return",
+    "input_artifact": "inputs/inventory-expected.json",
+    "source_case_id": "escape-normal-after-abandons-return",
+    "origin": "root-authored synthetic hook hand trace before evaluating these cases",
+    "mode": "3"
+  },
+  {
+    "id": "ast-reentrant-before-abandons-enter-transfer",
+    "input_artifact": "inputs/inventory-expected.json",
+    "source_case_id": "reentrant-before-abandons-enter-transfer",
+    "origin": "root-authored synthetic hook hand trace before evaluating these cases",
+    "mode": "2"
+  },
+  {
+    "id": "compiled-reentrant-before-abandons-enter-transfer",
+    "input_artifact": "inputs/inventory-expected.json",
+    "source_case_id": "reentrant-before-abandons-enter-transfer",
+    "origin": "root-authored synthetic hook hand trace before evaluating these cases",
+    "mode": "3"
+  },
+  {
+    "id": "ast-capture-after-restores-pending-transfer",
+    "input_artifact": "inputs/inventory-expected.json",
+    "source_case_id": "capture-after-restores-pending-transfer",
+    "origin": "root-authored synthetic hook hand trace before evaluating these cases",
+    "mode": "2"
+  },
+  {
+    "id": "compiled-capture-after-restores-pending-transfer",
+    "input_artifact": "inputs/inventory-expected.json",
+    "source_case_id": "capture-after-restores-pending-transfer",
+    "origin": "root-authored synthetic hook hand trace before evaluating these cases",
+    "mode": "3"
+  },
+  {
+    "id": "ast-capture-before-retains-allocated-wid",
+    "input_artifact": "inputs/inventory-expected.json",
+    "source_case_id": "capture-before-retains-allocated-wid",
+    "origin": "root-authored synthetic hook hand trace before evaluating these cases",
+    "mode": "2"
+  },
+  {
+    "id": "compiled-capture-before-retains-allocated-wid",
+    "input_artifact": "inputs/inventory-expected.json",
+    "source_case_id": "capture-before-retains-allocated-wid",
+    "origin": "root-authored synthetic hook hand trace before evaluating these cases",
+    "mode": "3"
+  },
+  {
+    "id": "ast-abortive-result-fuel-0",
+    "input_artifact": "inputs/inventory-expected.json",
+    "source_case_id": "abortive-result-fuel-0",
+    "origin": "prospective boundary of root-hand-derived event count",
+    "mode": "2"
+  },
+  {
+    "id": "compiled-abortive-result-fuel-0",
+    "input_artifact": "inputs/inventory-expected.json",
+    "source_case_id": "abortive-result-fuel-0",
+    "origin": "prospective boundary of root-hand-derived event count",
+    "mode": "3"
+  },
+  {
+    "id": "ast-abortive-result-fuel-15",
+    "input_artifact": "inputs/inventory-expected.json",
+    "source_case_id": "abortive-result-fuel-15",
+    "origin": "prospective boundary of root-hand-derived event count",
+    "mode": "2"
+  },
+  {
+    "id": "compiled-abortive-result-fuel-15",
+    "input_artifact": "inputs/inventory-expected.json",
+    "source_case_id": "abortive-result-fuel-15",
+    "origin": "prospective boundary of root-hand-derived event count",
+    "mode": "3"
+  },
+  {
+    "id": "ast-abortive-result-fuel-16",
+    "input_artifact": "inputs/inventory-expected.json",
+    "source_case_id": "abortive-result-fuel-16",
+    "origin": "prospective boundary of root-hand-derived event count",
+    "mode": "2"
+  },
+  {
+    "id": "compiled-abortive-result-fuel-16",
+    "input_artifact": "inputs/inventory-expected.json",
+    "source_case_id": "abortive-result-fuel-16",
+    "origin": "prospective boundary of root-hand-derived event count",
+    "mode": "3"
+  },
+  {
+    "id": "ast-returned-k-fuel-0",
+    "input_artifact": "inputs/inventory-expected.json",
+    "source_case_id": "returned-k-fuel-0",
+    "origin": "prospective boundary of root-hand-derived event count",
+    "mode": "2"
+  },
+  {
+    "id": "compiled-returned-k-fuel-0",
+    "input_artifact": "inputs/inventory-expected.json",
+    "source_case_id": "returned-k-fuel-0",
+    "origin": "prospective boundary of root-hand-derived event count",
+    "mode": "3"
+  },
+  {
+    "id": "ast-returned-k-fuel-5",
+    "input_artifact": "inputs/inventory-expected.json",
+    "source_case_id": "returned-k-fuel-5",
+    "origin": "prospective boundary of root-hand-derived event count",
+    "mode": "2"
+  },
+  {
+    "id": "compiled-returned-k-fuel-5",
+    "input_artifact": "inputs/inventory-expected.json",
+    "source_case_id": "returned-k-fuel-5",
+    "origin": "prospective boundary of root-hand-derived event count",
+    "mode": "3"
+  },
+  {
+    "id": "ast-returned-k-fuel-6",
+    "input_artifact": "inputs/inventory-expected.json",
+    "source_case_id": "returned-k-fuel-6",
+    "origin": "prospective boundary of root-hand-derived event count",
+    "mode": "2"
+  },
+  {
+    "id": "compiled-returned-k-fuel-6",
+    "input_artifact": "inputs/inventory-expected.json",
+    "source_case_id": "returned-k-fuel-6",
+    "origin": "prospective boundary of root-hand-derived event count",
+    "mode": "3"
+  },
+  {
+    "id": "ast-capture-before-typecheck-fuel-0",
+    "input_artifact": "inputs/inventory-expected.json",
+    "source_case_id": "capture-before-typecheck-fuel-0",
+    "origin": "prospective boundary of root-hand-derived event count",
+    "mode": "2"
+  },
+  {
+    "id": "compiled-capture-before-typecheck-fuel-0",
+    "input_artifact": "inputs/inventory-expected.json",
+    "source_case_id": "capture-before-typecheck-fuel-0",
+    "origin": "prospective boundary of root-hand-derived event count",
+    "mode": "3"
+  },
+  {
+    "id": "ast-capture-before-typecheck-fuel-3",
+    "input_artifact": "inputs/inventory-expected.json",
+    "source_case_id": "capture-before-typecheck-fuel-3",
+    "origin": "prospective boundary of root-hand-derived event count",
+    "mode": "2"
+  },
+  {
+    "id": "compiled-capture-before-typecheck-fuel-3",
+    "input_artifact": "inputs/inventory-expected.json",
+    "source_case_id": "capture-before-typecheck-fuel-3",
+    "origin": "prospective boundary of root-hand-derived event count",
+    "mode": "3"
+  },
+  {
+    "id": "ast-capture-before-typecheck-fuel-4",
+    "input_artifact": "inputs/inventory-expected.json",
+    "source_case_id": "capture-before-typecheck-fuel-4",
+    "origin": "prospective boundary of root-hand-derived event count",
+    "mode": "2"
+  },
+  {
+    "id": "compiled-capture-before-typecheck-fuel-4",
+    "input_artifact": "inputs/inventory-expected.json",
+    "source_case_id": "capture-before-typecheck-fuel-4",
+    "origin": "prospective boundary of root-hand-derived event count",
+    "mode": "3"
+  },
+  {
+    "id": "ast-ordinary-wind-fuel-0",
+    "input_artifact": "inputs/inventory-expected.json",
+    "source_case_id": "ordinary-wind-fuel-0",
+    "origin": "prospective boundary of root-hand-derived event count",
+    "mode": "2"
+  },
+  {
+    "id": "compiled-ordinary-wind-fuel-0",
+    "input_artifact": "inputs/inventory-expected.json",
+    "source_case_id": "ordinary-wind-fuel-0",
+    "origin": "prospective boundary of root-hand-derived event count",
+    "mode": "3"
+  },
+  {
+    "id": "ast-ordinary-wind-fuel-19",
+    "input_artifact": "inputs/inventory-expected.json",
+    "source_case_id": "ordinary-wind-fuel-19",
+    "origin": "prospective boundary of root-hand-derived event count",
+    "mode": "2"
+  },
+  {
+    "id": "compiled-ordinary-wind-fuel-19",
+    "input_artifact": "inputs/inventory-expected.json",
+    "source_case_id": "ordinary-wind-fuel-19",
+    "origin": "prospective boundary of root-hand-derived event count",
+    "mode": "3"
+  },
+  {
+    "id": "ast-ordinary-wind-fuel-20",
+    "input_artifact": "inputs/inventory-expected.json",
+    "source_case_id": "ordinary-wind-fuel-20",
+    "origin": "prospective boundary of root-hand-derived event count",
+    "mode": "2"
+  },
+  {
+    "id": "compiled-ordinary-wind-fuel-20",
+    "input_artifact": "inputs/inventory-expected.json",
+    "source_case_id": "ordinary-wind-fuel-20",
+    "origin": "prospective boundary of root-hand-derived event count",
+    "mode": "3"
+  },
+  {
+    "id": "ast-eager-wind-operands-fuel-0",
+    "input_artifact": "inputs/inventory-expected.json",
+    "source_case_id": "eager-wind-operands-fuel-0",
+    "origin": "prospective boundary of root-hand-derived event count",
+    "mode": "2"
+  },
+  {
+    "id": "compiled-eager-wind-operands-fuel-0",
+    "input_artifact": "inputs/inventory-expected.json",
+    "source_case_id": "eager-wind-operands-fuel-0",
+    "origin": "prospective boundary of root-hand-derived event count",
+    "mode": "3"
+  },
+  {
+    "id": "ast-eager-wind-operands-fuel-9",
+    "input_artifact": "inputs/inventory-expected.json",
+    "source_case_id": "eager-wind-operands-fuel-9",
+    "origin": "prospective boundary of root-hand-derived event count",
+    "mode": "2"
+  },
+  {
+    "id": "compiled-eager-wind-operands-fuel-9",
+    "input_artifact": "inputs/inventory-expected.json",
+    "source_case_id": "eager-wind-operands-fuel-9",
+    "origin": "prospective boundary of root-hand-derived event count",
+    "mode": "3"
+  },
+  {
+    "id": "ast-eager-wind-operands-fuel-10",
+    "input_artifact": "inputs/inventory-expected.json",
+    "source_case_id": "eager-wind-operands-fuel-10",
+    "origin": "prospective boundary of root-hand-derived event count",
+    "mode": "2"
+  },
+  {
+    "id": "compiled-eager-wind-operands-fuel-10",
+    "input_artifact": "inputs/inventory-expected.json",
+    "source_case_id": "eager-wind-operands-fuel-10",
+    "origin": "prospective boundary of root-hand-derived event count",
+    "mode": "3"
+  },
+  {
+    "id": "ast-fatal-active-body-fuel-0",
+    "input_artifact": "inputs/inventory-expected.json",
+    "source_case_id": "fatal-active-body-fuel-0",
+    "origin": "prospective boundary of root-hand-derived event count",
+    "mode": "2"
+  },
+  {
+    "id": "compiled-fatal-active-body-fuel-0",
+    "input_artifact": "inputs/inventory-expected.json",
+    "source_case_id": "fatal-active-body-fuel-0",
+    "origin": "prospective boundary of root-hand-derived event count",
+    "mode": "3"
+  },
+  {
+    "id": "ast-fatal-active-body-fuel-13",
+    "input_artifact": "inputs/inventory-expected.json",
+    "source_case_id": "fatal-active-body-fuel-13",
+    "origin": "prospective boundary of root-hand-derived event count",
+    "mode": "2"
+  },
+  {
+    "id": "compiled-fatal-active-body-fuel-13",
+    "input_artifact": "inputs/inventory-expected.json",
+    "source_case_id": "fatal-active-body-fuel-13",
+    "origin": "prospective boundary of root-hand-derived event count",
+    "mode": "3"
+  },
+  {
+    "id": "ast-fatal-active-body-fuel-14",
+    "input_artifact": "inputs/inventory-expected.json",
+    "source_case_id": "fatal-active-body-fuel-14",
+    "origin": "prospective boundary of root-hand-derived event count",
+    "mode": "2"
+  },
+  {
+    "id": "compiled-fatal-active-body-fuel-14",
+    "input_artifact": "inputs/inventory-expected.json",
+    "source_case_id": "fatal-active-body-fuel-14",
+    "origin": "prospective boundary of root-hand-derived event count",
+    "mode": "3"
+  },
+  {
+    "id": "ast-missing-input-fuel-0",
+    "input_artifact": "inputs/inventory-expected.json",
+    "source_case_id": "missing-input-fuel-0",
+    "origin": "prospective boundary of root-hand-derived event count",
+    "mode": "2"
+  },
+  {
+    "id": "compiled-missing-input-fuel-0",
+    "input_artifact": "inputs/inventory-expected.json",
+    "source_case_id": "missing-input-fuel-0",
+    "origin": "prospective boundary of root-hand-derived event count",
+    "mode": "3"
+  },
+  {
+    "id": "ast-missing-input-fuel-1",
+    "input_artifact": "inputs/inventory-expected.json",
+    "source_case_id": "missing-input-fuel-1",
+    "origin": "prospective boundary of root-hand-derived event count",
+    "mode": "2"
+  },
+  {
+    "id": "compiled-missing-input-fuel-1",
+    "input_artifact": "inputs/inventory-expected.json",
+    "source_case_id": "missing-input-fuel-1",
+    "origin": "prospective boundary of root-hand-derived event count",
+    "mode": "3"
+  },
+  {
+    "id": "ast-multishot-live-unclosed-binding-fuel-0",
+    "input_artifact": "inputs/inventory-expected.json",
+    "source_case_id": "multishot-live-unclosed-binding-fuel-0",
+    "origin": "prospective boundary of root-hand-derived event count",
+    "mode": "2"
+  },
+  {
+    "id": "compiled-multishot-live-unclosed-binding-fuel-0",
+    "input_artifact": "inputs/inventory-expected.json",
+    "source_case_id": "multishot-live-unclosed-binding-fuel-0",
+    "origin": "prospective boundary of root-hand-derived event count",
+    "mode": "3"
+  },
+  {
+    "id": "ast-multishot-live-unclosed-binding-fuel-53",
+    "input_artifact": "inputs/inventory-expected.json",
+    "source_case_id": "multishot-live-unclosed-binding-fuel-53",
+    "origin": "prospective boundary of root-hand-derived event count",
+    "mode": "2"
+  },
+  {
+    "id": "compiled-multishot-live-unclosed-binding-fuel-53",
+    "input_artifact": "inputs/inventory-expected.json",
+    "source_case_id": "multishot-live-unclosed-binding-fuel-53",
+    "origin": "prospective boundary of root-hand-derived event count",
+    "mode": "3"
+  },
+  {
+    "id": "ast-multishot-live-unclosed-binding-fuel-54",
+    "input_artifact": "inputs/inventory-expected.json",
+    "source_case_id": "multishot-live-unclosed-binding-fuel-54",
+    "origin": "prospective boundary of root-hand-derived event count",
+    "mode": "2"
+  },
+  {
+    "id": "compiled-multishot-live-unclosed-binding-fuel-54",
+    "input_artifact": "inputs/inventory-expected.json",
+    "source_case_id": "multishot-live-unclosed-binding-fuel-54",
+    "origin": "prospective boundary of root-hand-derived event count",
+    "mode": "3"
+  },
+  {
+    "id": "ast-reenter-same-wind-multishot-fuel-0",
+    "input_artifact": "inputs/inventory-expected.json",
+    "source_case_id": "reenter-same-wind-multishot-fuel-0",
+    "origin": "prospective boundary of root-hand-derived event count",
+    "mode": "2"
+  },
+  {
+    "id": "compiled-reenter-same-wind-multishot-fuel-0",
+    "input_artifact": "inputs/inventory-expected.json",
+    "source_case_id": "reenter-same-wind-multishot-fuel-0",
+    "origin": "prospective boundary of root-hand-derived event count",
+    "mode": "3"
+  },
+  {
+    "id": "ast-reenter-same-wind-multishot-fuel-90",
+    "input_artifact": "inputs/inventory-expected.json",
+    "source_case_id": "reenter-same-wind-multishot-fuel-90",
+    "origin": "prospective boundary of root-hand-derived event count",
+    "mode": "2"
+  },
+  {
+    "id": "compiled-reenter-same-wind-multishot-fuel-90",
+    "input_artifact": "inputs/inventory-expected.json",
+    "source_case_id": "reenter-same-wind-multishot-fuel-90",
+    "origin": "prospective boundary of root-hand-derived event count",
+    "mode": "3"
+  },
+  {
+    "id": "ast-reenter-same-wind-multishot-fuel-91",
+    "input_artifact": "inputs/inventory-expected.json",
+    "source_case_id": "reenter-same-wind-multishot-fuel-91",
+    "origin": "prospective boundary of root-hand-derived event count",
+    "mode": "2"
+  },
+  {
+    "id": "compiled-reenter-same-wind-multishot-fuel-91",
+    "input_artifact": "inputs/inventory-expected.json",
+    "source_case_id": "reenter-same-wind-multishot-fuel-91",
+    "origin": "prospective boundary of root-hand-derived event count",
+    "mode": "3"
+  },
+  {
+    "id": "ast-escape-before-body-typecheck-fuel-0",
+    "input_artifact": "inputs/inventory-expected.json",
+    "source_case_id": "escape-before-body-typecheck-fuel-0",
+    "origin": "prospective boundary of root-hand-derived event count",
+    "mode": "2"
+  },
+  {
+    "id": "compiled-escape-before-body-typecheck-fuel-0",
+    "input_artifact": "inputs/inventory-expected.json",
+    "source_case_id": "escape-before-body-typecheck-fuel-0",
+    "origin": "prospective boundary of root-hand-derived event count",
+    "mode": "3"
+  },
+  {
+    "id": "ast-escape-before-body-typecheck-fuel-16",
+    "input_artifact": "inputs/inventory-expected.json",
+    "source_case_id": "escape-before-body-typecheck-fuel-16",
+    "origin": "prospective boundary of root-hand-derived event count",
+    "mode": "2"
+  },
+  {
+    "id": "compiled-escape-before-body-typecheck-fuel-16",
+    "input_artifact": "inputs/inventory-expected.json",
+    "source_case_id": "escape-before-body-typecheck-fuel-16",
+    "origin": "prospective boundary of root-hand-derived event count",
+    "mode": "3"
+  },
+  {
+    "id": "ast-escape-before-body-typecheck-fuel-17",
+    "input_artifact": "inputs/inventory-expected.json",
+    "source_case_id": "escape-before-body-typecheck-fuel-17",
+    "origin": "prospective boundary of root-hand-derived event count",
+    "mode": "2"
+  },
+  {
+    "id": "compiled-escape-before-body-typecheck-fuel-17",
+    "input_artifact": "inputs/inventory-expected.json",
+    "source_case_id": "escape-before-body-typecheck-fuel-17",
+    "origin": "prospective boundary of root-hand-derived event count",
+    "mode": "3"
+  },
+  {
+    "id": "ast-escape-normal-after-abandons-return-fuel-0",
+    "input_artifact": "inputs/inventory-expected.json",
+    "source_case_id": "escape-normal-after-abandons-return-fuel-0",
+    "origin": "prospective boundary of root-hand-derived event count",
+    "mode": "2"
+  },
+  {
+    "id": "compiled-escape-normal-after-abandons-return-fuel-0",
+    "input_artifact": "inputs/inventory-expected.json",
+    "source_case_id": "escape-normal-after-abandons-return-fuel-0",
+    "origin": "prospective boundary of root-hand-derived event count",
+    "mode": "3"
+  },
+  {
+    "id": "ast-escape-normal-after-abandons-return-fuel-29",
+    "input_artifact": "inputs/inventory-expected.json",
+    "source_case_id": "escape-normal-after-abandons-return-fuel-29",
+    "origin": "prospective boundary of root-hand-derived event count",
+    "mode": "2"
+  },
+  {
+    "id": "compiled-escape-normal-after-abandons-return-fuel-29",
+    "input_artifact": "inputs/inventory-expected.json",
+    "source_case_id": "escape-normal-after-abandons-return-fuel-29",
+    "origin": "prospective boundary of root-hand-derived event count",
+    "mode": "3"
+  },
+  {
+    "id": "ast-escape-normal-after-abandons-return-fuel-30",
+    "input_artifact": "inputs/inventory-expected.json",
+    "source_case_id": "escape-normal-after-abandons-return-fuel-30",
+    "origin": "prospective boundary of root-hand-derived event count",
+    "mode": "2"
+  },
+  {
+    "id": "compiled-escape-normal-after-abandons-return-fuel-30",
+    "input_artifact": "inputs/inventory-expected.json",
+    "source_case_id": "escape-normal-after-abandons-return-fuel-30",
+    "origin": "prospective boundary of root-hand-derived event count",
+    "mode": "3"
+  },
+  {
+    "id": "ast-reentrant-before-abandons-enter-transfer-fuel-0",
+    "input_artifact": "inputs/inventory-expected.json",
+    "source_case_id": "reentrant-before-abandons-enter-transfer-fuel-0",
+    "origin": "prospective boundary of root-hand-derived event count",
+    "mode": "2"
+  },
+  {
+    "id": "compiled-reentrant-before-abandons-enter-transfer-fuel-0",
+    "input_artifact": "inputs/inventory-expected.json",
+    "source_case_id": "reentrant-before-abandons-enter-transfer-fuel-0",
+    "origin": "prospective boundary of root-hand-derived event count",
+    "mode": "3"
+  },
+  {
+    "id": "ast-reentrant-before-abandons-enter-transfer-fuel-64",
+    "input_artifact": "inputs/inventory-expected.json",
+    "source_case_id": "reentrant-before-abandons-enter-transfer-fuel-64",
+    "origin": "prospective boundary of root-hand-derived event count",
+    "mode": "2"
+  },
+  {
+    "id": "compiled-reentrant-before-abandons-enter-transfer-fuel-64",
+    "input_artifact": "inputs/inventory-expected.json",
+    "source_case_id": "reentrant-before-abandons-enter-transfer-fuel-64",
+    "origin": "prospective boundary of root-hand-derived event count",
+    "mode": "3"
+  },
+  {
+    "id": "ast-reentrant-before-abandons-enter-transfer-fuel-65",
+    "input_artifact": "inputs/inventory-expected.json",
+    "source_case_id": "reentrant-before-abandons-enter-transfer-fuel-65",
+    "origin": "prospective boundary of root-hand-derived event count",
+    "mode": "2"
+  },
+  {
+    "id": "compiled-reentrant-before-abandons-enter-transfer-fuel-65",
+    "input_artifact": "inputs/inventory-expected.json",
+    "source_case_id": "reentrant-before-abandons-enter-transfer-fuel-65",
+    "origin": "prospective boundary of root-hand-derived event count",
+    "mode": "3"
+  },
+  {
+    "id": "ast-capture-after-restores-pending-transfer-fuel-0",
+    "input_artifact": "inputs/inventory-expected.json",
+    "source_case_id": "capture-after-restores-pending-transfer-fuel-0",
+    "origin": "prospective boundary of root-hand-derived event count",
+    "mode": "2"
+  },
+  {
+    "id": "compiled-capture-after-restores-pending-transfer-fuel-0",
+    "input_artifact": "inputs/inventory-expected.json",
+    "source_case_id": "capture-after-restores-pending-transfer-fuel-0",
+    "origin": "prospective boundary of root-hand-derived event count",
+    "mode": "3"
+  },
+  {
+    "id": "ast-capture-after-restores-pending-transfer-fuel-62",
+    "input_artifact": "inputs/inventory-expected.json",
+    "source_case_id": "capture-after-restores-pending-transfer-fuel-62",
+    "origin": "prospective boundary of root-hand-derived event count",
+    "mode": "2"
+  },
+  {
+    "id": "compiled-capture-after-restores-pending-transfer-fuel-62",
+    "input_artifact": "inputs/inventory-expected.json",
+    "source_case_id": "capture-after-restores-pending-transfer-fuel-62",
+    "origin": "prospective boundary of root-hand-derived event count",
+    "mode": "3"
+  },
+  {
+    "id": "ast-capture-after-restores-pending-transfer-fuel-63",
+    "input_artifact": "inputs/inventory-expected.json",
+    "source_case_id": "capture-after-restores-pending-transfer-fuel-63",
+    "origin": "prospective boundary of root-hand-derived event count",
+    "mode": "2"
+  },
+  {
+    "id": "compiled-capture-after-restores-pending-transfer-fuel-63",
+    "input_artifact": "inputs/inventory-expected.json",
+    "source_case_id": "capture-after-restores-pending-transfer-fuel-63",
+    "origin": "prospective boundary of root-hand-derived event count",
+    "mode": "3"
+  },
+  {
+    "id": "ast-capture-before-retains-allocated-wid-fuel-0",
+    "input_artifact": "inputs/inventory-expected.json",
+    "source_case_id": "capture-before-retains-allocated-wid-fuel-0",
+    "origin": "prospective boundary of root-hand-derived event count",
+    "mode": "2"
+  },
+  {
+    "id": "compiled-capture-before-retains-allocated-wid-fuel-0",
+    "input_artifact": "inputs/inventory-expected.json",
+    "source_case_id": "capture-before-retains-allocated-wid-fuel-0",
+    "origin": "prospective boundary of root-hand-derived event count",
+    "mode": "3"
+  },
+  {
+    "id": "ast-capture-before-retains-allocated-wid-fuel-60",
+    "input_artifact": "inputs/inventory-expected.json",
+    "source_case_id": "capture-before-retains-allocated-wid-fuel-60",
+    "origin": "prospective boundary of root-hand-derived event count",
+    "mode": "2"
+  },
+  {
+    "id": "compiled-capture-before-retains-allocated-wid-fuel-60",
+    "input_artifact": "inputs/inventory-expected.json",
+    "source_case_id": "capture-before-retains-allocated-wid-fuel-60",
+    "origin": "prospective boundary of root-hand-derived event count",
+    "mode": "3"
+  },
+  {
+    "id": "ast-capture-before-retains-allocated-wid-fuel-61",
+    "input_artifact": "inputs/inventory-expected.json",
+    "source_case_id": "capture-before-retains-allocated-wid-fuel-61",
+    "origin": "prospective boundary of root-hand-derived event count",
+    "mode": "2"
+  },
+  {
+    "id": "compiled-capture-before-retains-allocated-wid-fuel-61",
+    "input_artifact": "inputs/inventory-expected.json",
+    "source_case_id": "capture-before-retains-allocated-wid-fuel-61",
+    "origin": "prospective boundary of root-hand-derived event count",
+    "mode": "3"
+  },
+  {
+    "id": "ast-grammar-000",
+    "input_artifact": "inputs/inventory-expected.json",
+    "source_case_id": "grammar-000",
+    "origin": "root-authored seeded typed control grammar271828, no output selection",
+    "mode": "2"
+  },
+  {
+    "id": "compiled-grammar-000",
+    "input_artifact": "inputs/inventory-expected.json",
+    "source_case_id": "grammar-000",
+    "origin": "root-authored seeded typed control grammar271828, no output selection",
+    "mode": "3"
+  },
+  {
+    "id": "ast-grammar-001",
+    "input_artifact": "inputs/inventory-expected.json",
+    "source_case_id": "grammar-001",
+    "origin": "root-authored seeded typed control grammar271828, no output selection",
+    "mode": "2"
+  },
+  {
+    "id": "compiled-grammar-001",
+    "input_artifact": "inputs/inventory-expected.json",
+    "source_case_id": "grammar-001",
+    "origin": "root-authored seeded typed control grammar271828, no output selection",
+    "mode": "3"
+  },
+  {
+    "id": "ast-grammar-002",
+    "input_artifact": "inputs/inventory-expected.json",
+    "source_case_id": "grammar-002",
+    "origin": "root-authored seeded typed control grammar271828, no output selection",
+    "mode": "2"
+  },
+  {
+    "id": "compiled-grammar-002",
+    "input_artifact": "inputs/inventory-expected.json",
+    "source_case_id": "grammar-002",
+    "origin": "root-authored seeded typed control grammar271828, no output selection",
+    "mode": "3"
+  },
+  {
+    "id": "ast-grammar-003",
+    "input_artifact": "inputs/inventory-expected.json",
+    "source_case_id": "grammar-003",
+    "origin": "root-authored seeded typed control grammar271828, no output selection",
+    "mode": "2"
+  },
+  {
+    "id": "compiled-grammar-003",
+    "input_artifact": "inputs/inventory-expected.json",
+    "source_case_id": "grammar-003",
+    "origin": "root-authored seeded typed control grammar271828, no output selection",
+    "mode": "3"
+  },
+  {
+    "id": "ast-grammar-004",
+    "input_artifact": "inputs/inventory-expected.json",
+    "source_case_id": "grammar-004",
+    "origin": "root-authored seeded typed control grammar271828, no output selection",
+    "mode": "2"
+  },
+  {
+    "id": "compiled-grammar-004",
+    "input_artifact": "inputs/inventory-expected.json",
+    "source_case_id": "grammar-004",
+    "origin": "root-authored seeded typed control grammar271828, no output selection",
+    "mode": "3"
+  },
+  {
+    "id": "ast-grammar-005",
+    "input_artifact": "inputs/inventory-expected.json",
+    "source_case_id": "grammar-005",
+    "origin": "root-authored seeded typed control grammar271828, no output selection",
+    "mode": "2"
+  },
+  {
+    "id": "compiled-grammar-005",
+    "input_artifact": "inputs/inventory-expected.json",
+    "source_case_id": "grammar-005",
+    "origin": "root-authored seeded typed control grammar271828, no output selection",
+    "mode": "3"
+  },
+  {
+    "id": "ast-grammar-006",
+    "input_artifact": "inputs/inventory-expected.json",
+    "source_case_id": "grammar-006",
+    "origin": "root-authored seeded typed control grammar271828, no output selection",
+    "mode": "2"
+  },
+  {
+    "id": "compiled-grammar-006",
+    "input_artifact": "inputs/inventory-expected.json",
+    "source_case_id": "grammar-006",
+    "origin": "root-authored seeded typed control grammar271828, no output selection",
+    "mode": "3"
+  },
+  {
+    "id": "ast-grammar-007",
+    "input_artifact": "inputs/inventory-expected.json",
+    "source_case_id": "grammar-007",
+    "origin": "root-authored seeded typed control grammar271828, no output selection",
+    "mode": "2"
+  },
+  {
+    "id": "compiled-grammar-007",
+    "input_artifact": "inputs/inventory-expected.json",
+    "source_case_id": "grammar-007",
+    "origin": "root-authored seeded typed control grammar271828, no output selection",
+    "mode": "3"
+  },
+  {
+    "id": "ast-grammar-008",
+    "input_artifact": "inputs/inventory-expected.json",
+    "source_case_id": "grammar-008",
+    "origin": "root-authored seeded typed control grammar271828, no output selection",
+    "mode": "2"
+  },
+  {
+    "id": "compiled-grammar-008",
+    "input_artifact": "inputs/inventory-expected.json",
+    "source_case_id": "grammar-008",
+    "origin": "root-authored seeded typed control grammar271828, no output selection",
+    "mode": "3"
+  },
+  {
+    "id": "ast-grammar-009",
+    "input_artifact": "inputs/inventory-expected.json",
+    "source_case_id": "grammar-009",
+    "origin": "root-authored seeded typed control grammar271828, no output selection",
+    "mode": "2"
+  },
+  {
+    "id": "compiled-grammar-009",
+    "input_artifact": "inputs/inventory-expected.json",
+    "source_case_id": "grammar-009",
+    "origin": "root-authored seeded typed control grammar271828, no output selection",
+    "mode": "3"
+  },
+  {
+    "id": "ast-grammar-010",
+    "input_artifact": "inputs/inventory-expected.json",
+    "source_case_id": "grammar-010",
+    "origin": "root-authored seeded typed control grammar271828, no output selection",
+    "mode": "2"
+  },
+  {
+    "id": "compiled-grammar-010",
+    "input_artifact": "inputs/inventory-expected.json",
+    "source_case_id": "grammar-010",
+    "origin": "root-authored seeded typed control grammar271828, no output selection",
+    "mode": "3"
+  },
+  {
+    "id": "ast-grammar-011",
+    "input_artifact": "inputs/inventory-expected.json",
+    "source_case_id": "grammar-011",
+    "origin": "root-authored seeded typed control grammar271828, no output selection",
+    "mode": "2"
+  },
+  {
+    "id": "compiled-grammar-011",
+    "input_artifact": "inputs/inventory-expected.json",
+    "source_case_id": "grammar-011",
+    "origin": "root-authored seeded typed control grammar271828, no output selection",
+    "mode": "3"
+  },
+  {
+    "id": "ast-grammar-012",
+    "input_artifact": "inputs/inventory-expected.json",
+    "source_case_id": "grammar-012",
+    "origin": "root-authored seeded typed control grammar271828, no output selection",
+    "mode": "2"
+  },
+  {
+    "id": "compiled-grammar-012",
+    "input_artifact": "inputs/inventory-expected.json",
+    "source_case_id": "grammar-012",
+    "origin": "root-authored seeded typed control grammar271828, no output selection",
+    "mode": "3"
+  },
+  {
+    "id": "ast-grammar-013",
+    "input_artifact": "inputs/inventory-expected.json",
+    "source_case_id": "grammar-013",
+    "origin": "root-authored seeded typed control grammar271828, no output selection",
+    "mode": "2"
+  },
+  {
+    "id": "compiled-grammar-013",
+    "input_artifact": "inputs/inventory-expected.json",
+    "source_case_id": "grammar-013",
+    "origin": "root-authored seeded typed control grammar271828, no output selection",
+    "mode": "3"
+  },
+  {
+    "id": "ast-grammar-014",
+    "input_artifact": "inputs/inventory-expected.json",
+    "source_case_id": "grammar-014",
+    "origin": "root-authored seeded typed control grammar271828, no output selection",
+    "mode": "2"
+  },
+  {
+    "id": "compiled-grammar-014",
+    "input_artifact": "inputs/inventory-expected.json",
+    "source_case_id": "grammar-014",
+    "origin": "root-authored seeded typed control grammar271828, no output selection",
+    "mode": "3"
+  },
+  {
+    "id": "ast-grammar-015",
+    "input_artifact": "inputs/inventory-expected.json",
+    "source_case_id": "grammar-015",
+    "origin": "root-authored seeded typed control grammar271828, no output selection",
+    "mode": "2"
+  },
+  {
+    "id": "compiled-grammar-015",
+    "input_artifact": "inputs/inventory-expected.json",
+    "source_case_id": "grammar-015",
+    "origin": "root-authored seeded typed control grammar271828, no output selection",
+    "mode": "3"
+  },
+  {
+    "id": "ast-grammar-016",
+    "input_artifact": "inputs/inventory-expected.json",
+    "source_case_id": "grammar-016",
+    "origin": "root-authored seeded typed control grammar271828, no output selection",
+    "mode": "2"
+  },
+  {
+    "id": "compiled-grammar-016",
+    "input_artifact": "inputs/inventory-expected.json",
+    "source_case_id": "grammar-016",
+    "origin": "root-authored seeded typed control grammar271828, no output selection",
+    "mode": "3"
+  },
+  {
+    "id": "ast-grammar-017",
+    "input_artifact": "inputs/inventory-expected.json",
+    "source_case_id": "grammar-017",
+    "origin": "root-authored seeded typed control grammar271828, no output selection",
+    "mode": "2"
+  },
+  {
+    "id": "compiled-grammar-017",
+    "input_artifact": "inputs/inventory-expected.json",
+    "source_case_id": "grammar-017",
+    "origin": "root-authored seeded typed control grammar271828, no output selection",
+    "mode": "3"
+  },
+  {
+    "id": "ast-grammar-018",
+    "input_artifact": "inputs/inventory-expected.json",
+    "source_case_id": "grammar-018",
+    "origin": "root-authored seeded typed control grammar271828, no output selection",
+    "mode": "2"
+  },
+  {
+    "id": "compiled-grammar-018",
+    "input_artifact": "inputs/inventory-expected.json",
+    "source_case_id": "grammar-018",
+    "origin": "root-authored seeded typed control grammar271828, no output selection",
+    "mode": "3"
+  },
+  {
+    "id": "ast-grammar-019",
+    "input_artifact": "inputs/inventory-expected.json",
+    "source_case_id": "grammar-019",
+    "origin": "root-authored seeded typed control grammar271828, no output selection",
+    "mode": "2"
+  },
+  {
+    "id": "compiled-grammar-019",
+    "input_artifact": "inputs/inventory-expected.json",
+    "source_case_id": "grammar-019",
+    "origin": "root-authored seeded typed control grammar271828, no output selection",
+    "mode": "3"
+  },
+  {
+    "id": "ast-grammar-020",
+    "input_artifact": "inputs/inventory-expected.json",
+    "source_case_id": "grammar-020",
+    "origin": "root-authored seeded typed control grammar271828, no output selection",
+    "mode": "2"
+  },
+  {
+    "id": "compiled-grammar-020",
+    "input_artifact": "inputs/inventory-expected.json",
+    "source_case_id": "grammar-020",
+    "origin": "root-authored seeded typed control grammar271828, no output selection",
+    "mode": "3"
+  },
+  {
+    "id": "ast-grammar-021",
+    "input_artifact": "inputs/inventory-expected.json",
+    "source_case_id": "grammar-021",
+    "origin": "root-authored seeded typed control grammar271828, no output selection",
+    "mode": "2"
+  },
+  {
+    "id": "compiled-grammar-021",
+    "input_artifact": "inputs/inventory-expected.json",
+    "source_case_id": "grammar-021",
+    "origin": "root-authored seeded typed control grammar271828, no output selection",
+    "mode": "3"
+  },
+  {
+    "id": "ast-grammar-022",
+    "input_artifact": "inputs/inventory-expected.json",
+    "source_case_id": "grammar-022",
+    "origin": "root-authored seeded typed control grammar271828, no output selection",
+    "mode": "2"
+  },
+  {
+    "id": "compiled-grammar-022",
+    "input_artifact": "inputs/inventory-expected.json",
+    "source_case_id": "grammar-022",
+    "origin": "root-authored seeded typed control grammar271828, no output selection",
+    "mode": "3"
+  },
+  {
+    "id": "ast-grammar-023",
+    "input_artifact": "inputs/inventory-expected.json",
+    "source_case_id": "grammar-023",
+    "origin": "root-authored seeded typed control grammar271828, no output selection",
+    "mode": "2"
+  },
+  {
+    "id": "compiled-grammar-023",
+    "input_artifact": "inputs/inventory-expected.json",
+    "source_case_id": "grammar-023",
+    "origin": "root-authored seeded typed control grammar271828, no output selection",
+    "mode": "3"
+  },
+  {
+    "id": "ast-grammar-024",
+    "input_artifact": "inputs/inventory-expected.json",
+    "source_case_id": "grammar-024",
+    "origin": "root-authored seeded typed control grammar271828, no output selection",
+    "mode": "2"
+  },
+  {
+    "id": "compiled-grammar-024",
+    "input_artifact": "inputs/inventory-expected.json",
+    "source_case_id": "grammar-024",
+    "origin": "root-authored seeded typed control grammar271828, no output selection",
+    "mode": "3"
+  },
+  {
+    "id": "ast-grammar-025",
+    "input_artifact": "inputs/inventory-expected.json",
+    "source_case_id": "grammar-025",
+    "origin": "root-authored seeded typed control grammar271828, no output selection",
+    "mode": "2"
+  },
+  {
+    "id": "compiled-grammar-025",
+    "input_artifact": "inputs/inventory-expected.json",
+    "source_case_id": "grammar-025",
+    "origin": "root-authored seeded typed control grammar271828, no output selection",
+    "mode": "3"
+  },
+  {
+    "id": "ast-grammar-026",
+    "input_artifact": "inputs/inventory-expected.json",
+    "source_case_id": "grammar-026",
+    "origin": "root-authored seeded typed control grammar271828, no output selection",
+    "mode": "2"
+  },
+  {
+    "id": "compiled-grammar-026",
+    "input_artifact": "inputs/inventory-expected.json",
+    "source_case_id": "grammar-026",
+    "origin": "root-authored seeded typed control grammar271828, no output selection",
+    "mode": "3"
+  },
+  {
+    "id": "ast-grammar-027",
+    "input_artifact": "inputs/inventory-expected.json",
+    "source_case_id": "grammar-027",
+    "origin": "root-authored seeded typed control grammar271828, no output selection",
+    "mode": "2"
+  },
+  {
+    "id": "compiled-grammar-027",
+    "input_artifact": "inputs/inventory-expected.json",
+    "source_case_id": "grammar-027",
+    "origin": "root-authored seeded typed control grammar271828, no output selection",
+    "mode": "3"
+  },
+  {
+    "id": "ast-grammar-028",
+    "input_artifact": "inputs/inventory-expected.json",
+    "source_case_id": "grammar-028",
+    "origin": "root-authored seeded typed control grammar271828, no output selection",
+    "mode": "2"
+  },
+  {
+    "id": "compiled-grammar-028",
+    "input_artifact": "inputs/inventory-expected.json",
+    "source_case_id": "grammar-028",
+    "origin": "root-authored seeded typed control grammar271828, no output selection",
+    "mode": "3"
+  },
+  {
+    "id": "ast-grammar-029",
+    "input_artifact": "inputs/inventory-expected.json",
+    "source_case_id": "grammar-029",
+    "origin": "root-authored seeded typed control grammar271828, no output selection",
+    "mode": "2"
+  },
+  {
+    "id": "compiled-grammar-029",
+    "input_artifact": "inputs/inventory-expected.json",
+    "source_case_id": "grammar-029",
+    "origin": "root-authored seeded typed control grammar271828, no output selection",
+    "mode": "3"
+  },
+  {
+    "id": "ast-grammar-030",
+    "input_artifact": "inputs/inventory-expected.json",
+    "source_case_id": "grammar-030",
+    "origin": "root-authored seeded typed control grammar271828, no output selection",
+    "mode": "2"
+  },
+  {
+    "id": "compiled-grammar-030",
+    "input_artifact": "inputs/inventory-expected.json",
+    "source_case_id": "grammar-030",
+    "origin": "root-authored seeded typed control grammar271828, no output selection",
+    "mode": "3"
+  },
+  {
+    "id": "ast-grammar-031",
+    "input_artifact": "inputs/inventory-expected.json",
+    "source_case_id": "grammar-031",
+    "origin": "root-authored seeded typed control grammar271828, no output selection",
+    "mode": "2"
+  },
+  {
+    "id": "compiled-grammar-031",
+    "input_artifact": "inputs/inventory-expected.json",
+    "source_case_id": "grammar-031",
+    "origin": "root-authored seeded typed control grammar271828, no output selection",
+    "mode": "3"
+  },
+  {
+    "id": "ast-grammar-032",
+    "input_artifact": "inputs/inventory-expected.json",
+    "source_case_id": "grammar-032",
+    "origin": "root-authored seeded typed control grammar271828, no output selection",
+    "mode": "2"
+  },
+  {
+    "id": "compiled-grammar-032",
+    "input_artifact": "inputs/inventory-expected.json",
+    "source_case_id": "grammar-032",
+    "origin": "root-authored seeded typed control grammar271828, no output selection",
+    "mode": "3"
+  },
+  {
+    "id": "ast-grammar-033",
+    "input_artifact": "inputs/inventory-expected.json",
+    "source_case_id": "grammar-033",
+    "origin": "root-authored seeded typed control grammar271828, no output selection",
+    "mode": "2"
+  },
+  {
+    "id": "compiled-grammar-033",
+    "input_artifact": "inputs/inventory-expected.json",
+    "source_case_id": "grammar-033",
+    "origin": "root-authored seeded typed control grammar271828, no output selection",
+    "mode": "3"
+  },
+  {
+    "id": "ast-grammar-034",
+    "input_artifact": "inputs/inventory-expected.json",
+    "source_case_id": "grammar-034",
+    "origin": "root-authored seeded typed control grammar271828, no output selection",
+    "mode": "2"
+  },
+  {
+    "id": "compiled-grammar-034",
+    "input_artifact": "inputs/inventory-expected.json",
+    "source_case_id": "grammar-034",
+    "origin": "root-authored seeded typed control grammar271828, no output selection",
+    "mode": "3"
+  },
+  {
+    "id": "ast-grammar-035",
+    "input_artifact": "inputs/inventory-expected.json",
+    "source_case_id": "grammar-035",
+    "origin": "root-authored seeded typed control grammar271828, no output selection",
+    "mode": "2"
+  },
+  {
+    "id": "compiled-grammar-035",
+    "input_artifact": "inputs/inventory-expected.json",
+    "source_case_id": "grammar-035",
+    "origin": "root-authored seeded typed control grammar271828, no output selection",
+    "mode": "3"
+  },
+  {
+    "id": "ast-grammar-036",
+    "input_artifact": "inputs/inventory-expected.json",
+    "source_case_id": "grammar-036",
+    "origin": "root-authored seeded typed control grammar271828, no output selection",
+    "mode": "2"
+  },
+  {
+    "id": "compiled-grammar-036",
+    "input_artifact": "inputs/inventory-expected.json",
+    "source_case_id": "grammar-036",
+    "origin": "root-authored seeded typed control grammar271828, no output selection",
+    "mode": "3"
+  },
+  {
+    "id": "ast-grammar-037",
+    "input_artifact": "inputs/inventory-expected.json",
+    "source_case_id": "grammar-037",
+    "origin": "root-authored seeded typed control grammar271828, no output selection",
+    "mode": "2"
+  },
+  {
+    "id": "compiled-grammar-037",
+    "input_artifact": "inputs/inventory-expected.json",
+    "source_case_id": "grammar-037",
+    "origin": "root-authored seeded typed control grammar271828, no output selection",
+    "mode": "3"
+  },
+  {
+    "id": "ast-grammar-038",
+    "input_artifact": "inputs/inventory-expected.json",
+    "source_case_id": "grammar-038",
+    "origin": "root-authored seeded typed control grammar271828, no output selection",
+    "mode": "2"
+  },
+  {
+    "id": "compiled-grammar-038",
+    "input_artifact": "inputs/inventory-expected.json",
+    "source_case_id": "grammar-038",
+    "origin": "root-authored seeded typed control grammar271828, no output selection",
+    "mode": "3"
+  },
+  {
+    "id": "ast-grammar-039",
+    "input_artifact": "inputs/inventory-expected.json",
+    "source_case_id": "grammar-039",
+    "origin": "root-authored seeded typed control grammar271828, no output selection",
+    "mode": "2"
+  },
+  {
+    "id": "compiled-grammar-039",
+    "input_artifact": "inputs/inventory-expected.json",
+    "source_case_id": "grammar-039",
+    "origin": "root-authored seeded typed control grammar271828, no output selection",
+    "mode": "3"
+  },
+  {
+    "id": "twice-grammar-000-late-twice",
+    "input_artifact": "inputs/inventory-expected.json",
+    "source_case_id": "grammar-000-late-twice",
+    "origin": "First10 retained seeded grammar programs, each executed with two prospective input packets",
+    "mode": "5"
+  },
+  {
+    "id": "twice-grammar-001-late-twice",
+    "input_artifact": "inputs/inventory-expected.json",
+    "source_case_id": "grammar-001-late-twice",
+    "origin": "First10 retained seeded grammar programs, each executed with two prospective input packets",
+    "mode": "5"
+  },
+  {
+    "id": "twice-grammar-002-late-twice",
+    "input_artifact": "inputs/inventory-expected.json",
+    "source_case_id": "grammar-002-late-twice",
+    "origin": "First10 retained seeded grammar programs, each executed with two prospective input packets",
+    "mode": "5"
+  },
+  {
+    "id": "twice-grammar-003-late-twice",
+    "input_artifact": "inputs/inventory-expected.json",
+    "source_case_id": "grammar-003-late-twice",
+    "origin": "First10 retained seeded grammar programs, each executed with two prospective input packets",
+    "mode": "5"
+  },
+  {
+    "id": "twice-grammar-004-late-twice",
+    "input_artifact": "inputs/inventory-expected.json",
+    "source_case_id": "grammar-004-late-twice",
+    "origin": "First10 retained seeded grammar programs, each executed with two prospective input packets",
+    "mode": "5"
+  },
+  {
+    "id": "twice-grammar-005-late-twice",
+    "input_artifact": "inputs/inventory-expected.json",
+    "source_case_id": "grammar-005-late-twice",
+    "origin": "First10 retained seeded grammar programs, each executed with two prospective input packets",
+    "mode": "5"
+  },
+  {
+    "id": "twice-grammar-006-late-twice",
+    "input_artifact": "inputs/inventory-expected.json",
+    "source_case_id": "grammar-006-late-twice",
+    "origin": "First10 retained seeded grammar programs, each executed with two prospective input packets",
+    "mode": "5"
+  },
+  {
+    "id": "twice-grammar-007-late-twice",
+    "input_artifact": "inputs/inventory-expected.json",
+    "source_case_id": "grammar-007-late-twice",
+    "origin": "First10 retained seeded grammar programs, each executed with two prospective input packets",
+    "mode": "5"
+  },
+  {
+    "id": "twice-grammar-008-late-twice",
+    "input_artifact": "inputs/inventory-expected.json",
+    "source_case_id": "grammar-008-late-twice",
+    "origin": "First10 retained seeded grammar programs, each executed with two prospective input packets",
+    "mode": "5"
+  },
+  {
+    "id": "twice-grammar-009-late-twice",
+    "input_artifact": "inputs/inventory-expected.json",
+    "source_case_id": "grammar-009-late-twice",
+    "origin": "First10 retained seeded grammar programs, each executed with two prospective input packets",
+    "mode": "5"
+  },
+  {
+    "id": "ir-snapshot-direct-value",
+    "input_artifact": "inputs/direct-ir-expected.json",
+    "source_case_id": "snapshot-direct-value",
+    "origin": "Independent agent-authored direct-IR witness with hand-derived boundary expectation",
+    "mode": "4"
+  },
+  {
+    "id": "ir-snapshot-shared-cell",
+    "input_artifact": "inputs/direct-ir-expected.json",
+    "source_case_id": "snapshot-shared-cell",
+    "origin": "Independent agent-authored direct-IR witness with hand-derived boundary expectation",
+    "mode": "4"
+  },
+  {
+    "id": "ir-empty",
+    "input_artifact": "inputs/direct-ir-expected.json",
+    "source_case_id": "empty",
+    "origin": "Independent agent-authored direct-IR witness with hand-derived boundary expectation",
+    "mode": "4"
+  },
+  {
+    "id": "ir-wrong-version",
+    "input_artifact": "inputs/direct-ir-expected.json",
+    "source_case_id": "wrong-version",
+    "origin": "Independent agent-authored direct-IR witness with hand-derived boundary expectation",
+    "mode": "4"
+  },
+  {
+    "id": "ir-truncated",
+    "input_artifact": "inputs/direct-ir-expected.json",
+    "source_case_id": "truncated",
+    "origin": "Independent agent-authored direct-IR witness with hand-derived boundary expectation",
+    "mode": "4"
+  },
+  {
+    "id": "ir-missing-return",
+    "input_artifact": "inputs/direct-ir-expected.json",
+    "source_case_id": "missing-return",
+    "origin": "Independent agent-authored direct-IR witness with hand-derived boundary expectation",
+    "mode": "4"
+  },
+  {
+    "id": "ir-unknown-opcode",
+    "input_artifact": "inputs/direct-ir-expected.json",
+    "source_case_id": "unknown-opcode",
+    "origin": "Independent agent-authored direct-IR witness with hand-derived boundary expectation",
+    "mode": "4"
+  },
+  {
+    "id": "ir-tick-outside-node-domain",
+    "input_artifact": "inputs/direct-ir-expected.json",
+    "source_case_id": "tick-outside-node-domain",
+    "origin": "Independent agent-authored direct-IR witness with hand-derived boundary expectation",
+    "mode": "4"
+  },
+  {
+    "id": "ir-trailing-token",
+    "input_artifact": "inputs/direct-ir-expected.json",
+    "source_case_id": "trailing-token",
+    "origin": "Independent agent-authored direct-IR witness with hand-derived boundary expectation",
+    "mode": "4"
+  },
+  {
+    "id": "ir-stack-underflow",
+    "input_artifact": "inputs/direct-ir-expected.json",
+    "source_case_id": "stack-underflow",
+    "origin": "Independent agent-authored direct-IR witness with hand-derived boundary expectation",
+    "mode": "4"
+  },
+  {
+    "id": "ir-private-cell-boxed-twice",
+    "input_artifact": "inputs/direct-ir-expected.json",
+    "source_case_id": "private-cell-boxed-twice",
+    "origin": "Independent agent-authored direct-IR witness with hand-derived boundary expectation",
+    "mode": "4"
+  },
+  {
+    "id": "ir-private-cell-as-direct-local",
+    "input_artifact": "inputs/direct-ir-expected.json",
+    "source_case_id": "private-cell-as-direct-local",
+    "origin": "Independent agent-authored direct-IR witness with hand-derived boundary expectation",
+    "mode": "4"
+  },
+  {
+    "id": "ir-uninitialized-local",
+    "input_artifact": "inputs/direct-ir-expected.json",
+    "source_case_id": "uninitialized-local",
+    "origin": "Independent agent-authored direct-IR witness with hand-derived boundary expectation",
+    "mode": "4"
+  },
+  {
+    "id": "ir-pure-self-jump",
+    "input_artifact": "inputs/direct-ir-expected.json",
+    "source_case_id": "pure-self-jump",
+    "origin": "Independent agent-authored direct-IR witness with hand-derived boundary expectation",
+    "mode": "4"
+  },
+  {
+    "id": "ir-growing-active-operands",
+    "input_artifact": "inputs/direct-ir-expected.json",
+    "source_case_id": "growing-active-operands",
+    "origin": "Independent agent-authored direct-IR witness with hand-derived boundary expectation",
+    "mode": "4"
+  },
+  {
+    "id": "ir-cumulative-value-allocation",
+    "input_artifact": "inputs/direct-ir-expected.json",
+    "source_case_id": "cumulative-value-allocation",
+    "origin": "Independent agent-authored direct-IR witness with hand-derived boundary expectation",
+    "mode": "4"
+  },
+  {
+    "id": "ir-zero-fuel-no-tick",
+    "input_artifact": "inputs/direct-ir-expected.json",
+    "source_case_id": "zero-fuel-no-tick",
+    "origin": "Independent agent-authored direct-IR witness with hand-derived boundary expectation",
+    "mode": "4"
+  },
+  {
+    "id": "ir-zero-fuel-bind",
+    "input_artifact": "inputs/direct-ir-expected.json",
+    "source_case_id": "zero-fuel-bind",
+    "origin": "Independent agent-authored direct-IR witness with hand-derived boundary expectation",
+    "mode": "4"
+  },
+  {
+    "id": "ir-zero-fuel-tick",
+    "input_artifact": "inputs/direct-ir-expected.json",
+    "source_case_id": "zero-fuel-tick",
+    "origin": "Independent agent-authored direct-IR witness with hand-derived boundary expectation",
+    "mode": "4"
+  },
+  {
+    "id": "supplement-ast-callcc-procedure-is-K",
+    "input_artifact": "inputs/supplement-expected.json",
+    "source_case_id": "callcc-procedure-is-K",
+    "origin": "All8 precall coverage-amendment programs after normally executing K-as-CALLCC-procedure mutant survived95sourceprograms",
+    "mode": "2"
+  },
+  {
+    "id": "supplement-compiled-callcc-procedure-is-K",
+    "input_artifact": "inputs/supplement-expected.json",
+    "source_case_id": "callcc-procedure-is-K",
+    "origin": "All8 precall coverage-amendment programs after normally executing K-as-CALLCC-procedure mutant survived95sourceprograms",
+    "mode": "3"
+  },
+  {
+    "id": "supplement-ast-wind-before-is-K",
+    "input_artifact": "inputs/supplement-expected.json",
+    "source_case_id": "wind-before-is-K",
+    "origin": "All8 precall coverage-amendment programs after normally executing K-as-CALLCC-procedure mutant survived95sourceprograms",
+    "mode": "2"
+  },
+  {
+    "id": "supplement-compiled-wind-before-is-K",
+    "input_artifact": "inputs/supplement-expected.json",
+    "source_case_id": "wind-before-is-K",
+    "origin": "All8 precall coverage-amendment programs after normally executing K-as-CALLCC-procedure mutant survived95sourceprograms",
+    "mode": "3"
+  },
+  {
+    "id": "supplement-ast-wind-body-is-K",
+    "input_artifact": "inputs/supplement-expected.json",
+    "source_case_id": "wind-body-is-K",
+    "origin": "All8 precall coverage-amendment programs after normally executing K-as-CALLCC-procedure mutant survived95sourceprograms",
+    "mode": "2"
+  },
+  {
+    "id": "supplement-compiled-wind-body-is-K",
+    "input_artifact": "inputs/supplement-expected.json",
+    "source_case_id": "wind-body-is-K",
+    "origin": "All8 precall coverage-amendment programs after normally executing K-as-CALLCC-procedure mutant survived95sourceprograms",
+    "mode": "3"
+  },
+  {
+    "id": "supplement-ast-wind-after-is-K",
+    "input_artifact": "inputs/supplement-expected.json",
+    "source_case_id": "wind-after-is-K",
+    "origin": "All8 precall coverage-amendment programs after normally executing K-as-CALLCC-procedure mutant survived95sourceprograms",
+    "mode": "2"
+  },
+  {
+    "id": "supplement-compiled-wind-after-is-K",
+    "input_artifact": "inputs/supplement-expected.json",
+    "source_case_id": "wind-after-is-K",
+    "origin": "All8 precall coverage-amendment programs after normally executing K-as-CALLCC-procedure mutant survived95sourceprograms",
+    "mode": "3"
+  },
+  {
+    "id": "supplement-ast-nested-wind-retains-common-prefix",
+    "input_artifact": "inputs/supplement-expected.json",
+    "source_case_id": "nested-wind-retains-common-prefix",
+    "origin": "All8 precall coverage-amendment programs after normally executing K-as-CALLCC-procedure mutant survived95sourceprograms",
+    "mode": "2"
+  },
+  {
+    "id": "supplement-compiled-nested-wind-retains-common-prefix",
+    "input_artifact": "inputs/supplement-expected.json",
+    "source_case_id": "nested-wind-retains-common-prefix",
+    "origin": "All8 precall coverage-amendment programs after normally executing K-as-CALLCC-procedure mutant survived95sourceprograms",
+    "mode": "3"
+  },
+  {
+    "id": "supplement-ast-source-N48-all-emissions",
+    "input_artifact": "inputs/supplement-expected.json",
+    "source_case_id": "source-N48-all-emissions",
+    "origin": "All8 precall coverage-amendment programs after normally executing K-as-CALLCC-procedure mutant survived95sourceprograms",
+    "mode": "2"
+  },
+  {
+    "id": "supplement-compiled-source-N48-all-emissions",
+    "input_artifact": "inputs/supplement-expected.json",
+    "source_case_id": "source-N48-all-emissions",
+    "origin": "All8 precall coverage-amendment programs after normally executing K-as-CALLCC-procedure mutant survived95sourceprograms",
+    "mode": "3"
+  },
+  {
+    "id": "supplement-ast-source-N48-many-shadowed-locals",
+    "input_artifact": "inputs/supplement-expected.json",
+    "source_case_id": "source-N48-many-shadowed-locals",
+    "origin": "All8 precall coverage-amendment programs after normally executing K-as-CALLCC-procedure mutant survived95sourceprograms",
+    "mode": "2"
+  },
+  {
+    "id": "supplement-compiled-source-N48-many-shadowed-locals",
+    "input_artifact": "inputs/supplement-expected.json",
+    "source_case_id": "source-N48-many-shadowed-locals",
+    "origin": "All8 precall coverage-amendment programs after normally executing K-as-CALLCC-procedure mutant survived95sourceprograms",
+    "mode": "3"
+  },
+  {
+    "id": "supplement-ast-seven-captures-through-parent",
+    "input_artifact": "inputs/supplement-expected.json",
+    "source_case_id": "seven-captures-through-parent",
+    "origin": "All8 precall coverage-amendment programs after normally executing K-as-CALLCC-procedure mutant survived95sourceprograms",
+    "mode": "2"
+  },
+  {
+    "id": "supplement-compiled-seven-captures-through-parent",
+    "input_artifact": "inputs/supplement-expected.json",
+    "source_case_id": "seven-captures-through-parent",
+    "origin": "All8 precall coverage-amendment programs after normally executing K-as-CALLCC-procedure mutant survived95sourceprograms",
+    "mode": "3"
+  },
+  {
+    "id": "ir-internal-CR-mode4",
+    "input_artifact": "raw-cr-oracle/raw-cr-expected.json",
+    "source_case_id": "internal-CR-mode4",
+    "origin": "Independent pre-call fixed-runner audit; hand expected before native red, then trusted oracle agreement",
+    "mode": "4"
+  }
+]

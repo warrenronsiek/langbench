@@ -1,0 +1,17 @@
+[
+  {
+    "id": "guard-off-by-one",
+    "old": "expected_generation != generations[cell]:",
+    "new": "expected_generation != generations[cell] + 1:"
+  },
+  {
+    "id": "count-updates-not-distinct-cells",
+    "old": "if changed_mask & 1 << cell != 0:\n                        generations[cell] += 1",
+    "new": "if changed_mask & 1 << cell != 0:\n                        generations[cell] += patch_count"
+  },
+  {
+    "id": "rejected-patch-dirties-cache",
+    "old": "formulas[slot] = saved_formulas[slot]\n                changed_mask = 0",
+    "new": "formulas[slot] = saved_formulas[slot]\n                changed_mask = changed_mask"
+  }
+]

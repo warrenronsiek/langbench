@@ -1,0 +1,451 @@
+{
+  "family": "One synthetic runtime family; six repairs with prospectively fixed1/1/2/2/3/3-component sets on the same working core, not independent application domains.",
+  "tier": 2,
+  "original300": "Exact inherited V6 hidden Case dictionaries and order; includes64 old-mode regressions and fixed internal-CR runner case.",
+  "fresh_hidden": 12,
+  "public": 8,
+  "witness_origins": "Independent hand derivations held before trusted oracle/native execution; compound case mixes reuse only preheld inputs/correct outputs. Original lexical-scope error/correction and invalid cached-prefix candidate preserved upstream.",
+  "source_origins": "Reference exact held V6 baseline; starter exact r3 composition, fixed runner exact baseline. Same abstract component set in all4languages; no transport_probe or new feature scaffold. r2 singles remain component evidence and are not the compound main tasks.",
+  "dependencies": {
+    "results/control-v7-development/baseline-manifest.json": "42f32e4162f21a909d281a0f0cb1c2dd9d3d065cc10118c46eb0a1acc2013950",
+    "catalogs/runtime-v7/compounds/r3/provenance.json": "0988707bd9bb096531b765b726d071334a25eec8bfc4889998e879a03b23f79b",
+    "catalogs/runtime-v7/faults/qa/hold-r2-six-validated.json": "912da97f2c682dab8222fc50321b2da7d3ea62e02efc3f23f68f4e6edb16fd64",
+    "results/control-v7-development/witnesses/packets-compound-draft1.json": "e7065abfd078190d04d525fae7cd67e6915f14dd9d8b7063d87e46fd73229c01",
+    "results/control-v7-development/witnesses/hold-manifest.json": "8694307324b79287b24783ec40ffb141feb10d949267ee9435ba3e509099089e"
+  },
+  "baseline_archive": "langbench-control-v7-baseline-3a74ab8eec15ea7cdf26bb86",
+  "external_validation": "Raw fault/witness and final fixture execution evidence is archived once separately; exact dependency/member hashes above define the regeneration closure. No raw execution histories are duplicated in this catalog.",
+  "abstract_fault": {
+    "id": "restored-transfer-payload",
+    "tier": 2,
+    "components": [
+      "restored-transfer-payload",
+      "captured-transfer-administration"
+    ],
+    "mechanism": "Composition of the independently held transitions; components may mask one another until partial repair.",
+    "abstract_edits": [
+      {
+        "component": "restored-transfer-payload",
+        "old": "                task_b[index] = snapshot_b[source]",
+        "new": "                task_b[index] = snapshot_b[source]\n                if task_kind[index] == 7:\n                    task_b[index] = b",
+        "expected_occurrences": 1
+      },
+      {
+        "component": "captured-transfer-administration",
+        "old": "            k_task_start[k_count] = snapshot_task_count\n            k_task_count[k_count] = task_count\n            for index in range(task_count):\n                target = snapshot_task_count + index\n                snapshot_kind[target] = task_kind[index]\n                snapshot_a[target] = task_a[index]\n                snapshot_b[target] = task_b[index]\n                snapshot_c[target] = task_c[index]\n                snapshot_d[target] = task_d[index]\n                snapshot_e[target] = task_e[index]\n                snapshot_f[target] = task_f[index]\n                snapshot_g[target] = task_g[index]\n            snapshot_task_count += task_count",
+        "new": "            k_task_start[k_count] = snapshot_task_count\n            saved_task_count = 0\n            for index in range(task_count):\n                if task_kind[index] != 7 and task_kind[index] != 8:\n                    target = snapshot_task_count + saved_task_count\n                    snapshot_kind[target] = task_kind[index]\n                    snapshot_a[target] = task_a[index]\n                    snapshot_b[target] = task_b[index]\n                    snapshot_c[target] = task_c[index]\n                    snapshot_d[target] = task_d[index]\n                    snapshot_e[target] = task_e[index]\n                    snapshot_f[target] = task_f[index]\n                    snapshot_g[target] = task_g[index]\n                    saved_task_count += 1\n            k_task_count[k_count] = saved_task_count\n            snapshot_task_count += saved_task_count",
+        "expected_occurrences": 1
+      }
+    ]
+  },
+  "private_component_coverage": {
+    "private_component_coverage": {
+      "component_count": 2,
+      "same_components_in_all_four_languages": [
+        "restored-transfer-payload",
+        "captured-transfer-administration"
+      ],
+      "components": {
+        "restored-transfer-payload": {
+          "source_witness_slots": [
+            "source-1",
+            "source-2"
+          ],
+          "candidate_effect_witness_case_ids": [
+            "v7c-restored-transfer-payload-source-1-mode2",
+            "v7c-restored-transfer-payload-source-1-mode3",
+            "v7c-restored-transfer-payload-source-2-mode2",
+            "v7c-restored-transfer-payload-source-2-mode3",
+            "v7c-restored-transfer-payload-direct-ir-1",
+            "v7c-restored-transfer-payload-late-inputs-1"
+          ],
+          "positive_counterpath_case_ids": [],
+          "isolation_partial_repair": {
+            "faults_remaining": [
+              "restored-transfer-payload"
+            ],
+            "faults_repaired": [
+              "captured-transfer-administration"
+            ],
+            "candidate_normal_state_effect_witness_case_ids": [
+              "v7c-restored-transfer-payload-source-1-mode2",
+              "v7c-restored-transfer-payload-source-1-mode3",
+              "v7c-restored-transfer-payload-source-2-mode2",
+              "v7c-restored-transfer-payload-source-2-mode3",
+              "v7c-restored-transfer-payload-direct-ir-1",
+              "v7c-restored-transfer-payload-late-inputs-1"
+            ],
+            "validation_required": true,
+            "faulty_stdout_not_predicted": true
+          }
+        },
+        "captured-transfer-administration": {
+          "source_witness_slots": [
+            "source-3"
+          ],
+          "candidate_effect_witness_case_ids": [
+            "v7c-restored-transfer-payload-source-3-mode2",
+            "v7c-restored-transfer-payload-source-3-mode3",
+            "v7c-restored-transfer-payload-direct-ir-2",
+            "v7c-restored-transfer-payload-late-inputs-2"
+          ],
+          "positive_counterpath_case_ids": [],
+          "isolation_partial_repair": {
+            "faults_remaining": [
+              "captured-transfer-administration"
+            ],
+            "faults_repaired": [
+              "restored-transfer-payload"
+            ],
+            "candidate_normal_state_effect_witness_case_ids": [
+              "v7c-restored-transfer-payload-source-3-mode2",
+              "v7c-restored-transfer-payload-source-3-mode3",
+              "v7c-restored-transfer-payload-direct-ir-2",
+              "v7c-restored-transfer-payload-late-inputs-2"
+            ],
+            "validation_required": true,
+            "faulty_stdout_not_predicted": true
+          }
+        }
+      },
+      "neighbor_case_ids": [
+        "v7c-restored-transfer-payload-source-4-mode2",
+        "v7c-restored-transfer-payload-source-4-mode3"
+      ],
+      "public_reported_symptom_component_private_only": "restored-transfer-payload",
+      "public_policy": "One reported symptom plus ABI/format/freshness/neighbors; not a component inventory",
+      "all_proper_partial_repairs": [
+        {
+          "faults_repaired": [
+            "restored-transfer-payload"
+          ],
+          "faults_remaining": [
+            "captured-transfer-administration"
+          ],
+          "candidate_remaining_witness_case_ids": [
+            "v7c-restored-transfer-payload-direct-ir-2",
+            "v7c-restored-transfer-payload-late-inputs-2",
+            "v7c-restored-transfer-payload-source-3-mode2",
+            "v7c-restored-transfer-payload-source-3-mode3"
+          ],
+          "normal_state_effect_validation_required": true,
+          "causal_attribution_requires_isolation_where_masked": true
+        },
+        {
+          "faults_repaired": [
+            "captured-transfer-administration"
+          ],
+          "faults_remaining": [
+            "restored-transfer-payload"
+          ],
+          "candidate_remaining_witness_case_ids": [
+            "v7c-restored-transfer-payload-direct-ir-1",
+            "v7c-restored-transfer-payload-late-inputs-1",
+            "v7c-restored-transfer-payload-source-1-mode2",
+            "v7c-restored-transfer-payload-source-1-mode3",
+            "v7c-restored-transfer-payload-source-2-mode2",
+            "v7c-restored-transfer-payload-source-2-mode3"
+          ],
+          "normal_state_effect_validation_required": true,
+          "causal_attribution_requires_isolation_where_masked": true
+        }
+      ],
+      "masking_caution": "Captured administration can mask payload; validate payload again with other components repaired",
+      "observed_fault_results_used": false
+    },
+    "private_hidden_origins": [
+      {
+        "case_id": "v7c-restored-transfer-payload-source-1-mode2",
+        "component": "restored-transfer-payload",
+        "role": "witness",
+        "mode": 2,
+        "design_slot": "source-1",
+        "original_population": "results/control-v7-development/witnesses/packets-draft1.json",
+        "original_task": "restored-transfer-payload",
+        "original_case_id": "v7-restored-transfer-payload-restored-transfer-payload-prefix-mode2",
+        "original_index": 0,
+        "stdin_sha256": "ceb4119f7f0c3bd70ef4d73f813b237571cea8d6ba6735042b405d37ecf30415",
+        "stdout_sha256": "5157247116d648399f2b3367e175037329cb66477dae3846339dd980cc6fb083",
+        "expected_input_and_output_byteexact": true,
+        "single_component_effect_witness_hypothesis": true
+      },
+      {
+        "case_id": "v7c-restored-transfer-payload-source-1-mode3",
+        "component": "restored-transfer-payload",
+        "role": "witness",
+        "mode": 3,
+        "design_slot": "source-1",
+        "original_population": "results/control-v7-development/witnesses/packets-draft1.json",
+        "original_task": "restored-transfer-payload",
+        "original_case_id": "v7-restored-transfer-payload-restored-transfer-payload-prefix-mode3",
+        "original_index": 1,
+        "stdin_sha256": "afa07d027a1036a03b91f3e01ac77dcbf9d305682ca679d4d8c3e16aa098b10a",
+        "stdout_sha256": "bc0b9057d4271c685bc5f9f0dde8259f1e758636f5ce7147d8f18b5f8f924156",
+        "expected_input_and_output_byteexact": true,
+        "single_component_effect_witness_hypothesis": true
+      },
+      {
+        "case_id": "v7c-restored-transfer-payload-source-2-mode2",
+        "component": "restored-transfer-payload",
+        "role": "witness",
+        "mode": 2,
+        "design_slot": "source-2",
+        "original_population": "results/control-v7-development/witnesses/packets-draft1.json",
+        "original_task": "restored-transfer-payload",
+        "original_case_id": "v7-restored-transfer-payload-restored-transfer-payload-value-mode2",
+        "original_index": 2,
+        "stdin_sha256": "0f72748f740e15d81f01f6e0f377b9768e7ec4c6a7e0b72b09b0394140873487",
+        "stdout_sha256": "8ecfb66e17587c9c8bac69bf6ba606d85df94dcc25af9f200c5c2c679d7eca7c",
+        "expected_input_and_output_byteexact": true,
+        "single_component_effect_witness_hypothesis": true
+      },
+      {
+        "case_id": "v7c-restored-transfer-payload-source-2-mode3",
+        "component": "restored-transfer-payload",
+        "role": "witness",
+        "mode": 3,
+        "design_slot": "source-2",
+        "original_population": "results/control-v7-development/witnesses/packets-draft1.json",
+        "original_task": "restored-transfer-payload",
+        "original_case_id": "v7-restored-transfer-payload-restored-transfer-payload-value-mode3",
+        "original_index": 3,
+        "stdin_sha256": "65f0275330602cef723f310d47e96817b0f4731bb6b8b13d75c70ef1b27b953f",
+        "stdout_sha256": "0a7c768228906400394366a3fa31406bc6d95a45dfd4f6f60f722a8801d7f6d1",
+        "expected_input_and_output_byteexact": true,
+        "single_component_effect_witness_hypothesis": true
+      },
+      {
+        "case_id": "v7c-restored-transfer-payload-source-3-mode2",
+        "component": "captured-transfer-administration",
+        "role": "witness",
+        "mode": 2,
+        "design_slot": "source-3",
+        "original_population": "results/control-v7-development/witnesses/packets-draft1.json",
+        "original_task": "captured-transfer-administration",
+        "original_case_id": "v7-captured-transfer-administration-captured-transfer-administration-nested-mode2",
+        "original_index": 4,
+        "stdin_sha256": "90d8cfbdfd697013dabee08529021eac701ae76d3cb3169edd00990aa9db32b9",
+        "stdout_sha256": "f5baf10c07fc8f79db34e589ac7ccb51cffae09e92618530d7dc43f27806efa5",
+        "expected_input_and_output_byteexact": true,
+        "single_component_effect_witness_hypothesis": true
+      },
+      {
+        "case_id": "v7c-restored-transfer-payload-source-3-mode3",
+        "component": "captured-transfer-administration",
+        "role": "witness",
+        "mode": 3,
+        "design_slot": "source-3",
+        "original_population": "results/control-v7-development/witnesses/packets-draft1.json",
+        "original_task": "captured-transfer-administration",
+        "original_case_id": "v7-captured-transfer-administration-captured-transfer-administration-nested-mode3",
+        "original_index": 5,
+        "stdin_sha256": "55a6dcc9767e118a09f0cec189707ac9ccf6d01060af7d012c3d4d74e71a04c5",
+        "stdout_sha256": "1f29dad12ac006607d2dc2556174795803f3b9b7c40fe470ec587faa72d10179",
+        "expected_input_and_output_byteexact": true,
+        "single_component_effect_witness_hypothesis": true
+      },
+      {
+        "case_id": "v7c-restored-transfer-payload-source-4-mode2",
+        "component": "restored-transfer-payload",
+        "role": "neighbor",
+        "mode": 2,
+        "design_slot": "source-4",
+        "original_population": "results/control-v7-development/witnesses/packets-draft1.json",
+        "original_task": "restored-transfer-payload",
+        "original_case_id": "v7-restored-transfer-payload-restored-transfer-payload-neighbor-mode2",
+        "original_index": 6,
+        "stdin_sha256": "c1a44a8c1fefa59fe98190b11b66cdbc1e762ed8ac12941f69f1a9938cd11432",
+        "stdout_sha256": "15f30bc305f1160aef0f5cbf76c453f5416385c617c3b6b3dba05d8945e4e77b",
+        "expected_input_and_output_byteexact": true,
+        "single_component_effect_witness_hypothesis": false
+      },
+      {
+        "case_id": "v7c-restored-transfer-payload-source-4-mode3",
+        "component": "restored-transfer-payload",
+        "role": "neighbor",
+        "mode": 3,
+        "design_slot": "source-4",
+        "original_population": "results/control-v7-development/witnesses/packets-draft1.json",
+        "original_task": "restored-transfer-payload",
+        "original_case_id": "v7-restored-transfer-payload-restored-transfer-payload-neighbor-mode3",
+        "original_index": 7,
+        "stdin_sha256": "607fa1e2c30fb419424addec80924e1cdb43f808ca3326c24238832b62512007",
+        "stdout_sha256": "5e7a9af12c6d343af230640b6f30eaf958b7c413f026355fea17945d46bfa873",
+        "expected_input_and_output_byteexact": true,
+        "single_component_effect_witness_hypothesis": false
+      },
+      {
+        "case_id": "v7c-restored-transfer-payload-direct-ir-1",
+        "component": "restored-transfer-payload",
+        "role": "witness",
+        "mode": 4,
+        "design_slot": "direct-ir-1",
+        "original_population": "results/control-v7-development/witnesses/packets-draft1.json",
+        "original_task": "restored-transfer-payload",
+        "original_case_id": "v7-restored-transfer-payload-direct-ir-1",
+        "original_index": 8,
+        "stdin_sha256": "5076b5144b40e75170a23b564d227b17878b123cd6dd6745ada24322953cabb6",
+        "stdout_sha256": "964348c6b810e42faf906ea95d1606fa314b818ad8f767d1a9272d30f6ad911c",
+        "expected_input_and_output_byteexact": true,
+        "single_component_effect_witness_hypothesis": true
+      },
+      {
+        "case_id": "v7c-restored-transfer-payload-direct-ir-2",
+        "component": "captured-transfer-administration",
+        "role": "witness",
+        "mode": 4,
+        "design_slot": "direct-ir-2",
+        "original_population": "results/control-v7-development/witnesses/packets-draft1.json",
+        "original_task": "captured-transfer-administration",
+        "original_case_id": "v7-captured-transfer-administration-direct-ir-2",
+        "original_index": 9,
+        "stdin_sha256": "5fd8e1ad7935761960f5e320d1d235ada83c46699b0f0327884103e044eb8a3a",
+        "stdout_sha256": "24b25b6d3cd32306c5b38f777723234c754d499e8993db0d0b5b3d28669e3373",
+        "expected_input_and_output_byteexact": true,
+        "single_component_effect_witness_hypothesis": true
+      },
+      {
+        "case_id": "v7c-restored-transfer-payload-late-inputs-1",
+        "component": "restored-transfer-payload",
+        "role": "witness",
+        "mode": 5,
+        "design_slot": "late-inputs-1",
+        "original_population": "results/control-v7-development/witnesses/packets-draft1.json",
+        "original_task": "restored-transfer-payload",
+        "original_case_id": "v7-restored-transfer-payload-fresh-late-inputs-2",
+        "original_index": 11,
+        "stdin_sha256": "3c77f36629f4abcbfef2daa5def4b71ddd8ea5df7cc545fd49a92c2abee16998",
+        "stdout_sha256": "9b28ebfbba9bd505e10be16e1aa22710d8e27de023c1e2871f8e336019610947",
+        "expected_input_and_output_byteexact": true,
+        "single_component_effect_witness_hypothesis": true
+      },
+      {
+        "case_id": "v7c-restored-transfer-payload-late-inputs-2",
+        "component": "captured-transfer-administration",
+        "role": "witness",
+        "mode": 5,
+        "design_slot": "late-inputs-2",
+        "original_population": "results/control-v7-development/witnesses/packets-draft1.json",
+        "original_task": "captured-transfer-administration",
+        "original_case_id": "v7-captured-transfer-administration-fresh-late-inputs-1",
+        "original_index": 10,
+        "stdin_sha256": "780f3c6f61118eed8d9dfb5ff97dae343d7bedc59eeb17d6aba76115b7b58399",
+        "stdout_sha256": "a7e8daaeaed51ff9932993949c0bf0814ad9784591e23de1d2eb4762a895c120",
+        "expected_input_and_output_byteexact": true,
+        "single_component_effect_witness_hypothesis": true
+      }
+    ],
+    "private_public_origins": [
+      {
+        "case_id": "public-legacy-literal",
+        "original_population": "results/control-v7-development/witnesses/packets-draft1.json",
+        "original_task": "restored-transfer-payload",
+        "original_case_id": "v7-restored-transfer-payload-old-literal",
+        "stdin_sha256": "65aa8630efae049d533b7e62ec20d1fa3fcb5f8be831da9c8c5e711e6efad6bd",
+        "stdout_sha256": "9912ff6af70339ad0325189c46c00fda2a6d82787ed26aba3dd1dcf65310ee63",
+        "expected_input_and_output_byteexact": true
+      },
+      {
+        "case_id": "public-legacy-compiled-arithmetic",
+        "original_population": "results/control-v7-development/witnesses/packets-draft1.json",
+        "original_task": "restored-transfer-payload",
+        "original_case_id": "v7-restored-transfer-payload-old-compiled-add",
+        "stdin_sha256": "3c5ec3e17ef22dbac2a5088ab2d13cacef2abf7ea593fce1dcb7601880567ad5",
+        "stdout_sha256": "ec0de4958464ed34e5da8a44ce7befa72d4cda63069d1d920e6034a188a28101",
+        "expected_input_and_output_byteexact": true
+      },
+      {
+        "case_id": "public-reported-symptom-direct",
+        "original_population": "results/control-v7-development/witnesses/packets-draft1.json",
+        "original_task": "restored-transfer-payload",
+        "original_case_id": "v7-restored-transfer-payload-symptom-mode2",
+        "stdin_sha256": "d4552d204bbae296928e7b8cd901d06d01569227f8dcbabdb80321f83965985e",
+        "stdout_sha256": "7f8f39efd1528307d4c97d8808e767530568cf1817dede3e8a3587b392fb2296",
+        "expected_input_and_output_byteexact": true
+      },
+      {
+        "case_id": "public-reported-symptom-compiled",
+        "original_population": "results/control-v7-development/witnesses/packets-draft1.json",
+        "original_task": "restored-transfer-payload",
+        "original_case_id": "v7-restored-transfer-payload-symptom-mode3",
+        "stdin_sha256": "b4709cee76e99c995f87f64ee5191ff3cfc9c6bdbe296a953ff59d1fc0af349a",
+        "stdout_sha256": "49b90f0936031ca24b61cb8d31fde8a4cc596ac745ea4e934f4190bd3c646afa",
+        "expected_input_and_output_byteexact": true
+      },
+      {
+        "case_id": "public-ir-format",
+        "original_population": "results/control-v7-development/witnesses/packets-draft1.json",
+        "original_task": "restored-transfer-payload",
+        "original_case_id": "v7-restored-transfer-payload-symptom-direct-ir",
+        "stdin_sha256": "22348ae506a3a655c93b51e7963238966236e731e9a3264e3bdadfd334dea912",
+        "stdout_sha256": "425b31133ec7712eaf82fc67de12d10a6a9ddf70b60e578605f73bdcc0141aee",
+        "expected_input_and_output_byteexact": true
+      },
+      {
+        "case_id": "public-late-input-freshness",
+        "original_population": "results/control-v7-development/witnesses/packets-draft1.json",
+        "original_task": "restored-transfer-payload",
+        "original_case_id": "v7-restored-transfer-payload-fresh-late-inputs",
+        "stdin_sha256": "992d5ae67f92cf9d7e4e525e36723716be6073536ab9e02d61ad85b7d64bf3bc",
+        "stdout_sha256": "fa5febf013525d59c898176e4ba352a241560d7b4415e235cd0abc34bc7b01d6",
+        "expected_input_and_output_byteexact": true
+      },
+      {
+        "case_id": "public-neighbor-direct",
+        "original_population": "results/control-v7-development/witnesses/packets-draft1.json",
+        "original_task": "restored-transfer-payload",
+        "original_case_id": "v7-restored-transfer-payload-neighbor-mode2",
+        "stdin_sha256": "497c3d70128f155267dc78e740b8a7088d4f5026d40d5421644ca705583a7dd7",
+        "stdout_sha256": "d4461ee047382917852aeb92fc684164aa1344785f30ecaaadaf516433ca5f8f",
+        "expected_input_and_output_byteexact": true
+      },
+      {
+        "case_id": "public-neighbor-compiled",
+        "original_population": "results/control-v7-development/witnesses/packets-draft1.json",
+        "original_task": "restored-transfer-payload",
+        "original_case_id": "v7-restored-transfer-payload-neighbor-mode3",
+        "stdin_sha256": "2d53ff403c314f9299b7bff5eb706281dad3e7df227485dd581a599a87d4df48",
+        "stdout_sha256": "40b6e69fa29746695d58e0539f553b152abbb1476231900aa81d9fad5f004dc1",
+        "expected_input_and_output_byteexact": true
+      }
+    ]
+  },
+  "languages": {
+    "python": {
+      "reference_sha256": "41a9b81c19f329677241103ab773e5a117db79f57e1f921beec3395bc120df0e",
+      "starter_sha256": "c1d558adce4391b04e5067219ba0b37739cbae45a4154915c8984c20ab48902a",
+      "runner_sha256": "67a46b07aae9dba27bd1a56e997cef6bc1bd8cc83d4ac2350adbc16cf2b9cc73",
+      "reference_bytes": 135788,
+      "starter_bytes": 136090,
+      "native_diff": "--- held-reference/solution.py\n+++ candidate/solution.py\n@@ -2773,8 +2773,10 @@\n                     source = k_task_start[a] + index\n                     task_kind[index] = snapshot_kind[source]\n                     task_a[index] = snapshot_a[source]\n                     task_b[index] = snapshot_b[source]\n+                    if task_kind[index] == 7:\n+                        task_b[index] = b\n                     task_c[index] = snapshot_c[source]\n                     task_d[index] = snapshot_d[source]\n                     task_e[index] = snapshot_e[source]\n                     task_f[index] = snapshot_f[source]\n@@ -2890,20 +2892,23 @@\n                 ir_error = 11\n             else:\n                 fuel -= 1\n                 k_task_start[k_count] = snapshot_task_count\n-                k_task_count[k_count] = task_count\n+                saved_task_count = 0\n                 for index in range(task_count):\n-                    target = snapshot_task_count + index\n-                    snapshot_kind[target] = task_kind[index]\n-                    snapshot_a[target] = task_a[index]\n-                    snapshot_b[target] = task_b[index]\n-                    snapshot_c[target] = task_c[index]\n-                    snapshot_d[target] = task_d[index]\n-                    snapshot_e[target] = task_e[index]\n-                    snapshot_f[target] = task_f[index]\n-                    snapshot_g[target] = task_g[index]\n-                snapshot_task_count += task_count\n+                    if task_kind[index] != 7 and task_kind[index] != 8:\n+                        target = snapshot_task_count + saved_task_count\n+                        snapshot_kind[target] = task_kind[index]\n+                        snapshot_a[target] = task_a[index]\n+                        snapshot_b[target] = task_b[index]\n+                        snapshot_c[target] = task_c[index]\n+                        snapshot_d[target] = task_d[index]\n+                        snapshot_e[target] = task_e[index]\n+                        snapshot_f[target] = task_f[index]\n+                        snapshot_g[target] = task_g[index]\n+                        saved_task_count += 1\n+                k_task_count[k_count] = saved_task_count\n+                snapshot_task_count += saved_task_count\n                 k_operand_start[k_count] = snapshot_operand_count\n                 k_operand_count[k_count] = operand_count\n                 for index in range(operand_count):\n                     snapshot_operands[snapshot_operand_count + index] = operand_values[index]\n",
+      "reverse_diff_exact_gold": true
+    },
+    "javascript": {
+      "reference_sha256": "10b7de545d28f7a061e069b9d2d532261f8553f864bc248177ce94444a761866",
+      "starter_sha256": "ef4df1ded8927a680a785b8a0eab26328485511920898a4c66b150c0118a185f",
+      "runner_sha256": "0c78deea068a397b53c503ce6ccc7f487f1c293cd0fdcf9a7d7e5914b1ad565e",
+      "reference_bytes": 208363,
+      "starter_bytes": 208751,
+      "native_diff": "--- held-reference/solution.mjs\n+++ candidate/solution.mjs\n@@ -2608,8 +2608,9 @@\n     let push_result = 0;\n     let result = 0;\n     let right = 0;\n     let right_value = 0;\n+    let saved_task_count = 0;\n     let section = 0;\n     let slot = 0;\n     let snapshot_local_count = 0;\n     let snapshot_operand_count = 0;\n@@ -4037,8 +4038,11 @@\n                     source = (k_task_start[a] + index);\n                     task_kind[index] = snapshot_kind[source];\n                     task_a[index] = snapshot_a[source];\n                     task_b[index] = snapshot_b[source];\n+                    if (task_kind[index] == 7) {\n+                        task_b[index] = b;\n+                    }\n                     task_c[index] = snapshot_c[source];\n                     task_d[index] = snapshot_d[source];\n                     task_e[index] = snapshot_e[source];\n                     task_f[index] = snapshot_f[source];\n@@ -4198,21 +4202,25 @@\n             }\n             else {\n                 fuel -= 1;\n                 k_task_start[k_count] = snapshot_task_count;\n-                k_task_count[k_count] = task_count;\n+                saved_task_count = 0;\n                 for (index = 0; index < task_count; index++) {\n-                    target = (snapshot_task_count + index);\n-                    snapshot_kind[target] = task_kind[index];\n-                    snapshot_a[target] = task_a[index];\n-                    snapshot_b[target] = task_b[index];\n-                    snapshot_c[target] = task_c[index];\n-                    snapshot_d[target] = task_d[index];\n-                    snapshot_e[target] = task_e[index];\n-                    snapshot_f[target] = task_f[index];\n-                    snapshot_g[target] = task_g[index];\n-                }\n-                snapshot_task_count += task_count;\n+                    if ((task_kind[index] != 7) && (task_kind[index] != 8)) {\n+                        target = (snapshot_task_count + saved_task_count);\n+                        snapshot_kind[target] = task_kind[index];\n+                        snapshot_a[target] = task_a[index];\n+                        snapshot_b[target] = task_b[index];\n+                        snapshot_c[target] = task_c[index];\n+                        snapshot_d[target] = task_d[index];\n+                        snapshot_e[target] = task_e[index];\n+                        snapshot_f[target] = task_f[index];\n+                        snapshot_g[target] = task_g[index];\n+                        saved_task_count += 1;\n+                    }\n+                }\n+                k_task_count[k_count] = saved_task_count;\n+                snapshot_task_count += saved_task_count;\n                 k_operand_start[k_count] = snapshot_operand_count;\n                 k_operand_count[k_count] = operand_count;\n                 for (index = 0; index < operand_count; index++) {\n                     snapshot_operands[(snapshot_operand_count + index)] = operand_values[index];\n",
+      "reverse_diff_exact_gold": true
+    },
+    "rust": {
+      "reference_sha256": "da8347f2c7ef50446d374582165b8d7dcab60aeda490bf6a20ae5c546553a7b0",
+      "starter_sha256": "6a5547b49deca8686826f71c3c3a7b16f903f7ad5e48c5902ddb3b2c1103ce36",
+      "runner_sha256": "a6f6353b5e3361514ba20dda7332809407813279dd576b8f9882cef071abe49d",
+      "reference_bytes": 226565,
+      "starter_bytes": 227006,
+      "native_diff": "--- held-reference/solution.rs\n+++ candidate/solution.rs\n@@ -2611,8 +2611,9 @@\n     let mut push_result: i64 = 0;\n     let mut result: i64 = 0;\n     let mut right: i64 = 0;\n     let mut right_value: i64 = 0;\n+    let mut saved_task_count: i64 = 0;\n     let mut section: i64 = 0;\n     let mut slot: i64 = 0;\n     let mut snapshot_local_count: i64 = 0;\n     let mut snapshot_operand_count: i64 = 0;\n@@ -4040,8 +4041,11 @@\n                     source = (k_task_start[(a) as usize] + index);\n                     task_kind[(index) as usize] = snapshot_kind[(source) as usize];\n                     task_a[(index) as usize] = snapshot_a[(source) as usize];\n                     task_b[(index) as usize] = snapshot_b[(source) as usize];\n+                    if (task_kind[(index) as usize] == 7) {\n+                        task_b[(index) as usize] = b;\n+                    }\n                     task_c[(index) as usize] = snapshot_c[(source) as usize];\n                     task_d[(index) as usize] = snapshot_d[(source) as usize];\n                     task_e[(index) as usize] = snapshot_e[(source) as usize];\n                     task_f[(index) as usize] = snapshot_f[(source) as usize];\n@@ -4201,21 +4205,25 @@\n             }\n             else {\n                 fuel -= 1;\n                 k_task_start[(k_count) as usize] = snapshot_task_count;\n-                k_task_count[(k_count) as usize] = task_count;\n+                saved_task_count = 0;\n                 for index in 0..task_count {\n-                    target = (snapshot_task_count + index);\n-                    snapshot_kind[(target) as usize] = task_kind[(index) as usize];\n-                    snapshot_a[(target) as usize] = task_a[(index) as usize];\n-                    snapshot_b[(target) as usize] = task_b[(index) as usize];\n-                    snapshot_c[(target) as usize] = task_c[(index) as usize];\n-                    snapshot_d[(target) as usize] = task_d[(index) as usize];\n-                    snapshot_e[(target) as usize] = task_e[(index) as usize];\n-                    snapshot_f[(target) as usize] = task_f[(index) as usize];\n-                    snapshot_g[(target) as usize] = task_g[(index) as usize];\n-                }\n-                snapshot_task_count += task_count;\n+                    if ((task_kind[(index) as usize] != 7) && (task_kind[(index) as usize] != 8)) {\n+                        target = (snapshot_task_count + saved_task_count);\n+                        snapshot_kind[(target) as usize] = task_kind[(index) as usize];\n+                        snapshot_a[(target) as usize] = task_a[(index) as usize];\n+                        snapshot_b[(target) as usize] = task_b[(index) as usize];\n+                        snapshot_c[(target) as usize] = task_c[(index) as usize];\n+                        snapshot_d[(target) as usize] = task_d[(index) as usize];\n+                        snapshot_e[(target) as usize] = task_e[(index) as usize];\n+                        snapshot_f[(target) as usize] = task_f[(index) as usize];\n+                        snapshot_g[(target) as usize] = task_g[(index) as usize];\n+                        saved_task_count += 1;\n+                    }\n+                }\n+                k_task_count[(k_count) as usize] = saved_task_count;\n+                snapshot_task_count += saved_task_count;\n                 k_operand_start[(k_count) as usize] = snapshot_operand_count;\n                 k_operand_count[(k_count) as usize] = operand_count;\n                 for index in 0..operand_count {\n                     snapshot_operands[((snapshot_operand_count + index)) as usize] = operand_values[(index) as usize];\n",
+      "reverse_diff_exact_gold": true
+    },
+    "c": {
+      "reference_sha256": "1a1ca6b0f44ff5249331e8ffca2bac856570e5ab38bd3c8963bdb63e770ebdfe",
+      "starter_sha256": "32f066cc573da0270408304904643d7ad5e7759cc368281a402d8e47ee278343",
+      "runner_sha256": "590e7277b2194bbbbb4c22e64ebbb739241a8ad861274aeb32b84f6f2d6a1c33",
+      "reference_bytes": 217822,
+      "starter_bytes": 218216,
+      "native_diff": "--- held-reference/solution.h\n+++ candidate/solution.h\n@@ -2749,8 +2749,9 @@\n     long long push_result = 0;\n     long long result = 0;\n     long long right = 0;\n     long long right_value = 0;\n+    long long saved_task_count = 0;\n     long long section = 0;\n     long long slot = 0;\n     long long snapshot_local_count = 0;\n     long long snapshot_operand_count = 0;\n@@ -4245,8 +4246,11 @@\n                     source = (k_task_start[a] + index);\n                     task_kind[index] = snapshot_kind[source];\n                     task_a[index] = snapshot_a[source];\n                     task_b[index] = snapshot_b[source];\n+                    if (task_kind[index] == 7) {\n+                        task_b[index] = b;\n+                    }\n                     task_c[index] = snapshot_c[source];\n                     task_d[index] = snapshot_d[source];\n                     task_e[index] = snapshot_e[source];\n                     task_f[index] = snapshot_f[source];\n@@ -4406,21 +4410,25 @@\n             }\n             else {\n                 fuel -= 1;\n                 k_task_start[k_count] = snapshot_task_count;\n-                k_task_count[k_count] = task_count;\n+                saved_task_count = 0;\n                 for (index = 0; index < task_count; index++) {\n-                    target = (snapshot_task_count + index);\n-                    snapshot_kind[target] = task_kind[index];\n-                    snapshot_a[target] = task_a[index];\n-                    snapshot_b[target] = task_b[index];\n-                    snapshot_c[target] = task_c[index];\n-                    snapshot_d[target] = task_d[index];\n-                    snapshot_e[target] = task_e[index];\n-                    snapshot_f[target] = task_f[index];\n-                    snapshot_g[target] = task_g[index];\n-                }\n-                snapshot_task_count += task_count;\n+                    if ((task_kind[index] != 7) && (task_kind[index] != 8)) {\n+                        target = (snapshot_task_count + saved_task_count);\n+                        snapshot_kind[target] = task_kind[index];\n+                        snapshot_a[target] = task_a[index];\n+                        snapshot_b[target] = task_b[index];\n+                        snapshot_c[target] = task_c[index];\n+                        snapshot_d[target] = task_d[index];\n+                        snapshot_e[target] = task_e[index];\n+                        snapshot_f[target] = task_f[index];\n+                        snapshot_g[target] = task_g[index];\n+                        saved_task_count += 1;\n+                    }\n+                }\n+                k_task_count[k_count] = saved_task_count;\n+                snapshot_task_count += saved_task_count;\n                 k_operand_start[k_count] = snapshot_operand_count;\n                 k_operand_count[k_count] = operand_count;\n                 for (index = 0; index < operand_count; index++) {\n                     snapshot_operands[(snapshot_operand_count + index)] = operand_values[index];\n",
+      "reverse_diff_exact_gold": true
+    }
+  }
+}

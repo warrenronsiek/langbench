@@ -1,0 +1,137 @@
+# Full product: domain x language x representation x model; no separate naming axis.
+# pricing is explicitly unavailable (pricing=null in frozen JSON), not zero.
+# Expenditure uses every provider-reported request charge, including retries.
+name = "check-feedback-java-checked-v1"
+interaction = "workspace-edit"
+completion = "compile-gated"
+repetitions = 3
+parallelism = 8
+seed = 20261108
+
+variants = [
+    "business-freight-billing/java/golfed",
+    "business-freight-billing/java/plain",
+    "business-hotel-stay-charges/java/golfed",
+    "business-hotel-stay-charges/java/plain",
+    "business-inventory-promises/java/golfed",
+    "business-inventory-promises/java/plain",
+    "business-loyalty-redemptions/java/golfed",
+    "business-loyalty-redemptions/java/plain",
+    "business-order-release/java/golfed",
+    "business-order-release/java/plain",
+    "business-purchase-approvals/java/golfed",
+    "business-purchase-approvals/java/plain",
+    "business-return-refunds/java/golfed",
+    "business-return-refunds/java/plain",
+    "business-subscription-invoices/java/golfed",
+    "business-subscription-invoices/java/plain",
+    "business-vehicle-quotes/java/golfed",
+    "business-vehicle-quotes/java/plain",
+    "business-warranty-eligibility/java/golfed",
+    "business-warranty-eligibility/java/plain",
+    "cs-cache/java/golfed",
+    "cs-cache/java/plain",
+    "cs-configuration/java/golfed",
+    "cs-configuration/java/plain",
+    "cs-expressions/java/golfed",
+    "cs-expressions/java/plain",
+    "cs-intervals/java/golfed",
+    "cs-intervals/java/plain",
+    "cs-inventory/java/golfed",
+    "cs-inventory/java/plain",
+    "cs-ledger/java/golfed",
+    "cs-ledger/java/plain",
+    "cs-planner/java/golfed",
+    "cs-planner/java/plain",
+    "cs-policy/java/golfed",
+    "cs-policy/java/plain",
+    "cs-streaming/java/golfed",
+    "cs-streaming/java/plain",
+    "cs-workflow/java/golfed",
+    "cs-workflow/java/plain",
+]
+
+[budget]
+max_turns = 12
+max_output_tokens = 8192
+max_reported_tokens = 24000
+max_seconds = 240
+tool_seconds = 20
+runtime_output_bytes = 8192
+program_seconds = 10
+
+# Qualified panel; previous Llama endpoint failures remain separate diagnostics.
+
+[models.deepseek3]
+provider = "responses"
+model = "deepseek/deepseek-chat-v3-0324"
+api_key_env = "OPENROUTER_API_KEY"
+endpoint = "https://openrouter.ai/api/v1/responses"
+[models.deepseek3.recovery]
+strategy = "until-success"
+initial_backoff_seconds = 2
+max_backoff_seconds = 60
+route_parallelism = 2
+request_seconds = 60
+
+[models.deepseek3.openrouter]
+only = ["siliconflow/fp8"]
+quantizations = ["fp8"]
+allow_fallbacks = false
+require_parameters = true
+
+[models.qwen14]
+provider = "responses"
+model = "qwen/qwen3-14b"
+api_key_env = "OPENROUTER_API_KEY"
+endpoint = "https://openrouter.ai/api/v1/responses"
+reasoning_effort = "none"
+[models.qwen14.recovery]
+strategy = "until-success"
+initial_backoff_seconds = 2
+max_backoff_seconds = 60
+route_parallelism = 2
+request_seconds = 60
+
+[models.qwen14.openrouter]
+only = ["deepinfra/fp8"]
+quantizations = ["fp8"]
+allow_fallbacks = false
+require_parameters = true
+
+[models.qwen32]
+provider = "responses"
+model = "qwen/qwen3-32b"
+api_key_env = "OPENROUTER_API_KEY"
+endpoint = "https://openrouter.ai/api/v1/responses"
+reasoning_effort = "none"
+[models.qwen32.recovery]
+strategy = "until-success"
+initial_backoff_seconds = 2
+max_backoff_seconds = 60
+route_parallelism = 2
+request_seconds = 60
+
+[models.qwen32.openrouter]
+only = ["deepinfra/fp8"]
+quantizations = ["fp8"]
+allow_fallbacks = false
+require_parameters = true
+
+[models.mistral24]
+provider = "responses"
+model = "mistralai/mistral-small-3.2-24b-instruct"
+api_key_env = "OPENROUTER_API_KEY"
+endpoint = "https://openrouter.ai/api/v1/responses"
+[models.mistral24.recovery]
+strategy = "until-success"
+initial_backoff_seconds = 2
+max_backoff_seconds = 60
+route_parallelism = 2
+request_seconds = 60
+
+[models.mistral24.openrouter]
+only = ["venice/fp8"]
+quantizations = ["fp8"]
+allow_fallbacks = false
+require_parameters = true

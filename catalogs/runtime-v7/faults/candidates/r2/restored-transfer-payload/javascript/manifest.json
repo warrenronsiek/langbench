@@ -1,0 +1,6 @@
+{
+  "language": "javascript",
+  "source": "solution.mjs",
+  "build": "true",
+  "run": "node runner.mjs"
+}

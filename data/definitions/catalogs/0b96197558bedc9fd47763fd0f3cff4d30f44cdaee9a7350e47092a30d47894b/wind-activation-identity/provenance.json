@@ -1,0 +1,457 @@
+{
+  "family": "One synthetic runtime family; six repairs with prospectively fixed1/1/2/2/3/3-component sets on the same working core, not independent application domains.",
+  "tier": 2,
+  "original300": "Exact inherited V6 hidden Case dictionaries and order; includes64 old-mode regressions and fixed internal-CR runner case.",
+  "fresh_hidden": 12,
+  "public": 8,
+  "witness_origins": "Independent hand derivations held before trusted oracle/native execution; compound case mixes reuse only preheld inputs/correct outputs. Original lexical-scope error/correction and invalid cached-prefix candidate preserved upstream.",
+  "source_origins": "Reference exact held V6 baseline; starter exact r3 composition, fixed runner exact baseline. Same abstract component set in all4languages; no transport_probe or new feature scaffold. r2 singles remain component evidence and are not the compound main tasks.",
+  "dependencies": {
+    "results/control-v7-development/baseline-manifest.json": "42f32e4162f21a909d281a0f0cb1c2dd9d3d065cc10118c46eb0a1acc2013950",
+    "catalogs/runtime-v7/compounds/r3/provenance.json": "0988707bd9bb096531b765b726d071334a25eec8bfc4889998e879a03b23f79b",
+    "catalogs/runtime-v7/faults/qa/hold-r2-six-validated.json": "912da97f2c682dab8222fc50321b2da7d3ea62e02efc3f23f68f4e6edb16fd64",
+    "results/control-v7-development/witnesses/packets-compound-draft1.json": "e7065abfd078190d04d525fae7cd67e6915f14dd9d8b7063d87e46fd73229c01",
+    "results/control-v7-development/witnesses/hold-manifest.json": "8694307324b79287b24783ec40ffb141feb10d949267ee9435ba3e509099089e"
+  },
+  "baseline_archive": "langbench-control-v7-baseline-3a74ab8eec15ea7cdf26bb86",
+  "external_validation": "Raw fault/witness and final fixture execution evidence is archived once separately; exact dependency/member hashes above define the regeneration closure. No raw execution histories are duplicated in this catalog.",
+  "abstract_fault": {
+    "id": "wind-activation-identity",
+    "tier": 2,
+    "components": [
+      "wind-activation-identity",
+      "callback-extent-lifetime"
+    ],
+    "mechanism": "Composition of the independently held transitions; components may mask one another until partial repair.",
+    "abstract_edits": [
+      {
+        "component": "wind-activation-identity",
+        "old": "active_winds[common] == snapshot_winds[k_wind_start[a] + common]",
+        "new": "wind_before[active_winds[common]] == wind_before[snapshot_winds[k_wind_start[a] + common]] and wind_body[active_winds[common]] == wind_body[snapshot_winds[k_wind_start[a] + common]] and wind_after[active_winds[common]] == wind_after[snapshot_winds[k_wind_start[a] + common]]",
+        "expected_occurrences": 1
+      },
+      {
+        "component": "callback-extent-lifetime",
+        "old": "    elif task == 7:\n        common = 0",
+        "new": "    elif task == 7:\n        if c == 1:\n            active_count -= 1\n        common = 0",
+        "expected_occurrences": 1
+      },
+      {
+        "component": "callback-extent-lifetime",
+        "old": "        if active_count > common:\n            active_count -= 1\n            wind = active_winds[active_count]\n            push_task(7, a, b)",
+        "new": "        if active_count > common:\n            wind = active_winds[active_count - 1]\n            push_task(7, a, b, 1)",
+        "expected_occurrences": 1
+      }
+    ]
+  },
+  "private_component_coverage": {
+    "private_component_coverage": {
+      "component_count": 2,
+      "same_components_in_all_four_languages": [
+        "wind-activation-identity",
+        "callback-extent-lifetime"
+      ],
+      "components": {
+        "wind-activation-identity": {
+          "source_witness_slots": [
+            "source-1",
+            "source-2"
+          ],
+          "candidate_effect_witness_case_ids": [
+            "v7c-wind-activation-identity-source-1-mode2",
+            "v7c-wind-activation-identity-source-1-mode3",
+            "v7c-wind-activation-identity-source-2-mode2",
+            "v7c-wind-activation-identity-source-2-mode3",
+            "v7c-wind-activation-identity-direct-ir-1",
+            "v7c-wind-activation-identity-late-inputs-1"
+          ],
+          "positive_counterpath_case_ids": [],
+          "isolation_partial_repair": {
+            "faults_remaining": [
+              "wind-activation-identity"
+            ],
+            "faults_repaired": [
+              "callback-extent-lifetime"
+            ],
+            "candidate_normal_state_effect_witness_case_ids": [
+              "v7c-wind-activation-identity-source-1-mode2",
+              "v7c-wind-activation-identity-source-1-mode3",
+              "v7c-wind-activation-identity-source-2-mode2",
+              "v7c-wind-activation-identity-source-2-mode3",
+              "v7c-wind-activation-identity-direct-ir-1",
+              "v7c-wind-activation-identity-late-inputs-1"
+            ],
+            "validation_required": true,
+            "faulty_stdout_not_predicted": true
+          }
+        },
+        "callback-extent-lifetime": {
+          "source_witness_slots": [
+            "source-3"
+          ],
+          "candidate_effect_witness_case_ids": [
+            "v7c-wind-activation-identity-source-3-mode2",
+            "v7c-wind-activation-identity-source-3-mode3",
+            "v7c-wind-activation-identity-direct-ir-2",
+            "v7c-wind-activation-identity-late-inputs-2"
+          ],
+          "positive_counterpath_case_ids": [],
+          "isolation_partial_repair": {
+            "faults_remaining": [
+              "callback-extent-lifetime"
+            ],
+            "faults_repaired": [
+              "wind-activation-identity"
+            ],
+            "candidate_normal_state_effect_witness_case_ids": [
+              "v7c-wind-activation-identity-source-3-mode2",
+              "v7c-wind-activation-identity-source-3-mode3",
+              "v7c-wind-activation-identity-direct-ir-2",
+              "v7c-wind-activation-identity-late-inputs-2"
+            ],
+            "validation_required": true,
+            "faulty_stdout_not_predicted": true
+          }
+        }
+      },
+      "neighbor_case_ids": [
+        "v7c-wind-activation-identity-source-4-mode2",
+        "v7c-wind-activation-identity-source-4-mode3"
+      ],
+      "public_reported_symptom_component_private_only": "wind-activation-identity",
+      "public_policy": "One reported symptom plus ABI/format/freshness/neighbors; not a component inventory",
+      "all_proper_partial_repairs": [
+        {
+          "faults_repaired": [
+            "wind-activation-identity"
+          ],
+          "faults_remaining": [
+            "callback-extent-lifetime"
+          ],
+          "candidate_remaining_witness_case_ids": [
+            "v7c-wind-activation-identity-direct-ir-2",
+            "v7c-wind-activation-identity-late-inputs-2",
+            "v7c-wind-activation-identity-source-3-mode2",
+            "v7c-wind-activation-identity-source-3-mode3"
+          ],
+          "normal_state_effect_validation_required": true,
+          "causal_attribution_requires_isolation_where_masked": true
+        },
+        {
+          "faults_repaired": [
+            "callback-extent-lifetime"
+          ],
+          "faults_remaining": [
+            "wind-activation-identity"
+          ],
+          "candidate_remaining_witness_case_ids": [
+            "v7c-wind-activation-identity-direct-ir-1",
+            "v7c-wind-activation-identity-late-inputs-1",
+            "v7c-wind-activation-identity-source-1-mode2",
+            "v7c-wind-activation-identity-source-1-mode3",
+            "v7c-wind-activation-identity-source-2-mode2",
+            "v7c-wind-activation-identity-source-2-mode3"
+          ],
+          "normal_state_effect_validation_required": true,
+          "causal_attribution_requires_isolation_where_masked": true
+        }
+      ],
+      "masking_caution": "Captured administration can mask payload; validate payload again with other components repaired",
+      "observed_fault_results_used": false
+    },
+    "private_hidden_origins": [
+      {
+        "case_id": "v7c-wind-activation-identity-source-1-mode2",
+        "component": "wind-activation-identity",
+        "role": "witness",
+        "mode": 2,
+        "design_slot": "source-1",
+        "original_population": "results/control-v7-development/witnesses/packets-draft1.json",
+        "original_task": "wind-activation-identity",
+        "original_case_id": "v7-wind-activation-identity-wind-reused-triple-mode2",
+        "original_index": 0,
+        "stdin_sha256": "e3a939e653df667168c25269fe8b46f75efc6ca886863355c01e460b124ecf36",
+        "stdout_sha256": "ab071337811b10e241ddb9e3906d0baaccbb1a357425079cc9bcec8d3f55753b",
+        "expected_input_and_output_byteexact": true,
+        "single_component_effect_witness_hypothesis": true
+      },
+      {
+        "case_id": "v7c-wind-activation-identity-source-1-mode3",
+        "component": "wind-activation-identity",
+        "role": "witness",
+        "mode": 3,
+        "design_slot": "source-1",
+        "original_population": "results/control-v7-development/witnesses/packets-draft1.json",
+        "original_task": "wind-activation-identity",
+        "original_case_id": "v7-wind-activation-identity-wind-reused-triple-mode3",
+        "original_index": 1,
+        "stdin_sha256": "e502c738a5879709f8a49b533d8734a727ac7bd0dfda7d91eeb6ebb29da42a56",
+        "stdout_sha256": "a6b5fa465dbe436849cc3943d77abd125591f3d93be5cdbc191f89a555804fbd",
+        "expected_input_and_output_byteexact": true,
+        "single_component_effect_witness_hypothesis": true
+      },
+      {
+        "case_id": "v7c-wind-activation-identity-source-2-mode2",
+        "component": "wind-activation-identity",
+        "role": "witness",
+        "mode": 2,
+        "design_slot": "source-2",
+        "original_population": "results/control-v7-development/witnesses/packets-draft1.json",
+        "original_task": "wind-activation-identity",
+        "original_case_id": "v7-wind-activation-identity-wind-shared-outer-mode2",
+        "original_index": 2,
+        "stdin_sha256": "fb46a705ec55921f03e306700f22aa4d3e574fc102375129aa6e2ce0fa4be399",
+        "stdout_sha256": "60d1469c97ef6e00637d9b259ed2e6fba7f34b86c01d7a9c55c66730600fc3ca",
+        "expected_input_and_output_byteexact": true,
+        "single_component_effect_witness_hypothesis": true
+      },
+      {
+        "case_id": "v7c-wind-activation-identity-source-2-mode3",
+        "component": "wind-activation-identity",
+        "role": "witness",
+        "mode": 3,
+        "design_slot": "source-2",
+        "original_population": "results/control-v7-development/witnesses/packets-draft1.json",
+        "original_task": "wind-activation-identity",
+        "original_case_id": "v7-wind-activation-identity-wind-shared-outer-mode3",
+        "original_index": 3,
+        "stdin_sha256": "88bd4cbffccd19b53298703e60797022e8b521c961428b1696b7419e50cd0bcc",
+        "stdout_sha256": "e6689d74d612622db31f8370fc6b459abc6b5a9897f7c02133336620f694d44d",
+        "expected_input_and_output_byteexact": true,
+        "single_component_effect_witness_hypothesis": true
+      },
+      {
+        "case_id": "v7c-wind-activation-identity-source-3-mode2",
+        "component": "callback-extent-lifetime",
+        "role": "witness",
+        "mode": 2,
+        "design_slot": "source-3",
+        "original_population": "results/control-v7-development/witnesses/packets-draft1.json",
+        "original_task": "callback-extent-lifetime",
+        "original_case_id": "v7-callback-extent-lifetime-callback-extent-lifetime-prefix-mode2",
+        "original_index": 0,
+        "stdin_sha256": "ed15f8e0ed840dc7658d1cac880a3067e054f91e4e7505882189a53453cee7e6",
+        "stdout_sha256": "8ff7f6c42e4bb44bc1e0c62607dfc888e3d73dd22505dce4eaaf950f8888881e",
+        "expected_input_and_output_byteexact": true,
+        "single_component_effect_witness_hypothesis": true
+      },
+      {
+        "case_id": "v7c-wind-activation-identity-source-3-mode3",
+        "component": "callback-extent-lifetime",
+        "role": "witness",
+        "mode": 3,
+        "design_slot": "source-3",
+        "original_population": "results/control-v7-development/witnesses/packets-draft1.json",
+        "original_task": "callback-extent-lifetime",
+        "original_case_id": "v7-callback-extent-lifetime-callback-extent-lifetime-prefix-mode3",
+        "original_index": 1,
+        "stdin_sha256": "83de9dae7e4e7faf0ae27d66d5722e5fb822df03008ff59f4022b0c6a37fa4e7",
+        "stdout_sha256": "bda6304e933bee2ef443b68d9903f90d3be32b74e97f8455c83d632dab5c4367",
+        "expected_input_and_output_byteexact": true,
+        "single_component_effect_witness_hypothesis": true
+      },
+      {
+        "case_id": "v7c-wind-activation-identity-source-4-mode2",
+        "component": "wind-activation-identity",
+        "role": "neighbor",
+        "mode": 2,
+        "design_slot": "source-4",
+        "original_population": "results/control-v7-development/witnesses/packets-draft1.json",
+        "original_task": "wind-activation-identity",
+        "original_case_id": "v7-wind-activation-identity-wind-same-activation-neighbor-mode2",
+        "original_index": 6,
+        "stdin_sha256": "1bb57b3234f04dfcd258d711fdf3e230c50059ddb006b271fe10768ef2e383e7",
+        "stdout_sha256": "2471e4be50d91ac8bcf0faf572dc8ec0e0e3e2ba27bb82838d98066b0588b146",
+        "expected_input_and_output_byteexact": true,
+        "single_component_effect_witness_hypothesis": false
+      },
+      {
+        "case_id": "v7c-wind-activation-identity-source-4-mode3",
+        "component": "wind-activation-identity",
+        "role": "neighbor",
+        "mode": 3,
+        "design_slot": "source-4",
+        "original_population": "results/control-v7-development/witnesses/packets-draft1.json",
+        "original_task": "wind-activation-identity",
+        "original_case_id": "v7-wind-activation-identity-wind-same-activation-neighbor-mode3",
+        "original_index": 7,
+        "stdin_sha256": "2615207d8eed904ed7912aea375dbc0c933d96fa704c0b9b551f8181eea23821",
+        "stdout_sha256": "ca4d3ade8b27f1d1565aa558fbc425dd6c3c9fb9f15e5accf33b415146cc4d7f",
+        "expected_input_and_output_byteexact": true,
+        "single_component_effect_witness_hypothesis": false
+      },
+      {
+        "case_id": "v7c-wind-activation-identity-direct-ir-1",
+        "component": "wind-activation-identity",
+        "role": "witness",
+        "mode": 4,
+        "design_slot": "direct-ir-1",
+        "original_population": "results/control-v7-development/witnesses/packets-draft1.json",
+        "original_task": "wind-activation-identity",
+        "original_case_id": "v7-wind-activation-identity-direct-ir-1",
+        "original_index": 8,
+        "stdin_sha256": "b6511b3ef24d5340aa32010d626477651e2faacf751f8f92054c356219a83758",
+        "stdout_sha256": "c8c594aad450786807a74149ea36df5a4f0a6047cb4eac30938121e2315be8f5",
+        "expected_input_and_output_byteexact": true,
+        "single_component_effect_witness_hypothesis": true
+      },
+      {
+        "case_id": "v7c-wind-activation-identity-direct-ir-2",
+        "component": "callback-extent-lifetime",
+        "role": "witness",
+        "mode": 4,
+        "design_slot": "direct-ir-2",
+        "original_population": "results/control-v7-development/witnesses/packets-draft1.json",
+        "original_task": "callback-extent-lifetime",
+        "original_case_id": "v7-callback-extent-lifetime-direct-ir-1",
+        "original_index": 8,
+        "stdin_sha256": "a716500864f25a8f2e8a417ff1b9118d6a2fa3fd1c89c8695a83251892b1b23c",
+        "stdout_sha256": "8155d611d0be817a3d65c145a66c6bd0637aa58980df53a21a563219df4b2e04",
+        "expected_input_and_output_byteexact": true,
+        "single_component_effect_witness_hypothesis": true
+      },
+      {
+        "case_id": "v7c-wind-activation-identity-late-inputs-1",
+        "component": "wind-activation-identity",
+        "role": "witness",
+        "mode": 5,
+        "design_slot": "late-inputs-1",
+        "original_population": "results/control-v7-development/witnesses/packets-draft1.json",
+        "original_task": "wind-activation-identity",
+        "original_case_id": "v7-wind-activation-identity-fresh-late-inputs-2",
+        "original_index": 11,
+        "stdin_sha256": "739f3045be4bdcd79b1566139694fb559c976c460b5bb8fab986c9adec10263b",
+        "stdout_sha256": "b479bc6bafb37e3c02aee22cb6cce1219b420f579271a43e23a0cb01b9cdb91f",
+        "expected_input_and_output_byteexact": true,
+        "single_component_effect_witness_hypothesis": true
+      },
+      {
+        "case_id": "v7c-wind-activation-identity-late-inputs-2",
+        "component": "callback-extent-lifetime",
+        "role": "witness",
+        "mode": 5,
+        "design_slot": "late-inputs-2",
+        "original_population": "results/control-v7-development/witnesses/packets-draft1.json",
+        "original_task": "callback-extent-lifetime",
+        "original_case_id": "v7-callback-extent-lifetime-fresh-late-inputs-1",
+        "original_index": 10,
+        "stdin_sha256": "31d88e1c275e7912aa78c1e6c2c81ea2262dea41cc3842bd4540609748892ce7",
+        "stdout_sha256": "8c63f48c01364d257f2df2a28e6a8de804beb2fcbc8df93d57333a535064b98a",
+        "expected_input_and_output_byteexact": true,
+        "single_component_effect_witness_hypothesis": true
+      }
+    ],
+    "private_public_origins": [
+      {
+        "case_id": "public-legacy-literal",
+        "original_population": "results/control-v7-development/witnesses/packets-draft1.json",
+        "original_task": "wind-activation-identity",
+        "original_case_id": "v7-wind-activation-identity-old-literal",
+        "stdin_sha256": "7c3a28f1efe7848ae90d7a9b66d054e8e58c097aff3909330e9a77494527e9b3",
+        "stdout_sha256": "cd4d30d3b9cd5720bdb580c753ed05602b2524bc3d1dd1d0376496dabdefa81d",
+        "expected_input_and_output_byteexact": true
+      },
+      {
+        "case_id": "public-legacy-compiled-arithmetic",
+        "original_population": "results/control-v7-development/witnesses/packets-draft1.json",
+        "original_task": "wind-activation-identity",
+        "original_case_id": "v7-wind-activation-identity-old-compiled-add",
+        "stdin_sha256": "4be371c4aebffeccbd4354a736642a5c147d126336262fb2eb9448cb444114df",
+        "stdout_sha256": "86b09a204ac0267329bbebb0c90dadfd6103028229ace6670134492443248cfd",
+        "expected_input_and_output_byteexact": true
+      },
+      {
+        "case_id": "public-reported-symptom-direct",
+        "original_population": "results/control-v7-development/witnesses/packets-draft1.json",
+        "original_task": "wind-activation-identity",
+        "original_case_id": "v7-wind-activation-identity-symptom-mode2",
+        "stdin_sha256": "ed082b8df1e12599795afb61add728fd9d473ae0d761712601e4438be6b97448",
+        "stdout_sha256": "26655c96a371bc52997352be95b28bf06887c713269498112ce6bfaa54b937a8",
+        "expected_input_and_output_byteexact": true
+      },
+      {
+        "case_id": "public-reported-symptom-compiled",
+        "original_population": "results/control-v7-development/witnesses/packets-draft1.json",
+        "original_task": "wind-activation-identity",
+        "original_case_id": "v7-wind-activation-identity-symptom-mode3",
+        "stdin_sha256": "f5041b349649049667f0e609ac0d2b8f0154691520ebf64c43d703b7721c9aea",
+        "stdout_sha256": "10fba1df0a50e5b6fc7c0b05bae7c1d70c50fe9d5718fde77930a22de13ce49f",
+        "expected_input_and_output_byteexact": true
+      },
+      {
+        "case_id": "public-ir-format",
+        "original_population": "results/control-v7-development/witnesses/packets-draft1.json",
+        "original_task": "wind-activation-identity",
+        "original_case_id": "v7-wind-activation-identity-symptom-direct-ir",
+        "stdin_sha256": "babf91b82db671feaa67121f300723f7ed40fc2282b58d5d9c14777eb2effc77",
+        "stdout_sha256": "7f70fecebecc968a1b64b5b6c14a5f36dbe42bd81f077a8bf05b088ee3e41b91",
+        "expected_input_and_output_byteexact": true
+      },
+      {
+        "case_id": "public-late-input-freshness",
+        "original_population": "results/control-v7-development/witnesses/packets-draft1.json",
+        "original_task": "wind-activation-identity",
+        "original_case_id": "v7-wind-activation-identity-fresh-late-inputs",
+        "stdin_sha256": "0801b2c67e6476a1723f4718a042b7104170a9ef4707378a4982ddf94b345f2e",
+        "stdout_sha256": "737348fef415a147ed22ce9ff6f8d1415ca0afc375b5ec710dbfccb3a76b1964",
+        "expected_input_and_output_byteexact": true
+      },
+      {
+        "case_id": "public-neighbor-direct",
+        "original_population": "results/control-v7-development/witnesses/packets-draft1.json",
+        "original_task": "wind-activation-identity",
+        "original_case_id": "v7-wind-activation-identity-neighbor-mode2",
+        "stdin_sha256": "5a3485aeab079f30a70b6a5e5e93d77880f5bd86de9b18790997963b9261ab44",
+        "stdout_sha256": "8dc9003a9b775437a97a2b9c44c48b581e6f9922ee41fecb9773d1be30c177a4",
+        "expected_input_and_output_byteexact": true
+      },
+      {
+        "case_id": "public-neighbor-compiled",
+        "original_population": "results/control-v7-development/witnesses/packets-draft1.json",
+        "original_task": "wind-activation-identity",
+        "original_case_id": "v7-wind-activation-identity-neighbor-mode3",
+        "stdin_sha256": "acb93189d743e10b61068d5b060d0ae94a0179ba7d49a24b077e22d5ee9343c1",
+        "stdout_sha256": "6d325747dc5d3481d68a4f3851ab2830cfafeded8bc423f9b1cf42bf262672bd",
+        "expected_input_and_output_byteexact": true
+      }
+    ]
+  },
+  "languages": {
+    "python": {
+      "reference_sha256": "41a9b81c19f329677241103ab773e5a117db79f57e1f921beec3395bc120df0e",
+      "starter_sha256": "3e728f92ea8a7f27fd55f9b684eded78a064df17b79b57f837cd34952fecbd49",
+      "runner_sha256": "67a46b07aae9dba27bd1a56e997cef6bc1bd8cc83d4ac2350adbc16cf2b9cc73",
+      "reference_bytes": 135788,
+      "starter_bytes": 136029,
+      "native_diff": "--- held-reference/solution.py\n+++ candidate/solution.py\n@@ -2707,21 +2707,22 @@\n                 operand_count -= 1\n                 result = a\n                 push_result = 1\n         elif task == 7:\n+            if c == 1:\n+                active_count -= 1\n             common = 0\n-            while common < active_count and common < k_wind_count[a] and (active_winds[common] == snapshot_winds[k_wind_start[a] + common]):\n+            while common < active_count and common < k_wind_count[a] and (wind_before[active_winds[common]] == wind_before[snapshot_winds[k_wind_start[a] + common]]) and (wind_body[active_winds[common]] == wind_body[snapshot_winds[k_wind_start[a] + common]]) and (wind_after[active_winds[common]] == wind_after[snapshot_winds[k_wind_start[a] + common]]):\n                 common += 1\n             if active_count > common:\n-                active_count -= 1\n-                wind = active_winds[active_count]\n+                wind = active_winds[active_count - 1]\n                 if task_count >= 1024:\n                     ir_error = 11\n                 else:\n                     task_kind[task_count] = 7\n                     task_a[task_count] = a\n                     task_b[task_count] = b\n-                    task_c[task_count] = 0\n+                    task_c[task_count] = 1\n                     task_d[task_count] = 0\n                     task_e[task_count] = 0\n                     task_f[task_count] = 0\n                     task_g[task_count] = 0\n",
+      "reverse_diff_exact_gold": true
+    },
+    "javascript": {
+      "reference_sha256": "10b7de545d28f7a061e069b9d2d532261f8553f864bc248177ce94444a761866",
+      "starter_sha256": "134e7d8dc639e11f7ff300ea884e0344ab102942eb1c8ae30f7c9c035c8a2964",
+      "runner_sha256": "0c78deea068a397b53c503ce6ccc7f487f1c293cd0fdcf9a7d7e5914b1ad565e",
+      "reference_bytes": 208363,
+      "starter_bytes": 208625,
+      "native_diff": "--- held-reference/solution.mjs\n+++ candidate/solution.mjs\n@@ -3959,23 +3959,25 @@\n                 push_result = 1;\n             }\n         }\n         else if (task == 7) {\n+            if (c == 1) {\n+                active_count -= 1;\n+            }\n             common = 0;\n-            while ((common < active_count) && (common < k_wind_count[a]) && (active_winds[common] == snapshot_winds[(k_wind_start[a] + common)])) {\n+            while ((common < active_count) && (common < k_wind_count[a]) && (wind_before[active_winds[common]] == wind_before[snapshot_winds[(k_wind_start[a] + common)]]) && (wind_body[active_winds[common]] == wind_body[snapshot_winds[(k_wind_start[a] + common)]]) && (wind_after[active_winds[common]] == wind_after[snapshot_winds[(k_wind_start[a] + common)]])) {\n                 common += 1;\n             }\n             if (active_count > common) {\n-                active_count -= 1;\n-                wind = active_winds[active_count];\n+                wind = active_winds[(active_count - 1)];\n                 if (task_count >= 1024) {\n                     ir_error = 11;\n                 }\n                 else {\n                     task_kind[task_count] = 7;\n                     task_a[task_count] = a;\n                     task_b[task_count] = b;\n-                    task_c[task_count] = 0;\n+                    task_c[task_count] = 1;\n                     task_d[task_count] = 0;\n                     task_e[task_count] = 0;\n                     task_f[task_count] = 0;\n                     task_g[task_count] = 0;\n",
+      "reverse_diff_exact_gold": true
+    },
+    "rust": {
+      "reference_sha256": "da8347f2c7ef50446d374582165b8d7dcab60aeda490bf6a20ae5c546553a7b0",
+      "starter_sha256": "e4c7fdc3d89f4d85f08725b16714f11d66e3fb9580d3ac80b4e5c20362b98835",
+      "runner_sha256": "a6f6353b5e3361514ba20dda7332809407813279dd576b8f9882cef071abe49d",
+      "reference_bytes": 226565,
+      "starter_bytes": 226959,
+      "native_diff": "--- held-reference/solution.rs\n+++ candidate/solution.rs\n@@ -3962,23 +3962,25 @@\n                 push_result = 1;\n             }\n         }\n         else if (task == 7) {\n+            if (c == 1) {\n+                active_count -= 1;\n+            }\n             common = 0;\n-            while ((common < active_count) && (common < k_wind_count[(a) as usize]) && (active_winds[(common) as usize] == snapshot_winds[((k_wind_start[(a) as usize] + common)) as usize])) {\n+            while ((common < active_count) && (common < k_wind_count[(a) as usize]) && (wind_before[(active_winds[(common) as usize]) as usize] == wind_before[(snapshot_winds[((k_wind_start[(a) as usize] + common)) as usize]) as usize]) && (wind_body[(active_winds[(common) as usize]) as usize] == wind_body[(snapshot_winds[((k_wind_start[(a) as usize] + common)) as usize]) as usize]) && (wind_after[(active_winds[(common) as usize]) as usize] == wind_after[(snapshot_winds[((k_wind_start[(a) as usize] + common)) as usize]) as usize])) {\n                 common += 1;\n             }\n             if (active_count > common) {\n-                active_count -= 1;\n-                wind = active_winds[(active_count) as usize];\n+                wind = active_winds[((active_count - 1)) as usize];\n                 if (task_count >= 1024) {\n                     ir_error = 11;\n                 }\n                 else {\n                     task_kind[(task_count) as usize] = 7;\n                     task_a[(task_count) as usize] = a;\n                     task_b[(task_count) as usize] = b;\n-                    task_c[(task_count) as usize] = 0;\n+                    task_c[(task_count) as usize] = 1;\n                     task_d[(task_count) as usize] = 0;\n                     task_e[(task_count) as usize] = 0;\n                     task_f[(task_count) as usize] = 0;\n                     task_g[(task_count) as usize] = 0;\n",
+      "reverse_diff_exact_gold": true
+    },
+    "c": {
+      "reference_sha256": "1a1ca6b0f44ff5249331e8ffca2bac856570e5ab38bd3c8963bdb63e770ebdfe",
+      "starter_sha256": "036bfa6c32070db419d0ab86a3a773226bed23752edb0f9c6d0af3844d5124ef",
+      "runner_sha256": "590e7277b2194bbbbb4c22e64ebbb739241a8ad861274aeb32b84f6f2d6a1c33",
+      "reference_bytes": 217822,
+      "starter_bytes": 218084,
+      "native_diff": "--- held-reference/solution.h\n+++ candidate/solution.h\n@@ -4167,23 +4167,25 @@\n                 push_result = 1;\n             }\n         }\n         else if (task == 7) {\n+            if (c == 1) {\n+                active_count -= 1;\n+            }\n             common = 0;\n-            while ((common < active_count) && (common < k_wind_count[a]) && (active_winds[common] == snapshot_winds[(k_wind_start[a] + common)])) {\n+            while ((common < active_count) && (common < k_wind_count[a]) && (wind_before[active_winds[common]] == wind_before[snapshot_winds[(k_wind_start[a] + common)]]) && (wind_body[active_winds[common]] == wind_body[snapshot_winds[(k_wind_start[a] + common)]]) && (wind_after[active_winds[common]] == wind_after[snapshot_winds[(k_wind_start[a] + common)]])) {\n                 common += 1;\n             }\n             if (active_count > common) {\n-                active_count -= 1;\n-                wind = active_winds[active_count];\n+                wind = active_winds[(active_count - 1)];\n                 if (task_count >= 1024) {\n                     ir_error = 11;\n                 }\n                 else {\n                     task_kind[task_count] = 7;\n                     task_a[task_count] = a;\n                     task_b[task_count] = b;\n-                    task_c[task_count] = 0;\n+                    task_c[task_count] = 1;\n                     task_d[task_count] = 0;\n                     task_e[task_count] = 0;\n                     task_f[task_count] = 0;\n                     task_g[task_count] = 0;\n",
+      "reverse_diff_exact_gold": true
+    }
+  }
+}

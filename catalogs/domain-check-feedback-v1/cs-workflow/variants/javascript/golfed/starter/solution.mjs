@@ -1,0 +1,1 @@
+export function solve(b){const a=b.split(/\s+/).map(Number);const[h,i,g]=a;const c=Array(h).fill("pending"),d=Array(h).fill(0);for(let j=0;j<g;j++){const[k,e]=a.slice(3+j*2,5+j*2);if(k===0&&c[e]==="pending"){c[e]="running";d[e]++;}else if(k===1&&c[e]==="running")c[e]="succeeded";else if(k===2&&c[e]==="running"){c[e]="failed";}}return c.map((f,e)=>f+":"+d[e]).join(" ");}

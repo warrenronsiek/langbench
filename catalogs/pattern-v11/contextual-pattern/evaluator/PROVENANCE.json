@@ -1,0 +1,17 @@
+{
+  "scope": "Runtime independent one-way checker and final V3 positive eligibility, expected MGUs from separately authored named-term oracle.",
+  "input_hold": "results/difficulty-v11-development/pattern-inputs/INPUT-HOLD.json",
+  "input_hold_sha256": "c56485ec53ecf020ebcd560a65f1de978436aecc20dd821ab89bf191df2c2230",
+  "oracle_answers_first": "results/difficulty-v11-development/pattern-oracle/answers-first.json",
+  "oracle_answers_sha256": "85cb1df4bfbfb2097f0d3723d1b1f1272220864a314062a121928b429961a23a",
+  "original_checker_source_hold": "results/difficulty-v11-development/pattern-checker/SOURCE-HOLD-FIRST.json",
+  "original_checker_sha256": "9432b9cbdcac1780db3d3bd2e1b8022eb1661d0b49bff53cfc80082dfd837e57",
+  "runtime_revision": "Optional actual=None boundary guard only; old mathematical algorithms/source first hold preserved.",
+  "revised_checker_hold_sha256": "97bb42c7c69e25be5b6a2eda89067b485254bc4344e0a08c53a3e2bc109ac7dc",
+  "eligibility_revision": 3,
+  "hidden_eligible": 21,
+  "public_eligible": 1,
+  "first_native_source_hold_sha256": "166cf135f1a0b469c16f310ea731aa6a38350097f76eb1e063c7ca4516e28282",
+  "root_named_comparison_sha256": "94b0f6c0ab848b9e7a50fcc83a59b23fb46bf3b5f464e61469b819ca757cd67e",
+  "known_limits": "Shared filesystem/LLM-assisted procedural separation, no formal proof or attested isolation. Initial answer hold lacks individual trace hashes; later bounded audit binds current trace bytes before implementer calls."
+}

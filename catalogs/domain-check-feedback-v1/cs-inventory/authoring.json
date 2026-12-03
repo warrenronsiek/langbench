@@ -1,0 +1,156 @@
+{
+  "origin": "model-authored synthetic CS tasks imported unchanged from prior calibration",
+  "generator": "author_cs.py",
+  "original_family": "inventory",
+  "held_out_claim": false,
+  "treatment": "legacy lexical identifier shortening plus compact syntax/layout and conservative language-specific expression/control contractions; mechanical golf, not globally minimal code",
+  "native_validation": "all saved reference cases and per-language starter outputs must agree across representations; finite examples do not prove universal equivalence",
+  "original_files": [
+    {
+      "path": "tasks/inventory/variants/python/descriptive/starter/solution.py",
+      "sha256": "b9cf7a6c48b7fa83aeb08f16f94065d3e9f0e094010d4937d30037894eeccf9e"
+    },
+    {
+      "path": "tasks/inventory/variants/python/short/starter/solution.py",
+      "sha256": "f0d82c31d27b2587ae3429cf6a5ffab2b07c242ad85ac223fe12a21abd1876b5"
+    },
+    {
+      "path": "tasks/inventory/variants/python/descriptive/reference/solution.py",
+      "sha256": "87199456c3dac09ade3ed0cf9550b02b466e730d4bc4d4c0fe6b736cc591e62d"
+    },
+    {
+      "path": "tasks/inventory/variants/python/short/reference/solution.py",
+      "sha256": "6c0f19c9b89f4881669c3a22a76658ffe89063ba470d7504afc407809509a4e0"
+    },
+    {
+      "path": "tasks/inventory/variants/javascript/descriptive/starter/solution.mjs",
+      "sha256": "9a4a28c952386fc3de5fae8d29f9a2706ec0763096c341ac824f03be527d8b06"
+    },
+    {
+      "path": "tasks/inventory/variants/javascript/short/starter/solution.mjs",
+      "sha256": "1e1411e1f6c94769bd9ce457808d219b3d22289464a8f8b82c5a58f63470aee9"
+    },
+    {
+      "path": "tasks/inventory/variants/javascript/descriptive/reference/solution.mjs",
+      "sha256": "003bbd37419001a79900f39c3d5867408202e21082d49c58e1eebe37a723931c"
+    },
+    {
+      "path": "tasks/inventory/variants/javascript/short/reference/solution.mjs",
+      "sha256": "dbb915f001def4908192b4b86fd5f777bb7d15d8fe211f942f9b75212209cfe0"
+    },
+    {
+      "path": "tasks/inventory/variants/rust/descriptive/starter/solution.rs",
+      "sha256": "d022f9065dd48a6c6c4cd8e19f666dc299120b67eb4486b9cb3bfec43da8d2b1"
+    },
+    {
+      "path": "tasks/inventory/variants/rust/short/starter/solution.rs",
+      "sha256": "34857e847dd9d677642879f371280d2272212ad0a0c469ff2caf67fa791d5913"
+    },
+    {
+      "path": "tasks/inventory/variants/rust/descriptive/reference/solution.rs",
+      "sha256": "9e59833b376b2aea799fe4ad18672bfff3cb740b2bcc3d625824348d55075a1f"
+    },
+    {
+      "path": "tasks/inventory/variants/rust/short/reference/solution.rs",
+      "sha256": "58ef422f2f5abfe8526f95f1d9eb686e17a18e2188cebc003b27ddc5d0d134fd"
+    },
+    {
+      "path": "tasks/inventory/variants/c/descriptive/starter/solution.h",
+      "sha256": "2b7b7ce6a7b10a83ec954f8523e1f8b413d54c309b7c265dc0768d83b4154bd3"
+    },
+    {
+      "path": "tasks/inventory/variants/c/short/starter/solution.h",
+      "sha256": "1752306a4ceba0e293e0905031328713ccd5acdf0d9b90af55b7060f68d25619"
+    },
+    {
+      "path": "tasks/inventory/variants/c/descriptive/reference/solution.h",
+      "sha256": "fa31ff6ca8b72b0c7cb509c80810578231e22c0c46de6c80685c77bb26ac747d"
+    },
+    {
+      "path": "tasks/inventory/variants/c/short/reference/solution.h",
+      "sha256": "af6b69835e265de0f795ba57eb909a96cca24851e3469a0a5d2ddb4653aabb0f"
+    },
+    {
+      "path": "tasks/inventory/task.json",
+      "sha256": "80c92d8c792e0141dcc882041d020f78b937ca48fd2a20872263f2e7a7dc59e8"
+    },
+    {
+      "path": "tasks/inventory/contract.md",
+      "sha256": "4504dad6e683ad5b7eb7c03d788b5a05dfd975e3268293c88150fdb4cce52b56"
+    }
+  ],
+  "measurements": [
+    {
+      "language": "python",
+      "revision": "starter",
+      "plain_bytes": 697,
+      "golfed_bytes": 251,
+      "plain_lines": 18,
+      "golfed_lines": 9,
+      "expression_or_control_contractions": 0
+    },
+    {
+      "language": "python",
+      "revision": "reference",
+      "plain_bytes": 786,
+      "golfed_bytes": 273,
+      "plain_lines": 21,
+      "golfed_lines": 10,
+      "expression_or_control_contractions": 0
+    },
+    {
+      "language": "javascript",
+      "revision": "starter",
+      "plain_bytes": 835,
+      "golfed_bytes": 293,
+      "plain_lines": 22,
+      "golfed_lines": 1,
+      "expression_or_control_contractions": 0
+    },
+    {
+      "language": "javascript",
+      "revision": "reference",
+      "plain_bytes": 988,
+      "golfed_bytes": 345,
+      "plain_lines": 25,
+      "golfed_lines": 1,
+      "expression_or_control_contractions": 0
+    },
+    {
+      "language": "rust",
+      "revision": "starter",
+      "plain_bytes": 1063,
+      "golfed_bytes": 457,
+      "plain_lines": 26,
+      "golfed_lines": 1,
+      "expression_or_control_contractions": 1
+    },
+    {
+      "language": "rust",
+      "revision": "reference",
+      "plain_bytes": 1163,
+      "golfed_bytes": 494,
+      "plain_lines": 28,
+      "golfed_lines": 1,
+      "expression_or_control_contractions": 1
+    },
+    {
+      "language": "c",
+      "revision": "starter",
+      "plain_bytes": 1503,
+      "golfed_bytes": 672,
+      "plain_lines": 45,
+      "golfed_lines": 5,
+      "expression_or_control_contractions": 0
+    },
+    {
+      "language": "c",
+      "revision": "reference",
+      "plain_bytes": 1677,
+      "golfed_bytes": 715,
+      "plain_lines": 48,
+      "golfed_lines": 5,
+      "expression_or_control_contractions": 0
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+KILLED WITH RUN DIFFERENCE closure-values application-emits-pair-opcode 32
+KILLED WITH RUN DIFFERENCE closure-values boolean-literal-inversion 5
+KILLED WITH RUN DIFFERENCE closure-values compiler-adds-one-unit-of-source-fuel 36
+KILLED WITH RUN DIFFERENCE closure-values captured-storage-always-slot-zero 4
+PASS closure-values
+KILLED WITH RUN DIFFERENCE closure-cells application-emits-pair-opcode 30
+KILLED WITH RUN DIFFERENCE closure-cells boolean-literal-inversion 3
+KILLED WITH RUN DIFFERENCE closure-cells compiler-adds-one-unit-of-source-fuel 36
+KILLED WITH RUN DIFFERENCE closure-cells captured-storage-always-slot-zero 1
+KILLED WITH RUN DIFFERENCE closure-cells captured-mutations-never-boxed 18
+PASS closure-cells

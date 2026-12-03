@@ -1,0 +1,43 @@
+{
+  "build": {
+    "status": "exited",
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": "",
+    "seconds": 0.17845891718752682
+  },
+  "execution": {
+    "status": "exited",
+    "exit_code": 0,
+    "stdout": "OK I 47 F 18 T 0 H 0\n41\n-1\n",
+    "stderr": "",
+    "seconds": 0.16547979111783206
+  },
+  "cases": [
+    {
+      "id": "public-old-mode",
+      "kind": "regression",
+      "requirement": "public-old-literal",
+      "expected": "OK I 47 F 18 T 0 H 0",
+      "actual": "OK I 47 F 18 T 0 H 0",
+      "passed": true
+    },
+    {
+      "id": "public-positive",
+      "kind": "feature",
+      "requirement": "increment-one-integer",
+      "expected": "42",
+      "actual": "41",
+      "passed": false
+    },
+    {
+      "id": "public-negative",
+      "kind": "feature",
+      "requirement": "increment-one-integer",
+      "expected": "0",
+      "actual": "-1",
+      "passed": false
+    }
+  ],
+  "protocol_error": null
+}

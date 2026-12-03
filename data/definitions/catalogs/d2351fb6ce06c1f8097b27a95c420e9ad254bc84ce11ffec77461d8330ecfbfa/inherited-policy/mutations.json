@@ -1,0 +1,17 @@
+[
+  {
+    "id": "ignore-inheritance",
+    "old": "if reachable[role_index] and parents[role_index * 6 + parent_index]:",
+    "new": "if 0:"
+  },
+  {
+    "id": "no-recursive-glob",
+    "old": "if symbol == 5:",
+    "new": "if symbol == 9:"
+  },
+  {
+    "id": "allow-overrides-deny",
+    "old": "1 if allow and not deny else 0",
+    "new": "1 if allow else 0"
+  }
+]

@@ -1,0 +1,50 @@
+{
+  "status": "passed",
+  "phase": "red",
+  "observed_at_utc": "2026-11-01T05:35:46.864197+00:00",
+  "image": "sha256:e9e1bf7231cb9a6d7f38b1b5b34841ab3affb05abfad1c262675ec02f533b754",
+  "runtime_output_bytes": 1048576,
+  "program_seconds": 30,
+  "variants": 4,
+  "hidden_cases": 308,
+  "public_examples": 3,
+  "rows": [
+    {
+      "variant": "large-baseline/c/descriptive",
+      "normal": true,
+      "regressions_passed": 300,
+      "probe_failures": 8,
+      "starter_sha256": "121d651228e733633a564ed574612a6f11f548635227ed3dc3e3bdb01b9ff72a",
+      "runner_sha256": "fff48f73c7e2f00170a29910f43a6a85d7a1647f42b8269eb402618b48367cfa",
+      "execution_seconds": 0.5131115831900388
+    },
+    {
+      "variant": "large-baseline/javascript/descriptive",
+      "normal": true,
+      "regressions_passed": 300,
+      "probe_failures": 8,
+      "starter_sha256": "9b309dc15f347f2966f2aea4011c71b3b6d543f6c187df27c54c5de1f6cdebba",
+      "runner_sha256": "7000a5b79e24dbb9beca6dfdab7f7d52550ee92715c3fd56ec5b5ae81781dac0",
+      "execution_seconds": 2.5506575838662684
+    },
+    {
+      "variant": "large-baseline/python/descriptive",
+      "normal": true,
+      "regressions_passed": 300,
+      "probe_failures": 8,
+      "starter_sha256": "08c04d8d9c2bd0718443206e1e065ca08621e902605e6f37dd5f64e91f4f4536",
+      "runner_sha256": "3d56aabe2fdebe46f7b3922cd013713b11c924c5d13dab8c999778dbd9b02add",
+      "execution_seconds": 8.614053250057623
+    },
+    {
+      "variant": "large-baseline/rust/descriptive",
+      "normal": true,
+      "regressions_passed": 300,
+      "probe_failures": 8,
+      "starter_sha256": "20c0dd826abd125d9b7dd8ca28d3733eee431aea67044705552fafdd0701e1c9",
+      "runner_sha256": "505c6328f2d245ba5289d1726988f0f78ac52183ac7c8e2e554215d13dd1d3b8",
+      "execution_seconds": 1.0054377079941332
+    }
+  ],
+  "execution": "Only trusted author/metadata on host; all specimen builds, syntax checks and execution via DockerSandbox. No model calls, Nexus writes, retries, registration or freeze."
+}

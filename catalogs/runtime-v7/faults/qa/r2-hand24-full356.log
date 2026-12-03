@@ -1,0 +1,166 @@
+{"label": "gold", "language": "python", "complete_whole_stream": true, "whole_stream_wellformed": true, "exact_passes": 356, "categories": {"exact_match": 356}}
+{"label": "wind-activation-identity", "language": "python", "complete_whole_stream": true, "whole_stream_wellformed": true, "exact_passes": 350, "categories": {"exact_match": 350, "state_effect": 6}}
+{"label": "snapshot-arena-lifetime", "language": "python", "complete_whole_stream": true, "whole_stream_wellformed": true, "exact_passes": 350, "categories": {"exact_match": 350, "state_effect": 6}}
+{"label": "snapshot-cell-alias", "language": "python", "complete_whole_stream": true, "whole_stream_wellformed": true, "exact_passes": 331, "categories": {"exact_match": 331, "fuel_termination_only": 4, "state_effect": 21}}
+{"label": "gold", "language": "javascript", "complete_whole_stream": true, "whole_stream_wellformed": true, "exact_passes": 356, "categories": {"exact_match": 356}}
+{"label": "snapshot-cell-alias", "language": "javascript", "complete_whole_stream": true, "whole_stream_wellformed": true, "exact_passes": 331, "categories": {"exact_match": 331, "fuel_termination_only": 4, "state_effect": 21}}
+{"label": "restored-transfer-payload", "language": "python", "complete_whole_stream": true, "whole_stream_wellformed": true, "exact_passes": 334, "categories": {"exact_match": 334, "state_effect": 22}}
+{"label": "captured-transfer-administration", "language": "python", "complete_whole_stream": true, "whole_stream_wellformed": true, "exact_passes": 332, "categories": {"exact_match": 332, "fuel_termination_only": 2, "state_effect": 22}}
+{"label": "callback-extent-lifetime", "language": "python", "complete_whole_stream": true, "whole_stream_wellformed": true, "exact_passes": 330, "categories": {"exact_match": 330, "metadata_only": 2, "state_effect": 24}}
+{"label": "snapshot-arena-lifetime", "language": "javascript", "complete_whole_stream": true, "whole_stream_wellformed": true, "exact_passes": 350, "categories": {"exact_match": 350, "state_effect": 6}}
+{"label": "wind-activation-identity", "language": "javascript", "complete_whole_stream": true, "whole_stream_wellformed": true, "exact_passes": 350, "categories": {"exact_match": 350, "state_effect": 6}}
+{"label": "restored-transfer-payload", "language": "javascript", "complete_whole_stream": true, "whole_stream_wellformed": true, "exact_passes": 334, "categories": {"exact_match": 334, "state_effect": 22}}
+{"label": "callback-extent-lifetime", "language": "javascript", "complete_whole_stream": true, "whole_stream_wellformed": true, "exact_passes": 330, "categories": {"exact_match": 330, "metadata_only": 2, "state_effect": 24}}
+{"label": "captured-transfer-administration", "language": "javascript", "complete_whole_stream": true, "whole_stream_wellformed": true, "exact_passes": 332, "categories": {"exact_match": 332, "fuel_termination_only": 2, "state_effect": 22}}
+{"label": "gold", "language": "rust", "complete_whole_stream": true, "whole_stream_wellformed": true, "exact_passes": 356, "categories": {"exact_match": 356}}
+{"label": "snapshot-cell-alias", "language": "rust", "complete_whole_stream": true, "whole_stream_wellformed": true, "exact_passes": 331, "categories": {"exact_match": 331, "fuel_termination_only": 4, "state_effect": 21}}
+{"label": "snapshot-arena-lifetime", "language": "rust", "complete_whole_stream": true, "whole_stream_wellformed": true, "exact_passes": 350, "categories": {"exact_match": 350, "state_effect": 6}}
+{"label": "wind-activation-identity", "language": "rust", "complete_whole_stream": true, "whole_stream_wellformed": true, "exact_passes": 350, "categories": {"exact_match": 350, "state_effect": 6}}
+{"label": "gold", "language": "c", "complete_whole_stream": true, "whole_stream_wellformed": true, "exact_passes": 356, "categories": {"exact_match": 356}}
+{"label": "restored-transfer-payload", "language": "rust", "complete_whole_stream": true, "whole_stream_wellformed": true, "exact_passes": 334, "categories": {"exact_match": 334, "state_effect": 22}}
+{"label": "snapshot-cell-alias", "language": "c", "complete_whole_stream": true, "whole_stream_wellformed": true, "exact_passes": 331, "categories": {"exact_match": 331, "fuel_termination_only": 4, "state_effect": 21}}
+{"label": "callback-extent-lifetime", "language": "rust", "complete_whole_stream": true, "whole_stream_wellformed": true, "exact_passes": 330, "categories": {"exact_match": 330, "metadata_only": 2, "state_effect": 24}}
+{"label": "captured-transfer-administration", "language": "rust", "complete_whole_stream": true, "whole_stream_wellformed": true, "exact_passes": 332, "categories": {"exact_match": 332, "fuel_termination_only": 2, "state_effect": 22}}
+{"label": "snapshot-arena-lifetime", "language": "c", "complete_whole_stream": true, "whole_stream_wellformed": true, "exact_passes": 350, "categories": {"exact_match": 350, "state_effect": 6}}
+{"label": "wind-activation-identity", "language": "c", "complete_whole_stream": true, "whole_stream_wellformed": true, "exact_passes": 350, "categories": {"exact_match": 350, "state_effect": 6}}
+{"label": "restored-transfer-payload", "language": "c", "complete_whole_stream": true, "whole_stream_wellformed": true, "exact_passes": 334, "categories": {"exact_match": 334, "state_effect": 22}}
+{"label": "callback-extent-lifetime", "language": "c", "complete_whole_stream": true, "whole_stream_wellformed": true, "exact_passes": 330, "categories": {"exact_match": 330, "metadata_only": 2, "state_effect": 24}}
+{"label": "captured-transfer-administration", "language": "c", "complete_whole_stream": true, "whole_stream_wellformed": true, "exact_passes": 332, "categories": {"exact_match": 332, "fuel_termination_only": 2, "state_effect": 22}}
+{
+  "purpose": "Prospective V7 construction, not model observations; every candidate including survivors retained",
+  "created_at": "2026-11-01T05:42:51.626099+00:00",
+  "image": "sha256:e9e1bf7231cb9a6d7f38b1b5b34841ab3affb05abfad1c262675ec02f533b754",
+  "revision": "r2",
+  "hidden": 300,
+  "public": 8,
+  "extra_cases": 48,
+  "task_sha256": "8b1371337000c9e08e24f59f92442c7a410b9dd9a6e23216fdb3f611f3982434",
+  "candidate_provenance_sha256": "f85d4bc9ba769498236671f0415614b2f4efa1e7a5c4ac832bd7f07709f5809d",
+  "verifier_sha256": "1404037ecfb04826b9c0add4613b375e378643cd2950a5e5577d558047b79242",
+  "calculator_parser_sha256": "1b97149a6e8b68ec01f0a784224efc332bab62dc3aa34bda8aec45d7759e2fe2",
+  "no_specimen_host_execution": true,
+  "no_model_calls": true,
+  "no_case_selection_from_model_results": true,
+  "normal_execution_required_for_state_witness": true,
+  "summaries": [
+    {
+      "label": "callback-extent-lifetime",
+      "languages": [
+        "python",
+        "javascript",
+        "rust",
+        "c"
+      ],
+      "construction_status": "observed_existing_stream_state_effect_kill",
+      "strict_state_effect_kills": {
+        "python": 24,
+        "javascript": 24,
+        "rust": 24,
+        "c": 24
+      },
+      "whole_stream_wellformed": true
+    },
+    {
+      "label": "captured-transfer-administration",
+      "languages": [
+        "python",
+        "javascript",
+        "rust",
+        "c"
+      ],
+      "construction_status": "observed_existing_stream_state_effect_kill",
+      "strict_state_effect_kills": {
+        "python": 22,
+        "javascript": 22,
+        "rust": 22,
+        "c": 22
+      },
+      "whole_stream_wellformed": true
+    },
+    {
+      "label": "gold",
+      "languages": [
+        "python",
+        "javascript",
+        "rust",
+        "c"
+      ],
+      "construction_status": "gold_exact_pass",
+      "strict_state_effect_kills": {
+        "python": 0,
+        "javascript": 0,
+        "rust": 0,
+        "c": 0
+      },
+      "whole_stream_wellformed": true
+    },
+    {
+      "label": "restored-transfer-payload",
+      "languages": [
+        "python",
+        "javascript",
+        "rust",
+        "c"
+      ],
+      "construction_status": "observed_existing_stream_state_effect_kill",
+      "strict_state_effect_kills": {
+        "python": 22,
+        "javascript": 22,
+        "rust": 22,
+        "c": 22
+      },
+      "whole_stream_wellformed": true
+    },
+    {
+      "label": "snapshot-arena-lifetime",
+      "languages": [
+        "python",
+        "javascript",
+        "rust",
+        "c"
+      ],
+      "construction_status": "observed_existing_stream_state_effect_kill",
+      "strict_state_effect_kills": {
+        "python": 6,
+        "javascript": 6,
+        "rust": 6,
+        "c": 6
+      },
+      "whole_stream_wellformed": true
+    },
+    {
+      "label": "snapshot-cell-alias",
+      "languages": [
+        "python",
+        "javascript",
+        "rust",
+        "c"
+      ],
+      "construction_status": "observed_existing_stream_state_effect_kill",
+      "strict_state_effect_kills": {
+        "python": 21,
+        "javascript": 21,
+        "rust": 21,
+        "c": 21
+      },
+      "whole_stream_wellformed": true
+    },
+    {
+      "label": "wind-activation-identity",
+      "languages": [
+        "python",
+        "javascript",
+        "rust",
+        "c"
+      ],
+      "construction_status": "observed_existing_stream_state_effect_kill",
+      "strict_state_effect_kills": {
+        "python": 6,
+        "javascript": 6,
+        "rust": 6,
+        "c": 6
+      },
+      "whole_stream_wellformed": true
+    }
+  ]
+}

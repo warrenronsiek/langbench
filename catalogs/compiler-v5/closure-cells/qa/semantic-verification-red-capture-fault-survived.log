@@ -1,0 +1,13 @@
+KILLED WITH RUN DIFFERENCE closure-values application-emits-pair-opcode 32
+KILLED WITH RUN DIFFERENCE closure-values boolean-literal-inversion 5
+KILLED WITH RUN DIFFERENCE closure-values compiler-adds-one-unit-of-source-fuel 36
+KILLED WITH RUN DIFFERENCE closure-values captured-storage-always-slot-zero 4
+PASS closure-values
+KILLED WITH RUN DIFFERENCE closure-cells application-emits-pair-opcode 29
+KILLED WITH RUN DIFFERENCE closure-cells boolean-literal-inversion 3
+KILLED WITH RUN DIFFERENCE closure-cells compiler-adds-one-unit-of-source-fuel 36
+Traceback (most recent call last):
+  File "/Users/warrenronsiek/Projects/langbench/catalogs/compiler-v5/closure-cells/qa/verify_semantics.py", line 28, in <module>
+    assert not result.success,mutation['id']
+           ^^^^^^^^^^^^^^^^^^
+AssertionError: captured-storage-always-slot-zero

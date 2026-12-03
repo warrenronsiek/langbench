@@ -1,0 +1,38 @@
+{
+  "seed": 2026110403,
+  "oracle": "recursive AST ordered immutable match denotation and immutable event tuples; native source compiles relative bytecode, uses explicit frame/backtrack/capture snapshots and a persistent linked capture-history log",
+  "hidden_cases": 140,
+  "public_examples": 3,
+  "hand_witnesses": [
+    {
+      "input": "1 4 0 1 0 1 8 1 0 0 0 0 1 0 0 0 0 1 1 0 0 0 3 1 2 0 0 4 0 3 0 0 6 4 0 0 0 7 0 0 0 0 3 5 6 0 0",
+      "expected": "1 0 4 0 2 -1 -1 -1 -1 1 0 2 0 0"
+    },
+    {
+      "input": "1 3 0 1 2 6 2 0 0 0 0 5 0 0 3 1 6 1 0 0 0 8 2 1 0 0 7 0 0 0 0 3 3 4 0 0",
+      "expected": "1 0 3 0 3 -1 -1 -1 -1 1 0 3 0 0"
+    },
+    {
+      "input": "1 3 0 1 1 5 2 0 0 0 0 6 0 0 0 0 5 1 1 3 0 7 0 0 0 0 3 2 3 0 0",
+      "expected": "1 0 3 1 2 -1 -1 -1 -1 2 0 1 1 2 0 0"
+    },
+    {
+      "input": "1 1 0 6 1 1 0 0 0 6 0 1 0 0 8 1 0 0 0 1 0 0 0 0 6 3 0 0 0 3 2 4 0 0",
+      "expected": "1 0 1 0 1 -1 -1 -1 -1 1 0 1 0 0"
+    },
+    {
+      "input": "1 2 0 1 9 1 0 0 0 0 1 0 0 0 0 1 1 0 0 0 3 1 2 0 0 4 0 3 0 0 6 4 0 0 0 8 5 1 0 0 7 0 0 0 0 3 6 7 0 0",
+      "expected": "0"
+    }
+  ],
+  "hidden_output_bytes": 5120,
+  "capacity_proof": "32 nodes * (512 instructions + terminal) =16416 code slots. Assertion depth<=2 uses3 frames. <=256 result paths bounds each frame's pending alternatives by256; 768 saved states *6 captures =4608 slots. W conservatively bounds total explored capture closes for one start: CAP adds2*Pa to cover entry and up toPa child-result closes; CONCAT accounts repeated RHS exploration; REPEAT sums all bounded prefixes. Thus <=17*8192=139264 closes (including abandoned paths) fit140000 persistent-log entries. One selected history has <=8192 events, fitting8192 reverse indices. Four log arrays use4.48MB, plus <1MB VM/input arrays in C, below its stack allocation. Input <=2+16+1+5*32=179 integers, all <=32: <700 bytes. Per-line output <=12 base/count integers plus2*8192 span integers: <66000 bytes. Actual entire hidden/public streams are recorded below131072-byte external capture bound. No mutable match state survives a line.",
+  "max_structural_envelopes": {
+    "nodes": 23,
+    "instructions": 486,
+    "paths": 49,
+    "work": 4440,
+    "look_depth": 2
+  },
+  "max_native_source_bytes": 21655
+}

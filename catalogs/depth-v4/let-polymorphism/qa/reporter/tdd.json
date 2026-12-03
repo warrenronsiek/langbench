@@ -1,0 +1,10 @@
+{
+  "behavior": "Complete principal type witness distinguishes deep integer and Boolean result types",
+  "command": "docker run --rm -i --network none --memory 768m --cpus 1 --read-only -v /Users/warrenronsiek/Projects/langbench/catalogs/depth-v4/let-polymorphism/qa/reporter:/workspace:ro -w /workspace langbench-runtime:pilot python3 runner.py < catalogs/depth-v4/let-polymorphism/qa/reporter/input.txt",
+  "red": "Two different types emitted identical truncated depth3 output; retained pre-fix source reproduced accepted audit finding.",
+  "baseline_source": "baseline-solution.py.txt",
+  "green_source": "solution.py",
+  "red_output": "red-actual.txt",
+  "green_output": "green-actual.txt",
+  "expected_output": "expected.txt"
+}

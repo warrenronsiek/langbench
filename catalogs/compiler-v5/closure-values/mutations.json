@@ -1,0 +1,24 @@
+[
+  {
+    "id": "application-emits-pair-opcode",
+    "old": "operation = 13\n                    if kind == 9:",
+    "new": "operation = 14\n                    if kind == 9:"
+  },
+  {
+    "id": "boolean-literal-inversion",
+    "old": "code_arg[code_count] = node_name[node]\n                    code_count += 1",
+    "new": "code_arg[code_count] = node_name[node]\n                    if kind == 1:\n                        code_arg[code_count] = 1 - node_name[node]\n                    code_count += 1"
+  },
+  {
+    "id": "compiler-adds-one-unit-of-source-fuel",
+    "old": "emit(node_count)\n    emit(fuel)",
+    "new": "emit(node_count)\n    emit(min(300, fuel + 1))"
+  },
+  {
+    "id": "captured-storage-always-slot-zero",
+    "old": "code_arg[code_count] = capture_slot[function_index * 144 + binding]",
+    "new": "code_arg[code_count] = 0",
+    "occurrences": 3,
+    "rationale": "The same incorrect environment-slot encoder is used consistently in variable loads, nested closure capture materialization and captured assignments."
+  }
+]

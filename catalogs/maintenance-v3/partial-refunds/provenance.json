@@ -1,0 +1,23 @@
+{
+  "origin": "synthetic maintenance service authored before model observations; no production-derived claim",
+  "author_seed": 20261103,
+  "legacy_population": "50 regression traces without newkind10, with pricing edits, quotes, commit/void/fullrefund, duplicate identity and terminal guards",
+  "feature_population": "50 traces combining partialrefunds, repeats, currentresidual rounding and existing service/tender semantics",
+  "expected_outputs": "independent Fraction pricing and unit-expanded residual allocation oracle; native implementation uses aggregate integer balances",
+  "rendering": "offline transparent source translation shared across languages; no runtime evaluator/interpreter",
+  "full_domain_bounds": {
+    "input_tokens": 289,
+    "input_line_bytes_including_newline_and_terminator_upper_bound": 2602,
+    "output_tokens_per_line": 3329,
+    "output_line_bytes_including_newline_and_terminator_upper_bound": 29956,
+    "raw_integer_max": 10000000,
+    "receipt_width_max": 52,
+    "command_ids": 128,
+    "cache_stride": 64,
+    "cache_slots": 8192,
+    "native_input_token_capacity": 32768,
+    "native_input_output_byte_capacity": 131072,
+    "authored_hidden_stream_bytes": 101287
+  },
+  "limitations": "shared authoring and algorithm translations; finite bounds; source length alone does not establish realistic difficulty"
+}

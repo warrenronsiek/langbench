@@ -1,0 +1,9 @@
+{
+  "task": "business-subscription-invoices",
+  "language": "javascript",
+  "representation": "plain",
+  "source": "solution.mjs",
+  "build": "node --check solution.mjs && node --check runner.mjs",
+  "run": "node runner.mjs",
+  "structure": "business-records-and-helpers"
+}

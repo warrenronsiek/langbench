@@ -1,0 +1,17 @@
+[
+  {
+    "id": "no-rename-reverse-invalidation",
+    "old": "if edges[owner * 12 + dependency] == 1 and changed[dependency] == 1:",
+    "new": "if edges[owner * 12 + dependency] == 1 and changed[dependency] == 1 and kind != 9:"
+  },
+  {
+    "id": "stale-rename-lookups",
+    "old": "for slot in range(4):\n                cache_lengths[slot] = 0",
+    "new": "for slot in range(4):\n                if kind != 9:\n                    cache_lengths[slot] = 0"
+  },
+  {
+    "id": "aliases-do-not-follow-directory",
+    "old": "aliases[alias * 80 + character] = candidate_aliases[alias * 80 + character]",
+    "new": "aliases[alias * 80 + character] = aliases[alias * 80 + character]"
+  }
+]

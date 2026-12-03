@@ -1,0 +1,1963 @@
+{
+  "status": "HELD_BEFORE_ANY_TARGET_CALL",
+  "policy_sha256": "ef8f4f63505f4c2457f5ccf510b25eec254fdd4ded85b3bdc8e7b490e804a21d",
+  "cases": {
+    "26e61fa83e8a5649efa6d51baf560673cf03e2eb652346c1ef17afc82654ec46": {
+      "id": "public-linked-alias-handoffs-08",
+      "eligible": true,
+      "rejected_reasons": [],
+      "runs": [
+        {
+          "status": 0,
+          "entries": 5,
+          "exits": 5,
+          "added_emissions": 6,
+          "global_heap_graph_changed": true,
+          "initial_steps": 8,
+          "final_steps": 64,
+          "meaningful_linked_work": true
+        }
+      ]
+    },
+    "df82b1b7f8269364cf7daa05949a9df25b8e55edd7e79fa3eecc4cd9651d5f3c": {
+      "id": "public-linked-exception-handoffs-08",
+      "eligible": true,
+      "rejected_reasons": [],
+      "runs": [
+        {
+          "status": 0,
+          "entries": 2,
+          "exits": 2,
+          "added_emissions": 2,
+          "global_heap_graph_changed": true,
+          "initial_steps": 8,
+          "final_steps": 21,
+          "meaningful_linked_work": true
+        }
+      ]
+    },
+    "a7798a0e0fbdc1c67b13bf79c110314932ee526d02f27a079f8d303232530a6a": {
+      "id": "public-linked-late-phi-handoffs-08",
+      "eligible": true,
+      "rejected_reasons": [],
+      "runs": [
+        {
+          "status": 0,
+          "entries": 5,
+          "exits": 5,
+          "added_emissions": 4,
+          "global_heap_graph_changed": false,
+          "initial_steps": 8,
+          "final_steps": 42,
+          "meaningful_linked_work": true
+        },
+        {
+          "status": 0,
+          "entries": 5,
+          "exits": 5,
+          "added_emissions": 4,
+          "global_heap_graph_changed": true,
+          "initial_steps": 8,
+          "final_steps": 42,
+          "meaningful_linked_work": true
+        }
+      ]
+    },
+    "baa8de80e194adfaba2dfc024f6ba92bdefbead71d5a5cf8c2d8e3ebd9740479": {
+      "id": "public-linked-parallel-roots-08",
+      "eligible": true,
+      "rejected_reasons": [],
+      "runs": [
+        {
+          "status": 0,
+          "entries": 5,
+          "exits": 5,
+          "added_emissions": 4,
+          "global_heap_graph_changed": true,
+          "initial_steps": 8,
+          "final_steps": 46,
+          "meaningful_linked_work": true
+        }
+      ]
+    },
+    "f6cd833b14fade122b776d9289108e7683983c7dc0627789258d98763ff13bc3": {
+      "id": "public-linked-zero-transfers-08",
+      "eligible": true,
+      "rejected_reasons": [],
+      "runs": [
+        {
+          "status": 0,
+          "entries": 3,
+          "exits": 3,
+          "added_emissions": 1,
+          "global_heap_graph_changed": true,
+          "initial_steps": 8,
+          "final_steps": 16,
+          "meaningful_linked_work": true
+        }
+      ]
+    },
+    "3435bb08cb0e4efacc17c618591f6d6692abcf6e67a8a492e8f367b91eb11f01": {
+      "id": "public-linked-route-policies-08",
+      "eligible": true,
+      "rejected_reasons": [],
+      "runs": [
+        {
+          "status": 0,
+          "entries": 2,
+          "exits": 2,
+          "added_emissions": 1,
+          "global_heap_graph_changed": true,
+          "initial_steps": 8,
+          "final_steps": 18,
+          "meaningful_linked_work": true
+        },
+        {
+          "status": 0,
+          "entries": 2,
+          "exits": 2,
+          "added_emissions": 1,
+          "global_heap_graph_changed": true,
+          "initial_steps": 8,
+          "final_steps": 17,
+          "meaningful_linked_work": true
+        }
+      ]
+    },
+    "503b4f9a2e13d57d9b40b12281e72e9feff62d42e215c1f549f920ca9ea0fed3": {
+      "id": "public-linked-compiler-sites-08",
+      "eligible": true,
+      "rejected_reasons": [],
+      "runs": [
+        {
+          "status": 0,
+          "entries": 2,
+          "exits": 1,
+          "added_emissions": 1,
+          "global_heap_graph_changed": true,
+          "initial_steps": 8,
+          "final_steps": 18,
+          "meaningful_linked_work": true
+        },
+        {
+          "status": 0,
+          "entries": 2,
+          "exits": 1,
+          "added_emissions": 1,
+          "global_heap_graph_changed": true,
+          "initial_steps": 8,
+          "final_steps": 18,
+          "meaningful_linked_work": true
+        }
+      ]
+    },
+    "a999b3a77cf545ca0fb44ca2bfff0b8238c2ca403e69067bd6f540c3f6f2af8d": {
+      "id": "public-linked-full-shape-dispatch-08",
+      "eligible": true,
+      "rejected_reasons": [],
+      "runs": [
+        {
+          "status": 0,
+          "entries": 2,
+          "exits": 2,
+          "added_emissions": 2,
+          "global_heap_graph_changed": true,
+          "initial_steps": 8,
+          "final_steps": 16,
+          "meaningful_linked_work": true
+        },
+        {
+          "status": 0,
+          "entries": 2,
+          "exits": 2,
+          "added_emissions": 2,
+          "global_heap_graph_changed": true,
+          "initial_steps": 8,
+          "final_steps": 17,
+          "meaningful_linked_work": true
+        }
+      ]
+    },
+    "0f09a4d6439c7b05c8ca036fb1693d22347bf234af71e12129ad1c9061b8cc55": {
+      "id": "linked-alias-handoffs-00",
+      "eligible": true,
+      "rejected_reasons": [],
+      "runs": [
+        {
+          "status": 0,
+          "entries": 5,
+          "exits": 5,
+          "added_emissions": 6,
+          "global_heap_graph_changed": true,
+          "initial_steps": 8,
+          "final_steps": 64,
+          "meaningful_linked_work": true
+        }
+      ]
+    },
+    "baf7dfc4e466e8c7d04a412246ec0e7ee55b3c8053e17ca2bbf173073d61ec2b": {
+      "id": "linked-alias-handoffs-01",
+      "eligible": true,
+      "rejected_reasons": [],
+      "runs": [
+        {
+          "status": 0,
+          "entries": 7,
+          "exits": 7,
+          "added_emissions": 9,
+          "global_heap_graph_changed": true,
+          "initial_steps": 8,
+          "final_steps": 91,
+          "meaningful_linked_work": true
+        }
+      ]
+    },
+    "0681a8b9aa672c8dca101a009ab8767731064f07252ae64b84e9258d13fc2961": {
+      "id": "linked-alias-handoffs-02",
+      "eligible": true,
+      "rejected_reasons": [],
+      "runs": [
+        {
+          "status": 0,
+          "entries": 5,
+          "exits": 5,
+          "added_emissions": 6,
+          "global_heap_graph_changed": true,
+          "initial_steps": 8,
+          "final_steps": 64,
+          "meaningful_linked_work": true
+        }
+      ]
+    },
+    "f5ea3890183a08bbce46f5be85b4b517102202ab9b83be51d298f6f84cc438d6": {
+      "id": "linked-alias-handoffs-03",
+      "eligible": true,
+      "rejected_reasons": [],
+      "runs": [
+        {
+          "status": 0,
+          "entries": 7,
+          "exits": 7,
+          "added_emissions": 9,
+          "global_heap_graph_changed": true,
+          "initial_steps": 8,
+          "final_steps": 91,
+          "meaningful_linked_work": true
+        }
+      ]
+    },
+    "fe5b9d32e7b6c67d00d680baa518174c4593dc3620b85438c07be57721f47552": {
+      "id": "linked-alias-handoffs-04",
+      "eligible": true,
+      "rejected_reasons": [],
+      "runs": [
+        {
+          "status": 0,
+          "entries": 5,
+          "exits": 5,
+          "added_emissions": 6,
+          "global_heap_graph_changed": true,
+          "initial_steps": 8,
+          "final_steps": 64,
+          "meaningful_linked_work": true
+        }
+      ]
+    },
+    "b8d8ed8b35fe4d568269ec9b4f8505e86b21b96bdcd716210b6eef7740482ec4": {
+      "id": "linked-alias-handoffs-05",
+      "eligible": true,
+      "rejected_reasons": [],
+      "runs": [
+        {
+          "status": 0,
+          "entries": 7,
+          "exits": 7,
+          "added_emissions": 9,
+          "global_heap_graph_changed": true,
+          "initial_steps": 8,
+          "final_steps": 91,
+          "meaningful_linked_work": true
+        }
+      ]
+    },
+    "276e761d568d3f9b4f39459bb899df209e5188fb6975876b16a2a75a720016a1": {
+      "id": "linked-alias-handoffs-06",
+      "eligible": true,
+      "rejected_reasons": [],
+      "runs": [
+        {
+          "status": 0,
+          "entries": 5,
+          "exits": 5,
+          "added_emissions": 6,
+          "global_heap_graph_changed": true,
+          "initial_steps": 8,
+          "final_steps": 64,
+          "meaningful_linked_work": true
+        }
+      ]
+    },
+    "a38d56716ba95cb594c1173651db58460778c16315825407a67b71f905a0604e": {
+      "id": "linked-alias-handoffs-07",
+      "eligible": true,
+      "rejected_reasons": [],
+      "runs": [
+        {
+          "status": 0,
+          "entries": 7,
+          "exits": 7,
+          "added_emissions": 9,
+          "global_heap_graph_changed": true,
+          "initial_steps": 8,
+          "final_steps": 91,
+          "meaningful_linked_work": true
+        }
+      ]
+    },
+    "ee419788939cb1c487fdc6d3188f82cb0a9c479586f2c37776baa79c65aa7ca5": {
+      "id": "linked-exception-handoffs-00",
+      "eligible": true,
+      "rejected_reasons": [],
+      "runs": [
+        {
+          "status": 0,
+          "entries": 2,
+          "exits": 2,
+          "added_emissions": 2,
+          "global_heap_graph_changed": true,
+          "initial_steps": 8,
+          "final_steps": 21,
+          "meaningful_linked_work": true
+        }
+      ]
+    },
+    "454865a24b6b619e35e046ae88421aea0ff3ba220105b1dae63fced439a1f754": {
+      "id": "linked-exception-handoffs-01",
+      "eligible": true,
+      "rejected_reasons": [],
+      "runs": [
+        {
+          "status": 0,
+          "entries": 2,
+          "exits": 2,
+          "added_emissions": 2,
+          "global_heap_graph_changed": true,
+          "initial_steps": 8,
+          "final_steps": 20,
+          "meaningful_linked_work": true
+        }
+      ]
+    },
+    "f4e54e9831b584f4004c7d3fed65dc9805a5304aa199e00ce411f8aabe6abcaa": {
+      "id": "linked-exception-handoffs-02",
+      "eligible": true,
+      "rejected_reasons": [],
+      "runs": [
+        {
+          "status": 0,
+          "entries": 2,
+          "exits": 2,
+          "added_emissions": 2,
+          "global_heap_graph_changed": true,
+          "initial_steps": 8,
+          "final_steps": 21,
+          "meaningful_linked_work": true
+        }
+      ]
+    },
+    "38a3abe41fbfff91b36e15db14e639b805a87f0099c20b591a7d6da792e7dcc6": {
+      "id": "linked-exception-handoffs-03",
+      "eligible": true,
+      "rejected_reasons": [],
+      "runs": [
+        {
+          "status": 0,
+          "entries": 2,
+          "exits": 2,
+          "added_emissions": 2,
+          "global_heap_graph_changed": true,
+          "initial_steps": 8,
+          "final_steps": 20,
+          "meaningful_linked_work": true
+        }
+      ]
+    },
+    "8599e6d681b274281cb980c3a814b70b097820507d5faf07f9e17727a49bce03": {
+      "id": "linked-exception-handoffs-04",
+      "eligible": true,
+      "rejected_reasons": [],
+      "runs": [
+        {
+          "status": 0,
+          "entries": 2,
+          "exits": 2,
+          "added_emissions": 2,
+          "global_heap_graph_changed": true,
+          "initial_steps": 8,
+          "final_steps": 21,
+          "meaningful_linked_work": true
+        }
+      ]
+    },
+    "9392c2eeabc245af7cc76f789c2fab606cf1f114d1d1ee92eb9609464a887469": {
+      "id": "linked-exception-handoffs-05",
+      "eligible": true,
+      "rejected_reasons": [],
+      "runs": [
+        {
+          "status": 0,
+          "entries": 2,
+          "exits": 2,
+          "added_emissions": 2,
+          "global_heap_graph_changed": true,
+          "initial_steps": 8,
+          "final_steps": 20,
+          "meaningful_linked_work": true
+        }
+      ]
+    },
+    "fa7712e541d37a7203dbcd837e27a2a49fdc25cb9a927c36dfbdff3d7f86414c": {
+      "id": "linked-exception-handoffs-06",
+      "eligible": true,
+      "rejected_reasons": [],
+      "runs": [
+        {
+          "status": 0,
+          "entries": 2,
+          "exits": 2,
+          "added_emissions": 2,
+          "global_heap_graph_changed": true,
+          "initial_steps": 8,
+          "final_steps": 21,
+          "meaningful_linked_work": true
+        }
+      ]
+    },
+    "489a78c343440ea5b0e0fb821a31ab063f22b7e22de8e6584e750f83a4b7166c": {
+      "id": "linked-exception-handoffs-07",
+      "eligible": true,
+      "rejected_reasons": [],
+      "runs": [
+        {
+          "status": 0,
+          "entries": 2,
+          "exits": 2,
+          "added_emissions": 2,
+          "global_heap_graph_changed": true,
+          "initial_steps": 8,
+          "final_steps": 20,
+          "meaningful_linked_work": true
+        }
+      ]
+    },
+    "4d99ce8918eed33c47080fc3946c95b3d06297e26b3b3c6eca09c5488b88cffe": {
+      "id": "linked-late-phi-handoffs-00",
+      "eligible": true,
+      "rejected_reasons": [],
+      "runs": [
+        {
+          "status": 0,
+          "entries": 5,
+          "exits": 5,
+          "added_emissions": 4,
+          "global_heap_graph_changed": true,
+          "initial_steps": 8,
+          "final_steps": 42,
+          "meaningful_linked_work": true
+        },
+        {
+          "status": 0,
+          "entries": 5,
+          "exits": 5,
+          "added_emissions": 4,
+          "global_heap_graph_changed": true,
+          "initial_steps": 8,
+          "final_steps": 42,
+          "meaningful_linked_work": true
+        }
+      ]
+    },
+    "ce496afecaaf7f4f5979a6e4f03c3fd1c914a111b9d4803f49549b01531864fb": {
+      "id": "linked-late-phi-handoffs-01",
+      "eligible": true,
+      "rejected_reasons": [],
+      "runs": [
+        {
+          "status": 0,
+          "entries": 7,
+          "exits": 7,
+          "added_emissions": 9,
+          "global_heap_graph_changed": true,
+          "initial_steps": 8,
+          "final_steps": 85,
+          "meaningful_linked_work": true
+        },
+        {
+          "status": 0,
+          "entries": 7,
+          "exits": 7,
+          "added_emissions": 9,
+          "global_heap_graph_changed": true,
+          "initial_steps": 8,
+          "final_steps": 85,
+          "meaningful_linked_work": true
+        }
+      ]
+    },
+    "7411966be0fc0dc751fc25109aeb0c3d08b21940612bb0ed45cc2f4850301da8": {
+      "id": "linked-late-phi-handoffs-02",
+      "eligible": true,
+      "rejected_reasons": [],
+      "runs": [
+        {
+          "status": 0,
+          "entries": 5,
+          "exits": 5,
+          "added_emissions": 4,
+          "global_heap_graph_changed": true,
+          "initial_steps": 8,
+          "final_steps": 42,
+          "meaningful_linked_work": true
+        },
+        {
+          "status": 0,
+          "entries": 5,
+          "exits": 5,
+          "added_emissions": 4,
+          "global_heap_graph_changed": true,
+          "initial_steps": 8,
+          "final_steps": 42,
+          "meaningful_linked_work": true
+        }
+      ]
+    },
+    "cd63f2e4807eb7ac86531e5b16a2d256af288efce3a5f14bdc9978ff842c6240": {
+      "id": "linked-late-phi-handoffs-03",
+      "eligible": true,
+      "rejected_reasons": [],
+      "runs": [
+        {
+          "status": 0,
+          "entries": 7,
+          "exits": 7,
+          "added_emissions": 9,
+          "global_heap_graph_changed": true,
+          "initial_steps": 8,
+          "final_steps": 85,
+          "meaningful_linked_work": true
+        },
+        {
+          "status": 0,
+          "entries": 7,
+          "exits": 7,
+          "added_emissions": 9,
+          "global_heap_graph_changed": true,
+          "initial_steps": 8,
+          "final_steps": 85,
+          "meaningful_linked_work": true
+        }
+      ]
+    },
+    "e61b908c5da8bc0cb79aaf354cfa43e85c213967560edaf333ab47f111e65a85": {
+      "id": "linked-late-phi-handoffs-04",
+      "eligible": true,
+      "rejected_reasons": [],
+      "runs": [
+        {
+          "status": 0,
+          "entries": 5,
+          "exits": 5,
+          "added_emissions": 4,
+          "global_heap_graph_changed": true,
+          "initial_steps": 8,
+          "final_steps": 42,
+          "meaningful_linked_work": true
+        },
+        {
+          "status": 0,
+          "entries": 5,
+          "exits": 5,
+          "added_emissions": 4,
+          "global_heap_graph_changed": true,
+          "initial_steps": 8,
+          "final_steps": 42,
+          "meaningful_linked_work": true
+        }
+      ]
+    },
+    "e3ad289d076cada1d0626526621dda9dd8948b2d96b802a636320b4e48d20511": {
+      "id": "linked-late-phi-handoffs-05",
+      "eligible": true,
+      "rejected_reasons": [],
+      "runs": [
+        {
+          "status": 0,
+          "entries": 7,
+          "exits": 7,
+          "added_emissions": 9,
+          "global_heap_graph_changed": true,
+          "initial_steps": 8,
+          "final_steps": 85,
+          "meaningful_linked_work": true
+        },
+        {
+          "status": 0,
+          "entries": 7,
+          "exits": 7,
+          "added_emissions": 9,
+          "global_heap_graph_changed": true,
+          "initial_steps": 8,
+          "final_steps": 85,
+          "meaningful_linked_work": true
+        }
+      ]
+    },
+    "f4a24201a1b43273cd2f3114fe31f6ac1eb55da5bc808bac80bf9584973f22f8": {
+      "id": "linked-late-phi-handoffs-06",
+      "eligible": true,
+      "rejected_reasons": [],
+      "runs": [
+        {
+          "status": 0,
+          "entries": 5,
+          "exits": 5,
+          "added_emissions": 4,
+          "global_heap_graph_changed": true,
+          "initial_steps": 8,
+          "final_steps": 42,
+          "meaningful_linked_work": true
+        },
+        {
+          "status": 0,
+          "entries": 5,
+          "exits": 5,
+          "added_emissions": 4,
+          "global_heap_graph_changed": true,
+          "initial_steps": 8,
+          "final_steps": 42,
+          "meaningful_linked_work": true
+        }
+      ]
+    },
+    "c465a720b77a44e76f90fae3a7e7e9ed80fa6a92d784d2db3fa83e4b85180eea": {
+      "id": "linked-late-phi-handoffs-07",
+      "eligible": true,
+      "rejected_reasons": [],
+      "runs": [
+        {
+          "status": 0,
+          "entries": 7,
+          "exits": 7,
+          "added_emissions": 9,
+          "global_heap_graph_changed": true,
+          "initial_steps": 8,
+          "final_steps": 85,
+          "meaningful_linked_work": true
+        },
+        {
+          "status": 0,
+          "entries": 7,
+          "exits": 7,
+          "added_emissions": 9,
+          "global_heap_graph_changed": true,
+          "initial_steps": 8,
+          "final_steps": 85,
+          "meaningful_linked_work": true
+        }
+      ]
+    },
+    "de527497796d055878cd6f9fb8cc23075a9c1fcb716121ea8bf4907fbfe9404b": {
+      "id": "linked-parallel-roots-00",
+      "eligible": true,
+      "rejected_reasons": [],
+      "runs": [
+        {
+          "status": 0,
+          "entries": 5,
+          "exits": 5,
+          "added_emissions": 4,
+          "global_heap_graph_changed": true,
+          "initial_steps": 8,
+          "final_steps": 46,
+          "meaningful_linked_work": true
+        }
+      ]
+    },
+    "43f43f7d6a828a5cf266438a3d76fc047386bc05e52b1e32e75f0e8c10721a6e": {
+      "id": "linked-parallel-roots-01",
+      "eligible": true,
+      "rejected_reasons": [],
+      "runs": [
+        {
+          "status": 0,
+          "entries": 7,
+          "exits": 7,
+          "added_emissions": 9,
+          "global_heap_graph_changed": true,
+          "initial_steps": 8,
+          "final_steps": 91,
+          "meaningful_linked_work": true
+        }
+      ]
+    },
+    "b3af34900084412a6d129e2fb5d6b0e679fa42a800f380fb95ed6121d56859a9": {
+      "id": "linked-parallel-roots-02",
+      "eligible": true,
+      "rejected_reasons": [],
+      "runs": [
+        {
+          "status": 0,
+          "entries": 5,
+          "exits": 5,
+          "added_emissions": 4,
+          "global_heap_graph_changed": true,
+          "initial_steps": 8,
+          "final_steps": 46,
+          "meaningful_linked_work": true
+        }
+      ]
+    },
+    "440948e6695ac5f82e6c272c44418e6e0e8f73f05aaf2820a8cc41bbac3b1827": {
+      "id": "linked-parallel-roots-03",
+      "eligible": true,
+      "rejected_reasons": [],
+      "runs": [
+        {
+          "status": 0,
+          "entries": 7,
+          "exits": 7,
+          "added_emissions": 9,
+          "global_heap_graph_changed": true,
+          "initial_steps": 8,
+          "final_steps": 91,
+          "meaningful_linked_work": true
+        }
+      ]
+    },
+    "0029965f61b4eb3de13c8eebc87eed1eb37bd43ad51504e3e1c7cacea911b864": {
+      "id": "linked-parallel-roots-04",
+      "eligible": true,
+      "rejected_reasons": [],
+      "runs": [
+        {
+          "status": 0,
+          "entries": 5,
+          "exits": 5,
+          "added_emissions": 4,
+          "global_heap_graph_changed": true,
+          "initial_steps": 8,
+          "final_steps": 46,
+          "meaningful_linked_work": true
+        }
+      ]
+    },
+    "25573ab91422b909aaa4b60bfa5f868f6dcf451090937a31de5e46678491b636": {
+      "id": "linked-parallel-roots-05",
+      "eligible": true,
+      "rejected_reasons": [],
+      "runs": [
+        {
+          "status": 0,
+          "entries": 7,
+          "exits": 7,
+          "added_emissions": 9,
+          "global_heap_graph_changed": true,
+          "initial_steps": 8,
+          "final_steps": 91,
+          "meaningful_linked_work": true
+        }
+      ]
+    },
+    "f58546627cbfe086dfe64c633767ddb91dd5aafb75d9ec731bf3b3e11102b558": {
+      "id": "linked-parallel-roots-06",
+      "eligible": true,
+      "rejected_reasons": [],
+      "runs": [
+        {
+          "status": 0,
+          "entries": 5,
+          "exits": 5,
+          "added_emissions": 4,
+          "global_heap_graph_changed": true,
+          "initial_steps": 8,
+          "final_steps": 46,
+          "meaningful_linked_work": true
+        }
+      ]
+    },
+    "94815e1643a434bceb346ba8ddcd799dc945cc293b3ab48cb1a38a75a43d1147": {
+      "id": "linked-parallel-roots-07",
+      "eligible": true,
+      "rejected_reasons": [],
+      "runs": [
+        {
+          "status": 0,
+          "entries": 7,
+          "exits": 7,
+          "added_emissions": 9,
+          "global_heap_graph_changed": true,
+          "initial_steps": 8,
+          "final_steps": 91,
+          "meaningful_linked_work": true
+        }
+      ]
+    },
+    "8e27ed9fa80ce92e428492c2e71fa5ee685401ce7e4c7d762badbc9275c89b06": {
+      "id": "linked-zero-transfers-00",
+      "eligible": true,
+      "rejected_reasons": [],
+      "runs": [
+        {
+          "status": 0,
+          "entries": 3,
+          "exits": 3,
+          "added_emissions": 1,
+          "global_heap_graph_changed": true,
+          "initial_steps": 8,
+          "final_steps": 16,
+          "meaningful_linked_work": true
+        }
+      ]
+    },
+    "70793b1a1fd92905bb8075df22868b875a323031ff267f5843ac105cb6120b6b": {
+      "id": "linked-zero-transfers-01",
+      "eligible": true,
+      "rejected_reasons": [],
+      "runs": [
+        {
+          "status": 0,
+          "entries": 3,
+          "exits": 3,
+          "added_emissions": 1,
+          "global_heap_graph_changed": true,
+          "initial_steps": 8,
+          "final_steps": 16,
+          "meaningful_linked_work": true
+        }
+      ]
+    },
+    "904359d6882645582dc004049018cab81edf9525dd9a541cfcbf1624b72c2af2": {
+      "id": "linked-zero-transfers-02",
+      "eligible": true,
+      "rejected_reasons": [],
+      "runs": [
+        {
+          "status": 0,
+          "entries": 3,
+          "exits": 3,
+          "added_emissions": 1,
+          "global_heap_graph_changed": true,
+          "initial_steps": 8,
+          "final_steps": 16,
+          "meaningful_linked_work": true
+        }
+      ]
+    },
+    "a44cc2087369f982d9e1282839e2a09f00d8df6f57e6b84bc94c79bcc2eeaa8b": {
+      "id": "linked-zero-transfers-03",
+      "eligible": true,
+      "rejected_reasons": [],
+      "runs": [
+        {
+          "status": 0,
+          "entries": 3,
+          "exits": 3,
+          "added_emissions": 1,
+          "global_heap_graph_changed": true,
+          "initial_steps": 8,
+          "final_steps": 16,
+          "meaningful_linked_work": true
+        }
+      ]
+    },
+    "c535e055e6827393db08ca7063b253ca9a71dd29a4b1160c48ecf9c22bc76e4b": {
+      "id": "linked-zero-transfers-04",
+      "eligible": true,
+      "rejected_reasons": [],
+      "runs": [
+        {
+          "status": 0,
+          "entries": 3,
+          "exits": 3,
+          "added_emissions": 1,
+          "global_heap_graph_changed": true,
+          "initial_steps": 8,
+          "final_steps": 16,
+          "meaningful_linked_work": true
+        }
+      ]
+    },
+    "571e5bed60594a0f0b73f50292bfa905455ec74cf5c6c87dcd4ccb5983b9844c": {
+      "id": "linked-zero-transfers-05",
+      "eligible": true,
+      "rejected_reasons": [],
+      "runs": [
+        {
+          "status": 0,
+          "entries": 3,
+          "exits": 3,
+          "added_emissions": 1,
+          "global_heap_graph_changed": true,
+          "initial_steps": 8,
+          "final_steps": 16,
+          "meaningful_linked_work": true
+        }
+      ]
+    },
+    "c19f3a07a43f6cebc96c8e01e5e4c1360cc44f71e161386ada87731ad29a1d64": {
+      "id": "linked-zero-transfers-06",
+      "eligible": false,
+      "rejected_reasons": [
+        "no_multi_activation_charged_visible_state_or_effect_witness"
+      ],
+      "runs": [
+        {
+          "status": 0,
+          "entries": 3,
+          "exits": 3,
+          "added_emissions": 0,
+          "global_heap_graph_changed": false,
+          "initial_steps": 8,
+          "final_steps": 10,
+          "meaningful_linked_work": false
+        }
+      ]
+    },
+    "11e6d61db209f8cee6c0e3a3fe91db4a2c3ada36beb9d968ca8e48c1fca3cf44": {
+      "id": "linked-zero-transfers-07",
+      "eligible": false,
+      "rejected_reasons": [
+        "typed_compile_or_link_error"
+      ],
+      "runs": []
+    },
+    "0981698fdec48a5e54f5369c386f66bc347711806f89f59dddefb065ab01bf52": {
+      "id": "linked-route-policies-00",
+      "eligible": true,
+      "rejected_reasons": [],
+      "runs": [
+        {
+          "status": 0,
+          "entries": 2,
+          "exits": 2,
+          "added_emissions": 1,
+          "global_heap_graph_changed": true,
+          "initial_steps": 8,
+          "final_steps": 18,
+          "meaningful_linked_work": true
+        },
+        {
+          "status": 0,
+          "entries": 2,
+          "exits": 2,
+          "added_emissions": 1,
+          "global_heap_graph_changed": true,
+          "initial_steps": 8,
+          "final_steps": 17,
+          "meaningful_linked_work": true
+        }
+      ]
+    },
+    "502930787c20ace62107c10a7474e6c23745b0cd5eae4ab3ee1ccced069a48a6": {
+      "id": "linked-route-policies-01",
+      "eligible": true,
+      "rejected_reasons": [],
+      "runs": [
+        {
+          "status": 0,
+          "entries": 2,
+          "exits": 2,
+          "added_emissions": 1,
+          "global_heap_graph_changed": true,
+          "initial_steps": 8,
+          "final_steps": 18,
+          "meaningful_linked_work": true
+        },
+        {
+          "status": 0,
+          "entries": 2,
+          "exits": 2,
+          "added_emissions": 1,
+          "global_heap_graph_changed": true,
+          "initial_steps": 8,
+          "final_steps": 17,
+          "meaningful_linked_work": true
+        }
+      ]
+    },
+    "77c02fd8f6140dfc3aeef827088f26a10d7844b5dd0076b3c895f36da4258e05": {
+      "id": "linked-route-policies-02",
+      "eligible": true,
+      "rejected_reasons": [],
+      "runs": [
+        {
+          "status": 0,
+          "entries": 2,
+          "exits": 2,
+          "added_emissions": 1,
+          "global_heap_graph_changed": true,
+          "initial_steps": 8,
+          "final_steps": 18,
+          "meaningful_linked_work": true
+        },
+        {
+          "status": 0,
+          "entries": 2,
+          "exits": 2,
+          "added_emissions": 1,
+          "global_heap_graph_changed": true,
+          "initial_steps": 8,
+          "final_steps": 17,
+          "meaningful_linked_work": true
+        }
+      ]
+    },
+    "1b7a5b2874d70e7998cea55dbdd7d98459e399c0fc873676ec8810022d03a5d1": {
+      "id": "linked-route-policies-03",
+      "eligible": true,
+      "rejected_reasons": [],
+      "runs": [
+        {
+          "status": 0,
+          "entries": 2,
+          "exits": 2,
+          "added_emissions": 1,
+          "global_heap_graph_changed": true,
+          "initial_steps": 8,
+          "final_steps": 18,
+          "meaningful_linked_work": true
+        },
+        {
+          "status": 0,
+          "entries": 2,
+          "exits": 2,
+          "added_emissions": 1,
+          "global_heap_graph_changed": true,
+          "initial_steps": 8,
+          "final_steps": 17,
+          "meaningful_linked_work": true
+        }
+      ]
+    },
+    "f8ee09af5cb85ea025cd88cd9e7184b0ac1c511f25182ec4ec41a2d3f33d3c1b": {
+      "id": "linked-route-policies-04",
+      "eligible": true,
+      "rejected_reasons": [],
+      "runs": [
+        {
+          "status": 0,
+          "entries": 2,
+          "exits": 2,
+          "added_emissions": 1,
+          "global_heap_graph_changed": true,
+          "initial_steps": 8,
+          "final_steps": 18,
+          "meaningful_linked_work": true
+        },
+        {
+          "status": 0,
+          "entries": 2,
+          "exits": 2,
+          "added_emissions": 1,
+          "global_heap_graph_changed": true,
+          "initial_steps": 8,
+          "final_steps": 17,
+          "meaningful_linked_work": true
+        }
+      ]
+    },
+    "97d0c7d0c3335e5e03d92d857c9efb3b896ca86e20abe5e2e6412916725edd74": {
+      "id": "linked-route-policies-05",
+      "eligible": true,
+      "rejected_reasons": [],
+      "runs": [
+        {
+          "status": 0,
+          "entries": 2,
+          "exits": 2,
+          "added_emissions": 1,
+          "global_heap_graph_changed": true,
+          "initial_steps": 8,
+          "final_steps": 18,
+          "meaningful_linked_work": true
+        },
+        {
+          "status": 0,
+          "entries": 2,
+          "exits": 2,
+          "added_emissions": 1,
+          "global_heap_graph_changed": true,
+          "initial_steps": 8,
+          "final_steps": 17,
+          "meaningful_linked_work": true
+        }
+      ]
+    },
+    "dfc5084779cb45251d7934e70deda3bbf4111c9d60ee7414fc7348d84666362e": {
+      "id": "linked-route-policies-06",
+      "eligible": true,
+      "rejected_reasons": [],
+      "runs": [
+        {
+          "status": 0,
+          "entries": 2,
+          "exits": 2,
+          "added_emissions": 1,
+          "global_heap_graph_changed": true,
+          "initial_steps": 8,
+          "final_steps": 18,
+          "meaningful_linked_work": true
+        },
+        {
+          "status": 0,
+          "entries": 2,
+          "exits": 2,
+          "added_emissions": 1,
+          "global_heap_graph_changed": true,
+          "initial_steps": 8,
+          "final_steps": 17,
+          "meaningful_linked_work": true
+        }
+      ]
+    },
+    "2c5a024f34393dac54f0fabe8e7e96748ec5d3b83feb9f9c6136b095147dc083": {
+      "id": "linked-route-policies-07",
+      "eligible": true,
+      "rejected_reasons": [],
+      "runs": [
+        {
+          "status": 0,
+          "entries": 2,
+          "exits": 2,
+          "added_emissions": 1,
+          "global_heap_graph_changed": true,
+          "initial_steps": 8,
+          "final_steps": 18,
+          "meaningful_linked_work": true
+        },
+        {
+          "status": 0,
+          "entries": 2,
+          "exits": 2,
+          "added_emissions": 1,
+          "global_heap_graph_changed": true,
+          "initial_steps": 8,
+          "final_steps": 17,
+          "meaningful_linked_work": true
+        }
+      ]
+    },
+    "5c96ae5d1bb263b6be0b65eae5bb056dfd8c7fd73b07b1350c72fa8b2529eb2d": {
+      "id": "linked-budget-terminals-00",
+      "eligible": false,
+      "rejected_reasons": [
+        "at_least_one_non_success_error_throw_or_LIMIT",
+        "no_multi_activation_charged_visible_state_or_effect_witness"
+      ],
+      "runs": [
+        {
+          "status": 1,
+          "entries": 0,
+          "exits": 0,
+          "added_emissions": 0,
+          "global_heap_graph_changed": false,
+          "initial_steps": 8,
+          "final_steps": 8,
+          "meaningful_linked_work": false
+        }
+      ]
+    },
+    "6ecf047bfd034d9fb36e2e595cdbe2fb3ac88af4bcb33579a4aa5a8dc306810e": {
+      "id": "linked-budget-terminals-01",
+      "eligible": false,
+      "rejected_reasons": [
+        "at_least_one_non_success_error_throw_or_LIMIT",
+        "no_multi_activation_charged_visible_state_or_effect_witness"
+      ],
+      "runs": [
+        {
+          "status": 3,
+          "entries": 0,
+          "exits": 0,
+          "added_emissions": 0,
+          "global_heap_graph_changed": false,
+          "initial_steps": 8,
+          "final_steps": 8,
+          "meaningful_linked_work": false
+        }
+      ]
+    },
+    "dd22ad8c97bc6818a209e0479043721610664aec20c456370bce758e2bb30d59": {
+      "id": "linked-budget-terminals-02",
+      "eligible": false,
+      "rejected_reasons": [
+        "at_least_one_non_success_error_throw_or_LIMIT",
+        "no_multi_activation_charged_visible_state_or_effect_witness"
+      ],
+      "runs": [
+        {
+          "status": 3,
+          "entries": 1,
+          "exits": 0,
+          "added_emissions": 0,
+          "global_heap_graph_changed": false,
+          "initial_steps": 8,
+          "final_steps": 9,
+          "meaningful_linked_work": false
+        }
+      ]
+    },
+    "ddd457ab9c4233d9ef57edf096534724cfad6f4221bbf3db2a0dbf88eb531da2": {
+      "id": "linked-budget-terminals-03",
+      "eligible": false,
+      "rejected_reasons": [
+        "at_least_one_non_success_error_throw_or_LIMIT",
+        "no_multi_activation_charged_visible_state_or_effect_witness"
+      ],
+      "runs": [
+        {
+          "status": 3,
+          "entries": 2,
+          "exits": 1,
+          "added_emissions": 0,
+          "global_heap_graph_changed": false,
+          "initial_steps": 8,
+          "final_steps": 10,
+          "meaningful_linked_work": false
+        }
+      ]
+    },
+    "70c121476c175cbc9bdfad554df722a6d489195a093212f22fc233b13f9bc985": {
+      "id": "linked-budget-terminals-04",
+      "eligible": false,
+      "rejected_reasons": [
+        "no_multi_activation_charged_visible_state_or_effect_witness"
+      ],
+      "runs": [
+        {
+          "status": 0,
+          "entries": 1,
+          "exits": 0,
+          "added_emissions": 1,
+          "global_heap_graph_changed": true,
+          "initial_steps": 8,
+          "final_steps": 13,
+          "meaningful_linked_work": false
+        }
+      ]
+    },
+    "e5eed7e934c2ba3aa347e94e2da4b82659390241adbc0b876df75ea97a1b58f9": {
+      "id": "linked-budget-terminals-05",
+      "eligible": false,
+      "rejected_reasons": [
+        "no_multi_activation_charged_visible_state_or_effect_witness"
+      ],
+      "runs": [
+        {
+          "status": 0,
+          "entries": 1,
+          "exits": 0,
+          "added_emissions": 1,
+          "global_heap_graph_changed": true,
+          "initial_steps": 8,
+          "final_steps": 13,
+          "meaningful_linked_work": false
+        }
+      ]
+    },
+    "0bb1b6d9137a89f77510f5a82c1a0c738555a20bdf203f27353b7eb8148ce095": {
+      "id": "linked-budget-terminals-06",
+      "eligible": false,
+      "rejected_reasons": [
+        "no_multi_activation_charged_visible_state_or_effect_witness"
+      ],
+      "runs": [
+        {
+          "status": 0,
+          "entries": 1,
+          "exits": 0,
+          "added_emissions": 1,
+          "global_heap_graph_changed": true,
+          "initial_steps": 8,
+          "final_steps": 13,
+          "meaningful_linked_work": false
+        }
+      ]
+    },
+    "e470e2fe0eb05f291066ce33dde637637fd0bcd7c7ba032227a27665601fcab4": {
+      "id": "linked-budget-terminals-07",
+      "eligible": false,
+      "rejected_reasons": [
+        "no_multi_activation_charged_visible_state_or_effect_witness"
+      ],
+      "runs": [
+        {
+          "status": 0,
+          "entries": 1,
+          "exits": 0,
+          "added_emissions": 1,
+          "global_heap_graph_changed": true,
+          "initial_steps": 8,
+          "final_steps": 13,
+          "meaningful_linked_work": false
+        }
+      ]
+    },
+    "b11f1f6c11e0788980218f420480abcfc87dc9fe5c72d57b8cbf8f64fd26324c": {
+      "id": "linked-allocation-lifetime-00",
+      "eligible": true,
+      "rejected_reasons": [],
+      "runs": [
+        {
+          "status": 0,
+          "entries": 5,
+          "exits": 5,
+          "added_emissions": 2,
+          "global_heap_graph_changed": true,
+          "initial_steps": 8,
+          "final_steps": 66,
+          "meaningful_linked_work": true
+        }
+      ]
+    },
+    "1be6611f565aad3b26c1d505efeceff15bdea5f9c0000b9cd5a8948ec6d5f781": {
+      "id": "linked-allocation-lifetime-01",
+      "eligible": true,
+      "rejected_reasons": [],
+      "runs": [
+        {
+          "status": 0,
+          "entries": 5,
+          "exits": 5,
+          "added_emissions": 2,
+          "global_heap_graph_changed": true,
+          "initial_steps": 8,
+          "final_steps": 84,
+          "meaningful_linked_work": true
+        }
+      ]
+    },
+    "7300254426603aa495ddf13dbca4c2b121413839b7e9ff25206af0ca0ee74774": {
+      "id": "linked-allocation-lifetime-02",
+      "eligible": true,
+      "rejected_reasons": [],
+      "runs": [
+        {
+          "status": 0,
+          "entries": 5,
+          "exits": 5,
+          "added_emissions": 2,
+          "global_heap_graph_changed": true,
+          "initial_steps": 8,
+          "final_steps": 102,
+          "meaningful_linked_work": true
+        }
+      ]
+    },
+    "32c06df6373de288cbe2e9931f2dfb8c03a20eb702a2a58bf4a11a5e99ebf1ab": {
+      "id": "linked-allocation-lifetime-03",
+      "eligible": true,
+      "rejected_reasons": [],
+      "runs": [
+        {
+          "status": 0,
+          "entries": 5,
+          "exits": 5,
+          "added_emissions": 2,
+          "global_heap_graph_changed": true,
+          "initial_steps": 8,
+          "final_steps": 66,
+          "meaningful_linked_work": true
+        }
+      ]
+    },
+    "1ae267fc835ae01316c242972bd70eccc6a8dbbce88210017a7ffb4f4512eb7a": {
+      "id": "linked-allocation-lifetime-04",
+      "eligible": true,
+      "rejected_reasons": [],
+      "runs": [
+        {
+          "status": 0,
+          "entries": 5,
+          "exits": 5,
+          "added_emissions": 2,
+          "global_heap_graph_changed": true,
+          "initial_steps": 8,
+          "final_steps": 84,
+          "meaningful_linked_work": true
+        }
+      ]
+    },
+    "ff598556fe29b28bb00b8e343f629ddb15a8ee1ae306d973388ab38f8d1632b1": {
+      "id": "linked-allocation-lifetime-05",
+      "eligible": true,
+      "rejected_reasons": [],
+      "runs": [
+        {
+          "status": 0,
+          "entries": 5,
+          "exits": 5,
+          "added_emissions": 2,
+          "global_heap_graph_changed": true,
+          "initial_steps": 8,
+          "final_steps": 102,
+          "meaningful_linked_work": true
+        }
+      ]
+    },
+    "8c4019e1ac500547a431049241d9936cca685bcc78dbfa88c73db89b8fd01c16": {
+      "id": "linked-allocation-lifetime-06",
+      "eligible": true,
+      "rejected_reasons": [],
+      "runs": [
+        {
+          "status": 0,
+          "entries": 5,
+          "exits": 5,
+          "added_emissions": 2,
+          "global_heap_graph_changed": true,
+          "initial_steps": 8,
+          "final_steps": 624,
+          "meaningful_linked_work": true
+        }
+      ]
+    },
+    "14c88596186d98aa1fcf2e51b19cda5eef32875df8085c38481608aed7b7e338": {
+      "id": "linked-allocation-lifetime-07",
+      "eligible": true,
+      "rejected_reasons": [],
+      "runs": [
+        {
+          "status": 0,
+          "entries": 5,
+          "exits": 5,
+          "added_emissions": 2,
+          "global_heap_graph_changed": true,
+          "initial_steps": 8,
+          "final_steps": 642,
+          "meaningful_linked_work": true
+        }
+      ]
+    },
+    "a6ccfdb7baee4b2cd2027745e0d3f8819798c76aa24cf7d199da1f956f3146d6": {
+      "id": "linked-compiler-sites-00",
+      "eligible": true,
+      "rejected_reasons": [],
+      "runs": [
+        {
+          "status": 0,
+          "entries": 2,
+          "exits": 1,
+          "added_emissions": 1,
+          "global_heap_graph_changed": true,
+          "initial_steps": 8,
+          "final_steps": 18,
+          "meaningful_linked_work": true
+        },
+        {
+          "status": 0,
+          "entries": 2,
+          "exits": 1,
+          "added_emissions": 1,
+          "global_heap_graph_changed": true,
+          "initial_steps": 8,
+          "final_steps": 18,
+          "meaningful_linked_work": true
+        }
+      ]
+    },
+    "a21241b7b7d6d2a1da5febc3853444dd4ca8dd670436f2a4b2b707a8e6fcc8ad": {
+      "id": "linked-compiler-sites-01",
+      "eligible": true,
+      "rejected_reasons": [],
+      "runs": [
+        {
+          "status": 0,
+          "entries": 2,
+          "exits": 1,
+          "added_emissions": 1,
+          "global_heap_graph_changed": true,
+          "initial_steps": 8,
+          "final_steps": 18,
+          "meaningful_linked_work": true
+        },
+        {
+          "status": 0,
+          "entries": 2,
+          "exits": 1,
+          "added_emissions": 1,
+          "global_heap_graph_changed": true,
+          "initial_steps": 8,
+          "final_steps": 18,
+          "meaningful_linked_work": true
+        }
+      ]
+    },
+    "61d10a1bcb3b8956f8a0c42cd39d55a106090bddcdd2d62f54c2c9491c7d9ea6": {
+      "id": "linked-compiler-sites-02",
+      "eligible": true,
+      "rejected_reasons": [],
+      "runs": [
+        {
+          "status": 0,
+          "entries": 2,
+          "exits": 1,
+          "added_emissions": 1,
+          "global_heap_graph_changed": true,
+          "initial_steps": 8,
+          "final_steps": 18,
+          "meaningful_linked_work": true
+        },
+        {
+          "status": 0,
+          "entries": 2,
+          "exits": 1,
+          "added_emissions": 1,
+          "global_heap_graph_changed": true,
+          "initial_steps": 8,
+          "final_steps": 18,
+          "meaningful_linked_work": true
+        }
+      ]
+    },
+    "79384c778bfa279fbfc23df707d50cf165baa17a194c6dc0a566978af50c80df": {
+      "id": "linked-compiler-sites-03",
+      "eligible": true,
+      "rejected_reasons": [],
+      "runs": [
+        {
+          "status": 0,
+          "entries": 2,
+          "exits": 1,
+          "added_emissions": 1,
+          "global_heap_graph_changed": true,
+          "initial_steps": 8,
+          "final_steps": 18,
+          "meaningful_linked_work": true
+        },
+        {
+          "status": 0,
+          "entries": 2,
+          "exits": 1,
+          "added_emissions": 1,
+          "global_heap_graph_changed": true,
+          "initial_steps": 8,
+          "final_steps": 18,
+          "meaningful_linked_work": true
+        }
+      ]
+    },
+    "470c1c58571abc44a93042ced9d856527ccc64288eb4897f7869e9e2a3c539fe": {
+      "id": "linked-compiler-sites-04",
+      "eligible": true,
+      "rejected_reasons": [],
+      "runs": [
+        {
+          "status": 0,
+          "entries": 2,
+          "exits": 1,
+          "added_emissions": 1,
+          "global_heap_graph_changed": true,
+          "initial_steps": 8,
+          "final_steps": 16,
+          "meaningful_linked_work": true
+        }
+      ]
+    },
+    "1480f98fe45246e9ecb9366aca8e2601fa1f91e680f626842761c694130f0913": {
+      "id": "linked-compiler-sites-05",
+      "eligible": true,
+      "rejected_reasons": [],
+      "runs": [
+        {
+          "status": 0,
+          "entries": 2,
+          "exits": 1,
+          "added_emissions": 1,
+          "global_heap_graph_changed": true,
+          "initial_steps": 8,
+          "final_steps": 16,
+          "meaningful_linked_work": true
+        }
+      ]
+    },
+    "10fbe3b5661d67d28e70ade89a313877ae0497c6c0c92c708d3188727b8e6e75": {
+      "id": "linked-compiler-sites-06",
+      "eligible": true,
+      "rejected_reasons": [],
+      "runs": [
+        {
+          "status": 0,
+          "entries": 2,
+          "exits": 1,
+          "added_emissions": 1,
+          "global_heap_graph_changed": true,
+          "initial_steps": 8,
+          "final_steps": 16,
+          "meaningful_linked_work": true
+        }
+      ]
+    },
+    "8aa461d71ffc8f03c542336a4a5cabbc985a99d545f11f27f4b4d929d09ee5da": {
+      "id": "linked-compiler-sites-07",
+      "eligible": true,
+      "rejected_reasons": [],
+      "runs": [
+        {
+          "status": 0,
+          "entries": 2,
+          "exits": 1,
+          "added_emissions": 1,
+          "global_heap_graph_changed": true,
+          "initial_steps": 8,
+          "final_steps": 16,
+          "meaningful_linked_work": true
+        }
+      ]
+    },
+    "5495cbf5d273a895d14140caa11660ed02b5b67a5456f69bf1a93e3e92f884e4": {
+      "id": "linked-full-shape-dispatch-00",
+      "eligible": true,
+      "rejected_reasons": [],
+      "runs": [
+        {
+          "status": 0,
+          "entries": 2,
+          "exits": 2,
+          "added_emissions": 2,
+          "global_heap_graph_changed": true,
+          "initial_steps": 8,
+          "final_steps": 16,
+          "meaningful_linked_work": true
+        },
+        {
+          "status": 0,
+          "entries": 2,
+          "exits": 2,
+          "added_emissions": 2,
+          "global_heap_graph_changed": true,
+          "initial_steps": 8,
+          "final_steps": 17,
+          "meaningful_linked_work": true
+        }
+      ]
+    },
+    "713df5db15b8c15baf547545da6b764b74d28c86a3280069bc8307e06267bd39": {
+      "id": "linked-full-shape-dispatch-01",
+      "eligible": true,
+      "rejected_reasons": [],
+      "runs": [
+        {
+          "status": 0,
+          "entries": 2,
+          "exits": 2,
+          "added_emissions": 2,
+          "global_heap_graph_changed": true,
+          "initial_steps": 8,
+          "final_steps": 17,
+          "meaningful_linked_work": true
+        },
+        {
+          "status": 0,
+          "entries": 2,
+          "exits": 2,
+          "added_emissions": 2,
+          "global_heap_graph_changed": true,
+          "initial_steps": 8,
+          "final_steps": 17,
+          "meaningful_linked_work": true
+        }
+      ]
+    },
+    "69a794d50c963ae608825edf841142117e6b959769881e7600c6d7c68affdd67": {
+      "id": "linked-full-shape-dispatch-02",
+      "eligible": true,
+      "rejected_reasons": [],
+      "runs": [
+        {
+          "status": 0,
+          "entries": 2,
+          "exits": 2,
+          "added_emissions": 2,
+          "global_heap_graph_changed": true,
+          "initial_steps": 8,
+          "final_steps": 16,
+          "meaningful_linked_work": true
+        },
+        {
+          "status": 0,
+          "entries": 2,
+          "exits": 2,
+          "added_emissions": 2,
+          "global_heap_graph_changed": true,
+          "initial_steps": 8,
+          "final_steps": 17,
+          "meaningful_linked_work": true
+        }
+      ]
+    },
+    "4eee8af4a49fce3eab538575595a4c194c8e05d3d57ac1f08d1d34cc75ad0d81": {
+      "id": "linked-full-shape-dispatch-03",
+      "eligible": true,
+      "rejected_reasons": [],
+      "runs": [
+        {
+          "status": 0,
+          "entries": 2,
+          "exits": 2,
+          "added_emissions": 2,
+          "global_heap_graph_changed": true,
+          "initial_steps": 8,
+          "final_steps": 17,
+          "meaningful_linked_work": true
+        },
+        {
+          "status": 0,
+          "entries": 2,
+          "exits": 2,
+          "added_emissions": 2,
+          "global_heap_graph_changed": true,
+          "initial_steps": 8,
+          "final_steps": 17,
+          "meaningful_linked_work": true
+        }
+      ]
+    },
+    "5ca1d3da9123a3cded4e3a1d3b0c4edfdc3007147883a0f7e7ecf6eba97ad9db": {
+      "id": "linked-full-shape-dispatch-04",
+      "eligible": true,
+      "rejected_reasons": [],
+      "runs": [
+        {
+          "status": 0,
+          "entries": 2,
+          "exits": 2,
+          "added_emissions": 2,
+          "global_heap_graph_changed": true,
+          "initial_steps": 8,
+          "final_steps": 16,
+          "meaningful_linked_work": true
+        },
+        {
+          "status": 0,
+          "entries": 2,
+          "exits": 2,
+          "added_emissions": 2,
+          "global_heap_graph_changed": true,
+          "initial_steps": 8,
+          "final_steps": 17,
+          "meaningful_linked_work": true
+        }
+      ]
+    },
+    "5f261af55da866a4242341d841f226a12795d6ddf6eb33817bd546522e055b2f": {
+      "id": "linked-full-shape-dispatch-05",
+      "eligible": true,
+      "rejected_reasons": [],
+      "runs": [
+        {
+          "status": 0,
+          "entries": 2,
+          "exits": 2,
+          "added_emissions": 2,
+          "global_heap_graph_changed": true,
+          "initial_steps": 8,
+          "final_steps": 17,
+          "meaningful_linked_work": true
+        },
+        {
+          "status": 0,
+          "entries": 2,
+          "exits": 2,
+          "added_emissions": 2,
+          "global_heap_graph_changed": true,
+          "initial_steps": 8,
+          "final_steps": 17,
+          "meaningful_linked_work": true
+        }
+      ]
+    },
+    "dccf77dad850202242b4ebb4de042eb448bd86eb7dec82193149dfa1cd216d7a": {
+      "id": "linked-full-shape-dispatch-06",
+      "eligible": true,
+      "rejected_reasons": [],
+      "runs": [
+        {
+          "status": 0,
+          "entries": 2,
+          "exits": 2,
+          "added_emissions": 2,
+          "global_heap_graph_changed": true,
+          "initial_steps": 8,
+          "final_steps": 16,
+          "meaningful_linked_work": true
+        },
+        {
+          "status": 0,
+          "entries": 2,
+          "exits": 2,
+          "added_emissions": 2,
+          "global_heap_graph_changed": true,
+          "initial_steps": 8,
+          "final_steps": 17,
+          "meaningful_linked_work": true
+        }
+      ]
+    },
+    "7f67ba03aa81bdc951a6e002978dcc740aec1673203f6ada6a7244c2b42073c7": {
+      "id": "linked-full-shape-dispatch-07",
+      "eligible": true,
+      "rejected_reasons": [],
+      "runs": [
+        {
+          "status": 0,
+          "entries": 2,
+          "exits": 2,
+          "added_emissions": 2,
+          "global_heap_graph_changed": true,
+          "initial_steps": 8,
+          "final_steps": 17,
+          "meaningful_linked_work": true
+        },
+        {
+          "status": 0,
+          "entries": 2,
+          "exits": 2,
+          "added_emissions": 2,
+          "global_heap_graph_changed": true,
+          "initial_steps": 8,
+          "final_steps": 17,
+          "meaningful_linked_work": true
+        }
+      ]
+    },
+    "2e9a6134d13ff64a7e8fde6d3595576692d1e567ae74226796cf484ee5228420": {
+      "id": "legacy-v9-00",
+      "eligible": false,
+      "rejected_reasons": [
+        "legacy_mode"
+      ],
+      "runs": []
+    },
+    "8d9df08e4d2682133cc291d356789f3cd8adea28d9140c8b34d93feb828897a1": {
+      "id": "legacy-v9-01",
+      "eligible": false,
+      "rejected_reasons": [
+        "legacy_mode"
+      ],
+      "runs": []
+    },
+    "3fc30379824a4354edaeef9dc18e9a8efbf929e5bfddd2c8a20d915b10de0927": {
+      "id": "legacy-v9-02",
+      "eligible": false,
+      "rejected_reasons": [
+        "legacy_mode"
+      ],
+      "runs": []
+    },
+    "1cab5225e6619fb113f76f05c39d2a1ada361238bf39a10634d3bec2e86b0e1d": {
+      "id": "legacy-v9-03",
+      "eligible": false,
+      "rejected_reasons": [
+        "legacy_mode"
+      ],
+      "runs": []
+    },
+    "6f910102888905408cef2dc681162540c22056bbc58533f5181e803b0ca18874": {
+      "id": "legacy-v9-04",
+      "eligible": false,
+      "rejected_reasons": [
+        "legacy_mode"
+      ],
+      "runs": []
+    },
+    "d96d13c2f11291fff0698e173f2459c017915d71cde04971f790bee9cddd8cae": {
+      "id": "legacy-v9-05",
+      "eligible": false,
+      "rejected_reasons": [
+        "legacy_mode"
+      ],
+      "runs": []
+    },
+    "b33f7a19e4e95a4b538b375b17bb2ea473ebb63aeec3ba3e1815b34bd2e72b1a": {
+      "id": "legacy-v9-06",
+      "eligible": false,
+      "rejected_reasons": [
+        "legacy_mode"
+      ],
+      "runs": []
+    },
+    "aef0146acd43ace41540a7c18eb05794b919b8f391658189bafe41ec85198dcf": {
+      "id": "legacy-v9-07",
+      "eligible": false,
+      "rejected_reasons": [
+        "legacy_mode"
+      ],
+      "runs": []
+    },
+    "67e73c6a13737e1c3fb9301cbd5230a17c7fb722f061d2e9fb2c3856632f4fa0": {
+      "id": "legacy-v9-08",
+      "eligible": false,
+      "rejected_reasons": [
+        "legacy_mode"
+      ],
+      "runs": []
+    },
+    "798591df42ad97abaf5329ce9047dd755e2c6a1cac6ed8d255707d98d4a32c4e": {
+      "id": "legacy-v9-09",
+      "eligible": false,
+      "rejected_reasons": [
+        "legacy_mode"
+      ],
+      "runs": []
+    },
+    "162b3d85fc99a90f19a2d1321e9ebfa9f6b0ca7b1a88de275afa16e0751d889b": {
+      "id": "legacy-v9-10",
+      "eligible": false,
+      "rejected_reasons": [
+        "legacy_mode"
+      ],
+      "runs": []
+    },
+    "1ecae7f8041a95eab38d56c81215da77e27848174455928a0be0f893d90d92f1": {
+      "id": "legacy-v9-11",
+      "eligible": false,
+      "rejected_reasons": [
+        "legacy_mode"
+      ],
+      "runs": []
+    },
+    "f96850ad9c85e447fb038a13a8ba7151671ae42a23f4138cda6b2d1dcfcf3975": {
+      "id": "legacy-v9-12",
+      "eligible": false,
+      "rejected_reasons": [
+        "legacy_mode"
+      ],
+      "runs": []
+    },
+    "2da11941e6b2d663c7142b5c134b22fd0694322c9ccf7bec8826c01a767b4be9": {
+      "id": "legacy-v9-13",
+      "eligible": false,
+      "rejected_reasons": [
+        "legacy_mode"
+      ],
+      "runs": []
+    },
+    "e4e1d64763d9c008ec9404ec66a9c474063ec8992686004ae67635bdb4287595": {
+      "id": "legacy-v9-14",
+      "eligible": false,
+      "rejected_reasons": [
+        "legacy_mode"
+      ],
+      "runs": []
+    },
+    "8eaf32aae9c9d98426f347128b2343ed9396390d883fc3334c9caefe9dc8d4b6": {
+      "id": "legacy-v9-15",
+      "eligible": false,
+      "rejected_reasons": [
+        "legacy_mode"
+      ],
+      "runs": []
+    }
+  }
+}

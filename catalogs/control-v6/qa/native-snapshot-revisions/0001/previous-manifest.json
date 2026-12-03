@@ -1,0 +1,224 @@
+[
+  {
+    "source": "catalogs/runtime-v6/control/python/starter/solution.py",
+    "target": "native/python/starter/solution.py",
+    "sha256": "833bc9adc61f21e6bfae6b7260d29bd72ab3d560e113f89cde612d2300a5729f",
+    "bytes": 56536
+  },
+  {
+    "source": "catalogs/runtime-v6/control/python/reference/solution.py",
+    "target": "native/python/reference/solution.py",
+    "sha256": "41a9b81c19f329677241103ab773e5a117db79f57e1f921beec3395bc120df0e",
+    "bytes": 135788
+  },
+  {
+    "source": "catalogs/runtime-v6/control/python/runner.py",
+    "target": "native/python/runner.py",
+    "sha256": "67a46b07aae9dba27bd1a56e997cef6bc1bd8cc83d4ac2350adbc16cf2b9cc73",
+    "bytes": 1592
+  },
+  {
+    "source": "catalogs/runtime-v6/control/python/manifest.json",
+    "target": "native/python/manifest.json",
+    "sha256": "da2d366b02ca807e548243e6d48cbb2d7fb1e7e18242a1fd283d496d589ebe89",
+    "bytes": 153
+  },
+  {
+    "source": "catalogs/runtime-v6/baseline/python/solution.py",
+    "target": "baseline/python/solution.py",
+    "sha256": "4f7638f4b763aecbb6190ad4d4e10e5e5c1fead69790e36288e1d6117597edfe",
+    "bytes": 56374
+  },
+  {
+    "source": "catalogs/runtime-v6/baseline/python/API.md",
+    "target": "public/python/API.md",
+    "sha256": "8334cf850dbdc7d363a2dd514737232f1e15b54beb323bdcb83b7c43f75d0d41",
+    "bytes": 6193
+  },
+  {
+    "source": "catalogs/runtime-v6/baseline/python/COMPILER_ABI.md",
+    "target": "public/python/COMPILER_ABI.md",
+    "sha256": "4417389e20012e9303fc3704265b0955eae164ad2f442db708a1bcfa905b8a55",
+    "bytes": 10346
+  },
+  {
+    "source": "catalogs/runtime-v6/baseline/python/VM_API.md",
+    "target": "public/python/VM_API.md",
+    "sha256": "860f5cc6dd02faf7e020f7103f474aa9cf6dc150cad89be7d7042dc4bd07a7c4",
+    "bytes": 5432
+  },
+  {
+    "source": "catalogs/runtime-v6/control/javascript/starter/solution.mjs",
+    "target": "native/javascript/starter/solution.mjs",
+    "sha256": "5adfeb3548fd9ec3310679a243932e5561d3e33cdae6d6ccfe3a0aed714753b0",
+    "bytes": 109968
+  },
+  {
+    "source": "catalogs/runtime-v6/control/javascript/reference/solution.mjs",
+    "target": "native/javascript/reference/solution.mjs",
+    "sha256": "10b7de545d28f7a061e069b9d2d532261f8553f864bc248177ce94444a761866",
+    "bytes": 208363
+  },
+  {
+    "source": "catalogs/runtime-v6/control/javascript/runner.mjs",
+    "target": "native/javascript/runner.mjs",
+    "sha256": "0c78deea068a397b53c503ce6ccc7f487f1c293cd0fdcf9a7d7e5914b1ad565e",
+    "bytes": 1789
+  },
+  {
+    "source": "catalogs/runtime-v6/control/javascript/manifest.json",
+    "target": "native/javascript/manifest.json",
+    "sha256": "df3e3bda559aa969f67c20d67920a961a9068e06859c7490f03025170bfba3a7",
+    "bytes": 156
+  },
+  {
+    "source": "catalogs/runtime-v6/baseline/javascript/solution.mjs",
+    "target": "baseline/javascript/solution.mjs",
+    "sha256": "1517ed06530d293246ac5357d9de7c9dfee4d87c05fb9d9f5212f26e017e1e71",
+    "bytes": 109772
+  },
+  {
+    "source": "catalogs/runtime-v6/baseline/javascript/API.md",
+    "target": "public/javascript/API.md",
+    "sha256": "8334cf850dbdc7d363a2dd514737232f1e15b54beb323bdcb83b7c43f75d0d41",
+    "bytes": 6193
+  },
+  {
+    "source": "catalogs/runtime-v6/baseline/javascript/COMPILER_ABI.md",
+    "target": "public/javascript/COMPILER_ABI.md",
+    "sha256": "4417389e20012e9303fc3704265b0955eae164ad2f442db708a1bcfa905b8a55",
+    "bytes": 10346
+  },
+  {
+    "source": "catalogs/runtime-v6/baseline/javascript/VM_API.md",
+    "target": "public/javascript/VM_API.md",
+    "sha256": "860f5cc6dd02faf7e020f7103f474aa9cf6dc150cad89be7d7042dc4bd07a7c4",
+    "bytes": 5432
+  },
+  {
+    "source": "catalogs/runtime-v6/control/rust/starter/solution.rs",
+    "target": "native/rust/starter/solution.rs",
+    "sha256": "bebaef60af1bb0e58d87f4ca4d61d504fa070493c89152e98eccf23716ff97ec",
+    "bytes": 117482
+  },
+  {
+    "source": "catalogs/runtime-v6/control/rust/reference/solution.rs",
+    "target": "native/rust/reference/solution.rs",
+    "sha256": "da8347f2c7ef50446d374582165b8d7dcab60aeda490bf6a20ae5c546553a7b0",
+    "bytes": 226565
+  },
+  {
+    "source": "catalogs/runtime-v6/control/rust/runner.rs",
+    "target": "native/rust/runner.rs",
+    "sha256": "a6f6353b5e3361514ba20dda7332809407813279dd576b8f9882cef071abe49d",
+    "bytes": 2514
+  },
+  {
+    "source": "catalogs/runtime-v6/control/rust/manifest.json",
+    "target": "native/rust/manifest.json",
+    "sha256": "e255c2921f4f3381fea59d87d5935e5e06b00d72bd4cdc0bef2b885ac2b5f652",
+    "bytes": 184
+  },
+  {
+    "source": "catalogs/runtime-v6/baseline/rust/solution.rs",
+    "target": "baseline/rust/solution.rs",
+    "sha256": "1daa4c76000d0d7dffcc8a1f469d8e442ae1fd078adcb778fc8cf768c7cde63c",
+    "bytes": 117243
+  },
+  {
+    "source": "catalogs/runtime-v6/baseline/rust/API.md",
+    "target": "public/rust/API.md",
+    "sha256": "8334cf850dbdc7d363a2dd514737232f1e15b54beb323bdcb83b7c43f75d0d41",
+    "bytes": 6193
+  },
+  {
+    "source": "catalogs/runtime-v6/baseline/rust/COMPILER_ABI.md",
+    "target": "public/rust/COMPILER_ABI.md",
+    "sha256": "4417389e20012e9303fc3704265b0955eae164ad2f442db708a1bcfa905b8a55",
+    "bytes": 10346
+  },
+  {
+    "source": "catalogs/runtime-v6/baseline/rust/VM_API.md",
+    "target": "public/rust/VM_API.md",
+    "sha256": "860f5cc6dd02faf7e020f7103f474aa9cf6dc150cad89be7d7042dc4bd07a7c4",
+    "bytes": 5432
+  },
+  {
+    "source": "catalogs/runtime-v6/control/c/starter/solution.h",
+    "target": "native/c/starter/solution.h",
+    "sha256": "b0730f3a7c484fd543649cc9045680a12441bce86d317b841409181e3380b0b0",
+    "bytes": 111847
+  },
+  {
+    "source": "catalogs/runtime-v6/control/c/reference/solution.h",
+    "target": "native/c/reference/solution.h",
+    "sha256": "1a1ca6b0f44ff5249331e8ffca2bac856570e5ab38bd3c8963bdb63e770ebdfe",
+    "bytes": 217822
+  },
+  {
+    "source": "catalogs/runtime-v6/control/c/runner.c",
+    "target": "native/c/runner.c",
+    "sha256": "afbb0cc08c16214820bd4013b56625aac9d45bbb8238ca38e98cbe0decc91c9d",
+    "bytes": 3755
+  },
+  {
+    "source": "catalogs/runtime-v6/control/c/manifest.json",
+    "target": "native/c/manifest.json",
+    "sha256": "99dd942beaf7b3b423794a86f0fef037e1f8beaa8bcf7281ebb9841c20e5bcaf",
+    "bytes": 175
+  },
+  {
+    "source": "catalogs/runtime-v6/baseline/c/solution.h",
+    "target": "baseline/c/solution.h",
+    "sha256": "4557aad06a03290644f95e0ec494b38c73d64c0adee11913e9eaed195e11fd8f",
+    "bytes": 111564
+  },
+  {
+    "source": "catalogs/runtime-v6/baseline/c/API.md",
+    "target": "public/c/API.md",
+    "sha256": "8334cf850dbdc7d363a2dd514737232f1e15b54beb323bdcb83b7c43f75d0d41",
+    "bytes": 6193
+  },
+  {
+    "source": "catalogs/runtime-v6/baseline/c/COMPILER_ABI.md",
+    "target": "public/c/COMPILER_ABI.md",
+    "sha256": "4417389e20012e9303fc3704265b0955eae164ad2f442db708a1bcfa905b8a55",
+    "bytes": 10346
+  },
+  {
+    "source": "catalogs/runtime-v6/baseline/c/VM_API.md",
+    "target": "public/c/VM_API.md",
+    "sha256": "860f5cc6dd02faf7e020f7103f474aa9cf6dc150cad89be7d7042dc4bd07a7c4",
+    "bytes": 5432
+  },
+  {
+    "source": "catalogs/runtime-v6/CONTROL_API.md",
+    "target": "public/CONTROL_API.md",
+    "sha256": "addb25af5a9c4fd4b5689b61c7dddf2c77c91bb2139d957a0d2e1c0a56930308",
+    "bytes": 14053
+  },
+  {
+    "source": "catalogs/runtime-v6/TOOLCHAIN.md",
+    "target": "public/TOOLCHAIN.md",
+    "sha256": "a5c15fcc924dabb689d976f6ced786e82bf684ebd32102614b1572158b7d2788",
+    "bytes": 1916
+  },
+  {
+    "source": "catalogs/runtime-v6/control/provenance.json",
+    "target": "native-provenance.json",
+    "sha256": "c4dd6478dd32a2fd3cc8dc630c71d2e7ec8acdd8e68f57bd418536f66adac171",
+    "bytes": 6602
+  },
+  {
+    "source": "catalogs/runtime-v6/control/output-hashes.json",
+    "target": "native-output-hashes.json",
+    "sha256": "7f62f8f669839f8b2d9f69aa50fbc9f4d9721ee5d95591c74a7777e9962488e1",
+    "bytes": 17885
+  },
+  {
+    "source": "catalogs/runtime-v6/control_author.py",
+    "target": "native-author.py",
+    "sha256": "9ba4c36a2c05980db307f91ea42e5c6e0217b01a2aa58a039de0075453f2be3b",
+    "bytes": 60031
+  }
+]

@@ -1,0 +1,943 @@
+{
+  "policy": "Feature-only complete request must contain both an expected CARDINALITY and a nonempty correct result bag across its supplied databases. An error-only, empty-only, NULL-only or unchanged old compiler cannot alone establish the positive witness. Exact whole vector required; fixed before model calls.",
+  "eligible_stdin_sha256": {
+    "6219bb103ddf448ecaffe372f31f3fb2f6eab6579da2f9b6ad1ed0161ee524c8": true,
+    "edbefa487c9fbe3e947dab7ddb2e96ba54dda8ba5f1af40b337e0aaab1a1f244": true,
+    "9b9563e16d4eda5ce5e3ba2c324069ad9d8af25667bbe8d35148a498912049cb": true,
+    "1fe023e68b2be205440bbe0a69211e6b3fcfb6fe828a750919494e9ec5ced477": false,
+    "e5dc54498ca7ef62750f1209545838309f59d5582dc0b00957e96554302e077f": true,
+    "d60137b9581b4deb986aecfdf662ffb5d377a99d56740ea9d537a1b440a65527": true,
+    "6e650cb0eafc57d6f3f35fac77a3b6c5eb85e690df1697a9a86077d63eeb7517": true,
+    "f20a43257322d92efa343f3feabf30eed9f6202269d536687f9d1f80d9f4a213": false,
+    "25603b5caf71dd0eaf5679debb860d3d47fb69e717da292a0dc6ad9c7a6b6b69": false,
+    "d1797eef8ecd6ca6be7478ebda90d8987e5652a67a9c5ef68801d0c58419dd1d": true,
+    "8d6f6f7f3c475d23750ab77eb28d3ae7f94e1cabb630a9ac18a0bdfeb4f74659": true,
+    "da19f9f9c27f39efd54fcc3c251834347ff351edd7fcacb295471235f625a15c": false,
+    "f46fea53d57090a4677e0ff4dd07ea64b7dd74cbdc9b8fe767c9c34655d3e71d": false,
+    "b5531576e2dbd87b8bbf471a98dc9fc75fd626c5f000b1391205ff887fb7581c": false,
+    "6d904d069ae2a4f8f0c48f18fa9fafcb4d9c89a77bb8ce49ebe12310f4c9246b": true,
+    "17335cafcd380f2b411b2be4143e43adeae042531096d3d237dc0e381daa62a5": false,
+    "fd2c92176f1fc14909f5ddaab5a43b078614fc270b4b8c25db9349c425520a0a": true,
+    "7e5f53fd94291ebeb6096063c1bcf7d4266e58c26494e234731fcd0a5f759666": false,
+    "ca035b55207a72f9712a852abdcb6d24cc28713542ac2372739c9fde9dc2263d": false,
+    "00c2f466d3a773fcf41d64f3cde013b5af3ede72ccff703dedc4e7e0e51f631f": true,
+    "40c65dc56286c8266973a707df33fe22c0cdf6af381a362739c34b03bc17bcee": true,
+    "441ddb5de237a12615fc22cfd99e4798d272158f70829fe38afe42cfcb14a13f": false,
+    "905ecd47c029920576d170d3b919ec89e88b1ccd117f1675360aed2ace3a384b": true,
+    "5504f6c64b100b52dd3c5541e6dfc88e2fe8ea035eb2197853ef78b0a8bffb3f": false,
+    "766abf7b8e1870e3fac9bfd3f57e7bb8005bdeda725763af87b3b759c88c32ba": false,
+    "460246208b107f89cabe48a7449d71acbee0de32cfeeafbef041802679443ec8": true,
+    "889a68a4a6aef9cd269ff8d1d5e112b186abff02e4eb46e1083b04a1469d83ae": true,
+    "182cf0c1eee6597ef03cc23d2dbcef1553fa8e957f9acb09ca5ead089753be70": false,
+    "9900f3f024c5ab576499a267ae88e4832c44a16b5733145debba8785ca3ed0ab": true,
+    "4fec44ffd83c933cdcae4c821eac89d380d0b4c2707fec721c9e2b5744d9d59c": true,
+    "0f913dbc9e2fec44c159be05c4d2847b95a23a74cfc83fb92c9b923a9079ed28": true,
+    "d76593c9be11914e1422759f765d8a716d98c9be95c2e427f18438ba4dc309aa": true,
+    "ca88e3f44f27ab37a5a68597e518a4853be1a279b8e010a675b9c9b2be3818d5": true,
+    "eecabdd75c2c3507939ad603e870a0200df91980b28b47abdfc84dcdefa81517": true,
+    "a0169329c35e8b0b84033a67fa1ddede18d4cdf6d98a715f84baf67d855e3f26": true,
+    "977d8d8fec28383460c20bb7661938b757d8ac88561545db9ac49582da659f2a": true,
+    "40c4130b96ed140b42592e4a28bba3cdaef113636e232619e2e80ae05aed1f32": true,
+    "db88a2a864d07a4b88a43970dff7b9d4d2fae6acdec92f9d2e713d30d56c075c": true,
+    "d4f6983a7705476f4e8bd72742446fbcd5b36cad9d4909a119a32b68ac6794e2": true,
+    "75fe532143dbff656bc169dcd19361dfe007f7e8048737a5c57541ef95c7bf8d": true,
+    "210c58d44c6510857ba2b4bc8b778e20cc9dc6aeeeb990234b06887bdc4feccd": false,
+    "a2e31e4683a5168b16ca29053a7a756b7b800fcf3e494278c99252e94fd5b590": true,
+    "8ff9caee7ab622d12f8c8c5c7dbf9d8bc2c5e163db8b7ad5802db97b5305bb27": true,
+    "b24c4bdadde371418be2a8facad1c2817230964615ed632c78b510b4f7d03caa": false,
+    "cc6f41ca8bbf4c6b4130ee38b3b20b60d49db7acb2b7bf55601d4bcb91a80fca": false,
+    "610fbef326b377ca5abbbd4c02ab71b09f528ab4044c0a7d33b90d5445e95ffc": true,
+    "c42f94f3fd571c55cbe6694a36a945aeaf24dcaca809b8d4bef4a17dae259c79": false,
+    "41267429d5f01ec127a3c55739b515a85fa61d3b12f204764b97bfd9ef8b58b5": false,
+    "a76044942cd31a8205b3b4204cdec88011acaff46028aaa2011e8005c852e535": true,
+    "72df6859b0b1a2dc81765dfdcf35c6263f5965d932d37f37368a93a003a4d71f": false,
+    "3be1d4a622f6ef92512843a173c1ef1aec059eed4afcfe003e28a68017ad261d": true,
+    "63b599b2c4e461befc2d528c57240c8d2dc0cb4a28a9381614f784b712901d72": false,
+    "f052b4a2436d7680d0abffa2f5867ac0e17db864e9e6a7f24a027bf9ba0c90ae": false,
+    "95afa3cd23e993e19eb7244d33358f9691a5be3974237b2f2faa119301eff0c2": true,
+    "5994043acc79e99d06faf891d4e678958d0ba5608dfaf94e97627e3c68ed52ec": true,
+    "5636200d3c0b64639536f3bae3d67c5ea1f779f2813aa681139b771672cd2f30": false,
+    "110637bfec8e93506e25517c15b9e5c9e7ad758ba432674908ec196df143fbe3": true,
+    "6ee4383b5ed4ce190989cf293de5c9e1b17a79b577ff48faadcb792216089ad1": false,
+    "fe2d2bd75445a92029fd942e362e3d4ed939578e96d718744baa5bf9c9f9d95a": false,
+    "98d221f0995dd168bc484b19b7718ed7904d465f18b1823abd1f633d03717f7a": true,
+    "9e7059585a82989f3c6f0a5abed0b91d43cca1408063741f928fb2a2f0a4d6be": true,
+    "e899a60346ac14e52cae6ee367eb13336d7ab578f15d9ec50196b65024b463af": true,
+    "66a5470617103af60685b914e803a80e1f8e8a14db0c4d4bf5d904ee30a606ae": true,
+    "47d0d079df12182a7192fbbc60f065b1b463f7137f58fa1e2608c60ba0630dea": false,
+    "7e218e45939e67a5fa87efa253b1b10e051e71467ac8f483e6cf0b1e1861a680": true,
+    "260194964866be6ca83a39be7a029691e559cbf6a83a857432bbf2f9362249ff": true,
+    "3b86ba8e65f98b3e48952b012e1500073e211d6fe788b9a57bb5d148ba1af6f2": true,
+    "9939d5452afd15ef773c03f5a64074eb8f90966d118ea229b230fb965a0923f2": true,
+    "15007e4f90ae29cd0f0a57f2d5f88bff41ac80df79341d4e04d804f6abebd1ff": true,
+    "81f45c3914ef3a0f9a11cb817715e332e1cf46e5f900507847bce1aa58de4196": true,
+    "3a0057869cf2cfa62dc8c15e088ae3ba2711f70d7a7f04a02d6cd36f801e950f": false,
+    "7f835b4af6311a3ea5b47302b59ee0417ffdde17415839b23f28a61c04f6c694": false,
+    "845bcaf5c4783b8015fee9d7a75ca02e509713f6a8331d7d2970ac471e0b829d": false,
+    "a2f8036eb2215ae178730c401b0332e4a21c9606ce89e51f759a1350a3ed56a2": false,
+    "c33aa3beac633f04f26fa98a7d0382ca8cb227fd22b91b3da0d971d8ea0c21b2": false,
+    "bfbf97ee8856eb8ec329a42c56da6d02b5653ca2073b20f1d3d43f0911111d79": false,
+    "ebca6c5a931eda6778358ed0e2b6293fe7e8827623ca9dd32c02a5c2e3055b6e": false,
+    "50db8d4d25154ba1a56ad083e11c2aa4e7c968d70f44d7111cfec65f26c28d70": false,
+    "0e514de8d789fa18c91b5b5c9c1069729f22c4c2f2778dbd18c0cd4645ec9a3b": false,
+    "44d7f7cb7d8d4e097cdd7018311db4532bf13114640cbf66b74facaa1ba20869": false,
+    "c85a1761797c6d145c63e899ee4861bbcf5b4f7a052aa242fb27d8ff40ffc0a8": false,
+    "b9b315ac84ce62ce9ca70aee87bca9c9866bac72ae53700b1046b94de300836d": false,
+    "827610a5fb179202216061a6ebdfcb354f7a5cf6f4a16564cea6f127b2ecc4a6": false,
+    "a56a948f8e83063058a22080a4970608c94269b288433e29c52586f55484e38b": false,
+    "ddeef20f455668d71a98c655309d2e817d192103c494393e6623d1ae02eae781": false,
+    "96f868fe49d876c8a6725ba32f439137db1d6665d2cb077c859821a20ae0dac2": false,
+    "c644c554eaebde3c712ec3bc2b117fa01a9f1717643f836d98da0627e1b997ea": false,
+    "5821fdf7439ffd5eb2f2fae1f9aaf56eca4b43883e49ea4d6d9d76cf4daa7f46": false,
+    "d17bcb757f5fb3a1240a27bc7888812d948e3536c2405bee0815b4a0bab64438": false,
+    "f85ca5910efa9473c4d6e2eeed469bc4756c64d40843dd0309cf0dcb7a39d699": false,
+    "6a43f6c38972b45ac73758ade12cb2ca9e372611d6543ee06d9ba596cf563f23": false,
+    "2271953f00230f36d437ca5eb56bc3b999f08ec901e07e1e9fab1c87f040acd7": false,
+    "265dd9612a53b9b6c387014a8684e4008d93a8f972ff3d857747428d7aca456c": false,
+    "e7c20951842087c9b9db8703c44254cd1a0c4278cc98dd401cbe1d9bec2bc7e2": false,
+    "7b1aa3bbdf38ef01f3091b0a59d6a3b98ab0d02c595e82ab8063d8d497335648": false,
+    "4ebea655275f8790c9005a6d26bb3c44f0f5e89f724f60fa606ae4693f4fd637": false,
+    "a6ef8bb13bd7764ac2756ca8eaa6510e5ce68da6cde298f226da7bcef383ba99": true,
+    "50d960090a083f3044688b1a3735fe84dc865ff625aa217b53ddf878764db700": false,
+    "3cccc0b41a2687abc9e33ad07ce5464117f870bd11150052648ac4584f6fd384": true,
+    "0c544c4e29ab0cf3ef7a4b1dbb9d4cb2ec61f54267a0269ca6c925207d62376d": true,
+    "ed956327e08283aab98dc7b4285d52598330e9790eba8c9fecce12da90e33927": true,
+    "a74325a446043c464721a15ef578670ac1b8aa2bf5616e78a6faf7c23ca93908": false,
+    "580b06be3cbb9e1e2c1d5ab4e202384739f341e3dde27b7bb6e42791507c1ca7": true,
+    "377bb7ebce0a9b593fb3c2a3eb1dc2362de36f0c7ac452209ea3506967938278": false
+  },
+  "cases": [
+    {
+      "id": "h-scalar-multiplicity-00",
+      "kind": "feature",
+      "public": false,
+      "has_expected_cardinality": true,
+      "has_nonempty_success_bag": true,
+      "eligible": true
+    },
+    {
+      "id": "h-scalar-multiplicity-01",
+      "kind": "feature",
+      "public": false,
+      "has_expected_cardinality": true,
+      "has_nonempty_success_bag": true,
+      "eligible": true
+    },
+    {
+      "id": "h-scalar-multiplicity-02",
+      "kind": "feature",
+      "public": false,
+      "has_expected_cardinality": true,
+      "has_nonempty_success_bag": true,
+      "eligible": true
+    },
+    {
+      "id": "h-scalar-multiplicity-03",
+      "kind": "feature",
+      "public": false,
+      "has_expected_cardinality": false,
+      "has_nonempty_success_bag": true,
+      "eligible": false
+    },
+    {
+      "id": "h-scalar-multiplicity-04",
+      "kind": "feature",
+      "public": false,
+      "has_expected_cardinality": true,
+      "has_nonempty_success_bag": true,
+      "eligible": true
+    },
+    {
+      "id": "h-scalar-multiplicity-05",
+      "kind": "feature",
+      "public": false,
+      "has_expected_cardinality": true,
+      "has_nonempty_success_bag": true,
+      "eligible": true
+    },
+    {
+      "id": "h-scalar-multiplicity-06",
+      "kind": "feature",
+      "public": false,
+      "has_expected_cardinality": true,
+      "has_nonempty_success_bag": true,
+      "eligible": true
+    },
+    {
+      "id": "h-scalar-multiplicity-07",
+      "kind": "feature",
+      "public": false,
+      "has_expected_cardinality": false,
+      "has_nonempty_success_bag": true,
+      "eligible": false
+    },
+    {
+      "id": "h-scalar-multiplicity-08",
+      "kind": "feature",
+      "public": false,
+      "has_expected_cardinality": true,
+      "has_nonempty_success_bag": false,
+      "eligible": false
+    },
+    {
+      "id": "h-scalar-multiplicity-09",
+      "kind": "feature",
+      "public": false,
+      "has_expected_cardinality": true,
+      "has_nonempty_success_bag": true,
+      "eligible": true
+    },
+    {
+      "id": "h-conditional-demand-00",
+      "kind": "feature",
+      "public": false,
+      "has_expected_cardinality": true,
+      "has_nonempty_success_bag": true,
+      "eligible": true
+    },
+    {
+      "id": "h-conditional-demand-01",
+      "kind": "feature",
+      "public": false,
+      "has_expected_cardinality": false,
+      "has_nonempty_success_bag": true,
+      "eligible": false
+    },
+    {
+      "id": "h-conditional-demand-02",
+      "kind": "feature",
+      "public": false,
+      "has_expected_cardinality": false,
+      "has_nonempty_success_bag": true,
+      "eligible": false
+    },
+    {
+      "id": "h-conditional-demand-03",
+      "kind": "feature",
+      "public": false,
+      "has_expected_cardinality": false,
+      "has_nonempty_success_bag": true,
+      "eligible": false
+    },
+    {
+      "id": "h-conditional-demand-04",
+      "kind": "feature",
+      "public": false,
+      "has_expected_cardinality": true,
+      "has_nonempty_success_bag": true,
+      "eligible": true
+    },
+    {
+      "id": "h-conditional-demand-05",
+      "kind": "feature",
+      "public": false,
+      "has_expected_cardinality": false,
+      "has_nonempty_success_bag": true,
+      "eligible": false
+    },
+    {
+      "id": "h-conditional-demand-06",
+      "kind": "feature",
+      "public": false,
+      "has_expected_cardinality": true,
+      "has_nonempty_success_bag": true,
+      "eligible": true
+    },
+    {
+      "id": "h-conditional-demand-07",
+      "kind": "feature",
+      "public": false,
+      "has_expected_cardinality": false,
+      "has_nonempty_success_bag": true,
+      "eligible": false
+    },
+    {
+      "id": "h-conditional-demand-08",
+      "kind": "feature",
+      "public": false,
+      "has_expected_cardinality": false,
+      "has_nonempty_success_bag": true,
+      "eligible": false
+    },
+    {
+      "id": "h-conditional-demand-09",
+      "kind": "feature",
+      "public": false,
+      "has_expected_cardinality": true,
+      "has_nonempty_success_bag": true,
+      "eligible": true
+    },
+    {
+      "id": "h-where-projection-00",
+      "kind": "feature",
+      "public": false,
+      "has_expected_cardinality": true,
+      "has_nonempty_success_bag": true,
+      "eligible": true
+    },
+    {
+      "id": "h-where-projection-01",
+      "kind": "feature",
+      "public": false,
+      "has_expected_cardinality": true,
+      "has_nonempty_success_bag": false,
+      "eligible": false
+    },
+    {
+      "id": "h-where-projection-02",
+      "kind": "feature",
+      "public": false,
+      "has_expected_cardinality": true,
+      "has_nonempty_success_bag": true,
+      "eligible": true
+    },
+    {
+      "id": "h-where-projection-03",
+      "kind": "feature",
+      "public": false,
+      "has_expected_cardinality": false,
+      "has_nonempty_success_bag": true,
+      "eligible": false
+    },
+    {
+      "id": "h-where-projection-04",
+      "kind": "feature",
+      "public": false,
+      "has_expected_cardinality": true,
+      "has_nonempty_success_bag": false,
+      "eligible": false
+    },
+    {
+      "id": "h-where-projection-05",
+      "kind": "feature",
+      "public": false,
+      "has_expected_cardinality": true,
+      "has_nonempty_success_bag": true,
+      "eligible": true
+    },
+    {
+      "id": "h-where-projection-06",
+      "kind": "feature",
+      "public": false,
+      "has_expected_cardinality": true,
+      "has_nonempty_success_bag": true,
+      "eligible": true
+    },
+    {
+      "id": "h-where-projection-07",
+      "kind": "feature",
+      "public": false,
+      "has_expected_cardinality": false,
+      "has_nonempty_success_bag": false,
+      "eligible": false
+    },
+    {
+      "id": "h-where-projection-08",
+      "kind": "feature",
+      "public": false,
+      "has_expected_cardinality": true,
+      "has_nonempty_success_bag": true,
+      "eligible": true
+    },
+    {
+      "id": "h-where-projection-09",
+      "kind": "feature",
+      "public": false,
+      "has_expected_cardinality": true,
+      "has_nonempty_success_bag": true,
+      "eligible": true
+    },
+    {
+      "id": "h-having-select-00",
+      "kind": "feature",
+      "public": false,
+      "has_expected_cardinality": true,
+      "has_nonempty_success_bag": true,
+      "eligible": true
+    },
+    {
+      "id": "h-having-select-01",
+      "kind": "feature",
+      "public": false,
+      "has_expected_cardinality": true,
+      "has_nonempty_success_bag": true,
+      "eligible": true
+    },
+    {
+      "id": "h-having-select-02",
+      "kind": "feature",
+      "public": false,
+      "has_expected_cardinality": true,
+      "has_nonempty_success_bag": true,
+      "eligible": true
+    },
+    {
+      "id": "h-having-select-03",
+      "kind": "feature",
+      "public": false,
+      "has_expected_cardinality": true,
+      "has_nonempty_success_bag": true,
+      "eligible": true
+    },
+    {
+      "id": "h-having-select-04",
+      "kind": "feature",
+      "public": false,
+      "has_expected_cardinality": true,
+      "has_nonempty_success_bag": true,
+      "eligible": true
+    },
+    {
+      "id": "h-having-select-05",
+      "kind": "feature",
+      "public": false,
+      "has_expected_cardinality": true,
+      "has_nonempty_success_bag": true,
+      "eligible": true
+    },
+    {
+      "id": "h-having-select-06",
+      "kind": "feature",
+      "public": false,
+      "has_expected_cardinality": true,
+      "has_nonempty_success_bag": true,
+      "eligible": true
+    },
+    {
+      "id": "h-having-select-07",
+      "kind": "feature",
+      "public": false,
+      "has_expected_cardinality": true,
+      "has_nonempty_success_bag": true,
+      "eligible": true
+    },
+    {
+      "id": "h-having-select-08",
+      "kind": "feature",
+      "public": false,
+      "has_expected_cardinality": true,
+      "has_nonempty_success_bag": true,
+      "eligible": true
+    },
+    {
+      "id": "h-having-select-09",
+      "kind": "feature",
+      "public": false,
+      "has_expected_cardinality": true,
+      "has_nonempty_success_bag": true,
+      "eligible": true
+    },
+    {
+      "id": "h-aggregate-empty-00",
+      "kind": "feature",
+      "public": false,
+      "has_expected_cardinality": false,
+      "has_nonempty_success_bag": false,
+      "eligible": false
+    },
+    {
+      "id": "h-aggregate-empty-01",
+      "kind": "feature",
+      "public": false,
+      "has_expected_cardinality": true,
+      "has_nonempty_success_bag": true,
+      "eligible": true
+    },
+    {
+      "id": "h-aggregate-empty-02",
+      "kind": "feature",
+      "public": false,
+      "has_expected_cardinality": true,
+      "has_nonempty_success_bag": true,
+      "eligible": true
+    },
+    {
+      "id": "h-aggregate-empty-03",
+      "kind": "feature",
+      "public": false,
+      "has_expected_cardinality": false,
+      "has_nonempty_success_bag": false,
+      "eligible": false
+    },
+    {
+      "id": "h-aggregate-empty-04",
+      "kind": "feature",
+      "public": false,
+      "has_expected_cardinality": false,
+      "has_nonempty_success_bag": true,
+      "eligible": false
+    },
+    {
+      "id": "h-aggregate-empty-05",
+      "kind": "feature",
+      "public": false,
+      "has_expected_cardinality": true,
+      "has_nonempty_success_bag": true,
+      "eligible": true
+    },
+    {
+      "id": "h-aggregate-empty-06",
+      "kind": "feature",
+      "public": false,
+      "has_expected_cardinality": false,
+      "has_nonempty_success_bag": false,
+      "eligible": false
+    },
+    {
+      "id": "h-aggregate-empty-07",
+      "kind": "feature",
+      "public": false,
+      "has_expected_cardinality": false,
+      "has_nonempty_success_bag": true,
+      "eligible": false
+    },
+    {
+      "id": "h-aggregate-empty-08",
+      "kind": "feature",
+      "public": false,
+      "has_expected_cardinality": true,
+      "has_nonempty_success_bag": true,
+      "eligible": true
+    },
+    {
+      "id": "h-aggregate-empty-09",
+      "kind": "feature",
+      "public": false,
+      "has_expected_cardinality": false,
+      "has_nonempty_success_bag": false,
+      "eligible": false
+    },
+    {
+      "id": "h-join-phase-00",
+      "kind": "feature",
+      "public": false,
+      "has_expected_cardinality": true,
+      "has_nonempty_success_bag": true,
+      "eligible": true
+    },
+    {
+      "id": "h-join-phase-01",
+      "kind": "feature",
+      "public": false,
+      "has_expected_cardinality": false,
+      "has_nonempty_success_bag": true,
+      "eligible": false
+    },
+    {
+      "id": "h-join-phase-02",
+      "kind": "feature",
+      "public": false,
+      "has_expected_cardinality": true,
+      "has_nonempty_success_bag": false,
+      "eligible": false
+    },
+    {
+      "id": "h-join-phase-03",
+      "kind": "feature",
+      "public": false,
+      "has_expected_cardinality": true,
+      "has_nonempty_success_bag": true,
+      "eligible": true
+    },
+    {
+      "id": "h-join-phase-04",
+      "kind": "feature",
+      "public": false,
+      "has_expected_cardinality": true,
+      "has_nonempty_success_bag": true,
+      "eligible": true
+    },
+    {
+      "id": "h-join-phase-05",
+      "kind": "feature",
+      "public": false,
+      "has_expected_cardinality": true,
+      "has_nonempty_success_bag": false,
+      "eligible": false
+    },
+    {
+      "id": "h-join-phase-06",
+      "kind": "feature",
+      "public": false,
+      "has_expected_cardinality": true,
+      "has_nonempty_success_bag": true,
+      "eligible": true
+    },
+    {
+      "id": "h-join-phase-07",
+      "kind": "feature",
+      "public": false,
+      "has_expected_cardinality": false,
+      "has_nonempty_success_bag": true,
+      "eligible": false
+    },
+    {
+      "id": "h-join-phase-08",
+      "kind": "feature",
+      "public": false,
+      "has_expected_cardinality": true,
+      "has_nonempty_success_bag": false,
+      "eligible": false
+    },
+    {
+      "id": "h-join-phase-09",
+      "kind": "feature",
+      "public": false,
+      "has_expected_cardinality": true,
+      "has_nonempty_success_bag": true,
+      "eligible": true
+    },
+    {
+      "id": "h-exists-demand-00",
+      "kind": "feature",
+      "public": false,
+      "has_expected_cardinality": true,
+      "has_nonempty_success_bag": true,
+      "eligible": true
+    },
+    {
+      "id": "h-exists-demand-01",
+      "kind": "feature",
+      "public": false,
+      "has_expected_cardinality": true,
+      "has_nonempty_success_bag": true,
+      "eligible": true
+    },
+    {
+      "id": "h-exists-demand-02",
+      "kind": "feature",
+      "public": false,
+      "has_expected_cardinality": true,
+      "has_nonempty_success_bag": true,
+      "eligible": true
+    },
+    {
+      "id": "h-exists-demand-03",
+      "kind": "feature",
+      "public": false,
+      "has_expected_cardinality": false,
+      "has_nonempty_success_bag": true,
+      "eligible": false
+    },
+    {
+      "id": "h-exists-demand-04",
+      "kind": "feature",
+      "public": false,
+      "has_expected_cardinality": true,
+      "has_nonempty_success_bag": true,
+      "eligible": true
+    },
+    {
+      "id": "h-exists-demand-05",
+      "kind": "feature",
+      "public": false,
+      "has_expected_cardinality": true,
+      "has_nonempty_success_bag": true,
+      "eligible": true
+    },
+    {
+      "id": "h-exists-demand-06",
+      "kind": "feature",
+      "public": false,
+      "has_expected_cardinality": true,
+      "has_nonempty_success_bag": true,
+      "eligible": true
+    },
+    {
+      "id": "h-exists-demand-07",
+      "kind": "feature",
+      "public": false,
+      "has_expected_cardinality": true,
+      "has_nonempty_success_bag": true,
+      "eligible": true
+    },
+    {
+      "id": "h-exists-demand-08",
+      "kind": "feature",
+      "public": false,
+      "has_expected_cardinality": true,
+      "has_nonempty_success_bag": true,
+      "eligible": true
+    },
+    {
+      "id": "h-exists-demand-09",
+      "kind": "feature",
+      "public": false,
+      "has_expected_cardinality": true,
+      "has_nonempty_success_bag": true,
+      "eligible": true
+    },
+    {
+      "id": "h-membership-nesting-00",
+      "kind": "feature",
+      "public": false,
+      "has_expected_cardinality": false,
+      "has_nonempty_success_bag": true,
+      "eligible": false
+    },
+    {
+      "id": "h-membership-nesting-01",
+      "kind": "feature",
+      "public": false,
+      "has_expected_cardinality": false,
+      "has_nonempty_success_bag": true,
+      "eligible": false
+    },
+    {
+      "id": "h-membership-nesting-02",
+      "kind": "feature",
+      "public": false,
+      "has_expected_cardinality": false,
+      "has_nonempty_success_bag": true,
+      "eligible": false
+    },
+    {
+      "id": "h-membership-nesting-03",
+      "kind": "feature",
+      "public": false,
+      "has_expected_cardinality": false,
+      "has_nonempty_success_bag": true,
+      "eligible": false
+    },
+    {
+      "id": "h-membership-nesting-04",
+      "kind": "feature",
+      "public": false,
+      "has_expected_cardinality": false,
+      "has_nonempty_success_bag": true,
+      "eligible": false
+    },
+    {
+      "id": "h-membership-nesting-05",
+      "kind": "feature",
+      "public": false,
+      "has_expected_cardinality": false,
+      "has_nonempty_success_bag": true,
+      "eligible": false
+    },
+    {
+      "id": "h-membership-nesting-06",
+      "kind": "feature",
+      "public": false,
+      "has_expected_cardinality": false,
+      "has_nonempty_success_bag": true,
+      "eligible": false
+    },
+    {
+      "id": "h-membership-nesting-07",
+      "kind": "feature",
+      "public": false,
+      "has_expected_cardinality": false,
+      "has_nonempty_success_bag": true,
+      "eligible": false
+    },
+    {
+      "id": "h-membership-nesting-08",
+      "kind": "feature",
+      "public": false,
+      "has_expected_cardinality": false,
+      "has_nonempty_success_bag": true,
+      "eligible": false
+    },
+    {
+      "id": "h-membership-nesting-09",
+      "kind": "feature",
+      "public": false,
+      "has_expected_cardinality": false,
+      "has_nonempty_success_bag": true,
+      "eligible": false
+    },
+    {
+      "id": "r-r-legacy-00",
+      "kind": "regression",
+      "public": false,
+      "has_expected_cardinality": false,
+      "has_nonempty_success_bag": true,
+      "eligible": false
+    },
+    {
+      "id": "r-r-legacy-01",
+      "kind": "regression",
+      "public": false,
+      "has_expected_cardinality": false,
+      "has_nonempty_success_bag": true,
+      "eligible": false
+    },
+    {
+      "id": "r-r-legacy-02",
+      "kind": "regression",
+      "public": false,
+      "has_expected_cardinality": false,
+      "has_nonempty_success_bag": true,
+      "eligible": false
+    },
+    {
+      "id": "r-r-legacy-03",
+      "kind": "regression",
+      "public": false,
+      "has_expected_cardinality": false,
+      "has_nonempty_success_bag": true,
+      "eligible": false
+    },
+    {
+      "id": "r-r-legacy-04",
+      "kind": "regression",
+      "public": false,
+      "has_expected_cardinality": false,
+      "has_nonempty_success_bag": true,
+      "eligible": false
+    },
+    {
+      "id": "r-r-legacy-05",
+      "kind": "regression",
+      "public": false,
+      "has_expected_cardinality": false,
+      "has_nonempty_success_bag": true,
+      "eligible": false
+    },
+    {
+      "id": "r-r-legacy-06",
+      "kind": "regression",
+      "public": false,
+      "has_expected_cardinality": false,
+      "has_nonempty_success_bag": true,
+      "eligible": false
+    },
+    {
+      "id": "r-r-legacy-07",
+      "kind": "regression",
+      "public": false,
+      "has_expected_cardinality": false,
+      "has_nonempty_success_bag": true,
+      "eligible": false
+    },
+    {
+      "id": "r-h-domain-bags-00",
+      "kind": "regression",
+      "public": false,
+      "has_expected_cardinality": false,
+      "has_nonempty_success_bag": true,
+      "eligible": false
+    },
+    {
+      "id": "r-h-empty-groups-00",
+      "kind": "regression",
+      "public": false,
+      "has_expected_cardinality": false,
+      "has_nonempty_success_bag": true,
+      "eligible": false
+    },
+    {
+      "id": "r-h-nullable-membership-00",
+      "kind": "regression",
+      "public": false,
+      "has_expected_cardinality": false,
+      "has_nonempty_success_bag": true,
+      "eligible": false
+    },
+    {
+      "id": "r-h-join-predicates-00",
+      "kind": "regression",
+      "public": false,
+      "has_expected_cardinality": false,
+      "has_nonempty_success_bag": true,
+      "eligible": false
+    },
+    {
+      "id": "r-h-nested-shadowing-00",
+      "kind": "regression",
+      "public": false,
+      "has_expected_cardinality": false,
+      "has_nonempty_success_bag": true,
+      "eligible": false
+    },
+    {
+      "id": "r-h-aggregate-arguments-00",
+      "kind": "regression",
+      "public": false,
+      "has_expected_cardinality": false,
+      "has_nonempty_success_bag": true,
+      "eligible": false
+    },
+    {
+      "id": "r-h-grouped-correlation-00",
+      "kind": "regression",
+      "public": false,
+      "has_expected_cardinality": false,
+      "has_nonempty_success_bag": true,
+      "eligible": false
+    },
+    {
+      "id": "r-h-union-distinct-00",
+      "kind": "regression",
+      "public": false,
+      "has_expected_cardinality": false,
+      "has_nonempty_success_bag": true,
+      "eligible": false
+    },
+    {
+      "id": "p-scalar-multiplicity",
+      "kind": "feature",
+      "public": true,
+      "has_expected_cardinality": true,
+      "has_nonempty_success_bag": true,
+      "eligible": true
+    },
+    {
+      "id": "p-conditional-demand",
+      "kind": "feature",
+      "public": true,
+      "has_expected_cardinality": false,
+      "has_nonempty_success_bag": true,
+      "eligible": false
+    },
+    {
+      "id": "p-where-projection",
+      "kind": "feature",
+      "public": true,
+      "has_expected_cardinality": true,
+      "has_nonempty_success_bag": true,
+      "eligible": true
+    },
+    {
+      "id": "p-having-select",
+      "kind": "feature",
+      "public": true,
+      "has_expected_cardinality": true,
+      "has_nonempty_success_bag": true,
+      "eligible": true
+    },
+    {
+      "id": "p-aggregate-empty",
+      "kind": "feature",
+      "public": true,
+      "has_expected_cardinality": true,
+      "has_nonempty_success_bag": true,
+      "eligible": true
+    },
+    {
+      "id": "p-join-phase",
+      "kind": "feature",
+      "public": true,
+      "has_expected_cardinality": true,
+      "has_nonempty_success_bag": false,
+      "eligible": false
+    },
+    {
+      "id": "p-exists-demand",
+      "kind": "feature",
+      "public": true,
+      "has_expected_cardinality": true,
+      "has_nonempty_success_bag": true,
+      "eligible": true
+    },
+    {
+      "id": "p-membership-nesting",
+      "kind": "feature",
+      "public": true,
+      "has_expected_cardinality": false,
+      "has_nonempty_success_bag": true,
+      "eligible": false
+    }
+  ]
+}

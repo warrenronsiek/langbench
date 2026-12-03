@@ -1,0 +1,218 @@
+{
+  "passed": true,
+  "verified_at": "2026-11-26T01:48:07.472377+00:00",
+  "controller_finished_at": "2026-11-26T01:46:42.162095+00:00",
+  "scheduling_finished_at": "2026-11-26T01:46:42.293538+00:00",
+  "scheduled": 6000,
+  "recorded": 6000,
+  "graded": 6000,
+  "archived_local_markers": 6000,
+  "distinct_actual_attempt_ids": 6000,
+  "verified_submission_bindings": 6000,
+  "pending": 0,
+  "partial_attempts": [],
+  "errors": [],
+  "spend_stop": null,
+  "all_invocations_closed": true,
+  "key_usage_delta_usd": "13.305675111",
+  "statuses": {
+    "completed": 5817,
+    "budget_exhausted": 174,
+    "truncated": 9
+  },
+  "arms": {
+    "cs-existing-raw-openrouter": {
+      "scheduled": 1200,
+      "recorded": 1200,
+      "graded": 1200,
+      "archived_local_markers": 1200,
+      "statuses": {
+        "completed": 1171,
+        "budget_exhausted": 28,
+        "truncated": 1
+      }
+    },
+    "cs-existing-raw-haiku": {
+      "scheduled": 300,
+      "recorded": 300,
+      "graded": 300,
+      "archived_local_markers": 300,
+      "statuses": {
+        "completed": 299,
+        "budget_exhausted": 1
+      }
+    },
+    "cs-existing-checked-openrouter": {
+      "scheduled": 1200,
+      "recorded": 1200,
+      "graded": 1200,
+      "archived_local_markers": 1200,
+      "statuses": {
+        "completed": 1098,
+        "budget_exhausted": 96,
+        "truncated": 6
+      }
+    },
+    "cs-existing-checked-haiku": {
+      "scheduled": 300,
+      "recorded": 300,
+      "graded": 300,
+      "archived_local_markers": 300,
+      "statuses": {
+        "completed": 300
+      }
+    },
+    "no-implementation-raw-openrouter": {
+      "scheduled": 1200,
+      "recorded": 1200,
+      "graded": 1200,
+      "archived_local_markers": 1200,
+      "statuses": {
+        "completed": 1196,
+        "budget_exhausted": 3,
+        "truncated": 1
+      }
+    },
+    "no-implementation-raw-haiku": {
+      "scheduled": 300,
+      "recorded": 300,
+      "graded": 300,
+      "archived_local_markers": 300,
+      "statuses": {
+        "completed": 295,
+        "budget_exhausted": 5
+      }
+    },
+    "no-implementation-checked-openrouter": {
+      "scheduled": 1200,
+      "recorded": 1200,
+      "graded": 1200,
+      "archived_local_markers": 1200,
+      "statuses": {
+        "completed": 1164,
+        "budget_exhausted": 35,
+        "truncated": 1
+      }
+    },
+    "no-implementation-checked-haiku": {
+      "scheduled": 300,
+      "recorded": 300,
+      "graded": 300,
+      "archived_local_markers": 300,
+      "statuses": {
+        "completed": 294,
+        "budget_exhausted": 6
+      }
+    }
+  },
+  "result_binding_digest_format": "SHA256 of compact JSON sorted tuples [arm,id,result_sha256,submission_sha256,nexus_record_sha256]",
+  "result_bindings_sha256": "87d572f0fa714e51e0fbc3bcaed0f0458cb5077ef2dab444e3b71a7d02693e0f",
+  "input_bindings": [
+    {
+      "path": "/Users/warrenronsiek/Projects/langbench/results/source-control-v1/DRIVER-CLOSED.json",
+      "sha256": "b6cb9dbdbeba85dce421adef621eab836cffba7c1b14792874f7c59b4ce951e5",
+      "bytes": 2647
+    },
+    {
+      "path": "/Users/warrenronsiek/Projects/langbench/results/source-control-v1/auxiliary-dependencies-005/verification.json",
+      "sha256": "6c5ce9a92c036dcbe123095968c2ce234b93612052e490f396173d6dad9c1463",
+      "bytes": 720
+    },
+    {
+      "path": "/Users/warrenronsiek/Projects/langbench/results/source-control-v1/controller-001-closed.json",
+      "sha256": "efeaf55ab7ef88b7ec46582b463db93abcea27f771b68826e450ab94bbb382be",
+      "bytes": 2290
+    },
+    {
+      "path": "/Users/warrenronsiek/Projects/langbench/results/source-control-v1/controller-001-start.json",
+      "sha256": "52fc5876f4da35ebca066c3627024389831c7073881add26f70919d3d21cf87f",
+      "bytes": 1129
+    },
+    {
+      "path": "/Users/warrenronsiek/Projects/langbench/results/source-control-v1/controller-002-closed.json",
+      "sha256": "5afa548da2489bd7d26bec8313d211b1aa33d4c10bfb94c1068b3f9c60f1b81e",
+      "bytes": 3007
+    },
+    {
+      "path": "/Users/warrenronsiek/Projects/langbench/results/source-control-v1/controller-002-start.json",
+      "sha256": "28f5be00d936dbae7520172262ff0c1d7b3d03dc0e92ea732ad77d7965158327",
+      "bytes": 510
+    },
+    {
+      "path": "/Users/warrenronsiek/Projects/langbench/results/source-control-v1/controller-003-closed.json",
+      "sha256": "a47e278936ea0b2144e0f456535b9983ced182a05b8dd4b9347bcea32988f93e",
+      "bytes": 2622
+    },
+    {
+      "path": "/Users/warrenronsiek/Projects/langbench/results/source-control-v1/controller-003-start.json",
+      "sha256": "edf4b9f1344521222b5e1cad2437a47c7dab5708c4bf9e1e588e7c70bdb3b4cb",
+      "bytes": 507
+    },
+    {
+      "path": "/Users/warrenronsiek/Projects/langbench/results/source-control-v1/controller-004-closed.json",
+      "sha256": "b6cb9dbdbeba85dce421adef621eab836cffba7c1b14792874f7c59b4ce951e5",
+      "bytes": 2647
+    },
+    {
+      "path": "/Users/warrenronsiek/Projects/langbench/results/source-control-v1/release.json",
+      "sha256": "9914ee055147e6b729696cc378f65902f5baf8e34aea739156ceae827967014f",
+      "bytes": 2693
+    },
+    {
+      "path": "/Users/warrenronsiek/Projects/langbench/results/source-control-v1/scheduling-amendment-001/prepared/admission.json",
+      "sha256": "27a8856aa4ba942b91a8c17a3420d9213b45c051b0b750b21a499e9e7e81c2f3",
+      "bytes": 349
+    },
+    {
+      "path": "/Users/warrenronsiek/Projects/langbench/results/source-control-v1/scheduling-amendment-001/prepared/operation.json",
+      "sha256": "bb1188e7fb87d1175f985ac536b3deea8f25a7ae63c856fbc072bb3f3b53120a",
+      "bytes": 102217
+    },
+    {
+      "path": "/Users/warrenronsiek/Projects/langbench/results/source-control-v1/scheduling-amendment-001/prepared/scheduling-closed.json",
+      "sha256": "6c8c8a29ba60bd63e656cbd1b87f89207b01454c8c614b5ff9f544fde5f89735",
+      "bytes": 473
+    },
+    {
+      "path": "/Users/warrenronsiek/Projects/langbench/results/source-control-v1/scheduling-amendment-001/prepared/selection.json",
+      "sha256": "e62a37c20918bf9a71633277e28b69694dc43e90230d27ecd3ba4adf49bf30a2",
+      "bytes": 80317
+    },
+    {
+      "path": "/Users/warrenronsiek/Projects/langbench/results/source-control-v1/study.json",
+      "sha256": "ce4e49e533804266ad69a10b5da99567ef7197c5ed241b0d078d6c19d429b5bf",
+      "bytes": 4596
+    },
+    {
+      "path": "/Users/warrenronsiek/Projects/langbench/scripts/source_control_route_run.py",
+      "sha256": "6e7380a293c42543754b1c62895b6c12e3560ef04465db3a4da61acc7d4a741b",
+      "bytes": 13371
+    },
+    {
+      "path": "/Users/warrenronsiek/Projects/langbench-source-control-v1.zrntzvj3/scripts/haiku_analysis.py",
+      "sha256": "1bc52ab94cd0bbfedd297fcf77d50e45ab09896f4d4d9bdde6b5390033c6b745",
+      "bytes": 42947
+    },
+    {
+      "path": "/Users/warrenronsiek/Projects/langbench-source-control-v1.zrntzvj3/scripts/source_control_analysis.py",
+      "sha256": "0ad71d40cc375c1817938412fb08b00fdc88d818224eaa804fdc210e3967c98f",
+      "bytes": 17276
+    },
+    {
+      "path": "/Users/warrenronsiek/Projects/langbench-source-control-v1.zrntzvj3/scripts/source_control_report.py",
+      "sha256": "21aaab57350d94342967a0279adb6ad8bd4e37ac6217759a70e716b0ecc047b8",
+      "bytes": 28584
+    },
+    {
+      "path": "/Users/warrenronsiek/Projects/langbench-source-control-v1.zrntzvj3/scripts/source_control_run.py",
+      "sha256": "67047916bd88ed42bbc3d82f5ed4eb904dc34118e6fdabf585d9e1276bd66008",
+      "bytes": 18187
+    },
+    {
+      "path": "/Users/warrenronsiek/Projects/langbench-source-control-v1.zrntzvj3/src/langbench/experiments/batch.py",
+      "sha256": "720fdf94b901e048a6867872dd008e9de4fbfeb9fcd5db9460ba4736a9d7b906",
+      "bytes": 7035
+    }
+  ],
+  "scope": "Read-only frozen-release, clean-closure, original-ID, local-result/submission and archive-marker verification. Fresh Nexus blob verification remains pending the independent final audit."
+}

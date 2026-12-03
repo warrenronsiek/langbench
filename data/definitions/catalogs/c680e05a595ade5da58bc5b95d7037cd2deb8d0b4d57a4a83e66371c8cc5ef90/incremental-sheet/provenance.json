@@ -1,0 +1,12 @@
+{
+  "origin": "fresh synthetic source-defined maintenance excerpt before v3 calls",
+  "seed": 20261103,
+  "authoring": "author_sheet.py and self-contained native.py; generated programs run only in Docker",
+  "legacy_obligations": "Supplied source and API.md; regression cases use only unchanged legacy operations.",
+  "new_obligations": "contract.md atomic guarded patch; coupled legacy-error/cache/version interactions",
+  "oracle_independence": "Immutable definition tuples, recursive graph path cycle search and recursive RPN evaluation with dictionary cache, versus flat-array iterative readiness scheduling and bitset cache invalidation.",
+  "input_bound": "Every envelope publicly bounded to payload<=115, kind0..255, every payload integer -1000..1000; recognized layouts exact with stricter field bounds. At most60 envelopes plus header: <7500 integer tokens, <50000 bytes; C parser32768 tokens/131072 bytes.",
+  "storage_bound": "6cells*16terms=96; formula stack<=15 operands; native stack32; <=6 dependency bits.",
+  "output_bound": "At most60 legacy cache snapshots*26 tokens plus full final definitions<140 tokens and other receipts; <10000 numeric output tokens, <131072 bytes per line. Retained whole hidden/public stream is separately checked under131072 sandbox capture.",
+  "limitations": "Finite authored cases and known faults, common authoring/native emission; no exhaustive equivalence or universal language claim."
+}

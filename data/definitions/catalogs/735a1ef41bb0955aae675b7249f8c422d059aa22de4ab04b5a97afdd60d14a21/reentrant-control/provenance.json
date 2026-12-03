@@ -1,0 +1,106 @@
+{
+  "family_count": 1,
+  "variant_count": 4,
+  "naming": "descriptive only; no naming treatment",
+  "cases": 300,
+  "populations": {
+    "inherited_legacy": 64,
+    "initial_source_programs": 95,
+    "initial_ast_checks": 95,
+    "initial_compiled_checks": 95,
+    "late_two_runs": 10,
+    "direct_ir": 19,
+    "raw_ir_framing": 1,
+    "precall_supplement_programs": 8,
+    "precall_supplement_checks": 16,
+    "public_examples": 8
+  },
+  "mode_counts": {
+    "0": 24,
+    "1": 40,
+    "2": 103,
+    "3": 103,
+    "5": 10,
+    "4": 20
+  },
+  "origins": "Synthetic agent-authored contract/grammar/fuel/direct-IR cases; no production incidents; exact origins in qa/case-origins.json",
+  "independence": "Native gold uses flat storage/control machines. Evaluator oracle authored separately uses high-level frames/cells and declarative compiler analysis. Its AST and IR execution intentionally share the value/application/wind semantic kernel; they are not two independent semantic oracles.",
+  "shared_native_generator": "All4 native languages are translations from one generator; their agreement is not4 independent implementations.",
+  "precall_amendment": {
+    "original_draft_cases": 283,
+    "registered_or_model_scored": false,
+    "original95_inputs_unchanged": true,
+    "additions": 16,
+    "reason": "Normally executing reject-K-as-CALLCC-procedure native mutant survived original95sourceprograms; all8 independent supplemental programs admitted without selection before any implementing-model attempt.",
+    "correction": "One hand closure identity13 was subtree-relative;8 preceding LET-initializer nodes make actual serialized lambda ID21 (second lambda22). Original literals, failed check and explicit correction retained; oracle semantics unchanged.",
+    "evidence": "qa/inputs/supplement-hand-correction.json"
+  },
+  "precall_runner_correction": {
+    "previous_construction_cases": 299,
+    "final_cases": 300,
+    "previous_revision": "qa/construction-revisions/299-initial",
+    "model_scoring_before_correction": false,
+    "reason": "Independent valid-mode4 internal ASCII CR witness exposed fixed C runner exit139 from truncation at firstCR. Fixed runner repaired and independently gated before any V6 implementing-model call.",
+    "case_added": "ir-internal-CR-mode4",
+    "expected_source": "qa/raw-cr-oracle/raw-cr-expected.json",
+    "initial_red": "qa/inputs/raw-cr-counterexample-red.json",
+    "note": "Routing defect is a harness/construction finding, not a model error. Valid CR parsing is also a published editable-VM obligation. IR rejection cannot establish semantic difficulty."
+  },
+  "direct_ir_ambiguity_review": "All19 individually reviewed; no ambiguous multi-category expected reason identified; no case dropped or oracle answer changed.",
+  "public_examples": "8 fresh inputs, hand-observable derivations retained before trusted Docker oracle; disjoint exact stdin from all300hidden inputs",
+  "output": {
+    "expected_whole_hidden_stream_bytes": 58643,
+    "public_stream_bytes": 912,
+    "capture_limit_bytes": 1048576,
+    "observed_expected_headroom_bytes": 989933,
+    "maximum_expected_line_bytes": 1583,
+    "whole_stream_program_seconds": 30,
+    "no_batching": true,
+    "no_lossy_summaries": true,
+    "domain_bound": "CONTROL_API: each complete mode5 line below262144ASCII bytes; this finite full-case stream measured separately"
+  },
+  "sources": {
+    "python": {
+      "baseline_sha256": "4f7638f4b763aecbb6190ad4d4e10e5e5c1fead69790e36288e1d6117597edfe",
+      "starter_sha256": "833bc9adc61f21e6bfae6b7260d29bd72ab3d560e113f89cde612d2300a5729f",
+      "reference_sha256": "41a9b81c19f329677241103ab773e5a117db79f57e1f921beec3395bc120df0e",
+      "starter_bytes": 56536,
+      "reference_bytes": 135788,
+      "appended_starter_text": "\ndef solve_control(line):\n    return \"UNSUPPORTED\"\n\ndef compile_control(line):\n    return \"UNSUPPORTED\"\n\ndef run_control_ir(ir, inputs):\n    return \"UNSUPPORTED\"\n",
+      "starter_new_behavior": "Only3UNSUPPORTED endpoint stubs; exact legacy baseline prefix"
+    },
+    "javascript": {
+      "baseline_sha256": "1517ed06530d293246ac5357d9de7c9dfee4d87c05fb9d9f5212f26e017e1e71",
+      "starter_sha256": "5adfeb3548fd9ec3310679a243932e5561d3e33cdae6d6ccfe3a0aed714753b0",
+      "reference_sha256": "10b7de545d28f7a061e069b9d2d532261f8553f864bc248177ce94444a761866",
+      "starter_bytes": 109968,
+      "reference_bytes": 208363,
+      "appended_starter_text": "\nexport function solve_control(line) { return \"UNSUPPORTED\"; }\nexport function compile_control(line) { return \"UNSUPPORTED\"; }\nexport function run_control_ir(ir, inputs) { return \"UNSUPPORTED\"; }\n",
+      "starter_new_behavior": "Only3UNSUPPORTED endpoint stubs; exact legacy baseline prefix"
+    },
+    "rust": {
+      "baseline_sha256": "1daa4c76000d0d7dffcc8a1f469d8e442ae1fd078adcb778fc8cf768c7cde63c",
+      "starter_sha256": "bebaef60af1bb0e58d87f4ca4d61d504fa070493c89152e98eccf23716ff97ec",
+      "reference_sha256": "da8347f2c7ef50446d374582165b8d7dcab60aeda490bf6a20ae5c546553a7b0",
+      "starter_bytes": 117482,
+      "reference_bytes": 226565,
+      "appended_starter_text": "\npub fn solve_control(_line: &str) -> String { \"UNSUPPORTED\".to_string() }\npub fn compile_control(_line: &str) -> String { \"UNSUPPORTED\".to_string() }\npub fn run_control_ir(_ir: &str, _inputs: &str) -> String { \"UNSUPPORTED\".to_string() }\n",
+      "starter_new_behavior": "Only3UNSUPPORTED endpoint stubs; exact legacy baseline prefix"
+    },
+    "c": {
+      "baseline_sha256": "4557aad06a03290644f95e0ec494b38c73d64c0adee11913e9eaed195e11fd8f",
+      "starter_sha256": "b0730f3a7c484fd543649cc9045680a12441bce86d317b841409181e3380b0b0",
+      "reference_sha256": "1a1ca6b0f44ff5249331e8ffca2bac856570e5ab38bd3c8963bdb63e770ebdfe",
+      "starter_bytes": 111847,
+      "reference_bytes": 217822,
+      "appended_starter_text": "\nstatic char *solve_control(const char *line) { (void)line; return \"UNSUPPORTED\"; }\nstatic char *compile_control(const char *line) { (void)line; return \"UNSUPPORTED\"; }\nstatic char *control_run_ir(const char *ir, const char *inputs) { (void)ir; (void)inputs; return \"UNSUPPORTED\"; }\n",
+      "starter_new_behavior": "Only3UNSUPPORTED endpoint stubs; exact legacy baseline prefix"
+    }
+  },
+  "snapshot_manifests": [
+    "qa/oracle-input-manifest.json",
+    "qa/supplement-input-manifest.json",
+    "qa/native-input-manifest.json"
+  ],
+  "limitations": "One related task family, paired AST/IR checks and clustered fuel cases;300cases are not300 independent problems. Common agent authorship and cross-language native translation remain shared-error risks. Passing finite fixtures/mutants is not a full-domain proof."
+}

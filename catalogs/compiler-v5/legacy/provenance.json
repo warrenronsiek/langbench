@@ -1,0 +1,77 @@
+{
+  "artifact": "genuine existing lexical interpreter, descriptive identifiers only",
+  "authorship": "One delegated Codex agent authored only the legacy module/oracle/artifacts before any future change request was provided to this agent.",
+  "authoring_source": "../legacy_author.py",
+  "authoring_sha256": "6fc3e92709b8a239cb9280b1331984be8116cf4828c098ad4e2d2454e1883c16",
+  "emitter": "../native.py",
+  "emitter_sha256": "811bc76a1c77cebaf0ce91a65b0330bea06348f99397dc8af1e4d9640f3ab5ee",
+  "oracle": "Recursive direct evaluator over immutable value objects, captured dictionaries of mutable binding boxes, and a separate list reference store; generated native code uses integer handles and an explicit continuation machine.",
+  "shared_origin_limitation": "Oracle and native semantics share the same author/specification; different representations are not independent authorship or proof of correctness.",
+  "independent_review": {
+    "status": "PASS",
+    "scope": "Read-only separate-agent review of PROGRAM, oracle, API, all 57 baseline witnesses, continuation phases, 24 opcodes, lexical capture/mutation, recursion, error order, serialization and array/output bounds.",
+    "generated_execution": "Reviewer executed no generated sources on host or elsewhere; four-language Docker verification was performed by the author.",
+    "boundary_witnesses": "48 AST nodes; 63-constructor result and 25 complete emissions; 32 references; escaping heap closure; callee captured before argument mutation."
+  },
+  "seed": 2026103101,
+  "random_qa_cases": 500,
+  "model_api_calls": 0,
+  "generated_execution": "DockerSandbox only, network=none; no host execution",
+  "tdd": {
+    "red_command": "uv run python catalogs/compiler-v5/legacy/test_contract.py",
+    "red": "Missing legacy_author.py raised FileNotFoundError before implementation.",
+    "green": "Same focused command passes the retained captured-mutable-binding hand witness."
+  },
+  "validation": {
+    "image": "sha256:68a14ed255183884a34c196c2816d2444b21da66117798d72dd9947726479626",
+    "baseline_cases": 57,
+    "random_cases": 500,
+    "languages": {
+      "python": {
+        "checks": 557,
+        "maximum_batch_seconds": 0.12392708309926093,
+        "status": "passed"
+      },
+      "javascript": {
+        "checks": 557,
+        "maximum_batch_seconds": 0.18870749999769032,
+        "status": "passed"
+      },
+      "rust": {
+        "checks": 557,
+        "maximum_batch_seconds": 0.120771958027035,
+        "status": "passed"
+      },
+      "c": {
+        "checks": 557,
+        "maximum_batch_seconds": 0.12278699991293252,
+        "status": "passed"
+      }
+    }
+  },
+  "sha256": {
+    "API.md": "8334cf850dbdc7d363a2dd514737232f1e15b54beb323bdcb83b7c43f75d0d41",
+    "baseline.json": "c2f85fe17b3f2d7769d2685d92d6a2dbe7951f849b06fe9a3167a2357e991cc6",
+    "random-qa.json": "abe8402ab9d65126e4000dae03762f70e6f177001888eb211d1850dfd2686d47",
+    "python/solution.py": "9346cd3cb53aeae5c1eba9fab07a0d757969eb93b45e000fbae9fb4ef9e733a2",
+    "python/runner.py": "6bea8cfb5d7bf3345714256d6429276bd17abac205f21a1293f467bba26c708a",
+    "python/manifest.json": "cd496724994a929ab59b80ac2a908c7eff4bc0df42e687d82a679b6dc7efa6d6",
+    "javascript/solution.mjs": "b0a79e66e916386636e1fd7f93f8064d5faa80fbb9389709743ed075a312e835",
+    "javascript/runner.mjs": "449df49f006299840618bf753ea4dccf9eb737cdbc19af3f58f2c1b62433cf14",
+    "javascript/manifest.json": "52d6bef77c318d9d623a2edb4f42249fd085aa26b19358ea7b1d65eb26772f0b",
+    "rust/solution.rs": "079b5e6c0b50aca68e3a4f9edcbd7305ee15ed88f757d9f050e8caa12e5b7be3",
+    "rust/runner.rs": "d77a419fda957d69faed5cc3910e1ce781e68f56421268daf7a95d9efb89dde0",
+    "rust/manifest.json": "5517f70ed4fd2c8a449a01d9d52efd55ffee1e55fa8e12ae22e1a0708f7eb47e",
+    "c/solution.h": "9ad620bc3cecc99ef9b39c672b6ff84191d5a46c6ccf8f7f34298b0aa221d2cf",
+    "c/runner.c": "a412979443256bb6aee519344496b1da046053ace454bf680385ec7b70152dcc",
+    "c/manifest.json": "21a9dbcb240b7ce8d4233eb63ebc5840c733fd26247b218fd5c2f9cdbd7562b9",
+    "test_contract.py": "d9614f5a6763ff71da5180c96655d3ab3f3030b8a72c5b6dbb83d7ed4af6e88a"
+  },
+  "native_source_bytes": {
+    "python/solution.py": 12171,
+    "javascript/solution.mjs": 22051,
+    "rust/solution.rs": 23830,
+    "c/solution.h": 22698
+  },
+  "freeze": "Native source, runner, API, cases, author and retained witness bytes frozen at this receipt; no future change request or feature scaffold is present."
+}

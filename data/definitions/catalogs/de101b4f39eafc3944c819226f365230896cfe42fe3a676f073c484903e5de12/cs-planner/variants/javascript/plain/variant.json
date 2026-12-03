@@ -1,0 +1,9 @@
+{
+  "task": "cs-planner",
+  "language": "javascript",
+  "source": "solution.mjs",
+  "build": "node --check solution.mjs && node --check runner.mjs",
+  "run": "node runner.mjs",
+  "representation": "plain",
+  "structure": "explicit-control-flow"
+}

@@ -1,0 +1,799 @@
+{
+  "id": "transactional-kv",
+  "title": "Snapshot transaction store",
+  "cases": [
+    {
+      "id": "regression-000",
+      "kind": "regression",
+      "requirement": "preserved-prior-behavior",
+      "stdin": "1 0 0",
+      "stdout": "| 0"
+    },
+    {
+      "id": "regression-001",
+      "kind": "regression",
+      "requirement": "preserved-prior-behavior",
+      "stdin": "2 3 -3 4 0 0 0 1 1 0 3 0 0",
+      "stdout": "G -3 W NONE | -3 0"
+    },
+    {
+      "id": "regression-002",
+      "kind": "regression",
+      "requirement": "preserved-prior-behavior",
+      "stdin": "2 34 -5 -10 2 1 15 1 1 -9 0 1 -6 1 0 41 3 1 -49 1 0 -1 3 1 18 1 0 30 1 0 -44 2 1 11 1 1 13 4 1 -44 4 0 19 4 0 -12 3 0 34 4 1 13 4 1 49 0 0 -41 4 1 16 1 1 -26 3 0 27 2 0 43 3 0 47 0 0 26 4 1 -18 3 0 -28 7 0 -6 4 1 -18 1 1 49 7 0 46 7 0 -18 2 1 -32 0 0 20 1 1 -10",
+      "stdout": "B W G -9 W C W NONE W W B W R NONE NONE NONE NONE NONE G -44 NONE W NONE B C G -44 NONE NONE W NONE W W W B G -18 W | -18 49"
+    },
+    {
+      "id": "regression-003",
+      "kind": "regression",
+      "requirement": "preserved-prior-behavior",
+      "stdin": "1 26 13 0 0 45 4 0 22 4 0 19 1 0 -35 2 0 10 4 0 20 0 0 -42 4 0 -47 3 0 31 7 0 14 1 0 -11 3 0 -26 0 0 -36 0 0 -36 0 0 16 1 0 28 4 0 24 4 0 6 0 0 41 1 0 -4 0 0 -29 2 0 16 0 0 43 0 0 13 4 0 -15 4 0 21",
+      "stdout": "G 13 NONE NONE W B R G -35 NONE NONE W W NONE G -11 G -11 G -11 W NONE NONE G 28 W G -4 B G -4 G -4 R NONE | -4"
+    },
+    {
+      "id": "regression-004",
+      "kind": "regression",
+      "requirement": "preserved-prior-behavior",
+      "stdin": "3 9 11 5 16 4 2 13 1 2 35 3 0 -14 3 1 -30 0 0 -2 3 2 39 7 1 13 7 1 31 1 0 11",
+      "stdout": "NONE W NONE NONE G 11 NONE W W W | 11 31 35"
+    },
+    {
+      "id": "regression-005",
+      "kind": "regression",
+      "requirement": "preserved-prior-behavior",
+      "stdin": "2 3 2 -19 4 1 -18 2 0 32 1 1 -9",
+      "stdout": "NONE B W | 2 -19"
+    },
+    {
+      "id": "regression-006",
+      "kind": "regression",
+      "requirement": "preserved-prior-behavior",
+      "stdin": "4 20 9 -6 8 14 2 2 -16 1 2 -28 1 0 19 1 3 35 3 1 -35 3 3 36 4 1 31 4 0 17 3 2 -9 2 3 45 4 2 -49 3 0 1 2 0 -47 3 2 -12 1 1 30 1 3 41 3 3 -21 7 1 17 7 3 44 7 2 8",
+      "stdout": "B W W W C NONE NONE NONE NONE B R NONE B C W W NONE W W W | 19 17 8 44"
+    },
+    {
+      "id": "regression-007",
+      "kind": "regression",
+      "requirement": "preserved-prior-behavior",
+      "stdin": "3 13 3 18 19 4 1 -26 1 0 7 4 0 -17 4 2 -50 4 2 -40 4 1 49 3 1 10 1 2 34 3 1 -31 2 2 5 1 0 33 3 1 -13 4 2 12",
+      "stdout": "NONE W NONE NONE NONE NONE NONE W NONE B W C NONE | 33 18 34"
+    },
+    {
+      "id": "regression-008",
+      "kind": "regression",
+      "requirement": "preserved-prior-behavior",
+      "stdin": "4 20 -13 -19 3 2 4 3 41 7 0 5 3 3 4 0 3 -4 2 2 45 0 2 35 1 1 -44 1 2 -34 3 2 -45 2 0 38 3 3 -48 0 0 11 7 2 -19 4 3 5 7 2 -39 0 2 11 0 2 28 3 3 28 4 2 -46 2 0 -3",
+      "stdout": "NONE W NONE G 2 B G 3 W W C B C G 5 W NONE W G -39 G -39 NONE NONE B | 5 -44 -39 2"
+    },
+    {
+      "id": "regression-009",
+      "kind": "regression",
+      "requirement": "preserved-prior-behavior",
+      "stdin": "2 11 -6 15 2 1 2 0 1 -44 1 1 -3 3 1 50 4 0 20 7 0 49 2 1 48 4 1 -29 3 1 -37 1 0 -26 0 0 41",
+      "stdout": "B G 15 W C NONE W B R NONE W G -26 | -26 -3"
+    },
+    {
+      "id": "regression-010",
+      "kind": "regression",
+      "requirement": "preserved-prior-behavior",
+      "stdin": "2 27 -16 -1 0 1 44 7 0 -38 7 0 14 0 0 31 3 1 -7 0 0 -29 4 1 25 7 1 42 7 1 -47 4 0 41 7 0 12 2 0 34 0 1 -13 4 1 49 4 0 -32 4 0 -9 0 0 -49 2 1 44 1 0 -29 0 1 -44 0 0 35 1 0 14 4 0 -34 3 1 50 1 0 -40 3 0 39 2 1 2",
+      "stdout": "G -1 W W G 14 NONE G 14 NONE W W NONE W B G -47 R NONE NONE G 12 B W G -47 G -29 W R NONE W NONE B | -40 -47"
+    },
+    {
+      "id": "regression-011",
+      "kind": "regression",
+      "requirement": "preserved-prior-behavior",
+      "stdin": "4 33 -1 -18 4 -11 7 3 -29 4 0 8 7 3 -38 1 0 34 0 3 36 7 0 -44 1 3 32 4 2 -48 2 1 28 3 2 38 3 3 -6 4 1 -36 2 2 -45 3 3 38 4 2 45 7 3 -10 0 1 26 4 2 39 4 0 35 7 1 -42 4 3 2 0 1 -45 1 0 -24 1 0 -40 1 3 4 0 0 9 1 0 -1 2 2 -21 4 3 -31 7 3 -13 7 1 -15 2 1 -32 0 1 13",
+      "stdout": "W NONE W W G -38 W W NONE B C NONE NONE B C NONE W G -18 NONE NONE W NONE G -42 W W W G -40 W B R W W B G -15 | -1 -15 4 -13"
+    },
+    {
+      "id": "regression-012",
+      "kind": "regression",
+      "requirement": "preserved-prior-behavior",
+      "stdin": "6 13 -7 -13 -10 12 13 -1 1 5 30 2 5 -40 0 5 -30 4 3 47 4 3 22 7 2 5 4 1 3 3 4 4 3 1 -11 1 5 -44 7 5 -33 0 5 -35 7 2 35",
+      "stdout": "W B G 30 R NONE W NONE NONE NONE W W G -33 W | -7 -13 35 12 13 -33"
+    },
+    {
+      "id": "regression-013",
+      "kind": "regression",
+      "requirement": "preserved-prior-behavior",
+      "stdin": "5 28 20 -15 11 2 9 1 1 32 1 0 8 4 0 -36 0 2 1 2 0 18 1 4 -16 4 3 21 3 1 26 0 2 7 1 4 -48 0 0 10 4 1 -48 1 2 -40 4 3 -8 1 4 -16 0 0 -50 7 3 2 4 1 -30 7 4 25 1 4 -47 3 2 -12 1 3 -29 0 3 10 3 1 -18 7 4 40 3 0 39 7 1 19 1 0 -45",
+      "stdout": "W W NONE G 11 B W R NONE G 11 W G 8 NONE W NONE W G 8 W NONE W W NONE W G -29 NONE W NONE W W | -45 19 -40 -29 40"
+    },
+    {
+      "id": "regression-014",
+      "kind": "regression",
+      "requirement": "preserved-prior-behavior",
+      "stdin": "1 14 3 3 0 2 0 0 2 4 0 34 1 0 -1 4 0 -4 4 0 -42 2 0 -37 3 0 37 1 0 -23 1 0 42 3 0 7 7 0 -5 0 0 -22 4 0 -43",
+      "stdout": "NONE G 3 NONE W NONE NONE B C W W NONE W G -5 NONE | -5"
+    },
+    {
+      "id": "regression-015",
+      "kind": "regression",
+      "requirement": "preserved-prior-behavior",
+      "stdin": "6 1 20 14 -5 4 -18 0 2 3 1",
+      "stdout": "B | 20 14 -5 4 -18 0"
+    },
+    {
+      "id": "regression-016",
+      "kind": "regression",
+      "requirement": "preserved-prior-behavior",
+      "stdin": "2 29 17 -15 2 1 -3 0 1 -5 3 0 12 4 0 -16 2 1 -2 1 0 -26 4 1 50 7 1 17 0 0 35 4 0 10 3 1 47 2 0 28 3 1 12 7 1 12 1 0 -14 3 1 -27 3 1 13 1 1 -13 0 0 -2 2 0 6 4 1 -2 0 0 42 4 1 -38 1 1 47 7 1 28 3 1 14 4 0 30 2 1 28 4 0 -33",
+      "stdout": "B G -15 C NONE B W R W G 17 NONE NONE B C W W NONE NONE W G -14 B R G -14 NONE W W NONE NONE B R | -14 28"
+    },
+    {
+      "id": "regression-017",
+      "kind": "regression",
+      "requirement": "preserved-prior-behavior",
+      "stdin": "5 9 5 3 14 11 7 3 3 -45 3 4 -14 0 4 -22 2 2 -43 3 1 -30 0 3 -50 3 1 0 7 0 -4 1 1 -28",
+      "stdout": "NONE NONE G 7 B C G 11 NONE W W | -4 -28 14 11 7"
+    },
+    {
+      "id": "regression-018",
+      "kind": "regression",
+      "requirement": "preserved-prior-behavior",
+      "stdin": "3 26 3 -14 4 7 0 -39 2 0 30 3 0 4 3 1 -23 1 2 -45 3 0 -6 7 2 39 3 1 45 1 2 30 7 0 -29 0 2 20 4 2 -27 2 2 29 1 1 8 0 2 -30 0 1 26 3 1 -16 0 2 -42 4 2 45 3 2 35 1 1 32 0 0 4 0 1 24 2 2 -11 3 0 46 7 0 3",
+      "stdout": "W B C NONE W NONE W NONE W W G 30 NONE B W G 30 G 8 C G 30 NONE NONE W G -29 G 32 B C W | 3 32 30"
+    },
+    {
+      "id": "regression-019",
+      "kind": "regression",
+      "requirement": "preserved-prior-behavior",
+      "stdin": "6 22 -19 -18 15 5 16 -12 4 1 48 3 2 4 4 4 30 1 1 41 4 5 4 1 0 5 0 4 -31 1 1 -9 2 1 18 4 2 -48 2 0 -32 3 3 42 3 1 13 0 1 -9 3 5 46 0 1 24 1 4 6 1 1 -20 4 3 -38 4 5 44 4 0 16 1 5 23",
+      "stdout": "NONE NONE NONE W NONE W G 16 W B R B C NONE G -9 NONE G -9 W W NONE NONE NONE W | 5 -20 15 5 6 23"
+    },
+    {
+      "id": "feature-000",
+      "kind": "feature",
+      "requirement": "transactional-kv",
+      "stdin": "2 7 0 0 2 0 0 1 0 4 2 0 0 1 1 8 3 0 0 0 1 0 3 0 0",
+      "stdout": "B W B W C G 8 C | 4 8"
+    },
+    {
+      "id": "feature-001",
+      "kind": "feature",
+      "requirement": "transactional-kv",
+      "stdin": "2 5 2 3 2 0 0 0 0 0 7 0 9 1 1 7 3 0 0",
+      "stdout": "B G 2 W W CONFLICT | 9 3"
+    },
+    {
+      "id": "feature-002",
+      "kind": "feature",
+      "requirement": "transactional-kv",
+      "stdin": "2 7 1 2 2 0 0 5 0 0 0 0 0 7 0 8 6 0 0 1 1 9 3 0 0",
+      "stdout": "B S G 1 W R W C | 8 9"
+    },
+    {
+      "id": "feature-003",
+      "kind": "feature",
+      "requirement": "transactional-kv",
+      "stdin": "1 7 0 2 0 0 5 0 0 1 0 5 5 1 0 6 0 0 6 1 0 3 0 0",
+      "stdout": "B S W S R MISS C | 0"
+    },
+    {
+      "id": "feature-004",
+      "kind": "feature",
+      "requirement": "transactional-kv",
+      "stdin": "2 4 1 2 2 0 0 1 0 6 7 1 8 3 0 0",
+      "stdout": "B W W C | 6 8"
+    },
+    {
+      "id": "feature-005",
+      "kind": "feature",
+      "requirement": "transactional-kv",
+      "stdin": "1 11 0 2 0 0 2 0 0 2 0 0 2 0 0 2 0 0 1 0 8 3 0 0 3 0 0 3 0 0 3 0 0 3 0 0",
+      "stdout": "B B B B LIMIT W C C C C NONE | 8"
+    },
+    {
+      "id": "feature-006",
+      "kind": "feature",
+      "requirement": "transactional-kv",
+      "stdin": "1 7 0 2 0 0 5 0 0 2 0 0 1 0 4 3 0 0 6 0 0 3 0 0",
+      "stdout": "B S B W C R C | 0"
+    },
+    {
+      "id": "feature-007",
+      "kind": "feature",
+      "requirement": "transactional-kv",
+      "stdin": "6 80 0 1 2 3 4 5 0 0 -25 1 1 -24 2 2 -23 3 3 -22 4 0 -21 5 1 -20 6 2 -19 7 3 -18 0 0 -17 1 1 -16 2 2 -15 3 3 -14 4 0 -13 5 1 -12 6 2 -11 7 3 -10 0 0 -9 1 1 -8 2 2 -7 3 3 -6 4 0 -5 5 1 -4 6 2 -3 7 3 -2 0 0 -1 1 1 0 2 2 1 3 3 2 4 0 3 5 1 4 6 2 5 7 3 6 0 0 7 1 1 8 2 2 9 3 3 10 4 0 11 5 1 12 6 2 13 7 3 14 0 0 15 1 1 16 2 2 17 3 3 18 4 0 19 5 1 20 6 2 21 7 3 22 0 0 23 1 1 24 2 2 25 3 3 -25 4 0 -24 5 1 -23 6 2 -22 7 3 -21 0 0 -20 1 1 -19 2 2 -18 3 3 -17 4 0 -16 5 1 -15 6 2 -14 7 3 -13 0 0 -12 1 1 -11 2 2 -10 3 3 -9 4 0 -8 5 1 -7 6 2 -6 7 3 -5 0 0 -4 1 1 -3 2 2 -2 3 3 -1 4 0 0 5 1 1 6 2 2 7 3 3",
+      "stdout": "G 0 W B C NONE NONE NONE W G 0 W B C NONE NONE NONE W G 0 W B C NONE NONE NONE W G 0 W B C NONE NONE NONE W G 0 W B C NONE NONE NONE W G 0 W B C NONE NONE NONE W G 0 W B C NONE NONE NONE W G 0 W B C NONE NONE NONE W G 0 W B C NONE NONE NONE W G 0 W B C NONE NONE NONE W | 0 -3 2 3 4 5"
+    },
+    {
+      "id": "feature-008",
+      "kind": "feature",
+      "requirement": "transactional-kv",
+      "stdin": "4 57 42 15 -45 -15 2 0 -12 0 0 -47 4 1 10 1 0 19 0 1 -42 5 0 44 0 3 36 4 3 3 0 3 -47 2 0 17 0 1 17 4 2 -29 4 2 8 2 2 21 3 2 19 2 2 39 2 3 20 4 1 47 0 2 14 3 3 0 1 1 -27 3 3 -34 6 1 4 3 3 -25 1 0 1 5 2 -28 3 2 22 3 1 -34 7 2 -34 2 3 -24 4 2 1 4 1 -25 7 0 27 3 1 -24 3 1 0 1 2 7 7 2 38 3 2 45 1 3 -18 1 0 -30 0 1 9 7 1 25 5 1 -18 7 1 -14 4 0 -37 2 0 -3 3 0 -39 7 3 24 5 3 33 7 0 33 2 1 -50 7 1 0 6 2 0 6 2 -35 7 1 28 4 0 -44 3 3 25",
+      "stdout": "B G 42 R W G 15 NONE G -15 NONE G -15 B G 15 R NONE B C B B R G -45 C W NONE NONE NONE W NONE NONE NONE W B R NONE W NONE NONE W W NONE W W G -27 W NONE W NONE B C W NONE W B W MISS MISS W R NONE | 33 28 38 24"
+    },
+    {
+      "id": "feature-009",
+      "kind": "feature",
+      "requirement": "transactional-kv",
+      "stdin": "4 75 -16 -27 -22 -46 0 0 16 5 3 50 3 0 -19 3 1 -41 6 3 8 6 2 26 4 1 -1 3 0 46 5 0 -30 2 0 -34 1 1 21 3 3 23 3 0 -44 6 0 -7 6 3 28 7 1 -41 3 2 23 3 0 36 2 1 42 6 0 0 3 0 -16 7 3 32 5 1 18 4 3 5 7 3 23 6 3 25 6 0 -11 0 1 -1 6 3 45 6 0 15 3 0 20 5 3 36 0 3 10 4 1 -7 0 1 11 5 2 -36 3 1 34 7 0 -27 7 1 10 4 0 33 1 2 -17 7 0 -1 0 0 -19 3 3 -28 5 3 -48 6 3 48 7 1 0 5 2 -34 0 1 -14 3 3 -29 7 3 10 1 1 48 2 2 41 5 0 35 3 0 39 7 2 -44 1 1 -41 1 0 18 5 1 19 1 3 43 4 3 -26 6 1 -18 1 2 -26 5 1 22 2 2 11 5 0 29 4 2 26 6 3 -22 1 0 37 6 0 39 4 0 -49 5 2 -40 0 1 -6 0 0 -39 0 2 -11",
+      "stdout": "G -16 NONE NONE NONE NONE NONE NONE NONE NONE B W C NONE NONE NONE W NONE NONE B MISS C W NONE NONE W NONE NONE G -41 NONE NONE NONE NONE G 23 NONE G -41 NONE NONE W W NONE W W G -1 NONE NONE NONE W NONE G 0 NONE W W B S C W W W NONE W NONE NONE W NONE B S R NONE W NONE NONE NONE G -41 G 37 G -26 | 37 -41 -26 43"
+    },
+    {
+      "id": "feature-010",
+      "kind": "feature",
+      "requirement": "transactional-kv",
+      "stdin": "5 80 -5 12 25 -45 24 4 0 -46 7 3 7 4 4 10 7 0 31 3 0 3 4 0 31 6 3 -13 0 4 1 7 4 26 2 3 -20 3 2 -4 4 2 12 5 2 37 6 0 46 7 0 42 5 0 37 2 3 -3 7 4 20 4 1 -1 4 0 39 4 0 -41 5 3 47 0 1 -33 3 0 3 7 0 13 2 3 24 2 4 -2 4 0 33 4 3 -11 0 4 24 6 2 -10 3 2 15 1 2 49 0 4 1 6 0 -45 6 1 7 3 0 35 6 3 27 0 2 46 7 4 -8 2 2 -3 3 2 8 0 2 20 5 2 -50 2 3 -25 7 2 41 3 4 11 5 3 -19 3 2 42 1 3 22 2 1 44 1 0 38 3 4 -11 3 4 -2 3 4 -50 1 0 14 6 0 -44 6 3 -2 1 3 -5 4 2 -24 1 0 -8 2 4 -23 5 0 -12 3 3 -14 6 1 -31 3 1 10 0 4 -5 0 0 24 0 4 -46 3 2 11 0 4 10 4 3 27 0 3 -19 2 2 35 6 2 37 3 1 7 7 1 -20 6 0 17 5 3 24 6 0 40",
+      "stdout": "NONE W NONE W NONE NONE NONE G 24 W B C NONE NONE NONE W NONE B W R NONE NONE NONE G 12 NONE W B B R R G 20 NONE NONE W G 20 NONE NONE NONE NONE G 49 W B C G 49 NONE B W C NONE NONE W B W C NONE NONE W NONE NONE W NONE W B S C NONE NONE G -8 G -8 G -8 NONE G -8 NONE G -5 B MISS C W NONE NONE NONE | -8 -20 41 -5 -8"
+    },
+    {
+      "id": "feature-011",
+      "kind": "feature",
+      "requirement": "transactional-kv",
+      "stdin": "6 48 3 26 25 50 36 -12 5 3 -32 3 0 48 1 2 25 6 3 -45 5 2 -37 7 5 18 3 4 44 0 4 -41 4 3 16 2 5 -38 7 0 18 5 0 -23 7 1 29 5 3 -3 1 5 17 5 3 -50 6 0 41 7 0 40 0 1 -26 7 1 10 0 4 -46 6 0 -14 2 1 -33 4 1 50 5 1 5 3 5 -34 0 4 33 5 0 -32 2 3 -7 0 0 9 1 5 -22 5 2 -47 2 3 -42 6 1 40 3 1 -34 1 1 19 7 2 38 1 4 7 6 3 -45 0 1 -1 2 1 11 5 1 -38 6 0 1 4 0 40 5 0 22 5 3 -30 1 5 44 5 2 -47",
+      "stdout": "NONE NONE W NONE NONE W NONE G 36 NONE B W S W S W S R W G 26 W G 36 R B R S C G 36 NONE B G 40 W S B MISS C W W W MISS G 19 B S MISS R S S W S | 40 10 38 50 36 18"
+    },
+    {
+      "id": "feature-012",
+      "kind": "feature",
+      "requirement": "transactional-kv",
+      "stdin": "1 28 12 0 0 15 2 0 29 1 0 -32 1 0 -43 3 0 17 4 0 0 7 0 -14 6 0 50 1 0 23 2 0 -36 4 0 50 4 0 47 7 0 25 4 0 -3 3 0 -17 0 0 -19 4 0 43 7 0 49 1 0 -15 6 0 29 3 0 48 0 0 -50 1 0 21 2 0 2 4 0 -29 5 2 -7 0 0 -15 0 0 42",
+      "stdout": "G 12 B W W C NONE W NONE W B R NONE W NONE NONE G 25 NONE W W NONE NONE G -15 W B R NONE G 21 G 21 | 21"
+    },
+    {
+      "id": "feature-013",
+      "kind": "feature",
+      "requirement": "transactional-kv",
+      "stdin": "2 49 2 -12 5 0 9 4 1 -33 1 1 32 3 1 -21 3 1 5 1 0 -35 5 2 -48 7 1 8 2 1 25 5 2 41 6 0 7 5 3 -13 3 1 36 6 1 -39 2 0 -8 6 1 23 6 3 -35 0 0 23 5 3 18 6 1 25 3 1 -23 7 0 7 7 1 1 4 1 -23 3 0 -3 5 2 -19 4 1 -41 4 1 -10 3 1 -12 3 1 26 4 0 -1 0 0 12 5 2 11 2 1 -27 6 1 34 3 1 -43 7 0 32 3 1 21 4 1 23 0 0 -49 4 0 35 0 1 50 0 0 6 3 1 20 5 2 40 4 1 -18 2 1 -33 7 1 31 6 3 18",
+      "stdout": "NONE NONE W NONE NONE W NONE W B S MISS S C NONE B MISS MISS G -35 S MISS C W W NONE NONE NONE NONE NONE NONE NONE NONE G 7 NONE B MISS C W NONE NONE G 32 NONE G 1 G 32 NONE NONE NONE B W MISS | 32 31"
+    },
+    {
+      "id": "feature-014",
+      "kind": "feature",
+      "requirement": "transactional-kv",
+      "stdin": "2 35 -26 -43 0 1 3 1 0 -6 3 1 46 0 1 41 0 0 -38 3 0 -44 3 1 -27 3 0 -27 6 3 22 4 1 12 0 0 -21 2 1 48 0 0 -24 0 1 -1 6 2 -48 1 1 -15 1 0 -28 6 0 -9 0 0 26 0 1 -8 4 0 -37 7 0 24 6 3 7 3 0 -41 5 2 -37 6 2 0 7 1 24 1 1 -18 7 1 -9 1 0 -40 6 1 32 0 0 10 7 1 -14 6 3 -27 4 1 -6",
+      "stdout": "G -43 W NONE G -43 G -6 NONE NONE NONE NONE NONE G -6 B G -6 G -43 MISS W W MISS G -28 G -15 R W NONE NONE NONE NONE W W W W NONE G -40 W NONE NONE | -40 -14"
+    },
+    {
+      "id": "feature-015",
+      "kind": "feature",
+      "requirement": "transactional-kv",
+      "stdin": "5 74 49 0 -30 2 -46 3 4 2 3 1 -4 7 2 -20 5 0 -32 3 1 11 2 0 19 6 0 -12 4 0 9 2 0 -38 3 4 12 0 2 -30 7 3 13 7 0 9 0 0 -49 5 3 18 3 4 48 5 1 -32 4 0 -6 5 0 -34 1 0 -16 1 1 6 3 2 -43 0 1 1 4 2 -7 5 1 18 0 2 5 2 0 -15 6 3 -31 5 2 -47 1 3 41 7 2 24 1 1 -13 6 2 -43 6 0 16 3 0 -45 7 1 -25 1 4 50 5 2 8 7 1 -39 4 1 34 2 1 -33 4 2 50 6 0 -12 1 1 8 5 2 -8 3 0 26 1 2 -18 7 2 40 4 2 12 3 2 -42 1 1 34 5 0 48 4 4 28 7 3 -8 4 0 49 0 2 -39 7 3 27 5 2 26 6 0 -45 3 4 31 5 1 36 7 4 17 2 4 24 0 4 50 5 0 48 7 3 4 0 1 -5 1 4 -15 6 3 28 1 3 -45 0 0 -14 3 0 -2 6 0 -2 7 1 43",
+      "stdout": "NONE NONE W NONE NONE B MISS R B C G -20 W W G 9 NONE NONE NONE NONE NONE W W NONE G 6 NONE NONE G -20 B MISS S W W W R MISS C W W NONE W NONE B R NONE W NONE NONE W W NONE NONE W NONE NONE W NONE G 40 W NONE NONE NONE NONE W B G 17 S W G 34 W MISS W G -16 CONFLICT NONE W | -16 43 40 4 17"
+    },
+    {
+      "id": "feature-016",
+      "kind": "feature",
+      "requirement": "transactional-kv",
+      "stdin": "5 61 -14 -8 -8 43 -47 4 1 -28 0 1 -15 3 1 38 0 1 22 3 3 27 2 2 10 4 2 -33 2 2 -29 3 0 -10 6 2 -50 7 3 -25 7 0 -26 1 3 -6 3 2 3 6 2 20 4 3 18 0 2 21 0 4 -20 0 0 48 4 0 11 7 4 4 0 3 -27 2 4 50 1 4 2 1 1 -20 2 2 33 3 2 50 1 4 0 6 2 18 6 3 -49 7 2 13 0 1 -25 3 0 20 0 2 23 7 4 37 7 2 28 6 2 2 1 2 13 6 1 18 5 3 50 1 4 -23 4 2 32 3 3 -50 5 1 27 0 2 26 0 1 -7 1 3 38 1 2 -25 6 2 -36 3 4 -22 5 2 9 4 2 -38 1 2 21 0 0 -38 0 3 14 0 1 -27 4 2 -15 6 0 -5 2 0 31 2 3 25 2 2 -18",
+      "stdout": "NONE G -8 NONE G -8 NONE B R B C NONE W W W NONE NONE NONE G -8 G -47 G -26 NONE W G -6 B W W B C W MISS MISS W G -20 C G 13 W W NONE W NONE NONE W NONE NONE NONE G 13 G -20 W W NONE NONE NONE NONE W G -26 G 38 G -20 NONE NONE B B B | -26 -20 21 38 -23"
+    },
+    {
+      "id": "feature-017",
+      "kind": "feature",
+      "requirement": "transactional-kv",
+      "stdin": "1 67 -33 2 0 32 2 0 -17 0 0 25 7 0 30 0 0 50 7 0 10 4 0 -40 1 0 -15 5 2 9 0 0 46 2 0 26 0 0 -24 3 0 -20 7 0 15 5 2 -38 7 0 44 6 0 -13 0 0 -46 3 0 13 5 1 8 1 0 -36 1 0 23 3 0 49 3 0 11 3 0 44 1 0 -49 4 0 17 6 0 -4 0 0 44 1 0 13 7 0 0 1 0 -40 0 0 -30 1 0 15 2 0 32 1 0 35 0 0 44 3 0 -31 2 0 -29 1 0 -31 4 0 -16 0 0 -27 4 0 -2 5 2 26 6 3 -34 3 0 37 6 1 -33 5 1 -32 7 0 -3 7 0 -49 3 0 8 5 3 -23 3 0 -36 4 0 45 6 0 4 3 0 16 0 0 -19 3 0 -14 7 0 -27 0 0 0 1 0 8 5 2 17 7 0 31 7 0 -14 1 0 -35 7 0 35 7 0 -44",
+      "stdout": "B B G -33 W G -33 W R W S G -15 B G -15 C W S W MISS G -15 CONFLICT NONE W W NONE NONE NONE W NONE NONE G -49 W W W G -40 W B W G 35 C B W R G 35 NONE NONE NONE NONE NONE NONE W W NONE NONE NONE NONE NONE NONE G -49 NONE W G -27 W NONE W W W W W | -44"
+    },
+    {
+      "id": "feature-018",
+      "kind": "feature",
+      "requirement": "transactional-kv",
+      "stdin": "4 71 37 -44 48 49 6 1 -3 6 0 -31 5 2 26 4 1 19 6 3 35 4 0 -18 3 1 -5 1 3 -12 1 0 -6 0 3 17 7 0 22 4 0 4 5 1 -31 6 0 -14 6 3 46 6 1 31 6 1 -43 1 0 -35 2 2 4 6 1 -21 4 3 -45 6 2 30 5 2 -5 5 0 -21 5 1 -50 1 0 -32 6 0 11 3 2 -11 5 2 12 6 2 -31 7 0 -42 1 0 41 2 1 -13 7 3 -40 6 1 38 7 1 -44 2 2 -7 2 3 -22 4 3 0 2 1 -33 1 0 26 0 0 19 5 3 26 2 1 -38 2 0 32 6 0 -6 4 1 18 7 3 -17 3 0 23 6 1 -31 1 0 -49 5 1 -23 3 0 47 1 0 -46 0 0 47 0 2 -45 1 1 35 2 2 21 4 0 -17 1 0 -10 5 2 -7 5 1 -12 4 3 33 7 3 -47 4 3 -43 2 1 -17 7 2 -25 6 3 -6 2 3 -22 4 2 -14 7 0 -23",
+      "stdout": "NONE NONE NONE NONE NONE NONE NONE W W G -12 W NONE NONE NONE NONE NONE NONE W B MISS R NONE NONE NONE NONE W NONE NONE NONE NONE W W B W MISS W B B R B W G 26 S B LIMIT MISS R W C MISS W S C W G -46 G 48 W B R W S S R W NONE B W MISS B R W | -23 -44 -25 -47"
+    },
+    {
+      "id": "feature-019",
+      "kind": "feature",
+      "requirement": "transactional-kv",
+      "stdin": "4 73 -34 -5 -33 19 7 2 -14 1 3 42 6 2 -45 3 3 48 2 3 28 5 1 25 4 1 -9 4 2 48 0 1 -1 3 0 -48 4 1 47 3 2 -50 7 2 -50 6 1 34 2 3 9 7 3 36 4 3 40 2 3 22 6 2 18 2 3 38 4 2 -2 1 0 -10 5 2 -45 2 1 17 4 1 45 3 3 24 4 1 47 4 0 13 4 1 0 5 2 -16 1 0 -14 7 2 -41 0 2 4 1 1 -34 3 2 4 6 0 11 3 3 49 7 1 26 0 1 9 5 2 -11 7 0 41 5 3 12 6 2 29 1 3 -2 6 2 -28 5 0 -43 4 1 -26 7 3 -29 4 1 7 4 3 17 6 3 -45 6 1 -47 2 3 23 3 1 -17 2 0 -25 4 0 31 1 3 12 5 3 -11 3 2 -15 7 3 -7 1 3 -48 0 1 -14 2 2 -33 1 0 -29 0 0 13 0 1 39 6 3 -50 0 0 47 6 2 -17 3 2 2 5 2 35 5 0 -42 0 0 -20",
+      "stdout": "W W NONE NONE B S R NONE G -5 NONE NONE NONE W NONE B W R B MISS B R W S B R C NONE NONE NONE NONE W W G -41 W NONE NONE NONE W G 26 NONE W NONE NONE W NONE NONE NONE W NONE NONE NONE NONE B C B R W NONE NONE W W G 26 B W G -29 G 26 MISS G -29 MISS C NONE NONE G -29 | -29 26 -41 -48"
+    },
+    {
+      "id": "feature-020",
+      "kind": "feature",
+      "requirement": "transactional-kv",
+      "stdin": "5 74 -7 -20 -20 6 -2 5 2 20 6 1 -11 2 0 -36 7 3 -38 1 2 -7 2 0 -27 6 3 -35 1 1 -50 6 3 12 4 3 -21 0 3 -3 5 0 5 7 1 -36 1 0 -3 7 4 -45 4 2 49 6 1 -42 6 0 12 2 4 1 1 3 -43 3 0 35 3 4 37 0 0 -45 5 3 1 5 3 36 1 1 22 3 1 -39 1 1 -33 0 0 28 3 3 0 7 3 4 0 2 12 1 4 -7 5 2 17 0 3 29 5 0 -26 5 1 27 3 2 -18 0 3 -23 5 3 44 7 4 22 5 1 -9 6 0 -27 1 0 -20 1 1 -31 1 1 -27 0 2 4 0 3 48 5 3 22 0 1 21 1 4 -47 0 2 -31 4 3 -29 1 2 -16 1 1 -31 0 3 -24 7 2 -42 3 0 -19 2 1 18 6 1 -37 2 3 -39 5 2 8 5 3 -21 7 3 -1 4 4 17 6 0 -37 4 0 10 1 2 23 2 3 46 6 2 18 0 3 -41 1 4 -5 0 2 -47 1 0 -44",
+      "stdout": "NONE NONE B W W B MISS W MISS R G 6 S W W W R NONE NONE B W C NONE G -7 NONE NONE W NONE W G -7 NONE W G -20 W NONE G 4 NONE NONE NONE G 4 NONE W NONE NONE W W W G -20 G 4 NONE G -27 W G -20 NONE W W G 4 W NONE B MISS B S S W R MISS R W B MISS G -1 W G 23 W | -20 -31 23 -1 -47"
+    },
+    {
+      "id": "feature-021",
+      "kind": "feature",
+      "requirement": "transactional-kv",
+      "stdin": "2 53 -21 -13 0 0 -3 2 0 50 6 2 -33 7 0 -46 4 1 50 0 0 -4 0 0 -13 7 0 -40 1 1 -1 5 2 -37 3 1 -49 6 0 40 0 0 -41 4 0 -40 2 0 -34 6 0 36 6 1 4 5 3 -15 6 3 -35 3 1 42 4 1 34 5 0 -2 6 1 -50 0 0 45 4 0 25 4 1 21 4 0 -14 3 0 -32 5 2 6 4 1 -9 1 1 26 7 1 -30 1 1 -35 3 0 -19 7 0 -41 6 3 42 3 0 -41 6 0 -29 5 1 1 0 0 44 2 0 35 6 1 -5 3 0 -38 4 1 -36 3 0 -22 4 0 27 1 1 45 0 0 36 3 1 -45 3 0 -7 5 2 22 2 0 39 1 1 15",
+      "stdout": "G -21 B MISS W R G -46 G -46 W W NONE NONE NONE G -40 NONE B MISS MISS S R C NONE NONE NONE G -40 NONE NONE NONE NONE NONE NONE W W W NONE W NONE NONE NONE NONE G -41 B MISS C NONE NONE NONE W G -41 NONE NONE NONE B W | -41 45"
+    },
+    {
+      "id": "feature-022",
+      "kind": "feature",
+      "requirement": "transactional-kv",
+      "stdin": "6 34 8 -38 0 21 -29 43 1 0 5 2 2 -32 5 1 -17 0 2 -27 0 3 -40 3 5 43 5 1 -16 1 4 -28 4 0 -10 3 5 8 0 1 -29 5 2 17 0 2 -32 2 1 29 3 0 -36 7 0 21 6 0 37 7 3 -18 5 3 -14 7 3 -4 2 1 23 6 0 28 3 5 -43 2 5 -30 1 3 43 1 3 29 4 3 -44 7 2 -25 3 5 49 1 4 44 2 3 5 4 4 5 1 0 30 5 1 -41",
+      "stdout": "W B S G 0 G 21 C NONE W NONE NONE G -38 NONE G 0 B C W NONE W NONE W B MISS C B W W R W NONE W B R W NONE | 30 -38 -25 -4 44 43"
+    },
+    {
+      "id": "feature-023",
+      "kind": "feature",
+      "requirement": "transactional-kv",
+      "stdin": "1 27 31 3 0 -45 0 0 -38 5 0 -16 1 0 -29 6 3 -13 6 1 23 5 1 20 6 1 9 6 0 -17 2 0 31 3 0 11 5 0 -46 2 0 18 6 0 15 2 0 26 0 0 47 7 0 -36 0 0 15 2 0 -9 5 2 -40 6 3 7 3 0 -4 7 0 6 5 3 -10 5 0 -23 2 0 1 0 0 -14",
+      "stdout": "NONE G 31 NONE W NONE NONE NONE NONE NONE B C NONE B MISS B G -29 W G -29 B S MISS C W S S B G -29 | 6"
+    },
+    {
+      "id": "feature-024",
+      "kind": "feature",
+      "requirement": "transactional-kv",
+      "stdin": "4 42 -22 -38 33 39 7 3 45 6 1 46 5 0 -21 5 1 -29 5 2 18 6 0 -9 3 2 -28 7 0 -21 1 1 -41 2 2 5 2 0 -49 1 3 2 2 3 -35 5 0 45 4 1 -35 6 2 42 7 0 -8 0 0 14 1 2 -2 4 3 -44 6 0 -47 7 0 -49 4 3 25 6 3 26 1 3 11 0 3 37 1 2 34 2 2 50 4 2 -24 2 1 50 6 3 27 6 2 17 6 0 49 7 3 5 0 3 2 6 0 -39 3 1 40 1 3 -49 3 1 7 6 0 50 1 3 8 3 0 -8",
+      "stdout": "W NONE NONE NONE NONE NONE NONE W W B B W B S R MISS W G -21 W R MISS W R NONE W G 11 W B R B MISS MISS MISS W G 11 MISS CONFLICT W NONE NONE W NONE | -49 -41 34 8"
+    },
+    {
+      "id": "feature-025",
+      "kind": "feature",
+      "requirement": "transactional-kv",
+      "stdin": "2 48 -4 -26 4 1 11 3 1 -45 7 0 23 2 1 48 6 1 -45 4 0 -5 2 0 40 1 0 35 7 0 -20 2 1 12 5 1 33 6 0 16 5 2 -30 5 3 -39 2 0 48 6 0 28 3 0 8 2 0 9 5 0 13 5 3 -15 3 0 -4 6 3 -11 3 1 -33 3 0 33 1 0 40 0 1 3 7 1 -39 7 0 44 3 1 -26 3 0 42 5 2 15 2 0 -29 2 1 -22 0 0 17 5 0 -23 5 3 -49 5 0 41 7 0 38 6 0 31 2 0 0 2 1 -42 3 1 3 5 1 -16 6 2 39 5 2 39 5 3 44 2 1 5 6 3 -24",
+      "stdout": "NONE NONE W B MISS R B W W B S MISS S S B MISS C B S S C R C CONFLICT W G -26 W W NONE NONE NONE B B G 44 S S S W R B B C S MISS S S B MISS | 38 -39"
+    },
+    {
+      "id": "feature-026",
+      "kind": "feature",
+      "requirement": "transactional-kv",
+      "stdin": "1 77 -2 0 0 24 3 0 23 0 0 -30 2 0 -50 6 1 43 1 0 39 0 0 -21 0 0 -50 3 0 -1 7 0 -36 7 0 -49 0 0 -9 7 0 -10 3 0 -34 1 0 42 1 0 -26 5 1 12 5 1 12 1 0 -33 2 0 3 7 0 -49 3 0 15 0 0 -15 5 3 -33 5 1 -41 0 0 37 7 0 -33 7 0 -16 4 0 6 3 0 -18 5 3 27 5 0 -44 4 0 -14 7 0 43 0 0 25 5 1 40 2 0 -9 4 0 -32 1 0 -21 4 0 46 3 0 44 2 0 -8 3 0 9 0 0 5 6 1 -7 1 0 -1 5 2 37 1 0 37 6 0 49 4 0 -46 1 0 43 5 3 49 0 0 18 4 0 13 1 0 -15 7 0 28 5 1 -7 0 0 -3 2 0 -23 6 3 41 3 0 -39 4 0 27 0 0 -7 1 0 8 3 0 -17 7 0 5 1 0 -29 2 0 0 3 0 8 4 0 -48 1 0 24 2 0 -42 2 0 -21 5 2 43 4 0 -30 1 0 -45 4 0 30",
+      "stdout": "G -2 NONE G -2 B MISS W G 39 G 39 C W W G -49 W NONE W W NONE NONE W B W C G -49 NONE NONE G -49 W W NONE NONE NONE NONE NONE W G 43 NONE B R W NONE NONE B C G -21 NONE W NONE W NONE NONE W NONE G 43 NONE W W NONE G 28 B MISS C NONE G 28 W NONE W W B C NONE W B B S R W R | 24"
+    },
+    {
+      "id": "feature-027",
+      "kind": "feature",
+      "requirement": "transactional-kv",
+      "stdin": "1 64 36 4 0 -48 0 0 20 4 0 4 2 0 49 0 0 2 1 0 -35 7 0 12 7 0 -20 5 2 -8 2 0 0 7 0 -16 6 0 -29 0 0 -20 4 0 49 7 0 -49 7 0 -12 3 0 -27 1 0 8 6 1 46 7 0 34 0 0 -13 5 2 -37 3 0 35 7 0 -33 7 0 -32 0 0 4 0 0 22 7 0 33 1 0 2 1 0 -36 3 0 -44 1 0 -49 2 0 4 1 0 3 2 0 0 1 0 -10 5 1 -30 1 0 39 0 0 48 3 0 -34 4 0 5 2 0 10 3 0 -3 1 0 24 7 0 15 7 0 -35 3 0 11 6 0 -33 1 0 9 0 0 -35 6 2 28 7 0 -19 2 0 -37 0 0 -12 5 1 8 4 0 -17 0 0 -22 4 0 26 6 0 -42 6 1 20 2 0 -28 7 0 6 4 0 34 4 0 26",
+      "stdout": "NONE G 36 NONE B G 36 W W W S B W MISS G -35 R W W CONFLICT W NONE W G 34 NONE NONE W W G -32 G -32 W W W NONE W B W B W S W G 39 C R B C W W W NONE NONE W G 9 NONE W B G -19 S R G -19 NONE NONE NONE B W R NONE | 6"
+    },
+    {
+      "id": "feature-028",
+      "kind": "feature",
+      "requirement": "transactional-kv",
+      "stdin": "3 59 -24 7 24 2 0 -1 3 1 -7 4 1 -40 0 1 38 4 0 28 0 2 -34 2 2 22 6 3 15 4 0 -20 1 2 -16 0 1 -3 5 2 35 5 0 -46 6 0 0 7 1 15 7 0 13 0 1 0 3 2 -44 6 1 15 1 1 -6 7 1 9 6 3 49 1 0 41 0 0 -3 7 2 -6 3 0 -26 1 1 26 4 0 -46 5 2 31 4 0 -7 3 2 24 6 3 31 0 0 -3 4 1 31 7 2 23 2 0 3 2 0 25 4 2 -13 7 0 -38 6 2 2 7 2 -22 2 1 6 0 1 7 6 0 -42 5 3 -41 5 1 21 3 2 37 3 0 32 6 0 22 6 0 -8 5 2 1 5 1 -39 3 2 -44 4 1 7 6 3 6 4 0 13 7 2 -15 6 3 -7 0 1 -31",
+      "stdout": "B C NONE G 7 NONE G 24 B MISS R W G 7 NONE NONE NONE W W G 15 NONE NONE W W NONE W G 41 W NONE W NONE NONE NONE NONE NONE G 41 NONE W B B R W MISS W B G 26 MISS S S C C NONE NONE NONE NONE NONE NONE NONE NONE W NONE G 26 | -38 26 -15"
+    },
+    {
+      "id": "feature-029",
+      "kind": "feature",
+      "requirement": "transactional-kv",
+      "stdin": "4 35 -33 -29 -36 25 1 1 7 2 3 -3 4 1 31 0 0 34 0 1 -12 1 3 -35 0 3 6 3 0 -45 6 0 3 7 2 43 5 0 -33 4 1 -33 7 0 40 6 0 -50 3 2 47 7 3 -49 7 1 -14 7 3 -15 3 0 -12 0 0 16 0 0 17 1 3 -47 0 1 26 3 1 -14 0 1 6 2 3 42 1 2 -1 4 3 30 1 3 -7 2 2 -8 1 0 1 1 3 21 7 3 40 3 1 45 6 3 -22",
+      "stdout": "W B R G -33 G 7 W G -35 NONE NONE W NONE NONE W NONE NONE W W W NONE G 40 G 40 W G -14 NONE G -14 B W R W B W W W CONFLICT NONE | 40 -14 43 40"
+    },
+    {
+      "id": "feature-030",
+      "kind": "feature",
+      "requirement": "transactional-kv",
+      "stdin": "2 40 30 -25 6 1 -20 2 1 -22 1 0 21 2 1 2 3 1 -28 5 3 9 4 0 21 0 0 45 1 0 -31 3 1 -6 3 1 -12 1 0 -7 3 0 -41 0 1 2 4 1 25 2 0 26 1 1 -8 3 0 -26 7 0 3 7 0 -39 1 0 -50 1 0 31 1 1 -49 4 0 -41 3 1 -41 0 1 8 3 1 -35 2 1 -29 1 1 -11 0 1 -8 1 0 23 2 1 33 5 3 24 4 0 -36 3 0 -25 2 1 -22 4 0 39 6 0 -44 3 0 19 0 0 -22",
+      "stdout": "NONE B W B C S R G 30 W NONE NONE W NONE G -25 NONE B W C W W W W W NONE NONE G -49 NONE B W G -11 W B S R C B R NONE NONE G 23 | 23 -11"
+    },
+    {
+      "id": "feature-031",
+      "kind": "feature",
+      "requirement": "transactional-kv",
+      "stdin": "5 51 -21 -42 -50 -30 13 1 0 -45 1 3 -32 7 4 -7 1 0 31 2 0 40 3 0 -38 2 4 -23 1 4 -49 6 2 7 3 0 14 1 3 -31 1 4 33 5 3 -45 3 3 -7 0 0 -32 0 2 -20 5 0 14 3 4 6 5 2 41 0 0 -41 3 0 -27 5 3 -10 4 3 32 4 0 -44 5 2 -44 7 3 -17 3 0 -45 4 4 -43 3 2 -2 3 3 20 7 1 -26 4 4 -23 3 0 43 6 2 47 6 0 35 5 2 5 4 1 47 0 4 -40 5 3 35 4 2 50 0 3 40 4 2 -50 0 0 -47 6 2 -2 3 4 38 0 4 -3 7 2 -6 4 3 13 4 4 -29 0 3 10 3 2 38",
+      "stdout": "W W W W B C B W MISS C W W NONE NONE G 31 G -50 NONE NONE NONE G 31 NONE NONE NONE NONE NONE W NONE NONE NONE NONE W NONE NONE NONE NONE NONE NONE G 33 NONE NONE G -17 NONE G 31 NONE NONE G 33 W NONE NONE G -17 NONE | 31 -26 -6 -17 33"
+    },
+    {
+      "id": "feature-032",
+      "kind": "feature",
+      "requirement": "transactional-kv",
+      "stdin": "5 80 42 30 -42 12 41 1 2 3 3 0 -10 3 2 -13 0 4 -28 2 2 -30 0 1 -41 5 2 32 1 4 -48 0 3 -3 1 0 0 6 1 -47 1 1 -34 6 1 13 3 2 31 5 1 6 7 3 25 7 1 12 1 2 44 1 2 -50 6 1 -7 0 1 -15 4 0 18 3 0 -33 0 3 -47 2 0 -8 7 2 13 5 2 -47 7 1 -21 2 3 -28 4 1 -36 3 2 -34 4 2 15 6 1 41 7 2 17 6 1 49 3 0 24 7 4 -50 5 0 -20 1 1 -4 4 2 -39 3 4 12 7 0 -13 1 2 -18 2 2 50 0 0 16 5 1 -32 4 3 37 5 3 -24 1 1 13 4 0 22 0 4 -21 0 1 9 2 0 -34 6 0 29 4 3 -10 2 3 20 0 2 12 2 0 -28 6 1 -38 1 1 0 1 3 35 4 3 -16 5 2 31 7 3 -36 6 3 36 2 2 18 0 3 -18 1 2 -17 2 0 -28 1 0 21 2 3 13 3 1 0 7 0 -38 5 0 -30 5 3 -40 0 2 31 6 0 16 5 3 -30 1 4 -40 1 3 -32",
+      "stdout": "W NONE NONE G 41 B G 30 S W G 12 W MISS W MISS C NONE W W W W NONE G 12 NONE NONE G 25 B W S W B R C NONE NONE W NONE NONE W NONE W NONE NONE W W B G -13 S R NONE W NONE G -50 G 13 B MISS R B G -18 B MISS W W R S W MISS B G 25 W B W B C W S S G -17 R S W W | -38 13 -18 -36 -50"
+    },
+    {
+      "id": "feature-033",
+      "kind": "feature",
+      "requirement": "transactional-kv",
+      "stdin": "5 71 -9 40 -18 5 -45 4 0 -24 5 3 -49 2 3 22 3 0 -24 3 1 -11 2 3 -25 3 2 -29 7 1 -23 2 1 38 6 0 -40 6 0 -48 4 0 -27 1 1 -18 6 1 -24 1 3 -26 3 0 -10 6 0 0 6 1 49 4 3 19 3 2 -10 0 2 21 7 1 -47 0 0 14 0 0 -41 2 0 -40 6 2 -23 6 0 -38 3 0 33 6 2 -47 7 3 33 1 0 41 6 3 45 5 2 16 1 1 -30 7 4 43 5 0 -30 4 1 -37 0 1 -1 6 2 8 6 3 -25 5 1 9 3 1 -32 6 1 8 5 3 16 4 3 -17 4 0 3 6 3 -24 4 4 -16 3 3 49 6 1 -33 4 0 -31 2 4 31 0 3 25 1 3 10 5 0 -28 3 0 -50 5 0 49 1 0 -24 6 3 5 6 2 -35 2 3 6 3 1 30 5 0 -42 2 3 -50 2 3 3 0 0 47 2 0 -50 3 2 -39 2 0 -40 3 3 31 1 1 -14",
+      "stdout": "NONE NONE B C NONE B C W B MISS MISS R W NONE W NONE NONE NONE NONE NONE G -18 W G -9 G -9 B MISS MISS C NONE W W NONE NONE W W NONE NONE G -30 NONE NONE NONE NONE NONE NONE NONE NONE NONE NONE NONE NONE NONE B G 33 W S C NONE W NONE NONE B C NONE B B G -24 B C B C W | -24 -30 -18 10 43"
+    },
+    {
+      "id": "feature-034",
+      "kind": "feature",
+      "requirement": "transactional-kv",
+      "stdin": "1 62 25 6 0 10 6 2 -33 2 0 30 5 2 -5 5 2 -41 7 0 20 0 0 -6 3 0 -29 7 0 0 5 3 39 3 0 23 7 0 -20 1 0 49 1 0 45 1 0 -25 3 0 -21 7 0 29 6 0 36 6 0 -25 1 0 -26 2 0 1 6 2 -30 5 1 29 0 0 -36 5 2 11 2 0 -1 5 2 45 0 0 41 6 1 15 2 0 -28 7 0 7 1 0 48 3 0 -49 4 0 -8 7 0 -23 0 0 33 0 0 -37 0 0 43 2 0 -11 6 1 -15 6 3 -42 3 0 33 7 0 17 5 3 -2 4 0 20 1 0 14 5 0 19 3 0 -30 0 0 -39 6 0 -13 0 0 40 4 0 25 3 0 -6 2 0 33 0 0 -34 7 0 9 0 0 40 1 0 -24 6 2 -12 1 0 -37 6 2 49 4 0 -1",
+      "stdout": "NONE NONE B S S W G 25 CONFLICT W NONE NONE W W W W NONE W NONE NONE W B MISS S G -26 S B S G -26 MISS B W W C R W G -26 G -26 G -26 B MISS MISS C W S R W NONE NONE G 14 NONE G 14 NONE NONE B G 14 W G 14 W MISS W MISS R | 9"
+    },
+    {
+      "id": "feature-035",
+      "kind": "feature",
+      "requirement": "transactional-kv",
+      "stdin": "6 31 9 -33 9 -36 -44 -15 5 2 10 0 0 33 0 0 -47 4 3 -26 4 4 39 1 2 40 7 5 -5 2 3 -37 5 1 36 0 1 33 1 4 34 2 0 0 3 0 50 0 3 -26 7 1 11 1 2 -10 7 3 26 0 4 43 5 2 22 1 3 24 1 0 35 1 2 7 5 2 -10 3 2 13 3 5 -21 2 1 -29 5 0 43 5 1 -32 0 0 -21 1 0 42 6 3 19",
+      "stdout": "NONE G 9 G 9 NONE NONE W W B S G -33 W B C G -36 W W W G 34 S W W W S CONFLICT NONE B S S G 9 W MISS | 9 11 40 26 -44 -5"
+    },
+    {
+      "id": "feature-036",
+      "kind": "feature",
+      "requirement": "transactional-kv",
+      "stdin": "4 61 -50 -50 1 9 0 2 -18 1 2 -4 2 2 -19 0 3 28 0 1 -17 5 2 -8 7 0 -16 2 1 16 6 2 20 4 2 18 3 1 39 0 2 34 1 2 -23 0 2 -18 4 1 -42 4 0 25 6 0 -29 7 2 48 6 0 -12 1 1 -47 6 3 29 0 0 0 1 1 -30 7 2 -37 5 1 27 6 2 32 5 1 11 6 1 -36 7 2 16 3 2 -27 3 1 -36 0 0 -16 0 2 16 2 0 -44 3 0 -45 4 1 43 2 0 -41 7 1 18 4 0 -33 0 3 38 0 1 -42 5 3 -25 2 1 -19 7 1 -41 7 0 -22 4 3 24 6 2 4 1 1 27 1 2 -3 6 2 18 7 1 35 7 3 -50 5 1 -35 0 3 39 3 1 20 5 2 20 3 3 -19 4 0 2 3 1 -21 2 1 -6 5 1 43",
+      "stdout": "G 1 W B G 9 G -50 S W B MISS R C G -4 W G -23 NONE NONE NONE W NONE W NONE G -16 W W NONE NONE NONE NONE W NONE NONE G -16 G 16 B C NONE B W R G 9 G 18 NONE B W W R NONE W W NONE W W NONE G -50 NONE NONE NONE NONE NONE B S | -22 35 -3 -50"
+    },
+    {
+      "id": "feature-037",
+      "kind": "feature",
+      "requirement": "transactional-kv",
+      "stdin": "4 51 4 43 -30 -38 3 2 3 6 3 -50 0 3 -10 5 1 -16 6 2 -22 4 0 -34 1 3 -20 0 0 32 6 1 -28 7 2 17 0 3 16 1 2 -4 4 2 -25 7 1 16 4 2 7 5 0 22 5 3 -14 3 0 0 6 3 8 7 1 -44 5 2 -17 6 3 18 4 1 5 2 0 -14 2 2 39 1 1 -15 6 3 -10 7 2 -23 1 1 24 0 0 2 6 2 34 1 3 -15 2 3 -11 0 3 31 6 2 -33 0 0 -11 3 2 34 1 3 17 5 2 50 4 2 33 2 1 47 6 1 31 3 3 -3 1 3 -6 3 0 -30 0 1 17 5 1 -2 3 3 43 5 2 26 1 2 27 6 2 22",
+      "stdout": "NONE NONE G -38 NONE NONE NONE W G 4 NONE W G -20 W NONE W NONE NONE NONE NONE NONE W NONE NONE NONE B B W MISS W W G 4 MISS W B G -15 MISS G 4 C W S R B MISS C W C G -44 NONE NONE NONE W NONE | 4 -44 27 -6"
+    },
+    {
+      "id": "feature-038",
+      "kind": "feature",
+      "requirement": "transactional-kv",
+      "stdin": "1 78 23 0 0 -12 7 0 -47 3 0 6 5 3 13 2 0 5 2 0 -4 5 0 17 4 0 -18 3 0 -17 6 3 49 1 0 46 3 0 -50 3 0 6 1 0 0 1 0 48 0 0 3 3 0 9 0 0 45 3 0 -21 5 0 -47 0 0 45 5 1 29 4 0 48 5 1 23 2 0 -42 6 3 -48 1 0 -1 5 1 42 3 0 -41 3 0 -30 1 0 4 0 0 -45 0 0 -4 2 0 -34 5 1 -23 4 0 0 3 0 5 0 0 -2 7 0 -1 7 0 -8 1 0 -13 0 0 4 2 0 7 7 0 35 1 0 -13 6 3 -24 4 0 -25 4 0 15 7 0 1 7 0 16 1 0 16 7 0 5 0 0 -19 7 0 -43 2 0 -22 4 0 43 4 0 12 2 0 28 5 3 -31 0 0 -6 4 0 -3 2 0 -30 1 0 45 6 3 31 3 0 12 1 0 -35 6 2 2 3 0 41 0 0 -50 5 3 8 0 0 -21 7 0 37 0 0 24 3 0 -39 3 0 45 3 0 -14 2 0 11 6 1 -49",
+      "stdout": "G 23 W NONE NONE B B S R C NONE W NONE NONE W W G 48 NONE G 48 NONE NONE G 48 NONE NONE NONE B MISS W S C NONE W G 4 G 4 B S R NONE G 4 W W W G -13 B W W MISS R NONE W W W W G 5 W B R NONE B S G -43 R B W MISS C W NONE NONE G -35 NONE G -35 W G 37 NONE NONE NONE B MISS | 37"
+    },
+    {
+      "id": "feature-039",
+      "kind": "feature",
+      "requirement": "transactional-kv",
+      "stdin": "6 62 42 -43 -38 -9 5 30 1 3 -29 5 2 -49 1 0 36 7 3 17 7 1 -10 7 3 2 6 2 -21 2 5 -23 0 3 17 3 4 19 4 3 29 3 4 -19 1 2 5 2 1 12 2 2 9 5 3 -23 2 0 22 1 4 23 7 1 -16 5 0 -13 3 3 19 6 3 30 0 0 -18 6 1 -35 5 1 -48 0 1 43 7 1 -20 5 3 -6 1 3 -43 0 2 -19 0 1 10 1 5 3 1 3 16 0 4 33 6 2 11 5 0 1 0 4 1 2 2 32 2 0 43 1 0 21 7 0 -26 6 2 -38 3 2 23 6 3 0 7 4 -34 1 3 8 3 0 12 1 5 -1 3 3 12 4 3 25 1 4 -26 5 2 35 6 3 -12 3 5 27 5 2 4 2 4 -22 3 2 49 3 1 13 2 1 -34 3 5 -32 1 1 24 0 3 21",
+      "stdout": "W NONE W W W W NONE B G 2 C NONE NONE W B B S B W W S C R G 36 MISS S G -10 W S W G 5 G -10 W W G 5 MISS S G 5 B B W W MISS C MISS W W C W C R W NONE NONE NONE NONE B C NONE B C W G 2 | -26 24 5 2 -26 30"
+    },
+    {
+      "id": "feature-040",
+      "kind": "feature",
+      "requirement": "transactional-kv",
+      "stdin": "4 57 -50 44 30 41 0 1 44 4 2 -3 2 1 -5 5 3 0 2 2 -49 0 2 -49 1 1 -11 0 2 -50 1 2 17 4 0 -18 7 3 -11 7 3 41 2 0 4 2 0 -46 2 3 3 7 3 33 5 3 -35 5 2 -24 0 2 42 5 3 34 2 1 -10 4 2 -11 3 1 48 7 0 25 0 0 50 5 1 36 3 0 -10 6 0 -8 2 3 36 6 0 8 3 0 -11 3 1 -35 6 3 -40 3 1 37 1 0 -24 6 1 -22 3 2 -32 2 2 6 1 2 18 7 0 -38 5 1 -20 7 2 44 6 2 -33 0 3 -22 3 3 -24 5 2 -17 3 3 -41 1 2 -43 7 0 -11 1 3 40 0 1 -22 3 3 0 7 1 -6 7 3 45 1 3 -43 5 3 47 7 0 47",
+      "stdout": "G 44 NONE B S B G 30 W G 30 W R W W B B B W S S G 30 S LIMIT R C W G -50 S C MISS B MISS C CONFLICT NONE NONE W NONE NONE B W W S W MISS G 33 CONFLICT NONE NONE W W W G 44 NONE W W W NONE W | 47 -6 -43 -43"
+    },
+    {
+      "id": "feature-041",
+      "kind": "feature",
+      "requirement": "transactional-kv",
+      "stdin": "2 73 -30 12 5 3 40 1 1 -11 7 1 39 0 0 13 0 0 -34 1 0 36 6 0 -34 5 2 37 3 1 2 0 0 -44 5 1 19 6 1 50 4 1 -47 7 1 22 1 1 -22 5 3 -49 3 1 -40 6 1 -19 4 1 39 1 0 -10 0 1 16 0 1 -47 1 1 -7 7 1 16 3 0 -22 1 0 1 0 1 -30 2 1 28 6 2 -29 1 0 10 4 0 33 2 0 3 5 0 -15 2 0 -32 4 1 16 2 1 -46 1 0 -47 1 0 -30 3 0 -40 1 0 -15 2 1 47 3 0 -9 1 1 33 1 1 41 4 1 -33 0 1 -6 1 0 20 6 3 -33 0 0 33 7 0 34 7 0 -38 5 1 -42 3 0 -22 4 0 35 7 1 -14 4 0 -4 5 2 -35 3 0 -45 0 1 -44 2 0 42 0 0 1 3 1 17 4 0 -43 1 0 18 6 0 11 6 1 -25 0 1 26 0 1 -6 1 0 -29 1 0 44 5 3 6 1 1 30 0 1 8",
+      "stdout": "NONE W W G -30 G -30 W NONE NONE NONE G 36 NONE NONE NONE W W NONE NONE NONE NONE W G -22 G -22 W W NONE W G 16 B MISS W R B S B R B W W C W B C W W R G 16 W NONE G 20 W W NONE NONE NONE W NONE NONE NONE G -14 B G -38 C NONE W NONE NONE G -14 G -14 W W NONE W G 30 | 44 30"
+    },
+    {
+      "id": "feature-042",
+      "kind": "feature",
+      "requirement": "transactional-kv",
+      "stdin": "3 29 -30 -35 -10 2 1 -41 5 3 1 7 2 -33 7 0 18 7 1 -46 3 2 -7 7 2 -46 4 1 22 7 2 -21 7 1 47 6 1 28 5 0 -24 4 0 -29 6 0 -8 0 1 24 3 0 23 4 0 -7 4 2 -33 7 2 0 2 1 -22 7 2 18 2 0 -2 0 0 -15 1 0 -50 1 2 16 5 1 -43 0 1 -24 6 2 -40 7 0 -43",
+      "stdout": "B S W W W C W NONE W W NONE NONE NONE NONE G 47 NONE NONE NONE W B W B G 18 W W S G 47 MISS W | -43 47 18"
+    },
+    {
+      "id": "feature-043",
+      "kind": "feature",
+      "requirement": "transactional-kv",
+      "stdin": "1 53 30 2 0 -3 2 0 26 2 0 6 3 0 38 4 0 50 0 0 -49 1 0 -19 1 0 25 2 0 28 5 3 49 3 0 39 5 2 49 2 0 50 5 1 39 5 1 -47 4 0 45 4 0 -43 7 0 29 4 0 24 0 0 39 6 3 45 2 0 -33 1 0 -15 7 0 -27 1 0 -30 2 0 -48 7 0 17 6 1 -1 2 0 -43 3 0 45 3 0 37 1 0 37 5 2 -16 7 0 -41 5 0 6 7 0 40 3 0 18 5 2 -39 6 2 -43 0 0 10 0 0 -23 6 1 -46 0 0 -6 2 0 -29 2 0 50 6 3 48 7 0 -46 0 0 13 2 0 6 2 0 49 0 0 -43 2 0 -33 2 0 11",
+      "stdout": "B B B C R G 30 W W B S C S B S S R R W NONE G 29 NONE B W W W B W MISS B C C W S W S W CONFLICT NONE NONE G 40 G 40 NONE G 40 B B MISS W G 40 B B G 40 LIMIT LIMIT | -46"
+    },
+    {
+      "id": "feature-044",
+      "kind": "feature",
+      "requirement": "transactional-kv",
+      "stdin": "6 61 25 0 42 -38 9 11 7 1 25 4 0 18 7 5 36 2 4 -8 3 1 38 7 2 3 1 4 -19 4 0 -39 4 1 -31 5 3 -6 6 2 -32 7 0 -20 3 1 -3 2 3 -18 4 2 -31 1 4 6 2 2 23 2 3 -41 1 2 21 6 2 20 3 3 33 6 2 21 6 1 12 1 3 39 1 2 43 4 1 18 1 5 -20 5 1 -38 4 2 -4 1 1 -14 5 0 -44 3 5 -40 6 0 28 6 0 -6 0 1 -1 2 3 24 6 1 14 4 1 10 4 4 32 3 3 -6 4 2 23 3 0 -10 2 5 -33 5 0 23 4 2 34 1 2 -30 6 3 35 5 3 -31 4 1 -26 7 5 -2 2 5 -28 1 0 -10 6 2 5 2 5 45 4 4 3 2 0 -38 6 1 -28 7 1 27 3 2 -36 0 5 18 2 3 -30",
+      "stdout": "W NONE W B C W W NONE NONE NONE NONE W NONE B R W B B W MISS C MISS MISS W W R W NONE NONE W NONE NONE NONE NONE G -14 B MISS R NONE NONE NONE NONE B S R W NONE NONE NONE W B W MISS B R B MISS W C G -2 B | -20 27 -30 -38 6 -2"
+    },
+    {
+      "id": "feature-045",
+      "kind": "feature",
+      "requirement": "transactional-kv",
+      "stdin": "1 45 19 0 0 37 1 0 -32 6 3 -24 5 2 42 6 0 47 6 0 50 4 0 -31 3 0 2 5 1 18 4 0 7 2 0 -28 2 0 33 7 0 2 7 0 -33 0 0 -15 7 0 -23 7 0 -42 4 0 -40 1 0 -7 2 0 50 3 0 45 5 0 47 4 0 18 0 0 -30 7 0 45 6 2 -20 1 0 -23 5 3 39 4 0 -45 6 0 14 1 0 41 2 0 -35 0 0 43 0 0 -32 3 0 -50 1 0 -17 0 0 -48 2 0 -28 6 3 -6 2 0 36 4 0 7 3 0 -10 2 0 -24 3 0 -49 5 0 -13",
+      "stdout": "G 19 W NONE NONE NONE NONE NONE NONE NONE NONE B B W W G -32 W W R W B C S R G -42 W NONE W NONE NONE NONE W B G 41 G 41 C W G -17 B MISS B R C B C NONE | -17"
+    },
+    {
+      "id": "feature-046",
+      "kind": "feature",
+      "requirement": "transactional-kv",
+      "stdin": "1 26 -38 3 0 3 1 0 -22 5 0 32 0 0 -11 2 0 -2 7 0 -29 6 2 47 3 0 -42 5 3 2 0 0 40 2 0 -17 5 2 -35 4 0 -10 6 0 37 1 0 -1 7 0 36 2 0 33 0 0 -19 3 0 -31 0 0 -24 4 0 21 6 2 -47 4 0 -43 1 0 -25 3 0 -9 1 0 -38",
+      "stdout": "NONE W NONE G -22 B W MISS C NONE G -29 B S R NONE W W B G 36 C G 36 NONE NONE NONE W NONE W | -38"
+    },
+    {
+      "id": "feature-047",
+      "kind": "feature",
+      "requirement": "transactional-kv",
+      "stdin": "4 45 -35 24 25 10 7 3 48 1 2 6 2 0 35 0 2 50 4 1 15 0 1 8 2 3 44 1 2 -49 6 0 -36 5 0 3 7 2 9 6 1 -4 2 3 31 5 1 -49 4 1 22 0 0 -24 6 0 9 5 1 -4 4 1 31 1 2 10 6 2 -32 1 3 -11 6 3 -28 2 2 -15 2 1 49 7 0 -9 3 2 3 0 0 -44 0 1 -41 7 1 -14 3 1 -11 1 0 2 1 1 46 4 2 28 0 1 48 4 3 -24 4 1 -41 6 2 -46 3 1 -29 4 2 4 3 2 10 1 2 15 2 1 32 4 1 -26 1 3 -32",
+      "stdout": "W W B G 6 R G 24 B W MISS S W MISS B S R G -35 R S R W NONE W NONE B B W C G -35 G 24 W CONFLICT W W NONE G 46 NONE NONE NONE NONE NONE NONE W B R W | 2 46 15 -32"
+    },
+    {
+      "id": "feature-048",
+      "kind": "feature",
+      "requirement": "transactional-kv",
+      "stdin": "2 51 14 19 4 1 -34 7 1 31 0 0 -17 0 1 4 3 0 44 7 1 -14 1 1 -44 1 0 1 5 2 28 2 0 37 4 1 24 7 0 -28 2 0 -37 3 0 22 4 1 31 4 1 4 1 0 -49 1 1 16 3 0 33 7 1 50 0 0 -8 2 0 -46 7 1 -50 2 0 -27 4 0 -43 3 0 26 4 0 35 7 0 -9 0 1 47 1 0 28 0 0 23 1 0 -17 3 1 -45 7 1 47 6 1 17 2 0 25 1 0 21 7 0 13 2 1 41 0 0 -7 2 1 44 6 3 16 3 1 31 7 0 -28 7 0 16 5 3 -1 5 1 12 4 0 -33 2 1 -40 3 1 18 3 1 -29",
+      "stdout": "NONE W G 14 G 31 NONE W W W NONE B R W B C NONE NONE W W NONE W G -49 B W B R C NONE W G -50 W G 28 W NONE W NONE B W W B G 21 B MISS C W W S S R B C CONFLICT | 16 47"
+    },
+    {
+      "id": "feature-049",
+      "kind": "feature",
+      "requirement": "transactional-kv",
+      "stdin": "1 78 -29 5 3 -45 3 0 36 0 0 15 6 3 -29 4 0 -2 7 0 20 5 2 34 1 0 20 5 2 14 6 0 -15 2 0 37 1 0 45 3 0 40 7 0 27 3 0 28 4 0 -21 3 0 -32 5 3 19 2 0 -19 5 2 -11 5 2 -9 1 0 44 2 0 -45 3 0 -47 5 0 4 2 0 8 1 0 1 6 2 -46 5 3 10 4 0 0 3 0 -6 0 0 34 2 0 9 7 0 22 0 0 47 4 0 8 5 2 30 7 0 18 6 0 -41 2 0 17 7 0 37 7 0 35 5 3 -26 0 0 0 7 0 -26 4 0 28 5 3 10 2 0 26 7 0 -4 2 0 -25 5 1 -13 0 0 27 5 2 -42 4 0 -21 4 0 17 4 0 -26 7 0 18 3 0 -28 3 0 -45 2 0 -11 1 0 -47 6 1 -11 3 0 -18 1 0 14 3 0 -27 0 0 4 7 0 50 0 0 -35 3 0 -19 1 0 -19 2 0 2 2 0 -8 4 0 45 5 3 45 1 0 -26 1 0 35 1 0 28 1 0 -47",
+      "stdout": "NONE NONE G -29 NONE NONE W NONE W NONE NONE B W C W NONE NONE NONE NONE B S S W B C S B W MISS S R C G 44 B W G 44 R NONE W NONE B W W S G 18 W R NONE B W B S G -26 S R R NONE W NONE NONE B W MISS C W NONE G 14 W G 50 NONE W B B R S W W W W | -19"
+    },
+    {
+      "id": "feature-050",
+      "kind": "feature",
+      "requirement": "transactional-kv",
+      "stdin": "5 33 -44 -3 45 43 -47 3 2 -42 2 1 -36 2 3 -36 2 3 -44 5 3 -28 6 1 38 0 4 9 7 2 -44 0 2 30 5 0 44 3 4 -20 1 4 48 3 0 22 4 2 31 1 3 24 3 0 -50 6 1 -40 3 0 -9 6 2 -10 2 2 33 5 3 -26 5 2 -9 5 3 -30 1 1 37 5 3 46 1 4 -28 7 2 29 2 1 24 4 3 6 4 3 50 7 3 -4 1 2 14 1 1 47",
+      "stdout": "NONE B B B S MISS G -47 W G 45 S C W C R W NONE NONE NONE NONE B S S S W S W W B R R W W W | -44 47 14 -4 -47"
+    },
+    {
+      "id": "feature-051",
+      "kind": "feature",
+      "requirement": "transactional-kv",
+      "stdin": "1 58 -42 0 0 -23 4 0 -40 0 0 43 4 0 -41 0 0 -40 0 0 -19 4 0 43 1 0 -46 0 0 49 0 0 39 3 0 19 6 1 31 1 0 38 4 0 -2 7 0 -9 1 0 -47 4 0 -44 5 3 -4 7 0 49 6 2 -39 7 0 23 1 0 -4 2 0 -17 1 0 -5 2 0 2 3 0 -7 5 2 10 1 0 -5 1 0 -4 2 0 13 4 0 24 0 0 24 3 0 -36 4 0 23 6 0 17 6 2 -11 4 0 -2 1 0 25 4 0 -39 6 3 29 2 0 16 3 0 -37 1 0 -9 7 0 23 0 0 -29 5 0 16 6 2 -41 0 0 38 1 0 -17 2 0 7 1 0 -32 4 0 15 0 0 -23 0 0 1 2 0 -15 6 1 44 1 0 -12 3 0 -13",
+      "stdout": "G -42 NONE G -42 NONE G -42 G -42 NONE W G -46 G -46 NONE NONE W NONE W W NONE NONE W NONE W W B W B C S W W B R G -4 C NONE NONE NONE NONE W NONE NONE B C W W G 23 NONE NONE G 23 W B W R G -17 G -17 B MISS W C | -12"
+    },
+    {
+      "id": "feature-052",
+      "kind": "feature",
+      "requirement": "transactional-kv",
+      "stdin": "6 32 33 38 23 36 -20 -7 7 4 9 4 2 37 2 3 19 6 0 -46 2 5 -40 7 4 -34 2 0 47 1 4 1 2 4 -35 1 2 -27 7 0 -4 5 2 0 5 1 18 4 4 -38 0 2 -10 7 4 -46 4 2 29 5 0 13 3 1 -4 2 1 14 7 5 28 6 0 44 2 3 29 6 2 37 2 5 -39 7 5 0 7 1 -24 6 0 26 6 0 -30 3 2 -15 0 4 16 4 5 -12",
+      "stdout": "W NONE B MISS B W B W B W W S S R G 23 W R S C B W MISS B MISS B W W MISS MISS C G 9 R | -4 -24 23 36 -46 0"
+    },
+    {
+      "id": "feature-053",
+      "kind": "feature",
+      "requirement": "transactional-kv",
+      "stdin": "6 50 13 -10 25 -35 48 13 2 2 50 2 2 -35 3 5 -44 0 2 10 6 0 -33 6 0 -32 2 1 -2 6 2 -20 4 1 -31 4 0 15 1 0 -40 0 0 -46 1 1 -43 4 5 -12 1 5 42 7 5 28 6 0 -14 6 2 -19 2 1 19 6 3 -28 5 3 -45 0 4 -36 4 0 36 2 5 -35 7 0 47 1 3 3 1 4 34 7 4 8 3 5 17 7 4 -15 5 1 -15 3 0 -20 1 4 15 0 1 6 2 4 -15 3 5 29 2 2 -7 4 2 -17 1 5 -43 4 5 -15 2 0 11 5 0 -42 3 4 -38 0 3 24 0 0 37 1 3 8 6 0 30 1 5 -24 7 5 21 7 1 -8",
+      "stdout": "B B C G 25 MISS MISS B MISS R R W G -40 W NONE W W NONE NONE B MISS S G 48 R B W W W W CONFLICT W NONE NONE W G -43 B C B R W NONE B S C G -35 G 47 W NONE W W W | 47 -8 25 8 15 21"
+    },
+    {
+      "id": "feature-054",
+      "kind": "feature",
+      "requirement": "transactional-kv",
+      "stdin": "1 41 2 5 3 -39 2 0 -19 0 0 -47 1 0 -31 7 0 -10 1 0 -17 5 1 -23 6 2 -5 7 0 -40 7 0 -3 4 0 10 4 0 -37 0 0 -46 5 2 -23 3 0 40 1 0 -42 1 0 9 1 0 -10 0 0 -1 0 0 -18 3 0 -35 4 0 43 5 3 -26 7 0 -42 6 3 31 3 0 12 7 0 -19 7 0 -13 6 1 21 0 0 -36 1 0 32 7 0 -10 1 0 15 6 1 -32 5 3 -29 2 0 -13 2 0 -6 3 0 47 3 0 -24 1 0 -42 2 0 40",
+      "stdout": "NONE B G 2 W W W S MISS W W R NONE G -3 NONE NONE W W W G -10 G -10 NONE NONE NONE W NONE NONE W W NONE G -13 W W W NONE NONE B B C C W B | -42"
+    },
+    {
+      "id": "feature-055",
+      "kind": "feature",
+      "requirement": "transactional-kv",
+      "stdin": "1 79 6 5 1 39 2 0 -10 0 0 32 0 0 41 3 0 31 7 0 20 2 0 -26 1 0 -38 3 0 42 0 0 31 0 0 44 7 0 45 0 0 -18 4 0 17 1 0 37 5 1 -17 4 0 -11 1 0 11 5 3 -40 3 0 40 2 0 -26 0 0 -23 3 0 22 3 0 -2 2 0 21 6 2 -29 7 0 -5 6 2 -41 1 0 36 0 0 -6 2 0 -14 2 0 10 7 0 26 6 0 1 6 1 29 7 0 -23 3 0 -22 3 0 29 4 0 -41 7 0 7 3 0 -13 7 0 10 1 0 47 4 0 -15 0 0 -39 1 0 26 3 0 -31 7 0 9 0 0 -27 4 0 50 4 0 -23 3 0 36 1 0 35 0 0 -10 2 0 -42 2 0 43 1 0 -15 5 0 -8 7 0 -39 5 2 -33 6 0 -26 4 0 16 4 0 33 2 0 -49 2 0 1 6 0 -49 1 0 26 2 0 20 4 0 24 3 0 -31 0 0 -48 7 0 -45 7 0 -30 4 0 -47 2 0 -2 7 0 12 0 0 -34 1 0 21 2 0 38",
+      "stdout": "NONE B G 6 G 6 C W B W C G -38 G -38 W G 45 NONE W NONE NONE W NONE NONE B G 11 C NONE B MISS W MISS W G 36 B B W MISS MISS W C C R W NONE W W NONE G 47 W NONE W G 9 NONE NONE NONE W G 35 B B W S W S R R R B B MISS W B R C G 26 W W R B W G -30 W B | 12"
+    },
+    {
+      "id": "feature-056",
+      "kind": "feature",
+      "requirement": "transactional-kv",
+      "stdin": "4 78 -12 28 3 41 3 0 -14 2 3 18 5 2 41 7 0 11 4 1 19 3 2 -48 4 0 -34 6 2 -40 1 0 39 2 2 -6 7 0 50 4 2 15 2 2 -23 2 1 -43 0 0 9 3 1 11 2 1 -23 0 3 -28 4 2 -42 2 3 -10 2 2 50 6 1 -3 3 2 1 7 3 11 0 1 24 5 2 18 2 3 -1 1 1 32 1 0 -46 2 1 47 5 3 11 7 3 -15 1 2 26 6 0 19 3 1 45 0 0 -41 4 3 -48 4 1 45 4 1 19 6 0 45 7 3 9 3 1 15 1 2 -20 5 2 30 4 3 -39 7 2 6 7 3 -16 7 2 31 0 1 26 3 3 -9 7 0 -32 1 2 -36 7 2 44 1 2 -47 0 2 11 6 0 -6 4 1 15 2 3 20 4 2 -43 4 3 2 6 2 -45 5 0 12 1 2 21 6 1 38 3 1 11 2 2 -47 4 3 -10 5 0 -18 7 1 -48 4 3 -15 2 1 -9 3 1 -18 7 2 35 1 1 11 0 3 50 2 1 38 4 2 48 2 1 47",
+      "stdout": "NONE B S W R NONE NONE NONE W B W R B B G 50 C B G 41 R B B MISS C W G 28 S B W W B S W W MISS C G -46 R R R NONE W NONE W NONE NONE W W W G 28 NONE W W W W G -47 NONE NONE B R NONE NONE NONE W NONE NONE B R NONE W NONE B C W W G -16 B R B | -32 11 35 -16"
+    },
+    {
+      "id": "feature-057",
+      "kind": "feature",
+      "requirement": "transactional-kv",
+      "stdin": "1 39 -43 3 0 -36 3 0 -21 2 0 -4 4 0 -18 2 0 -21 5 1 -44 0 0 -9 0 0 13 5 1 18 0 0 -17 2 0 3 2 0 38 3 0 47 2 0 42 4 0 -2 2 0 9 1 0 27 5 2 -6 2 0 47 3 0 18 3 0 6 6 3 -26 4 0 37 1 0 49 3 0 -15 4 0 -15 7 0 50 7 0 18 3 0 36 5 0 -11 7 0 -25 6 3 42 2 0 21 6 2 -19 4 0 37 1 0 -37 2 0 36 1 0 3 6 0 0",
+      "stdout": "NONE NONE B R B S G -43 G -43 S G -43 B B C B R B W S B C C MISS R W C NONE W W NONE NONE W NONE B MISS R W B W MISS | -37"
+    },
+    {
+      "id": "feature-058",
+      "kind": "feature",
+      "requirement": "transactional-kv",
+      "stdin": "2 20 34 7 5 2 29 4 0 21 1 1 14 7 0 -31 0 1 -36 0 1 2 4 0 -21 3 1 33 3 0 -5 2 1 -25 3 0 -38 6 2 -1 7 1 -26 2 0 47 6 1 -19 4 1 4 2 0 -14 4 0 -43 3 0 -43 4 0 43",
+      "stdout": "NONE NONE W W G 14 G 14 NONE NONE NONE B C NONE W B MISS R B R NONE NONE | -31 -26"
+    },
+    {
+      "id": "feature-059",
+      "kind": "feature",
+      "requirement": "transactional-kv",
+      "stdin": "2 55 37 38 6 2 -41 2 1 -40 4 0 30 6 0 15 1 0 43 0 1 50 4 0 -11 5 1 -18 7 1 47 5 3 30 6 3 -3 3 1 11 6 2 27 3 0 -5 6 2 16 5 3 -20 5 1 23 4 1 2 4 1 -45 5 1 43 4 0 29 7 1 -22 3 1 29 5 0 6 1 0 -26 4 1 37 2 0 -44 2 0 -25 0 0 -15 7 0 22 0 0 -39 7 1 -17 6 0 17 7 1 28 7 0 31 5 0 38 2 1 -8 7 1 -48 1 0 7 6 0 10 4 0 17 0 1 7 5 1 0 1 1 -34 5 3 -27 6 3 -20 4 1 -7 3 0 -15 5 3 -20 2 1 3 5 2 15 7 0 -37 1 1 -24 0 0 -9 4 1 12",
+      "stdout": "NONE B R NONE W G 38 NONE NONE W NONE NONE NONE NONE NONE NONE NONE NONE NONE NONE NONE NONE W NONE NONE W NONE B B G -26 W G -26 W MISS W W S B W W MISS R G -22 S W S R R C NONE B S W W G 31 R | -37 -48"
+    },
+    {
+      "id": "feature-060",
+      "kind": "feature",
+      "requirement": "transactional-kv",
+      "stdin": "6 47 -45 9 -2 47 -22 42 4 4 -33 5 2 22 1 1 -26 4 4 9 0 1 -37 0 1 -31 4 3 25 7 3 -35 7 2 -38 3 5 -11 2 5 -34 6 1 15 1 2 45 2 2 48 1 5 6 0 1 50 5 3 27 5 3 -48 1 0 -12 2 2 46 4 4 -15 3 5 26 6 3 -44 2 1 -44 1 3 44 1 0 3 2 0 24 5 3 -2 4 1 45 6 0 -6 4 1 -21 6 0 12 6 2 12 4 3 -6 0 3 50 5 3 -29 4 4 -12 3 2 29 4 0 -18 3 5 -33 0 0 -17 5 3 -7 7 3 -36 0 0 1 6 1 5 5 3 -8 7 4 -46",
+      "stdout": "NONE NONE W NONE G -26 G -26 NONE W W NONE B MISS W B W G -26 S S W B R C MISS B W W B S R MISS R MISS MISS R G -35 NONE NONE NONE NONE NONE G -45 NONE W G -45 NONE NONE W | -45 -26 -38 -36 -46 42"
+    },
+    {
+      "id": "feature-061",
+      "kind": "feature",
+      "requirement": "transactional-kv",
+      "stdin": "5 47 -4 41 -32 5 27 2 4 39 4 1 -24 4 3 -9 1 3 -30 3 3 -36 2 1 39 2 1 23 5 3 -47 6 1 13 1 4 -40 5 0 -29 0 3 -25 0 3 39 2 2 4 2 4 -23 4 0 -39 5 2 -17 6 3 -41 2 3 4 5 3 1 6 0 -36 5 3 -34 2 1 -48 0 3 -43 3 1 -35 7 3 -2 3 1 10 1 2 12 6 1 -5 4 0 42 1 4 -16 7 2 48 6 2 -19 0 2 -38 0 1 -25 1 2 -3 5 3 24 0 3 28 7 1 46 0 1 48 0 1 6 2 4 -27 0 4 41 0 0 -35 4 0 11 5 2 25 7 3 -25",
+      "stdout": "B R NONE W NONE B B S MISS W S G -30 G -30 B B R S MISS B S MISS S LIMIT G -30 C W C W MISS R W W MISS G -32 G 41 W S G -30 W G 41 G 41 B G -16 G -4 R S W | -4 46 48 -25 27"
+    },
+    {
+      "id": "feature-062",
+      "kind": "feature",
+      "requirement": "transactional-kv",
+      "stdin": "3 27 -1 -45 8 1 0 18 7 2 -48 0 0 29 2 0 -3 0 0 46 1 0 6 7 0 9 7 0 36 4 1 24 5 3 47 0 0 2 2 0 12 4 0 24 6 1 45 2 0 -42 2 1 -23 7 1 47 2 0 31 4 0 -37 0 0 28 2 0 -33 1 0 18 1 2 35 6 1 0 4 2 -18 5 2 11 6 3 -9",
+      "stdout": "W W G 18 B G 18 W W W R NONE G 36 B R NONE B B W B R G 36 B W W MISS R S MISS | 36 47 -48"
+    },
+    {
+      "id": "feature-063",
+      "kind": "feature",
+      "requirement": "transactional-kv",
+      "stdin": "4 39 -17 -11 44 17 7 3 -45 7 2 2 2 3 23 5 3 10 4 2 -43 5 3 -36 6 2 44 1 3 -7 2 3 22 4 1 -13 3 2 -3 4 3 44 7 2 -2 0 1 8 4 3 49 1 0 31 3 1 9 7 0 44 7 1 30 3 2 31 4 0 14 1 2 -20 4 2 -18 6 0 -43 0 0 -27 2 2 -45 3 3 -18 3 2 -40 3 1 -14 5 3 5 2 3 9 1 2 -8 3 1 -47 7 1 16 1 0 2 3 3 0 3 3 50 5 3 -27 3 0 24",
+      "stdout": "W W B S R NONE NONE W B R NONE NONE W G -11 NONE W NONE W W NONE NONE W NONE NONE G 44 B C NONE NONE NONE B W C W W NONE NONE NONE NONE | 2 16 -8 -7"
+    },
+    {
+      "id": "feature-064",
+      "kind": "feature",
+      "requirement": "transactional-kv",
+      "stdin": "3 79 -29 -32 29 6 3 2 1 2 5 3 0 15 4 2 16 7 2 -9 7 1 25 6 1 37 5 2 36 5 2 4 4 2 18 4 1 -49 3 1 -14 3 0 -3 6 3 44 0 2 13 1 2 40 7 0 32 6 3 1 2 2 6 0 0 -30 7 2 8 0 0 -27 5 2 -47 7 2 5 3 1 -30 7 2 27 5 3 23 2 1 -12 6 0 -42 2 0 -43 5 1 6 3 0 -48 5 2 44 2 0 -10 0 2 9 6 3 1 5 3 26 5 0 31 2 1 -28 1 1 -18 7 0 20 7 1 -27 5 2 24 1 0 25 1 0 3 1 0 -3 1 2 26 0 1 -1 7 1 26 2 2 -14 6 1 9 0 1 28 5 2 19 1 2 -24 2 2 -21 4 1 41 5 3 4 2 0 -8 0 1 49 0 1 21 0 1 -37 3 0 -27 1 0 -35 2 0 -7 1 2 24 6 2 11 2 1 -15 4 1 44 0 2 -26 1 0 -28 2 2 46 1 0 -8 6 2 -13 2 1 -34 5 3 -16 1 2 45 7 1 -1 0 1 42 5 2 1",
+      "stdout": "NONE W NONE NONE W W NONE NONE NONE NONE NONE NONE NONE NONE G -9 W W NONE B G 32 W G 32 S W C W NONE B MISS B S C S B G 27 MISS S S B W W W S W W W W G -18 W B MISS G -18 S W LIMIT R S B G -18 G -18 G -18 C W B W MISS LIMIT R G 26 W B W MISS LIMIT S W W G -18 S | 20 -1 27"
+    },
+    {
+      "id": "feature-065",
+      "kind": "feature",
+      "requirement": "transactional-kv",
+      "stdin": "5 79 46 -14 -35 -8 -26 6 1 43 0 1 5 2 2 32 4 4 7 0 1 -21 1 1 -11 0 2 11 3 2 43 6 3 -49 3 2 38 3 0 38 1 1 -22 1 0 -50 0 2 43 7 3 37 2 4 -33 0 0 0 3 0 -2 5 2 -19 0 0 30 5 3 -47 5 0 -6 2 1 44 6 1 -12 6 2 -34 1 3 -44 5 3 -24 0 2 -32 5 2 -43 4 4 0 7 2 24 3 4 -21 0 4 -42 5 0 50 3 1 16 5 1 49 2 0 -47 1 4 28 4 2 28 2 2 -2 1 2 1 5 3 17 6 2 3 3 4 43 0 1 -3 3 0 3 7 1 16 0 3 14 2 2 23 0 4 -1 7 4 35 0 1 32 3 2 -48 2 2 -32 3 2 -29 2 1 1 3 0 49 2 0 -36 4 0 -2 4 4 -30 0 0 -26 6 2 -15 3 0 17 6 3 -9 4 1 -32 4 0 -2 4 1 -14 6 1 12 6 3 -28 7 1 27 2 0 13 3 0 1 1 1 -28 7 2 -32 7 0 -7 3 1 21 6 0 -33 1 0 27 3 0 40",
+      "stdout": "NONE G -14 B R G -14 W G -35 NONE NONE NONE NONE W W G -35 W B G -50 C NONE G -50 NONE NONE B MISS MISS W S G -35 S R W NONE G -26 NONE NONE NONE B W R B W S MISS C G -22 NONE W G 37 B G -26 W G 16 CONFLICT B C B C B R NONE G -50 NONE NONE NONE NONE NONE NONE NONE NONE W B C W W W NONE NONE W NONE | 27 -28 -32 37 35"
+    },
+    {
+      "id": "feature-066",
+      "kind": "feature",
+      "requirement": "transactional-kv",
+      "stdin": "2 59 -34 -23 7 0 -5 2 0 0 3 1 30 4 1 -26 1 1 -34 4 1 -48 0 0 -19 4 0 23 1 1 -42 0 0 -7 7 0 3 3 1 -39 6 1 22 6 1 17 5 2 20 5 3 7 1 0 50 3 1 44 3 1 11 3 0 50 6 0 28 7 1 -25 7 0 -28 7 0 21 4 1 -34 1 0 -49 7 0 -7 0 0 -25 1 0 15 0 1 -45 2 0 6 3 1 37 3 1 6 6 0 36 0 0 -32 0 0 -9 2 1 34 0 0 -3 3 1 12 0 1 -24 4 0 -47 6 0 49 7 0 -1 1 0 -19 6 1 7 2 1 -40 1 0 -48 4 0 33 5 0 -25 3 1 -38 5 2 49 0 1 -34 1 0 -31 5 1 -6 7 1 -41 1 1 -39 2 1 30 1 0 -7 1 0 44",
+      "stdout": "W B C NONE W NONE G -5 NONE W G -5 W NONE NONE NONE NONE NONE W NONE NONE NONE NONE W W W NONE W W G -7 W G -25 B C NONE NONE G 15 G 15 B G 15 C G -25 NONE NONE W W NONE B W R NONE NONE NONE G -25 W NONE W W B W W | -31 -39"
+    },
+    {
+      "id": "feature-067",
+      "kind": "feature",
+      "requirement": "transactional-kv",
+      "stdin": "4 53 10 28 -33 2 6 1 -8 0 1 26 3 1 -6 2 1 22 0 0 -3 2 1 16 1 3 -44 3 0 42 0 3 -22 4 3 -43 2 1 -39 4 2 45 6 0 50 2 3 -38 7 0 30 5 2 39 7 1 -21 0 3 -27 6 0 -31 6 3 -46 3 2 -42 4 3 46 0 1 24 1 0 36 4 2 23 4 0 31 7 2 -30 6 3 27 5 3 -3 6 2 -30 7 3 -34 0 2 27 4 0 20 3 2 -49 2 1 4 4 2 -34 0 1 19 0 1 28 2 1 47 5 2 -49 4 2 -14 5 1 -5 6 1 6 2 0 36 0 0 -49 1 2 -21 4 1 -25 4 0 -3 3 0 7 4 0 10 0 2 -50 6 1 43 4 2 -46",
+      "stdout": "NONE G 28 NONE B G 10 B W C G -44 R B R NONE B W S W G 2 MISS MISS C NONE G -21 W NONE NONE W NONE NONE NONE W G -30 NONE NONE B R G -21 G -21 B S R NONE NONE B G 36 W R NONE NONE NONE G -30 NONE NONE | 36 -21 -30 -34"
+    },
+    {
+      "id": "feature-068",
+      "kind": "feature",
+      "requirement": "transactional-kv",
+      "stdin": "2 60 15 42 4 0 27 2 0 28 6 3 3 2 0 48 2 1 26 3 1 -16 6 2 -21 1 0 -23 3 1 48 2 1 15 1 0 3 7 0 -29 5 0 42 2 0 -28 5 0 24 6 2 24 3 1 -12 1 0 24 1 0 38 1 0 34 0 0 -48 1 1 3 0 0 10 7 1 -42 3 1 39 7 0 -9 1 1 -20 4 1 42 1 0 -17 3 0 20 7 0 -34 4 1 40 5 3 -8 3 1 -21 6 2 32 4 1 8 2 1 27 1 1 50 5 2 -18 6 1 -2 4 0 21 2 0 -37 3 0 7 6 1 -5 6 2 47 2 1 -18 6 3 35 5 3 4 0 1 -45 5 3 -33 4 0 -6 0 0 26 0 0 -19 6 2 0 3 0 -3 5 0 -2 2 1 -49 4 1 39 1 1 -43 1 1 -40",
+      "stdout": "NONE B MISS B B C MISS W C B W W S B S MISS C W W W G 34 W G 34 W C W W R W NONE W NONE NONE NONE NONE NONE B W S MISS R B C NONE NONE B MISS S G -42 S R G -34 G -34 NONE NONE NONE B R W W | -34 -40"
+    },
+    {
+      "id": "feature-069",
+      "kind": "feature",
+      "requirement": "transactional-kv",
+      "stdin": "6 69 -22 10 37 -38 -45 35 4 4 28 2 5 -25 4 1 37 0 5 49 5 1 4 1 0 -32 0 5 -15 5 0 25 6 2 -50 6 0 -34 4 3 9 4 1 2 0 0 48 0 1 35 3 0 -33 2 5 10 5 2 17 0 1 11 3 5 34 6 1 38 2 5 -46 1 3 31 3 5 37 1 5 35 7 2 47 5 2 -12 0 4 37 7 1 -25 6 0 22 1 1 46 7 0 17 4 1 27 0 4 -22 7 0 30 6 0 10 4 3 7 2 1 49 6 1 -32 1 3 -13 1 2 14 1 1 -4 7 2 -6 1 2 13 0 2 -35 1 5 1 6 0 -5 1 4 -24 6 3 41 3 0 -43 7 4 5 3 0 -13 0 2 46 0 1 20 5 1 -44 1 0 -18 7 4 -9 2 2 1 6 3 -18 1 5 10 3 4 -25 4 1 36 2 3 -29 6 0 -3 6 3 16 4 3 13 3 3 -10 2 1 -49 2 1 17 4 5 2",
+      "stdout": "NONE B R G 35 NONE W G 35 NONE NONE NONE NONE NONE G -32 G 10 NONE B S G 10 C NONE B W C W W NONE G -45 W NONE W W NONE G -45 W NONE NONE B MISS W W W W W G 13 W MISS W MISS CONFLICT W NONE G -6 G 46 NONE W W B MISS W C NONE B MISS MISS R NONE B B R | -18 46 -6 31 -9 10"
+    },
+    {
+      "id": "feature-070",
+      "kind": "feature",
+      "requirement": "transactional-kv",
+      "stdin": "4 46 19 -50 -32 -31 7 0 2 1 2 39 5 1 -33 2 0 9 1 1 43 5 2 22 6 2 12 2 2 -31 0 2 -42 3 0 -19 4 3 28 7 2 -13 4 2 -2 1 3 50 1 3 34 2 0 -38 7 2 0 3 0 -40 1 0 -12 6 1 -18 3 1 40 7 2 -3 2 1 33 1 0 19 0 3 31 2 0 37 0 1 -40 5 2 -18 2 1 27 2 0 37 3 0 41 2 1 8 3 3 31 2 2 30 4 1 34 3 1 24 1 0 5 6 2 44 7 2 45 1 3 -20 4 3 -24 5 1 -26 3 2 -40 3 0 7 5 2 2 3 0 -35",
+      "stdout": "W W NONE B W S R B G 39 C R W NONE W W B W C W NONE NONE W B W G 34 B G -50 S B B C B C B R C W R W W R S C NONE NONE NONE | 19 -50 45 34"
+    },
+    {
+      "id": "feature-071",
+      "kind": "feature",
+      "requirement": "transactional-kv",
+      "stdin": "3 72 -12 -2 2 7 1 -15 3 0 47 2 0 12 6 0 -32 3 0 17 5 0 -38 7 2 21 3 1 34 5 3 -33 2 0 24 5 1 36 4 1 -40 6 0 30 2 1 37 1 1 -48 4 0 -33 1 1 4 5 1 40 4 0 32 4 1 34 6 3 -24 4 2 -7 3 1 4 3 0 49 7 2 15 6 0 -10 3 2 20 1 1 -35 6 2 -49 4 0 49 3 0 26 3 2 5 0 2 -36 4 1 -13 4 0 50 6 2 35 1 0 20 3 1 7 6 3 -18 1 1 -36 6 2 7 3 1 -49 6 1 27 6 2 -50 1 0 -1 2 1 -1 6 3 -50 3 1 -24 3 1 -40 6 2 29 6 1 -17 0 2 -24 6 0 -48 1 1 18 0 0 1 0 1 34 2 2 -35 1 2 24 7 0 12 7 2 38 2 2 -18 5 1 -1 5 2 23 1 2 38 6 1 -35 4 2 -44 1 2 -43 2 0 26 2 2 12 4 0 -30 7 1 -27 3 2 48",
+      "stdout": "W NONE B MISS C NONE W NONE NONE B S R NONE B W R W NONE NONE NONE NONE NONE NONE NONE W NONE NONE W NONE NONE NONE NONE G 15 NONE NONE NONE W NONE NONE W NONE NONE NONE NONE W B MISS C NONE NONE NONE G 15 NONE W G -1 G 18 B W W W B S S W R R W B B R W C | 12 -27 38"
+    },
+    {
+      "id": "feature-072",
+      "kind": "feature",
+      "requirement": "transactional-kv",
+      "stdin": "6 32 -14 25 -29 -7 -32 -8 2 3 -47 6 1 10 5 1 -21 1 2 12 0 3 -23 0 5 -26 4 3 -50 4 1 -41 1 5 0 5 3 49 4 2 -12 5 1 34 7 5 12 2 3 -19 5 1 -26 4 4 44 5 0 12 0 4 24 1 5 -23 3 2 -45 4 3 3 3 2 49 0 1 -37 7 1 -22 3 0 -2 4 5 23 6 0 -21 5 3 27 2 2 -5 0 5 3 7 4 -7 6 1 -37",
+      "stdout": "B MISS S W G -7 G -8 R NONE W NONE NONE NONE W B S R NONE G -32 W NONE NONE NONE G 25 W NONE NONE NONE NONE B G -23 W MISS | -14 -22 -29 -7 -7 -23"
+    },
+    {
+      "id": "feature-073",
+      "kind": "feature",
+      "requirement": "transactional-kv",
+      "stdin": "6 36 41 15 -24 -4 21 7 0 3 11 2 0 -47 3 1 34 7 1 -16 4 3 -11 6 3 -39 5 1 -47 7 2 -21 7 1 -35 7 0 -31 0 1 43 1 0 2 0 5 18 4 3 49 0 4 -19 1 4 15 0 3 48 4 1 17 4 2 -46 2 5 36 4 3 -33 3 3 4 0 4 -38 4 0 19 0 4 -50 6 2 -44 4 0 -33 2 2 36 0 5 44 0 1 -45 6 1 -35 3 0 -24 4 0 49 6 0 36 6 2 -14 5 1 34",
+      "stdout": "G -4 B C W NONE NONE NONE W W W G -35 W G 7 NONE G 21 W G -4 NONE NONE B R NONE G 15 NONE G 15 NONE NONE B G 7 G -35 MISS C NONE NONE NONE NONE | 2 -35 -21 -4 15 7"
+    },
+    {
+      "id": "feature-074",
+      "kind": "feature",
+      "requirement": "transactional-kv",
+      "stdin": "3 34 -10 40 -22 2 1 12 5 2 15 6 1 33 1 2 15 4 2 -8 1 1 8 2 2 -33 7 2 -49 2 0 -50 1 2 -27 7 0 -44 0 2 -25 4 2 28 6 2 15 7 2 37 2 1 -25 5 3 -19 7 2 -35 1 1 -16 2 2 -13 1 2 -10 5 3 -37 0 2 47 5 2 24 0 1 41 7 2 -37 7 0 5 4 1 24 0 1 -24 6 0 27 6 2 -22 0 2 50 5 0 -44 6 0 -2",
+      "stdout": "B S MISS W R W B W B W W G -27 R MISS W B S W W B W S G -10 S G -16 W W R G -16 MISS MISS G -22 S R | 5 8 -37"
+    },
+    {
+      "id": "feature-075",
+      "kind": "feature",
+      "requirement": "transactional-kv",
+      "stdin": "4 59 -12 16 -4 -14 0 0 5 3 2 -1 5 2 34 0 3 -5 1 1 -47 7 2 -48 7 2 16 4 2 -32 7 1 23 1 1 38 5 2 -6 5 1 -35 7 3 -41 0 0 -8 2 2 16 4 1 0 2 3 23 5 3 2 7 0 -41 2 0 -43 6 3 -47 5 2 -29 7 3 -50 0 0 -7 6 0 49 6 2 46 0 3 43 4 2 25 1 1 29 6 3 -15 2 1 46 3 1 -32 3 0 -33 0 1 34 0 3 30 7 3 -3 0 1 -8 0 3 40 1 1 24 7 0 33 6 3 -33 6 3 18 7 2 10 0 1 28 3 0 29 1 3 32 5 2 -14 4 1 -32 6 3 35 3 1 -49 0 2 50 7 1 23 1 2 0 6 0 10 2 2 -26 4 2 40 3 1 -42 6 1 50 1 3 19",
+      "stdout": "G -12 NONE NONE G -14 W W W NONE W W NONE NONE W G -12 B R B S W B MISS S W G -12 MISS R G -41 R W R B C C G 38 G -50 W G 38 G -3 W W NONE NONE W G 24 NONE W NONE NONE NONE NONE G 10 W W NONE B R NONE NONE W | 33 23 0 19"
+    },
+    {
+      "id": "feature-076",
+      "kind": "feature",
+      "requirement": "transactional-kv",
+      "stdin": "5 78 15 6 -44 15 -6 3 3 18 4 1 13 5 2 -47 0 0 -26 4 1 7 3 1 47 1 1 -40 5 2 20 2 0 -21 0 1 4 5 2 -23 5 1 -46 3 3 47 4 0 40 7 3 40 0 1 26 2 3 -15 7 3 10 7 0 -27 1 2 7 1 3 50 2 2 -4 7 3 44 2 1 45 1 0 -41 3 4 45 1 2 9 4 4 29 7 1 30 7 1 -27 6 2 -18 7 3 21 4 4 -26 0 3 -25 0 0 -30 2 3 29 0 0 -28 5 2 -19 1 0 2 0 1 34 7 4 48 7 2 15 7 3 -4 5 3 41 0 1 -16 7 1 -14 5 2 -23 6 2 -32 6 0 14 2 0 24 3 0 -49 3 4 46 0 0 -30 6 1 34 6 0 22 7 1 -16 2 3 -29 5 1 45 1 4 28 2 2 -10 5 2 -35 4 2 39 5 0 27 0 1 46 0 2 -15 0 4 -26 2 1 49 0 0 49 4 4 7 5 3 -28 7 1 40 4 4 14 2 0 -17 4 1 -48 1 1 -39 1 2 42 3 3 48 5 0 -41",
+      "stdout": "NONE NONE NONE G 15 NONE NONE W NONE B G -40 S S C NONE W G -40 B W W W W B W B W C W R W W MISS W R G 21 G -27 B G -27 S W G -27 W W W S G -27 W S R MISS B C CONFLICT G -27 NONE NONE W B S W B S R S G -16 G 15 G 28 B G -27 R S W R B R W W NONE NONE | -27 -39 42 -4 48"
+    },
+    {
+      "id": "feature-077",
+      "kind": "feature",
+      "requirement": "transactional-kv",
+      "stdin": "1 26 38 0 0 16 0 0 44 5 1 22 2 0 35 5 1 -9 2 0 12 1 0 -27 6 3 -23 3 0 20 2 0 38 1 0 -3 1 0 41 4 0 10 6 0 -8 6 3 -16 0 0 -7 2 0 23 7 0 5 1 0 -21 6 0 -34 7 0 -23 2 0 30 1 0 13 5 0 -33 5 0 -49 2 0 -28",
+      "stdout": "G 38 G 38 NONE B S B W MISS C B W W R MISS MISS G -27 B W W MISS W B W S S B | -23"
+    },
+    {
+      "id": "feature-078",
+      "kind": "feature",
+      "requirement": "transactional-kv",
+      "stdin": "5 32 43 32 -13 -19 -8 3 3 -43 6 0 -4 7 1 -34 0 2 -34 2 0 -25 6 2 -11 5 3 17 3 2 18 0 1 -8 0 2 20 5 0 35 0 3 17 7 2 3 4 4 19 2 2 -7 4 4 42 0 2 50 1 4 25 0 4 -16 2 0 -6 7 0 23 6 1 -17 7 3 35 5 2 -23 2 1 16 0 4 -19 5 1 33 1 4 1 0 1 10 2 0 2 0 2 -44 3 4 22",
+      "stdout": "NONE NONE W G -13 B MISS S C G -34 G -13 NONE G -19 W NONE B R G 3 W G 25 B W MISS W S B G 25 S W G -34 B G 3 C | 23 -34 3 35 25"
+    },
+    {
+      "id": "feature-079",
+      "kind": "feature",
+      "requirement": "transactional-kv",
+      "stdin": "1 70 42 6 1 19 1 0 -17 5 0 -43 3 0 -14 2 0 -19 6 2 43 5 1 47 2 0 1 0 0 -42 2 0 -39 1 0 -40 4 0 -7 1 0 32 1 0 -7 1 0 -45 7 0 41 1 0 -31 1 0 -50 6 1 6 7 0 25 0 0 27 0 0 -33 4 0 30 0 0 22 0 0 -45 5 2 35 7 0 -50 0 0 -26 7 0 23 1 0 -42 3 0 -24 6 3 0 1 0 -33 5 0 -49 5 2 2 0 0 -10 3 0 28 6 2 -14 6 0 46 7 0 15 0 0 -5 2 0 42 2 0 -11 7 0 22 7 0 44 7 0 7 2 0 -7 3 0 19 4 0 -17 3 0 -12 0 0 -1 4 0 -2 6 1 12 3 0 -34 5 0 -6 5 1 9 2 0 -39 6 0 24 0 0 7 6 1 3 3 0 9 0 0 -8 2 0 21 4 0 29 3 0 10 7 0 9 1 0 -47 1 0 -15 2 0 -2 7 0 -21",
+      "stdout": "NONE W NONE NONE B MISS S B G -17 B W R W W W W W W MISS W G -50 G -50 R G -17 G -17 S W G -17 W W CONFLICT NONE W NONE NONE G -33 NONE NONE NONE W G 15 B B W W W B C R C G 7 NONE NONE NONE NONE NONE B MISS G 7 MISS C G 7 B R NONE W W W B W | -21"
+    },
+    {
+      "id": "feature-080",
+      "kind": "feature",
+      "requirement": "transactional-kv",
+      "stdin": "2 23 20 8 5 0 5 3 0 6 1 1 49 7 1 -45 6 2 -44 3 0 24 0 0 36 5 2 -5 7 1 -40 4 0 12 3 0 48 2 0 41 1 0 -2 3 1 28 2 0 -36 6 2 -46 3 0 10 2 1 37 7 1 -21 6 3 -31 0 1 49 4 0 38 4 1 23",
+      "stdout": "NONE NONE W W NONE NONE G 20 NONE W NONE NONE B W C B MISS C B W MISS G -40 R NONE | -2 -21"
+    },
+    {
+      "id": "feature-081",
+      "kind": "feature",
+      "requirement": "transactional-kv",
+      "stdin": "3 47 -38 -10 -1 6 1 32 2 1 25 2 0 -16 4 1 -14 2 2 -33 6 3 -26 6 2 28 3 2 49 7 0 -17 7 1 24 7 2 -17 7 2 -16 6 0 -3 2 2 30 2 2 46 7 1 44 4 0 25 5 2 -9 4 2 8 3 0 -16 4 1 -4 2 0 -15 0 1 -23 6 3 50 0 1 -1 3 2 34 3 0 -41 0 0 -32 1 1 31 1 2 3 1 2 2 2 1 4 7 0 23 2 0 -11 0 2 17 6 3 13 5 0 34 4 2 -30 6 1 20 6 3 20 2 1 -5 5 0 26 7 1 -23 4 0 33 5 1 24 0 0 2 0 2 -14",
+      "stdout": "NONE B B R B MISS MISS C W W W W MISS B B W R S R C NONE B G 44 MISS G 44 C NONE G -17 W W W B W B G 2 MISS S R MISS MISS B S W R S G -17 G 2 | 23 -23 2"
+    },
+    {
+      "id": "feature-082",
+      "kind": "feature",
+      "requirement": "transactional-kv",
+      "stdin": "5 27 -17 43 44 -16 27 4 2 -3 7 3 43 2 4 -33 6 3 -12 3 2 34 1 1 -4 1 1 -22 2 3 19 2 0 45 4 1 -1 1 1 3 3 2 40 5 2 -20 0 0 -45 5 1 -27 5 3 -45 6 1 40 1 2 -25 6 1 -22 3 2 -3 4 0 43 0 2 -46 4 0 31 2 2 39 2 2 27 2 1 7 5 1 -39",
+      "stdout": "NONE W B MISS C W W B B R W C NONE G -17 NONE NONE NONE W NONE NONE NONE G -25 NONE B B B S | -17 3 -25 43 27"
+    },
+    {
+      "id": "feature-083",
+      "kind": "feature",
+      "requirement": "transactional-kv",
+      "stdin": "2 32 19 24 7 0 -5 4 0 -21 1 1 -34 5 2 37 0 0 43 7 0 11 5 2 9 5 0 33 5 2 -20 1 1 10 1 0 1 3 1 -6 4 0 -10 6 2 12 5 1 -19 1 0 14 7 0 -1 1 1 1 0 1 -20 0 1 -35 2 0 17 6 1 10 3 0 -22 4 1 2 2 1 48 4 1 43 3 0 50 0 1 23 0 1 8 3 1 -17 6 0 -14 6 0 -15",
+      "stdout": "W NONE W NONE G -5 W NONE NONE NONE W W NONE NONE NONE NONE W W W G 1 G 1 B MISS C NONE B R NONE G 1 G 1 NONE NONE NONE | -1 1"
+    },
+    {
+      "id": "feature-084",
+      "kind": "feature",
+      "requirement": "transactional-kv",
+      "stdin": "4 26 8 41 -38 -16 4 0 25 2 3 -43 1 2 -49 4 0 -35 0 3 -46 2 3 28 1 3 45 3 3 14 3 3 -44 4 0 36 3 1 -22 5 0 15 3 3 -36 0 3 38 4 1 35 2 2 -35 5 2 -44 4 3 -23 5 3 -28 0 1 7 3 0 -46 2 3 -38 5 3 -37 2 0 34 1 2 -40 2 3 6",
+      "stdout": "NONE B W R G -16 B W C NONE NONE NONE NONE NONE G 45 NONE B S R NONE G 41 NONE B S B W B | 8 41 -38 45"
+    },
+    {
+      "id": "feature-085",
+      "kind": "feature",
+      "requirement": "transactional-kv",
+      "stdin": "3 80 -20 47 -2 1 2 2 2 1 49 7 1 50 0 2 37 2 2 33 7 1 -31 1 2 5 2 1 -38 0 0 15 2 2 22 2 0 18 2 0 -14 4 0 37 6 1 -34 5 1 -48 0 1 -50 0 2 40 3 1 -19 5 2 18 3 0 -50 7 1 36 1 0 -18 6 1 10 3 1 11 3 1 -27 2 1 46 3 1 50 5 0 3 6 1 18 7 0 -8 3 0 -47 5 1 24 7 0 2 4 2 23 4 2 3 1 2 -12 4 0 19 5 2 -25 5 2 -42 1 0 -50 6 2 38 2 0 12 4 0 -19 4 1 17 3 1 -9 2 2 -33 4 2 22 7 2 -15 5 3 21 5 2 9 1 0 35 5 2 -36 4 1 11 0 2 16 5 1 -4 3 0 -16 2 1 -40 0 1 -47 3 2 -5 1 0 -38 1 0 -14 1 1 37 3 2 16 6 1 17 4 0 18 5 2 -36 6 3 16 6 2 16 2 0 40 3 2 -28 2 1 33 1 0 47 1 2 -16 6 2 -19 0 2 -45 1 2 47 2 0 -28 2 2 -41 1 1 24 4 2 -17",
+      "stdout": "W B W G 2 B W W B G -20 B LIMIT LIMIT R MISS S G 47 G 5 C S C W W MISS CONFLICT NONE B C NONE NONE W NONE NONE W NONE NONE W NONE NONE NONE W NONE B R NONE NONE B R W NONE NONE W NONE NONE G -15 NONE NONE B G 36 C W W W NONE NONE NONE NONE NONE NONE B C B W W MISS G -16 W B B W R | -14 37 -15"
+    },
+    {
+      "id": "feature-086",
+      "kind": "feature",
+      "requirement": "transactional-kv",
+      "stdin": "6 72 -15 14 12 18 13 11 3 1 -11 0 5 37 0 5 16 7 4 4 3 1 13 0 1 -25 5 0 22 2 0 -47 1 5 -25 1 3 -25 0 0 16 0 0 45 3 5 -37 1 2 48 3 0 10 0 1 2 1 5 -38 6 2 11 2 2 44 1 1 -10 2 5 32 7 5 25 4 5 0 6 1 -22 1 0 -12 3 5 25 3 1 0 6 2 -48 5 3 -22 3 5 24 0 4 46 2 4 37 3 1 -18 0 4 -49 3 2 16 7 5 -26 3 4 -21 7 0 26 1 4 15 0 5 -34 2 3 -24 0 2 46 6 3 -13 6 1 37 3 2 39 2 4 15 0 2 43 0 4 -25 1 3 -32 6 0 33 7 1 4 7 1 29 7 4 44 0 0 12 2 1 12 3 1 -9 7 2 -11 5 0 16 6 2 -14 3 5 -48 4 0 -21 6 1 -11 6 2 0 3 5 -4 6 0 -47 3 2 -7 3 2 -36 2 0 -11 6 0 -46 1 4 -10 7 3 -24 7 4 -34",
+      "stdout": "NONE G 11 G 11 W NONE G 14 NONE B W W G -15 G -15 C W NONE G 14 W NONE B W B W R MISS W C NONE NONE NONE NONE G 4 B C G 4 NONE W NONE W W G -26 B G 48 MISS MISS C B G 48 G 15 W MISS W W W G 26 B C W S MISS CONFLICT NONE NONE NONE NONE NONE NONE NONE B MISS W W W | 26 29 -11 -24 -34 -26"
+    },
+    {
+      "id": "feature-087",
+      "kind": "feature",
+      "requirement": "transactional-kv",
+      "stdin": "5 29 -21 -29 43 -43 13 3 0 -41 1 0 -2 4 1 -5 5 1 37 5 3 -29 2 3 -34 1 3 -1 5 0 16 6 1 2 4 3 12 6 2 -12 7 0 -48 7 4 -9 3 1 36 2 0 37 1 3 38 4 2 24 5 2 45 7 0 27 0 4 28 7 3 4 0 0 -13 2 4 -48 6 0 41 0 4 -17 3 4 -3 2 4 14 6 3 -17 7 0 13",
+      "stdout": "NONE W NONE NONE NONE B W S MISS R NONE W W NONE B W R NONE W G -9 W G 27 B MISS G -9 C B MISS W | 13 -29 43 4 -9"
+    },
+    {
+      "id": "feature-088",
+      "kind": "feature",
+      "requirement": "transactional-kv",
+      "stdin": "2 61 42 9 7 1 -14 4 0 -36 7 0 -41 3 0 -5 2 0 34 5 0 50 1 1 -2 7 0 35 1 0 -46 0 0 -6 5 3 -5 1 1 41 7 1 -44 5 3 23 5 3 -39 0 1 -13 7 0 3 2 1 49 6 3 -18 3 0 32 2 0 -47 2 1 50 2 1 -47 2 0 22 5 2 49 3 1 48 4 1 5 2 1 39 0 1 -23 2 1 1 4 0 31 7 1 -45 6 2 50 0 0 17 7 0 -44 7 1 -35 6 0 50 2 0 -27 6 2 -11 1 1 17 6 1 35 1 0 28 4 0 -20 1 1 -39 3 1 24 3 1 -50 2 1 24 0 0 27 0 0 -23 0 0 20 2 1 -14 7 1 16 4 1 38 2 0 -4 6 3 41 4 0 49 2 1 -25 1 0 29 6 1 -2 7 1 40 5 1 10",
+      "stdout": "W NONE W NONE B S W W W G -46 S W W S S G 41 W B MISS C B B B LIMIT S C R B G 41 B R W MISS G -46 W W MISS B MISS W MISS W R W C C B G -46 G -46 G -46 B W R B MISS R B W MISS W S | -44 40"
+    },
+    {
+      "id": "feature-089",
+      "kind": "feature",
+      "requirement": "transactional-kv",
+      "stdin": "1 28 43 3 0 14 7 0 39 4 0 30 3 0 -39 2 0 -34 4 0 29 2 0 -48 4 0 38 6 3 28 3 0 23 4 0 -26 7 0 -23 6 1 -34 3 0 31 2 0 48 5 1 31 2 0 -38 3 0 25 7 0 -19 2 0 -49 5 3 49 2 0 43 5 2 46 4 0 -10 3 0 -49 6 1 -44 2 0 -9 5 3 -47",
+      "stdout": "NONE W NONE NONE B R B R NONE NONE NONE W NONE NONE B S B C W B S B S R C R B S | -19"
+    }
+  ],
+  "examples": [
+    {
+      "id": "public-000",
+      "kind": "feature",
+      "requirement": "transactional-kv",
+      "stdin": "2 6 3 4 2 0 0 1 0 8 2 0 0 1 1 9 4 0 0 3 0 0",
+      "stdout": "B W B W R C | 8 4"
+    },
+    {
+      "id": "public-001",
+      "kind": "feature",
+      "requirement": "transactional-kv",
+      "stdin": "1 4 5 2 0 0 0 0 0 7 0 5 3 0 0",
+      "stdout": "B G 5 W CONFLICT | 5"
+    },
+    {
+      "id": "public-002",
+      "kind": "feature",
+      "requirement": "transactional-kv",
+      "stdin": "1 5 1 2 0 0 5 0 0 1 0 7 6 0 0 3 0 0",
+      "stdout": "B S W R C | 1"
+    }
+  ]
+}

@@ -1,0 +1,799 @@
+{
+  "id": "expression-language",
+  "title": "Lazy integer rule expression language",
+  "cases": [
+    {
+      "id": "regression-000",
+      "kind": "regression",
+      "requirement": "preserved-prior-behavior",
+      "stdin": "1 2 3 x + y * z",
+      "stdout": "7"
+    },
+    {
+      "id": "regression-001",
+      "kind": "regression",
+      "requirement": "preserved-prior-behavior",
+      "stdin": "0 0 0 - 5 / 2",
+      "stdout": "-2"
+    },
+    {
+      "id": "regression-002",
+      "kind": "regression",
+      "requirement": "preserved-prior-behavior",
+      "stdin": "0 0 0 - 5 % 2",
+      "stdout": "-1"
+    },
+    {
+      "id": "regression-003",
+      "kind": "regression",
+      "requirement": "preserved-prior-behavior",
+      "stdin": "0 0 0 3 / 0",
+      "stdout": "DIV0"
+    },
+    {
+      "id": "regression-004",
+      "kind": "regression",
+      "requirement": "preserved-prior-behavior",
+      "stdin": "0 0 0 ( 1 + )",
+      "stdout": "PARSE"
+    },
+    {
+      "id": "regression-005",
+      "kind": "regression",
+      "requirement": "preserved-prior-behavior",
+      "stdin": "0 0 0 x+1",
+      "stdout": "PARSE"
+    },
+    {
+      "id": "regression-006",
+      "kind": "regression",
+      "requirement": "preserved-prior-behavior",
+      "stdin": "0 0 0 + - + 4",
+      "stdout": "-4"
+    },
+    {
+      "id": "regression-007",
+      "kind": "regression",
+      "requirement": "preserved-prior-behavior",
+      "stdin": "-2 -1 -4 - ( - x % ( z - 1 ) )",
+      "stdout": "-2"
+    },
+    {
+      "id": "regression-008",
+      "kind": "regression",
+      "requirement": "preserved-prior-behavior",
+      "stdin": "4 0 4 ( ( + y / ( y * y ) ) + + ( x + 5 ) )",
+      "stdout": "DIV0"
+    },
+    {
+      "id": "regression-009",
+      "kind": "regression",
+      "requirement": "preserved-prior-behavior",
+      "stdin": "0 0 2 ( ( ( x / 2 ) + ( 5 * x ) ) * - + z )",
+      "stdout": "0"
+    },
+    {
+      "id": "regression-010",
+      "kind": "regression",
+      "requirement": "preserved-prior-behavior",
+      "stdin": "-2 -4 2 ( ( + x + ( x - 5 ) ) - - ( y / z ) )",
+      "stdout": "-11"
+    },
+    {
+      "id": "regression-011",
+      "kind": "regression",
+      "requirement": "preserved-prior-behavior",
+      "stdin": "1 -5 4 - ( - 3 / ( x + 1 ) )",
+      "stdout": "1"
+    },
+    {
+      "id": "regression-012",
+      "kind": "regression",
+      "requirement": "preserved-prior-behavior",
+      "stdin": "1 0 -2 ( - - z / ( - y / ( y + y ) ) )",
+      "stdout": "DIV0"
+    },
+    {
+      "id": "regression-013",
+      "kind": "regression",
+      "requirement": "preserved-prior-behavior",
+      "stdin": "-1 5 -5 ( ( ( x + 2 ) - ( 4 + 2 ) ) - + ( 2 * y ) )",
+      "stdout": "-15"
+    },
+    {
+      "id": "regression-014",
+      "kind": "regression",
+      "requirement": "preserved-prior-behavior",
+      "stdin": "-5 1 2 ( ( ( x - x ) - + y ) * - - y )",
+      "stdout": "-1"
+    },
+    {
+      "id": "regression-015",
+      "kind": "regression",
+      "requirement": "preserved-prior-behavior",
+      "stdin": "-1 5 -4 ( - ( x + 0 ) - ( ( y % y ) * ( z / 5 ) ) )",
+      "stdout": "1"
+    },
+    {
+      "id": "regression-016",
+      "kind": "regression",
+      "requirement": "preserved-prior-behavior",
+      "stdin": "-3 2 3 ( - ( z % 0 ) % ( ( y * y ) * ( y - 2 ) ) )",
+      "stdout": "DIV0"
+    },
+    {
+      "id": "regression-017",
+      "kind": "regression",
+      "requirement": "preserved-prior-behavior",
+      "stdin": "-4 -5 0 ( ( ( y + z ) + ( z * z ) ) / ( ( x / z ) * ( z / z ) ) )",
+      "stdout": "DIV0"
+    },
+    {
+      "id": "regression-018",
+      "kind": "regression",
+      "requirement": "preserved-prior-behavior",
+      "stdin": "-1 -4 1 ( ( ( z - 2 ) * - 1 ) * - ( y + z ) )",
+      "stdout": "3"
+    },
+    {
+      "id": "regression-019",
+      "kind": "regression",
+      "requirement": "preserved-prior-behavior",
+      "stdin": "4 2 4 ( + + y + ( ( 0 / y ) - ( y % z ) ) )",
+      "stdout": "0"
+    },
+    {
+      "id": "feature-000",
+      "kind": "feature",
+      "requirement": "expression-language",
+      "stdin": "0 0 0 0 && ( 1 / 0 )",
+      "stdout": "0"
+    },
+    {
+      "id": "feature-001",
+      "kind": "feature",
+      "requirement": "expression-language",
+      "stdin": "0 0 0 1 || ( 1 % 0 )",
+      "stdout": "1"
+    },
+    {
+      "id": "feature-002",
+      "kind": "feature",
+      "requirement": "expression-language",
+      "stdin": "0 0 0 0 && ( 1 + )",
+      "stdout": "PARSE"
+    },
+    {
+      "id": "feature-003",
+      "kind": "feature",
+      "requirement": "expression-language",
+      "stdin": "0 0 0 1 || 0 && 0",
+      "stdout": "1"
+    },
+    {
+      "id": "feature-004",
+      "kind": "feature",
+      "requirement": "expression-language",
+      "stdin": "0 0 0 ! ! - 5",
+      "stdout": "1"
+    },
+    {
+      "id": "feature-005",
+      "kind": "feature",
+      "requirement": "expression-language",
+      "stdin": "0 0 0 2 < 3 == 1",
+      "stdout": "1"
+    },
+    {
+      "id": "feature-006",
+      "kind": "feature",
+      "requirement": "expression-language",
+      "stdin": "0 0 0 3 > 2 > 1",
+      "stdout": "0"
+    },
+    {
+      "id": "feature-007",
+      "kind": "feature",
+      "requirement": "expression-language",
+      "stdin": "-3 2 0 x <= y && x != z",
+      "stdout": "1"
+    },
+    {
+      "id": "feature-008",
+      "kind": "feature",
+      "requirement": "expression-language",
+      "stdin": "0 0 0 ! 0 + 2 * 3 >= 7",
+      "stdout": "1"
+    },
+    {
+      "id": "feature-009",
+      "kind": "feature",
+      "requirement": "expression-language",
+      "stdin": "0 0 0 ( 1 || 0 ) + ( 0 && 3 )",
+      "stdout": "1"
+    },
+    {
+      "id": "feature-010",
+      "kind": "feature",
+      "requirement": "expression-language",
+      "stdin": "0 0 0 2 && - 4",
+      "stdout": "1"
+    },
+    {
+      "id": "feature-011",
+      "kind": "feature",
+      "requirement": "expression-language",
+      "stdin": "0 0 0 0 || - 4",
+      "stdout": "1"
+    },
+    {
+      "id": "feature-012",
+      "kind": "feature",
+      "requirement": "expression-language",
+      "stdin": "0 0 0 ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ! 0 ) ) ) ) ) ) ) ) ) ) ) ) ) ) ) ) ) ) ) ) ) ) ) ) ) ) ) ) ) ) ) ) ) ) ) ) ) ) ) )",
+      "stdout": "1"
+    },
+    {
+      "id": "feature-013",
+      "kind": "feature",
+      "requirement": "expression-language",
+      "stdin": "0 0 0 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1",
+      "stdout": "100"
+    },
+    {
+      "id": "feature-014",
+      "kind": "feature",
+      "requirement": "expression-language",
+      "stdin": "-1 5 4 ( ( ( y && y ) <= - z ) == ! ( x == x ) )",
+      "stdout": "1"
+    },
+    {
+      "id": "feature-015",
+      "kind": "feature",
+      "requirement": "expression-language",
+      "stdin": "-4 -1 2 ( ( ( 2 < z ) / ! 5 ) * ( + y % - y ) )",
+      "stdout": "DIV0"
+    },
+    {
+      "id": "feature-016",
+      "kind": "feature",
+      "requirement": "expression-language",
+      "stdin": "0 -2 2 ( ( ( 1 == x ) + ( x == y ) ) <= ( ( 5 <= y ) == ( 1 >= z ) ) )",
+      "stdout": "1"
+    },
+    {
+      "id": "feature-017",
+      "kind": "feature",
+      "requirement": "expression-language",
+      "stdin": "-5 -4 1 ( - ( y / z ) * ( ( 4 == 3 ) == ( 5 == y ) ) )",
+      "stdout": "4"
+    },
+    {
+      "id": "feature-018",
+      "kind": "feature",
+      "requirement": "expression-language",
+      "stdin": "0 3 2 - ( ( y >= y ) / ( 0 ! 4 ) )",
+      "stdout": "PARSE"
+    },
+    {
+      "id": "feature-019",
+      "kind": "feature",
+      "requirement": "expression-language",
+      "stdin": "1 5 0 ! ( ( 5 * y ) + + y )",
+      "stdout": "0"
+    },
+    {
+      "id": "feature-020",
+      "kind": "feature",
+      "requirement": "expression-language",
+      "stdin": "4 4 3 ( ( ( z == z ) || + z ) >= ( ( y == y ) % ( z * y ) ) )",
+      "stdout": "1"
+    },
+    {
+      "id": "feature-021",
+      "kind": "feature",
+      "requirement": "expression-language",
+      "stdin": "-1 5 5 ( ( ( 1 ! 4 ) % ( z <= x ) ) && ( ! 4 % ( z * z ) ) )",
+      "stdout": "PARSE"
+    },
+    {
+      "id": "feature-022",
+      "kind": "feature",
+      "requirement": "expression-language",
+      "stdin": "-1 -2 0 ( ( ( z % 2 ) - ( y / y ) ) && ( ( z != z ) ! ! z ) )",
+      "stdout": "PARSE"
+    },
+    {
+      "id": "feature-023",
+      "kind": "feature",
+      "requirement": "expression-language",
+      "stdin": "1 -3 0 + ( ( z || y ) == ( y || z ) )",
+      "stdout": "1"
+    },
+    {
+      "id": "feature-024",
+      "kind": "feature",
+      "requirement": "expression-language",
+      "stdin": "-4 1 5 ( ( ! x * ( 5 <= x ) ) + - ! x )",
+      "stdout": "0"
+    },
+    {
+      "id": "feature-025",
+      "kind": "feature",
+      "requirement": "expression-language",
+      "stdin": "4 3 4 ( ! ! z / ! ( y ! 0 ) )",
+      "stdout": "PARSE"
+    },
+    {
+      "id": "feature-026",
+      "kind": "feature",
+      "requirement": "expression-language",
+      "stdin": "-1 4 1 ! ( ( 2 != y ) / ! x )",
+      "stdout": "DIV0"
+    },
+    {
+      "id": "feature-027",
+      "kind": "feature",
+      "requirement": "expression-language",
+      "stdin": "-3 -5 5 ( ( ( 2 - z ) != + 1 ) > + ( z + z ) )",
+      "stdout": "0"
+    },
+    {
+      "id": "feature-028",
+      "kind": "feature",
+      "requirement": "expression-language",
+      "stdin": "2 1 3 + ! + 0",
+      "stdout": "1"
+    },
+    {
+      "id": "feature-029",
+      "kind": "feature",
+      "requirement": "expression-language",
+      "stdin": "4 5 2 ( ( ( x * 1 ) ! ( x % y ) ) + ! ( x && y ) )",
+      "stdout": "PARSE"
+    },
+    {
+      "id": "feature-030",
+      "kind": "feature",
+      "requirement": "expression-language",
+      "stdin": "-1 -5 -4 ! ( ( x || x ) ! + x )",
+      "stdout": "PARSE"
+    },
+    {
+      "id": "feature-031",
+      "kind": "feature",
+      "requirement": "expression-language",
+      "stdin": "0 -4 -3 ( ( ( z != z ) < + x ) - ( ( z % z ) && ( 2 * z ) ) ) )",
+      "stdout": "PARSE"
+    },
+    {
+      "id": "feature-032",
+      "kind": "feature",
+      "requirement": "expression-language",
+      "stdin": "3 -3 -1 - ( ( x + y ) == ( 4 % 0 ) )",
+      "stdout": "DIV0"
+    },
+    {
+      "id": "feature-033",
+      "kind": "feature",
+      "requirement": "expression-language",
+      "stdin": "-1 0 -4 ( ! + y < ( ( z > 4 ) > ( x + 3 ) ) )",
+      "stdout": "0"
+    },
+    {
+      "id": "feature-034",
+      "kind": "feature",
+      "requirement": "expression-language",
+      "stdin": "5 -2 3 ( ( ( x + x ) <= ( x > 2 ) ) * ( ( x - y ) > ( x ! y ) ) )",
+      "stdout": "PARSE"
+    },
+    {
+      "id": "feature-035",
+      "kind": "feature",
+      "requirement": "expression-language",
+      "stdin": "-3 -1 -3 ! ( ( 4 < 1 ) * ! y )",
+      "stdout": "1"
+    },
+    {
+      "id": "feature-036",
+      "kind": "feature",
+      "requirement": "expression-language",
+      "stdin": "5 -2 1 ( ( ( x ! z ) * - y ) < - ( y + y ) )",
+      "stdout": "PARSE"
+    },
+    {
+      "id": "feature-037",
+      "kind": "feature",
+      "requirement": "expression-language",
+      "stdin": "1 -4 3 ! + - x",
+      "stdout": "0"
+    },
+    {
+      "id": "feature-038",
+      "kind": "feature",
+      "requirement": "expression-language",
+      "stdin": "5 -5 -5 ( - ( 0 == z ) <= ( ( x * x ) && + y ) )",
+      "stdout": "1"
+    },
+    {
+      "id": "feature-039",
+      "kind": "feature",
+      "requirement": "expression-language",
+      "stdin": "-5 1 -1 ( ( ( z || y ) + ( x < 0 ) ) >= ( ( z >= x ) % ( z == x ) ) )",
+      "stdout": "DIV0"
+    },
+    {
+      "id": "feature-040",
+      "kind": "feature",
+      "requirement": "expression-language",
+      "stdin": "-3 -2 5 ! ( ( z >= x ) % ( 3 == 0 ) )",
+      "stdout": "DIV0"
+    },
+    {
+      "id": "feature-041",
+      "kind": "feature",
+      "requirement": "expression-language",
+      "stdin": "-1 -3 -5 ( + ( x ! y ) > ( ( 1 >= y ) > ( x != y ) ) )",
+      "stdout": "PARSE"
+    },
+    {
+      "id": "feature-042",
+      "kind": "feature",
+      "requirement": "expression-language",
+      "stdin": "2 0 2 ( ! ( z <= x ) ! ( ( y != y ) > ( 0 >= 3 ) ) ) )",
+      "stdout": "PARSE"
+    },
+    {
+      "id": "feature-043",
+      "kind": "feature",
+      "requirement": "expression-language",
+      "stdin": "-4 -3 -2 ( ( ! z && ( z > 1 ) ) || ! + x ) )",
+      "stdout": "PARSE"
+    },
+    {
+      "id": "feature-044",
+      "kind": "feature",
+      "requirement": "expression-language",
+      "stdin": "-3 3 5 ( ( ( y || z ) > ( 2 <= 5 ) ) && ( ( z < y ) + ( x - y ) ) )",
+      "stdout": "0"
+    },
+    {
+      "id": "feature-045",
+      "kind": "feature",
+      "requirement": "expression-language",
+      "stdin": "-3 -3 5 ( - ( z == y ) > ( ( 1 <= x ) - - y ) )",
+      "stdout": "1"
+    },
+    {
+      "id": "feature-046",
+      "kind": "feature",
+      "requirement": "expression-language",
+      "stdin": "-5 -1 -2 ( ( ( z && z ) / ( z == x ) ) != ( ( z || z ) > ( 2 - 1 ) ) ) )",
+      "stdout": "PARSE"
+    },
+    {
+      "id": "feature-047",
+      "kind": "feature",
+      "requirement": "expression-language",
+      "stdin": "2 5 -4 ( ( ( y % y ) && ( 2 / x ) ) && ( ( y >= y ) ! ( z || z ) ) )",
+      "stdout": "PARSE"
+    },
+    {
+      "id": "feature-048",
+      "kind": "feature",
+      "requirement": "expression-language",
+      "stdin": "1 -4 4 + ( ( x / 1 ) <= + x )",
+      "stdout": "1"
+    },
+    {
+      "id": "feature-049",
+      "kind": "feature",
+      "requirement": "expression-language",
+      "stdin": "5 3 -1 ( ( + z * ( x % y ) ) * ( ! z < ( 5 != x ) ) )",
+      "stdout": "0"
+    },
+    {
+      "id": "feature-050",
+      "kind": "feature",
+      "requirement": "expression-language",
+      "stdin": "-2 1 -5 ( ( ( x == y ) && ( 4 % z ) ) <= ( ( z >= z ) && ( z - z ) ) )",
+      "stdout": "1"
+    },
+    {
+      "id": "feature-051",
+      "kind": "feature",
+      "requirement": "expression-language",
+      "stdin": "2 -1 -2 ( ( - y ! ( 5 == z ) ) + - ( x == x ) )",
+      "stdout": "PARSE"
+    },
+    {
+      "id": "feature-052",
+      "kind": "feature",
+      "requirement": "expression-language",
+      "stdin": "-2 -1 -4 ( ( ( y >= 4 ) - ! z ) == ( ( z ! 0 ) || ( x / z ) ) )",
+      "stdout": "PARSE"
+    },
+    {
+      "id": "feature-053",
+      "kind": "feature",
+      "requirement": "expression-language",
+      "stdin": "-3 -2 2 ( ( ( x < y ) <= ( y > x ) ) && ( ! z + ( y + x ) ) ) )",
+      "stdout": "PARSE"
+    },
+    {
+      "id": "feature-054",
+      "kind": "feature",
+      "requirement": "expression-language",
+      "stdin": "-4 0 -2 ( ( ( 3 < 5 ) / ( z != 3 ) ) / + - 3 ) )",
+      "stdout": "PARSE"
+    },
+    {
+      "id": "feature-055",
+      "kind": "feature",
+      "requirement": "expression-language",
+      "stdin": "-2 -1 0 - + ( y ! y )",
+      "stdout": "PARSE"
+    },
+    {
+      "id": "feature-056",
+      "kind": "feature",
+      "requirement": "expression-language",
+      "stdin": "5 1 -5 - ( + z % - 5 )",
+      "stdout": "0"
+    },
+    {
+      "id": "feature-057",
+      "kind": "feature",
+      "requirement": "expression-language",
+      "stdin": "-3 -4 -3 ( ! ( z || y ) ! ( ( 2 / 4 ) == ( y != y ) ) )",
+      "stdout": "PARSE"
+    },
+    {
+      "id": "feature-058",
+      "kind": "feature",
+      "requirement": "expression-language",
+      "stdin": "1 3 1 ( ( ( z >= 0 ) >= ( x / x ) ) - - ( y + y ) )",
+      "stdout": "7"
+    },
+    {
+      "id": "feature-059",
+      "kind": "feature",
+      "requirement": "expression-language",
+      "stdin": "-5 -2 4 ( ( - 3 != ( y % y ) ) ! ( ( x >= y ) - ( 4 * z ) ) )",
+      "stdout": "PARSE"
+    },
+    {
+      "id": "feature-060",
+      "kind": "feature",
+      "requirement": "expression-language",
+      "stdin": "-3 -1 4 ( ( + x < ( z && 1 ) ) && ( ( z + y ) >= ! y ) )",
+      "stdout": "1"
+    },
+    {
+      "id": "feature-061",
+      "kind": "feature",
+      "requirement": "expression-language",
+      "stdin": "0 3 2 + ( ( 4 * y ) / ( x % z ) )",
+      "stdout": "DIV0"
+    },
+    {
+      "id": "feature-062",
+      "kind": "feature",
+      "requirement": "expression-language",
+      "stdin": "5 -4 1 ! ( ( y / y ) == ( z ! x ) )",
+      "stdout": "PARSE"
+    },
+    {
+      "id": "feature-063",
+      "kind": "feature",
+      "requirement": "expression-language",
+      "stdin": "3 -1 0 ( ( ( z + y ) >= ( z == z ) ) + ( ( z ! z ) > ( x / y ) ) )",
+      "stdout": "PARSE"
+    },
+    {
+      "id": "feature-064",
+      "kind": "feature",
+      "requirement": "expression-language",
+      "stdin": "-1 -4 -1 ( ( ( x <= z ) ! ( y && y ) ) + + ( x - y ) )",
+      "stdout": "PARSE"
+    },
+    {
+      "id": "feature-065",
+      "kind": "feature",
+      "requirement": "expression-language",
+      "stdin": "-3 1 -2 ! - ( x - x )",
+      "stdout": "1"
+    },
+    {
+      "id": "feature-066",
+      "kind": "feature",
+      "requirement": "expression-language",
+      "stdin": "5 5 3 ( ( ( y - x ) + ( x <= z ) ) >= ( - z == ( 0 / z ) ) )",
+      "stdout": "1"
+    },
+    {
+      "id": "feature-067",
+      "kind": "feature",
+      "requirement": "expression-language",
+      "stdin": "5 0 0 ( + ! y && ( ( y <= y ) > ( 2 - x ) ) )",
+      "stdout": "1"
+    },
+    {
+      "id": "feature-068",
+      "kind": "feature",
+      "requirement": "expression-language",
+      "stdin": "3 3 -4 ( ( ( x / x ) - ( x ! x ) ) < ( ( z <= x ) / ( 3 >= z ) ) )",
+      "stdout": "PARSE"
+    },
+    {
+      "id": "feature-069",
+      "kind": "feature",
+      "requirement": "expression-language",
+      "stdin": "2 -1 -4 ( ( ( z == y ) != ( x || x ) ) || - ( y % x ) )",
+      "stdout": "1"
+    },
+    {
+      "id": "feature-070",
+      "kind": "feature",
+      "requirement": "expression-language",
+      "stdin": "3 -4 -5 ( ( ( 0 < z ) <= ( z % 4 ) ) * ( + x * - x ) )",
+      "stdout": "0"
+    },
+    {
+      "id": "feature-071",
+      "kind": "feature",
+      "requirement": "expression-language",
+      "stdin": "1 2 -2 ( - ( 5 == y ) < ( ( y != y ) != ( 3 > z ) ) )",
+      "stdout": "1"
+    },
+    {
+      "id": "feature-072",
+      "kind": "feature",
+      "requirement": "expression-language",
+      "stdin": "0 -1 -4 + + ( y && y )",
+      "stdout": "1"
+    },
+    {
+      "id": "feature-073",
+      "kind": "feature",
+      "requirement": "expression-language",
+      "stdin": "4 4 5 ( ( ( y / x ) <= ( y > z ) ) && ( ( x != 5 ) / ( z * x ) ) )",
+      "stdout": "0"
+    },
+    {
+      "id": "feature-074",
+      "kind": "feature",
+      "requirement": "expression-language",
+      "stdin": "3 -1 1 ( ( ( x || 2 ) - ( z % 5 ) ) % ( ( z % y ) < ! z ) )",
+      "stdout": "DIV0"
+    },
+    {
+      "id": "feature-075",
+      "kind": "feature",
+      "requirement": "expression-language",
+      "stdin": "4 4 -4 - - ( y > y )",
+      "stdout": "0"
+    },
+    {
+      "id": "feature-076",
+      "kind": "feature",
+      "requirement": "expression-language",
+      "stdin": "1 -3 5 ( ( ( z <= 5 ) * ( y && y ) ) && ( ( y < x ) <= ! y ) )",
+      "stdout": "0"
+    },
+    {
+      "id": "feature-077",
+      "kind": "feature",
+      "requirement": "expression-language",
+      "stdin": "2 0 4 ( ( ( x / x ) - + y ) % ( ( y + z ) - ( z % z ) ) )",
+      "stdout": "1"
+    },
+    {
+      "id": "feature-078",
+      "kind": "feature",
+      "requirement": "expression-language",
+      "stdin": "-2 4 -5 ( ( ( y || x ) / ( z != y ) ) ! ! ( 1 == y ) )",
+      "stdout": "PARSE"
+    },
+    {
+      "id": "feature-079",
+      "kind": "feature",
+      "requirement": "expression-language",
+      "stdin": "1 2 5 ( ( ( y > x ) - - z ) ! ( ( y / y ) && ( x - z ) ) )",
+      "stdout": "PARSE"
+    },
+    {
+      "id": "feature-080",
+      "kind": "feature",
+      "requirement": "expression-language",
+      "stdin": "4 2 1 ( ( ( z < x ) != ( 4 >= x ) ) - ( ( x > y ) > + x ) )",
+      "stdout": "0"
+    },
+    {
+      "id": "feature-081",
+      "kind": "feature",
+      "requirement": "expression-language",
+      "stdin": "2 3 -4 ( ! ( 4 + y ) < ( ( 0 < z ) - - 1 ) )",
+      "stdout": "1"
+    },
+    {
+      "id": "feature-082",
+      "kind": "feature",
+      "requirement": "expression-language",
+      "stdin": "-1 2 -4 ( ( ( y + 3 ) ! ( 0 + z ) ) - + ( 0 / z ) ) )",
+      "stdout": "PARSE"
+    },
+    {
+      "id": "feature-083",
+      "kind": "feature",
+      "requirement": "expression-language",
+      "stdin": "-1 3 -1 ( ( ( 2 < x ) / + z ) < ( ( y ! z ) >= ( z / z ) ) )",
+      "stdout": "PARSE"
+    },
+    {
+      "id": "feature-084",
+      "kind": "feature",
+      "requirement": "expression-language",
+      "stdin": "-1 -4 -1 ( ( - 0 - ( z != y ) ) ! ( - 1 * ( x % x ) ) )",
+      "stdout": "PARSE"
+    },
+    {
+      "id": "feature-085",
+      "kind": "feature",
+      "requirement": "expression-language",
+      "stdin": "3 2 -5 ( ( ( 1 == y ) ! ! z ) || ( + z ! + z ) )",
+      "stdout": "PARSE"
+    },
+    {
+      "id": "feature-086",
+      "kind": "feature",
+      "requirement": "expression-language",
+      "stdin": "-4 5 -3 ( ! ! 1 <= ( ( y % z ) > ( 2 + x ) ) )",
+      "stdout": "1"
+    },
+    {
+      "id": "feature-087",
+      "kind": "feature",
+      "requirement": "expression-language",
+      "stdin": "-5 5 3 ! ( ( x - z ) * ! z )",
+      "stdout": "1"
+    },
+    {
+      "id": "feature-088",
+      "kind": "feature",
+      "requirement": "expression-language",
+      "stdin": "-5 3 -3 ( ( ( x - y ) ! ( z % 4 ) ) ! ( ( 1 == x ) / ( 3 + z ) ) )",
+      "stdout": "PARSE"
+    },
+    {
+      "id": "feature-089",
+      "kind": "feature",
+      "requirement": "expression-language",
+      "stdin": "0 0 0 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 )",
+      "stdout": "PARSE"
+    }
+  ],
+  "examples": [
+    {
+      "id": "public-000",
+      "kind": "feature",
+      "requirement": "expression-language",
+      "stdin": "2 -3 0 x > y && ! z",
+      "stdout": "1"
+    },
+    {
+      "id": "public-001",
+      "kind": "feature",
+      "requirement": "expression-language",
+      "stdin": "0 1 2 x && ( 4 / 0 )",
+      "stdout": "0"
+    },
+    {
+      "id": "public-002",
+      "kind": "feature",
+      "requirement": "expression-language",
+      "stdin": "0 1 2 1 || ( 4 + )",
+      "stdout": "PARSE"
+    }
+  ]
+}

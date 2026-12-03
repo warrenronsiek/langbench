@@ -1,0 +1,50 @@
+[
+  {
+    "source": "results/control-v6-development/oracle-inventory-initial/inventory-expected.json",
+    "target": "inventory-expected.json",
+    "sha256": "b6a016b22df5b65e5be55ce2a1e315f1aec345e75646020af110e5e93644a606",
+    "bytes": 168065
+  },
+  {
+    "source": "results/control-v6-development/oracle-population-initial/direct-ir-expected.json",
+    "target": "direct-ir-expected.json",
+    "sha256": "24085dff56a2453ed9a2b9f85b85075e49bd6a700840ee0bf27ae69ac133be1f",
+    "bytes": 10139
+  },
+  {
+    "source": "catalogs/compiler-v5/closure-cells/task.json",
+    "target": "legacy-task.json",
+    "sha256": "7024a9d1ba5af2711db2ddd1be0108af4d3bddbc1ced255eb673436af030cce2",
+    "bytes": 37096
+  },
+  {
+    "source": "catalogs/runtime-v6/control_oracle.py",
+    "target": "oracle/control_oracle.py",
+    "sha256": "bd80a86bcf74c93794aa8ea5907080b0469337b653a2a106348fc8b3cd1a8c0d",
+    "bytes": 30362
+  },
+  {
+    "source": "catalogs/compiler-v5/legacy_author.py",
+    "target": "oracle/legacy_author.py",
+    "sha256": "6fc3e92709b8a239cb9280b1331984be8116cf4828c098ad4e2d2454e1883c16",
+    "bytes": 45395
+  },
+  {
+    "source": "catalogs/compiler-v5/compiler_author.py",
+    "target": "oracle/compiler_author.py",
+    "sha256": "b7a7ac7fcb51d147b65c6cc518d9942a449f1ae0b6ec7e77ed5e1d388cd1e912",
+    "bytes": 50082
+  },
+  {
+    "source": "catalogs/compiler-v5/compiler_abi.py",
+    "target": "oracle/compiler_abi.py",
+    "sha256": "fde4e967ddae3667e803f14f7c6365f5f149cd1daf006c9f8e13aa4fcebbe6d2",
+    "bytes": 560
+  },
+  {
+    "source": "catalogs/compiler-v5/native.py",
+    "target": "oracle/native.py",
+    "sha256": "811bc76a1c77cebaf0ce91a65b0330bea06348f99397dc8af1e4d9640f3ab5ee",
+    "bytes": 14317
+  }
+]

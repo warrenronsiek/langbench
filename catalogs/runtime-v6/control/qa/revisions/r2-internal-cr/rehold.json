@@ -1,0 +1,54 @@
+{
+  "revision": "r2-internal-cr",
+  "authorization": "Explicit root task after independent audit, after initial HOLD and before implementing-model calls",
+  "contract_change": false,
+  "changed_generated_files": [
+    "c/runner.c"
+  ],
+  "old_c_runner_sha256": "afbb0cc08c16214820bd4013b56625aac9d45bbb8238ca38e98cbe0decc91c9d",
+  "new_c_runner_sha256": "590e7277b2194bbbbb4c22e64ebbb739241a8ad861274aeb32b84f6f2d6a1c33",
+  "all_gold_and_starter_modules_byteexact_to_initial_hold": true,
+  "all_other_generated_outputs_byteexact_to_initial_hold": true,
+  "old_modes_0_and_1_preprocessing_preserved": true,
+  "fix": "New modes preserve all internal raw CR bytes; strip terminal LF and optional terminal CR only. Old0/1 preprocessing remains byte-for-byte in its branch.",
+  "initial_hold_snapshot": "held-r1/",
+  "independent_red": "independent-audit-red.json",
+  "reproduced_red": "reproduced-red-all-languages.json",
+  "focused_fixture": "counterexample-packet.json",
+  "focused_green": "green-all-languages.json",
+  "sanitized_focused_green": "green-c-sanitized.json",
+  "raw_whitespace_regression_fixture": "raw-whitespace-regressions.json",
+  "raw_whitespace_green": "raw-whitespace-green.json",
+  "unchanged_299_fixture": "unchanged-299-packets.json",
+  "unchanged_299_green": "unchanged-299-green.json",
+  "whole_stream_observations": [
+    {
+      "language": "python",
+      "case_count": 299,
+      "seconds": 7.298423042055219,
+      "stdout_sha256": "7a65afbfa29ac4e7b7336d2935fe82cfa0878325fbee764e8b474a9efcd8d300"
+    },
+    {
+      "language": "javascript",
+      "case_count": 299,
+      "seconds": 2.5243230829946697,
+      "stdout_sha256": "7a65afbfa29ac4e7b7336d2935fe82cfa0878325fbee764e8b474a9efcd8d300"
+    },
+    {
+      "language": "rust",
+      "case_count": 299,
+      "seconds": 0.9836704169865698,
+      "stdout_sha256": "7a65afbfa29ac4e7b7336d2935fe82cfa0878325fbee764e8b474a9efcd8d300"
+    },
+    {
+      "language": "c",
+      "case_count": 299,
+      "seconds": 0.4453617080580443,
+      "stdout_sha256": "7a65afbfa29ac4e7b7336d2935fe82cfa0878325fbee764e8b474a9efcd8d300"
+    }
+  ],
+  "new_native_author_sha256": "ec004acb55b881a4644b4eda9eb49036821d42244922dbd13a48c3b1765ceb75",
+  "new_provenance_sha256": "67a8d4b8c858bed55db45cfb2b65902adb64fbaba170e1ce9b70cec8046c26d7",
+  "new_hold_inventory": "../../../output-hashes.json",
+  "new_hold_inventory_hash_recorded_externally_to_avoid_self_reference": true
+}

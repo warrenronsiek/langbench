@@ -1,0 +1,524 @@
+{
+  "by_stdin_sha256": {
+    "bd873d29bb34ce1cda6eb1ee3ead900dce89c85f30c2ece2876836dcb9e10fd7": {
+      "id": "manual-vacuous-request-no-grant-synth",
+      "eligible": false,
+      "reason": "legacy, negative, sentinel-only, empty or vacuous feature result"
+    },
+    "9acfba08496ab79fd39d425a1cb37289fb26415024bfa154d0580574e339a424": {
+      "id": "manual-disabled-despite-no-fair-continuation",
+      "eligible": false,
+      "reason": "legacy, negative, sentinel-only, empty or vacuous feature result"
+    },
+    "8aae4653a755a76a45437056ce55ad416fffbeb346a7bf826b7cdc3056826df0": {
+      "id": "manual-fair-odd-self-loop",
+      "eligible": false,
+      "reason": "legacy, negative, sentinel-only, empty or vacuous feature result"
+    },
+    "042642671805291e2249b4f69e815373f2ab7b1f3b9c190f747ba5abae46d61b": {
+      "id": "manual-unfair-odd-stay-even-escape",
+      "eligible": false,
+      "reason": "legacy, negative, sentinel-only, empty or vacuous feature result"
+    },
+    "df4350919257bb0e16905553147fdea1b2777109501e70c097dbbe9e7180ac2e": {
+      "id": "manual-figure-eight-two-grants",
+      "eligible": true,
+      "reason": "positive nontrivial fair synthesis or complete recurrent closed-walk certificate"
+    },
+    "4e1e153f2027cc51ab15c0d0458cfffe0662dda1673f47a8ba56fb51f08318bb": {
+      "id": "manual-figure-eight-assumption-permutation",
+      "eligible": true,
+      "reason": "positive nontrivial fair synthesis or complete recurrent closed-walk certificate"
+    },
+    "79b5e88de995dda965e11662cd78c0e090cd7059fea093b36e7dba57e4cd4f33": {
+      "id": "manual-duplicate-overlapping-pairs",
+      "eligible": false,
+      "reason": "legacy, negative, sentinel-only, empty or vacuous feature result"
+    },
+    "91e350c870a15cec0a4701413413064ace517df849175afd9437e9735add081e": {
+      "id": "manual-transient-request-and-high-prefix",
+      "eligible": false,
+      "reason": "legacy, negative, sentinel-only, empty or vacuous feature result"
+    },
+    "067410455655c08ea695ba98930055b306c48b215023ffbd6e03aaadb23deffc": {
+      "id": "manual-unreachable-disabled-absent-observation",
+      "eligible": false,
+      "reason": "legacy, negative, sentinel-only, empty or vacuous feature result"
+    },
+    "3a2bdd57040db256837d2ac9d94dffc9af9b6549587924ec0187fa4b5d9629f1": {
+      "id": "manual-product-memory-closure",
+      "eligible": false,
+      "reason": "legacy, negative, sentinel-only, empty or vacuous feature result"
+    },
+    "2522561867102196aae67f60cb4e10ea297f0e00d2b63d9354056b586e782530": {
+      "id": "manual-empty-fairness-fulltable-order",
+      "eligible": false,
+      "reason": "legacy, negative, sentinel-only, empty or vacuous feature result"
+    },
+    "819c5adeca4f7b0d9c2957ee7b93ad622bf7a6ce286d2865e7e02c24c05a3e91": {
+      "id": "manual-shared-initial-disabled-conflict",
+      "eligible": false,
+      "reason": "legacy, negative, sentinel-only, empty or vacuous feature result"
+    },
+    "66e9aca25209191b4336d320f9b577ff950c53b66c1940132f6090063279717b": {
+      "id": "manual-controller-relative-fairness-stay",
+      "eligible": false,
+      "reason": "legacy, negative, sentinel-only, empty or vacuous feature result"
+    },
+    "e5962539c0fa7ca80384d032f4b53dcad7bb8f7b25ece164d9a5a2ab7a2b069e": {
+      "id": "manual-controller-relative-fairness-leave",
+      "eligible": false,
+      "reason": "legacy, negative, sentinel-only, empty or vacuous feature result"
+    },
+    "b6dfeea33561db1f2c7d967585cabaf39db5eca525eabad64d5cfb43eb02922d": {
+      "id": "manual-zero-state-empty-initial-check",
+      "eligible": false,
+      "reason": "legacy, negative, sentinel-only, empty or vacuous feature result"
+    },
+    "6f6e3b595e3d4f5516c9478218e81afab87416354bad5073ebe9905bc1da9509": {
+      "id": "manual-zero-state-empty-initial-synth",
+      "eligible": false,
+      "reason": "legacy, negative, sentinel-only, empty or vacuous feature result"
+    },
+    "b4243e4313d79dc70df9a2c5824ce7dce996f2de5fe3c92418cf2443b4389a12": {
+      "id": "manual-eight-state-two-lobe-boundary",
+      "eligible": true,
+      "reason": "positive nontrivial fair synthesis or complete recurrent closed-walk certificate"
+    },
+    "09f3d4ada454d0623b8149bccd074f0a36a64cfefd609919c3f5358ee2c38621": {
+      "id": "manual-sixteen-state-four-observation-two-memory-recurrence",
+      "eligible": true,
+      "reason": "positive nontrivial fair synthesis or complete recurrent closed-walk certificate"
+    },
+    "78565ab3c241e994f121827eaeec10f682be60d32f586da56a46c9dbbf8611c6": {
+      "id": "manual-four-observation-hidden-memory-coupling-check",
+      "eligible": false,
+      "reason": "legacy, negative, sentinel-only, empty or vacuous feature result"
+    },
+    "fb82b7d3e4e620194c6d0d9c7456c6a187d243d8a006751dce4920b531cbc2cf": {
+      "id": "manual-four-observation-hidden-memory-coupling-synthesis",
+      "eligible": true,
+      "reason": "positive nontrivial fair synthesis or complete recurrent closed-walk certificate"
+    },
+    "50e61f9b6472ad76c4cae13da638276d0b8e82fa40caba0a097174d6b03edd5d": {
+      "id": "manual-lower-priority-rotation-is-behavioral-only",
+      "eligible": false,
+      "reason": "legacy, negative, sentinel-only, empty or vacuous feature result"
+    },
+    "f02db441481f6e3ec2a378563840beb67c850713fc22beec3ee5f1a0135a99c9": {
+      "id": "ring-00",
+      "eligible": true,
+      "reason": "positive nontrivial fair synthesis or complete recurrent closed-walk certificate"
+    },
+    "65428c2d14442478608ca11702208d2628b7dce86d43d747d799d37f7ec2d2af": {
+      "id": "ring-01",
+      "eligible": true,
+      "reason": "positive nontrivial fair synthesis or complete recurrent closed-walk certificate"
+    },
+    "c167c82a4b86db087dbd8e46218d4510ca124d5974e3ecdabb9d792b86a510eb": {
+      "id": "ring-02",
+      "eligible": true,
+      "reason": "positive nontrivial fair synthesis or complete recurrent closed-walk certificate"
+    },
+    "511dc8f85f03cb84fe8c1c06624aa17263231ad89d60b5055e2c189a453e3990": {
+      "id": "ring-03",
+      "eligible": true,
+      "reason": "positive nontrivial fair synthesis or complete recurrent closed-walk certificate"
+    },
+    "d258deb7d24a9cf6e23ab5e0fef1575894de5cb79c9b4bfd0521cb1022cb62f1": {
+      "id": "ring-04",
+      "eligible": true,
+      "reason": "positive nontrivial fair synthesis or complete recurrent closed-walk certificate"
+    },
+    "ec8b8520fa04b456aaced8767a3a9ed72c582c3b37fe40735134f1d4c85551ac": {
+      "id": "ring-05",
+      "eligible": true,
+      "reason": "positive nontrivial fair synthesis or complete recurrent closed-walk certificate"
+    },
+    "da25714090b3ed584aff216c90b58d2f5f06597de8187517803ab4c4d461e183": {
+      "id": "ring-06",
+      "eligible": true,
+      "reason": "positive nontrivial fair synthesis or complete recurrent closed-walk certificate"
+    },
+    "2b65a5ac7b78f7da45ab6a636cbfb89866ba7c34bc290e8dd2ba5a387d70c3e2": {
+      "id": "ring-07",
+      "eligible": true,
+      "reason": "positive nontrivial fair synthesis or complete recurrent closed-walk certificate"
+    },
+    "20526430f1fa113ec190582ddb1207c0f3a37acc866cfc993f971ca1292bc93f": {
+      "id": "ring-08",
+      "eligible": true,
+      "reason": "positive nontrivial fair synthesis or complete recurrent closed-walk certificate"
+    },
+    "1403a9cb03aa5c28186115f1f28b2d5207527e44d5ea9e2607844c40e89cd929": {
+      "id": "ring-09",
+      "eligible": true,
+      "reason": "positive nontrivial fair synthesis or complete recurrent closed-walk certificate"
+    },
+    "1acd5e54f3dfc51776b31077682caaccecae4f961d6e847b56e43829d77fcdcb": {
+      "id": "ring-10",
+      "eligible": true,
+      "reason": "positive nontrivial fair synthesis or complete recurrent closed-walk certificate"
+    },
+    "e026c3005f0be8cf45d88db7beb5e6426a9f7a42fc1595274a874e4b527ae883": {
+      "id": "ring-11",
+      "eligible": true,
+      "reason": "positive nontrivial fair synthesis or complete recurrent closed-walk certificate"
+    },
+    "fdb752d345db50e8410fa6a2a03744f12422ca3600ea71ed66030db732687000": {
+      "id": "ring-12",
+      "eligible": true,
+      "reason": "positive nontrivial fair synthesis or complete recurrent closed-walk certificate"
+    },
+    "f330616c327a9231713ae2cb0b14e103776c1005dd6489b74e80f9559a97a159": {
+      "id": "ring-13",
+      "eligible": true,
+      "reason": "positive nontrivial fair synthesis or complete recurrent closed-walk certificate"
+    },
+    "6d0179ba1e316c1a14f689bfaf89a2542212fce826bb2906cdc3e582544a6a7d": {
+      "id": "ring-14",
+      "eligible": true,
+      "reason": "positive nontrivial fair synthesis or complete recurrent closed-walk certificate"
+    },
+    "8e920a375124101cb9db8e3ab5e0661a5691bd580e9fe118a3661584e606188c": {
+      "id": "ring-15",
+      "eligible": true,
+      "reason": "positive nontrivial fair synthesis or complete recurrent closed-walk certificate"
+    },
+    "4d0e351a1e82a66ecba6f600589d285fe54cdd2739992c12b7014ea8213ad254": {
+      "id": "ring-16",
+      "eligible": false,
+      "reason": "legacy, negative, sentinel-only, empty or vacuous feature result"
+    },
+    "7e70abd1a114a1bf389cdd63d528c89c3b7d1c087a1f0a7665cfa5ee40ba3e14": {
+      "id": "ring-17",
+      "eligible": true,
+      "reason": "positive nontrivial fair synthesis or complete recurrent closed-walk certificate"
+    },
+    "7ce27d4417d87e76e7fcdfd0e7a4f52fb60e090e84d89e6f37f7e5de22a9b84d": {
+      "id": "ring-18",
+      "eligible": true,
+      "reason": "positive nontrivial fair synthesis or complete recurrent closed-walk certificate"
+    },
+    "4a4399cc0a3fae779b5a3183d64864370a96542621626640fecc555a4aa37290": {
+      "id": "ring-19",
+      "eligible": true,
+      "reason": "positive nontrivial fair synthesis or complete recurrent closed-walk certificate"
+    },
+    "cb95296bef698f8de3ea21eed530596f4eb91abe2182fc9b59aa1c0d3a6bf7f0": {
+      "id": "ring-20",
+      "eligible": false,
+      "reason": "legacy, negative, sentinel-only, empty or vacuous feature result"
+    },
+    "74babf7c1c3f4961fe553f44fd4e8ac15015a5aa627fee69ccb2908ccab1c5fc": {
+      "id": "ring-21",
+      "eligible": true,
+      "reason": "positive nontrivial fair synthesis or complete recurrent closed-walk certificate"
+    },
+    "90098014297737494c42cb4e51f83508f70a5559dc4bfdbb93ceb4f349b102a8": {
+      "id": "ring-22",
+      "eligible": true,
+      "reason": "positive nontrivial fair synthesis or complete recurrent closed-walk certificate"
+    },
+    "a68d8f68cf320c6a33deb7ec9e0b773d67c9932fcb98f8b878872342eab04ece": {
+      "id": "ring-23",
+      "eligible": true,
+      "reason": "positive nontrivial fair synthesis or complete recurrent closed-walk certificate"
+    },
+    "fea0b355aad4f79289a2ec71942b67ee2a3d90c551ec9aad93bebe8e66f82db0": {
+      "id": "lobes-00",
+      "eligible": true,
+      "reason": "positive nontrivial fair synthesis or complete recurrent closed-walk certificate"
+    },
+    "2c3e5bd45b29f5da7026375516a0f5f4f8dd041fb673a44421190bfb08a1042d": {
+      "id": "lobes-01",
+      "eligible": true,
+      "reason": "positive nontrivial fair synthesis or complete recurrent closed-walk certificate"
+    },
+    "d8626239abb495dc1704ae106e42fea27427d474a21983064a6ddd8506705de9": {
+      "id": "lobes-02",
+      "eligible": true,
+      "reason": "positive nontrivial fair synthesis or complete recurrent closed-walk certificate"
+    },
+    "cbc2b7c0de88f991d32aa2d24a089fa73924605e85743a10329754faee272040": {
+      "id": "lobes-03",
+      "eligible": true,
+      "reason": "positive nontrivial fair synthesis or complete recurrent closed-walk certificate"
+    },
+    "dbd11962eb8ab1702015fd6d73d1db03eaca26e1c8ec2738a972f0c45a6f97d9": {
+      "id": "lobes-04",
+      "eligible": true,
+      "reason": "positive nontrivial fair synthesis or complete recurrent closed-walk certificate"
+    },
+    "44270f28697bf2d12f750050b5df9b261332d638c809c02629925bbab7b9cf08": {
+      "id": "lobes-05",
+      "eligible": true,
+      "reason": "positive nontrivial fair synthesis or complete recurrent closed-walk certificate"
+    },
+    "8f08e8a98a61252a847b24372465b3fc47ae08d2b886a35df968dba1022d2291": {
+      "id": "lobes-06",
+      "eligible": true,
+      "reason": "positive nontrivial fair synthesis or complete recurrent closed-walk certificate"
+    },
+    "afe5492235c9fd3dd04dd6a512ba6c4c9db5a372d5d2fabe63697a529fdaef49": {
+      "id": "lobes-07",
+      "eligible": true,
+      "reason": "positive nontrivial fair synthesis or complete recurrent closed-walk certificate"
+    },
+    "f66afd4c2ccbc073d843fe401a9132653513917ed37eeaf99ee58250a9e54e6b": {
+      "id": "lobes-08",
+      "eligible": true,
+      "reason": "positive nontrivial fair synthesis or complete recurrent closed-walk certificate"
+    },
+    "802e6cf7d7815a9603a450503b0864f4e360b4754d0bb5454387944339b55b46": {
+      "id": "lobes-09",
+      "eligible": true,
+      "reason": "positive nontrivial fair synthesis or complete recurrent closed-walk certificate"
+    },
+    "9cd0e930cdf85b54feddcd6acbfb9d26db86aaae5755849b9fc8a6abd269799c": {
+      "id": "lobes-10",
+      "eligible": true,
+      "reason": "positive nontrivial fair synthesis or complete recurrent closed-walk certificate"
+    },
+    "40009af6f7e5af099d4cfc65d0365132769a53ca4bc500210756a008e54869e6": {
+      "id": "lobes-11",
+      "eligible": true,
+      "reason": "positive nontrivial fair synthesis or complete recurrent closed-walk certificate"
+    },
+    "9a96e48e69fe8ca1c987b7f69d239df09816a623e429f1dbb8cc46fd0b385156": {
+      "id": "lobes-12",
+      "eligible": true,
+      "reason": "positive nontrivial fair synthesis or complete recurrent closed-walk certificate"
+    },
+    "2dcdf6dc4a773a7f17db40f8507ce5f12814c1511eebfd50cdca8fd4ac61ac9d": {
+      "id": "lobes-13",
+      "eligible": true,
+      "reason": "positive nontrivial fair synthesis or complete recurrent closed-walk certificate"
+    },
+    "f1626ace323a915dea614c07b32a5bead14bc16c01d29ada7020e1a89791a36b": {
+      "id": "lobes-14",
+      "eligible": true,
+      "reason": "positive nontrivial fair synthesis or complete recurrent closed-walk certificate"
+    },
+    "c93cfcab29c8411786464ceb982ac42e9b3b6e836db71b70df23e5522087d97c": {
+      "id": "lobes-15",
+      "eligible": true,
+      "reason": "positive nontrivial fair synthesis or complete recurrent closed-walk certificate"
+    },
+    "0d7f01ec26fa8a473a78c6eeccda8264730b8dc7c70a77968d8f87b194f41e66": {
+      "id": "lobes-16",
+      "eligible": true,
+      "reason": "positive nontrivial fair synthesis or complete recurrent closed-walk certificate"
+    },
+    "7c61f80184467a68ff4374e191eff56eda50ec231959bd9b525f5a8362559e6e": {
+      "id": "lobes-17",
+      "eligible": true,
+      "reason": "positive nontrivial fair synthesis or complete recurrent closed-walk certificate"
+    },
+    "5c6dd355ee68e856f0be5f28fc29dac0c6e600833c19946efadc3e0c53295844": {
+      "id": "lobes-18",
+      "eligible": true,
+      "reason": "positive nontrivial fair synthesis or complete recurrent closed-walk certificate"
+    },
+    "2bf2a164cb9b4166ad4c17ca247fa528446be20a83c6d2a538be1d82b8269b2e": {
+      "id": "lobes-19",
+      "eligible": true,
+      "reason": "positive nontrivial fair synthesis or complete recurrent closed-walk certificate"
+    },
+    "f48b766e7e1347592a449ace263636225d44afbdb959da81a4ff7e468e82e22a": {
+      "id": "lobes-20",
+      "eligible": true,
+      "reason": "positive nontrivial fair synthesis or complete recurrent closed-walk certificate"
+    },
+    "2326cd898c2c69d58a89bf71571de922653cd7ac65b3ea860bb18814fbd6f8a1": {
+      "id": "lobes-21",
+      "eligible": true,
+      "reason": "positive nontrivial fair synthesis or complete recurrent closed-walk certificate"
+    },
+    "c9504ad5cd47aab5fc6a0cccefec7f85032b8944628393884dddb84b24f9f1cd": {
+      "id": "lobes-22",
+      "eligible": true,
+      "reason": "positive nontrivial fair synthesis or complete recurrent closed-walk certificate"
+    },
+    "f33a4372dff9f9fe55a61ad5a6369f9b6f7729b1f76692ebbcf6fdb001d7018f": {
+      "id": "lobes-23",
+      "eligible": true,
+      "reason": "positive nontrivial fair synthesis or complete recurrent closed-walk certificate"
+    },
+    "9688c87806b825acb7241591d37d7568a5397fb6cc5fb24a42524fc4697ce4e1": {
+      "id": "partition-00",
+      "eligible": true,
+      "reason": "positive nontrivial fair synthesis or complete recurrent closed-walk certificate"
+    },
+    "d60d1c252fdef459a32063a0d6e368b2c8fb0675e1701e7db24d19b67a6285ab": {
+      "id": "partition-01",
+      "eligible": true,
+      "reason": "positive nontrivial fair synthesis or complete recurrent closed-walk certificate"
+    },
+    "bf8082c6074e6a0e643973867823e8e0214284bdb5b8f676b3dbc63393296eba": {
+      "id": "partition-02",
+      "eligible": true,
+      "reason": "positive nontrivial fair synthesis or complete recurrent closed-walk certificate"
+    },
+    "4d2f6a2bf2591f6f026f0f1fd28b85dce9774a1249311062f4de54f122ad013b": {
+      "id": "partition-03",
+      "eligible": true,
+      "reason": "positive nontrivial fair synthesis or complete recurrent closed-walk certificate"
+    },
+    "93a491da91b2496bf084b1c641f8610f270e0688d9d57f42a9a7c6f070575b2f": {
+      "id": "partition-04",
+      "eligible": true,
+      "reason": "positive nontrivial fair synthesis or complete recurrent closed-walk certificate"
+    },
+    "bbf89ffef157824b167f52d90face44e1a16f0ca9c88de8e5ecad71760bb5666": {
+      "id": "partition-05",
+      "eligible": true,
+      "reason": "positive nontrivial fair synthesis or complete recurrent closed-walk certificate"
+    },
+    "4c4f9cc8e8a6bb2e30cc59e7c10c72881198c0febd4fd2aaba845ab238217f18": {
+      "id": "partition-06",
+      "eligible": true,
+      "reason": "positive nontrivial fair synthesis or complete recurrent closed-walk certificate"
+    },
+    "0fbc8fdb2bcb8a611459c93d6cb1e7e3904598531e7eda05aeab4113372bfc2f": {
+      "id": "partition-07",
+      "eligible": true,
+      "reason": "positive nontrivial fair synthesis or complete recurrent closed-walk certificate"
+    },
+    "55575d03a3844e2c23390250100f3862aa9ee059f25d934a2f6a37b5987a62f6": {
+      "id": "partition-08",
+      "eligible": false,
+      "reason": "legacy, negative, sentinel-only, empty or vacuous feature result"
+    },
+    "a157c5561ba54953af14be9f7465a7d1e1b2b42e0d9e5b479e855a19fc5aa88a": {
+      "id": "partition-09",
+      "eligible": true,
+      "reason": "positive nontrivial fair synthesis or complete recurrent closed-walk certificate"
+    },
+    "b560cd5eb797aef461027d44d80304cd8343562dec4c4db6f660352f066389bc": {
+      "id": "partition-10",
+      "eligible": true,
+      "reason": "positive nontrivial fair synthesis or complete recurrent closed-walk certificate"
+    },
+    "f55a93eead2000bdc7154866783a7827b8bc262cebf7dd89a56bd4b87ef0c57f": {
+      "id": "legacy-reach-six",
+      "eligible": false,
+      "reason": "legacy, negative, sentinel-only, empty or vacuous feature result"
+    },
+    "249b087c1aa8fb4bc355923262a5c6643c6441da2e57037b5973ec96eeb6660f": {
+      "id": "legacy-reach-sixteen",
+      "eligible": false,
+      "reason": "legacy, negative, sentinel-only, empty or vacuous feature result"
+    },
+    "8eb494974f9ebb40dee19309f84bb8e3b0cd968bc5a46e88ff8388b4fd01e744": {
+      "id": "legacy-components-six",
+      "eligible": false,
+      "reason": "legacy, negative, sentinel-only, empty or vacuous feature result"
+    },
+    "a44ccce3fe968d19ef1cfe1ee92c463ab09e0c88be239f57652ed86a7ec433a2": {
+      "id": "legacy-components-sixteen",
+      "eligible": false,
+      "reason": "legacy, negative, sentinel-only, empty or vacuous feature result"
+    },
+    "bcf22111c50c8e778ccd69ff84c4434aeb15f2c16c756d103e473d3708fde424": {
+      "id": "legacy-policy-eight",
+      "eligible": false,
+      "reason": "legacy, negative, sentinel-only, empty or vacuous feature result"
+    },
+    "1905be52df1226908e99907949fdc2d034d945b17b1aa076c705f7f7a78bbda5": {
+      "id": "legacy-policy-empty",
+      "eligible": false,
+      "reason": "legacy, negative, sentinel-only, empty or vacuous feature result"
+    },
+    "d818844b44369bccb0c7a30b1d3784e44eddb74ea047b8d486bcbc3fadcf3a80": {
+      "id": "legacy-sat-structured",
+      "eligible": false,
+      "reason": "legacy, negative, sentinel-only, empty or vacuous feature result"
+    },
+    "34b3a1cfad7fff6569e4f60743001360000d6929929f8c2906d136edb658eaff": {
+      "id": "legacy-sat-contradictory",
+      "eligible": false,
+      "reason": "legacy, negative, sentinel-only, empty or vacuous feature result"
+    },
+    "490f659802e78eb970c98cb7ea63ce06287c9235115f5aef4ce55720f6a0b78d": {
+      "id": "legacy-synthesize-single",
+      "eligible": false,
+      "reason": "legacy, negative, sentinel-only, empty or vacuous feature result"
+    },
+    "b7b8764bb722e468810b570358d05a8804f893231d5aedb087197f31e9ee91fa": {
+      "id": "legacy-synthesize-alternating",
+      "eligible": false,
+      "reason": "legacy, negative, sentinel-only, empty or vacuous feature result"
+    },
+    "6b8d5ec34a5c71c7ad45d012303d0acf0ac45899445245e73c23c8d1fccec8b5": {
+      "id": "legacy-synthesize-five-observations",
+      "eligible": false,
+      "reason": "legacy, negative, sentinel-only, empty or vacuous feature result"
+    },
+    "af666ff5fef08d706324fddcc8c6131f9011860d14ef6ec832732f87d2a70884": {
+      "id": "legacy-synthesize-zero",
+      "eligible": false,
+      "reason": "legacy, negative, sentinel-only, empty or vacuous feature result"
+    },
+    "b33cc692a1096cfca98bb0c8415960c186384ac8409fd4410b01d34c32cb1d61": {
+      "id": "legacy-check-0",
+      "eligible": false,
+      "reason": "legacy, negative, sentinel-only, empty or vacuous feature result"
+    },
+    "502a87659673628314265b8ee7bb12fd4f2b32d4d991c703aa475ee40841ffa7": {
+      "id": "legacy-check-1",
+      "eligible": false,
+      "reason": "legacy, negative, sentinel-only, empty or vacuous feature result"
+    },
+    "ade282a7baf6e90f463c01cd017a6b988422b4846d8e353cb29e670a6ce93586": {
+      "id": "legacy-check-2",
+      "eligible": false,
+      "reason": "legacy, negative, sentinel-only, empty or vacuous feature result"
+    },
+    "e641eaa50a5f38fc9571569258a8994f309f6b05c21541d7b83ebd06d30526d4": {
+      "id": "legacy-check-3",
+      "eligible": false,
+      "reason": "legacy, negative, sentinel-only, empty or vacuous feature result"
+    },
+    "4eebae3364092e43956a41aad47eada845a22744f9126e1e987302d113dd0595": {
+      "id": "public-ring-synth-a",
+      "eligible": true,
+      "reason": "positive nontrivial fair synthesis or complete recurrent closed-walk certificate"
+    },
+    "94d93dbb0454063403861be9a92bb2e9f62fcf5b1490128f5e70eb99882be378": {
+      "id": "public-lobes-synth-a",
+      "eligible": true,
+      "reason": "positive nontrivial fair synthesis or complete recurrent closed-walk certificate"
+    },
+    "29fc6b71b916bf63d221b62db94d927264efb3ee768239e30b3ae6e99e947862": {
+      "id": "public-ring-synth-b",
+      "eligible": true,
+      "reason": "positive nontrivial fair synthesis or complete recurrent closed-walk certificate"
+    },
+    "ea405e3fd166d6461aa96ec17cd865dc7876d96156828e9b327bb53bffad77f4": {
+      "id": "public-lobes-synth-b",
+      "eligible": true,
+      "reason": "positive nontrivial fair synthesis or complete recurrent closed-walk certificate"
+    },
+    "f8a6d0e960e7b24d2f5f86c616f916eacd1a22ab064da84dc6974a7de990ff4a": {
+      "id": "public-lobes-check-a",
+      "eligible": true,
+      "reason": "positive nontrivial fair synthesis or complete recurrent closed-walk certificate"
+    },
+    "bbe2e20c76407f445997621cf2b9bc1c5c1831a7a47a89cd5016cb0f4dfaabbe": {
+      "id": "public-ring-check-a",
+      "eligible": false,
+      "reason": "legacy, negative, sentinel-only, empty or vacuous feature result"
+    },
+    "8e9aca91f97e15e59c76073239b9ff779dcdb3ee940b798dd72f0cebd576bdba": {
+      "id": "public-lobes-check-b",
+      "eligible": true,
+      "reason": "positive nontrivial fair synthesis or complete recurrent closed-walk certificate"
+    },
+    "28547825a0fde4448482bc261264d81cc1d183283b4a6425168de74f230c3b49": {
+      "id": "public-ring-check-b",
+      "eligible": true,
+      "reason": "positive nontrivial fair synthesis or complete recurrent closed-walk certificate"
+    }
+  }
+}

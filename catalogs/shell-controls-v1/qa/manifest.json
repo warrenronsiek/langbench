@@ -1,0 +1,260 @@
+{
+  "purpose": "Exact full Docker QA source/input/output/grade evidence inventory; manifest excludes itself",
+  "files": [
+    {
+      "path": "catalogs/shell-controls-v1/qa/green/all-inputs.txt",
+      "bytes": 64635,
+      "sha256": "00f080bb4a4c9850ed06bb18f9200ab991e156c76d8d76e56fa18315efc4041a"
+    },
+    {
+      "path": "catalogs/shell-controls-v1/qa/green/author.py",
+      "bytes": 15104,
+      "sha256": "b10a6e11b8856c93dc6d83519503e36b69d3c9d23d79baa3f8556aa2c808c80b"
+    },
+    {
+      "path": "catalogs/shell-controls-v1/qa/green/c/reference-hidden.json",
+      "bytes": 239707,
+      "sha256": "833f92fe1d4b42cbd02746ef7730bc40ca06aff03c9f2a74c772dc54e8a4a0aa"
+    },
+    {
+      "path": "catalogs/shell-controls-v1/qa/green/c/reference-public.json",
+      "bytes": 924,
+      "sha256": "e704f95f92f1a11b8a16cb3f5bf4222606f8c578554f6e4d13326e7d6c4e657f"
+    },
+    {
+      "path": "catalogs/shell-controls-v1/qa/green/c/reference-source/solution.h",
+      "bytes": 217900,
+      "sha256": "e48cdead10679402fde803c990acea26abb250d96ef9d86e212ab2329b60f08a"
+    },
+    {
+      "path": "catalogs/shell-controls-v1/qa/green/c/runner.c",
+      "bytes": 4140,
+      "sha256": "fff48f73c7e2f00170a29910f43a6a85d7a1647f42b8269eb402618b48367cfa"
+    },
+    {
+      "path": "catalogs/shell-controls-v1/qa/green/c/solution.h",
+      "bytes": 217896,
+      "sha256": "121d651228e733633a564ed574612a6f11f548635227ed3dc3e3bdb01b9ff72a"
+    },
+    {
+      "path": "catalogs/shell-controls-v1/qa/green/c/starter-public.json",
+      "bytes": 929,
+      "sha256": "b8e64752f15a560bbab07f69c24a93079230f4f21ef4a41e4b763ee3b9369ffb"
+    },
+    {
+      "path": "catalogs/shell-controls-v1/qa/green/expected-stdout.txt",
+      "bytes": 58683,
+      "sha256": "f4ce50c40c1694d43d2ca8d9bd2bba94f0a4e8c2ccc8329f53dc0b94ab46f469"
+    },
+    {
+      "path": "catalogs/shell-controls-v1/qa/green/javascript/reference-hidden.json",
+      "bytes": 239708,
+      "sha256": "af5cb29df73085f4bd45b7684008477cb619a17994049fa0ee9398527cdce169"
+    },
+    {
+      "path": "catalogs/shell-controls-v1/qa/green/javascript/reference-public.json",
+      "bytes": 924,
+      "sha256": "dc2f65a37b38c38db8c17689376d07f7ff7090784665b05eb2a026a1eb02df74"
+    },
+    {
+      "path": "catalogs/shell-controls-v1/qa/green/javascript/reference-source/solution.mjs",
+      "bytes": 208430,
+      "sha256": "07fea843d465d2f5f3230d9875f68b32c0f33a5fa39ea686f0de8aca44e74925"
+    },
+    {
+      "path": "catalogs/shell-controls-v1/qa/green/javascript/runner.mjs",
+      "bytes": 1874,
+      "sha256": "7000a5b79e24dbb9beca6dfdab7f7d52550ee92715c3fd56ec5b5ae81781dac0"
+    },
+    {
+      "path": "catalogs/shell-controls-v1/qa/green/javascript/solution.mjs",
+      "bytes": 208426,
+      "sha256": "9b309dc15f347f2966f2aea4011c71b3b6d543f6c187df27c54c5de1f6cdebba"
+    },
+    {
+      "path": "catalogs/shell-controls-v1/qa/green/javascript/starter-public.json",
+      "bytes": 929,
+      "sha256": "490aa62d5022347a3f5b7d3cd9b33231a626f30cf89aa8b1280f2b2a6d10b130"
+    },
+    {
+      "path": "catalogs/shell-controls-v1/qa/green/python/reference-hidden.json",
+      "bytes": 239707,
+      "sha256": "9ee63d9ea269da719ec069042660568767d421779f29357f1f4ce6ef554e964c"
+    },
+    {
+      "path": "catalogs/shell-controls-v1/qa/green/python/reference-public.json",
+      "bytes": 925,
+      "sha256": "e0aff78b458767001cf1dca414fb30f3883627b4e00e8f79a3fa44bc211a1a56"
+    },
+    {
+      "path": "catalogs/shell-controls-v1/qa/green/python/reference-source/solution.py",
+      "bytes": 135839,
+      "sha256": "0a63e9cb6fa96f2c5aba0bdffde526eef2b34bec72df55fbc8dacfab967f7885"
+    },
+    {
+      "path": "catalogs/shell-controls-v1/qa/green/python/runner.py",
+      "bytes": 1673,
+      "sha256": "3d56aabe2fdebe46f7b3922cd013713b11c924c5d13dab8c999778dbd9b02add"
+    },
+    {
+      "path": "catalogs/shell-controls-v1/qa/green/python/solution.py",
+      "bytes": 135835,
+      "sha256": "08c04d8d9c2bd0718443206e1e065ca08621e902605e6f37dd5f64e91f4f4536"
+    },
+    {
+      "path": "catalogs/shell-controls-v1/qa/green/python/starter-public.json",
+      "bytes": 929,
+      "sha256": "a1817486aa7bcdae05f296b1cd266fb4bc1152cfa4e92f911acde8a03dbe1b39"
+    },
+    {
+      "path": "catalogs/shell-controls-v1/qa/green/rust/reference-hidden.json",
+      "bytes": 278555,
+      "sha256": "4bee6b80fce64b1bfda91607734576605e7d853d5518db8c45ef2574ff3dbd73"
+    },
+    {
+      "path": "catalogs/shell-controls-v1/qa/green/rust/reference-public.json",
+      "bytes": 39773,
+      "sha256": "a495677a80c45478e502cbd84efc74da02b226fb686ea2fc58e12fae92ac08d2"
+    },
+    {
+      "path": "catalogs/shell-controls-v1/qa/green/rust/reference-source/solution.rs",
+      "bytes": 226627,
+      "sha256": "87b03deeb95616681f5158376170035bb19c05328942df72827af62ad70b2682"
+    },
+    {
+      "path": "catalogs/shell-controls-v1/qa/green/rust/runner.rs",
+      "bytes": 2619,
+      "sha256": "505c6328f2d245ba5289d1726988f0f78ac52183ac7c8e2e554215d13dd1d3b8"
+    },
+    {
+      "path": "catalogs/shell-controls-v1/qa/green/rust/solution.rs",
+      "bytes": 226623,
+      "sha256": "20c0dd826abd125d9b7dd8ca28d3733eee431aea67044705552fafdd0701e1c9"
+    },
+    {
+      "path": "catalogs/shell-controls-v1/qa/green/rust/starter-public.json",
+      "bytes": 39777,
+      "sha256": "6162bfabe5b02b28ace1ded6083c4941370523cf935e465c39fa1ee4262c7892"
+    },
+    {
+      "path": "catalogs/shell-controls-v1/qa/green/summary.json",
+      "bytes": 5091,
+      "sha256": "4018885597f0a11e905ea9bf76d6ab344a69cc43c1562d2a45ab606cee0c8e11"
+    },
+    {
+      "path": "catalogs/shell-controls-v1/qa/green/task.json",
+      "bytes": 179289,
+      "sha256": "a6a292ff77955c3b6f3f59304890e1c355fbdb9543a79c0aaae3d0571140b673"
+    },
+    {
+      "path": "catalogs/shell-controls-v1/qa/public-packets/c.json",
+      "bytes": 268099,
+      "sha256": "993c14fe6178f4808249f80524099cd1f1a006ef79b9ab3d520eb51fe10e30b5"
+    },
+    {
+      "path": "catalogs/shell-controls-v1/qa/public-packets/javascript.json",
+      "bytes": 256092,
+      "sha256": "b9412d9dd6b994376d829406cb9e7530486cf046b0fcff192eeb6ca61834c8bf"
+    },
+    {
+      "path": "catalogs/shell-controls-v1/qa/public-packets/python.json",
+      "bytes": 181764,
+      "sha256": "3b44699169eb8e672c37d94bf6162f6fe83a94d98f2e178a0423649e2f74c073"
+    },
+    {
+      "path": "catalogs/shell-controls-v1/qa/public-packets/rust.json",
+      "bytes": 275010,
+      "sha256": "d2e08f12b2a879a978a4dba9f5b419693c9ac81bde152b00ef88fbb8bed1185a"
+    },
+    {
+      "path": "catalogs/shell-controls-v1/qa/red/all-inputs.txt",
+      "bytes": 64635,
+      "sha256": "00f080bb4a4c9850ed06bb18f9200ab991e156c76d8d76e56fa18315efc4041a"
+    },
+    {
+      "path": "catalogs/shell-controls-v1/qa/red/author.py",
+      "bytes": 14911,
+      "sha256": "6b33d869d72157b729395a7070241696dd70e0bde820cd441d0ac86338e97553"
+    },
+    {
+      "path": "catalogs/shell-controls-v1/qa/red/c/grade.json",
+      "bytes": 239715,
+      "sha256": "229d7799f456f97ad73913c191d2b577aa499d863f5dc61011f2feda74cd4cb5"
+    },
+    {
+      "path": "catalogs/shell-controls-v1/qa/red/c/runner.c",
+      "bytes": 4140,
+      "sha256": "fff48f73c7e2f00170a29910f43a6a85d7a1647f42b8269eb402618b48367cfa"
+    },
+    {
+      "path": "catalogs/shell-controls-v1/qa/red/c/solution.h",
+      "bytes": 217896,
+      "sha256": "121d651228e733633a564ed574612a6f11f548635227ed3dc3e3bdb01b9ff72a"
+    },
+    {
+      "path": "catalogs/shell-controls-v1/qa/red/expected-stdout.txt",
+      "bytes": 58683,
+      "sha256": "f4ce50c40c1694d43d2ca8d9bd2bba94f0a4e8c2ccc8329f53dc0b94ab46f469"
+    },
+    {
+      "path": "catalogs/shell-controls-v1/qa/red/javascript/grade.json",
+      "bytes": 239716,
+      "sha256": "2342392262198c48298e7fe7aec185c4507517fd4e3f8c29d43070c98c7f6d3d"
+    },
+    {
+      "path": "catalogs/shell-controls-v1/qa/red/javascript/runner.mjs",
+      "bytes": 1874,
+      "sha256": "7000a5b79e24dbb9beca6dfdab7f7d52550ee92715c3fd56ec5b5ae81781dac0"
+    },
+    {
+      "path": "catalogs/shell-controls-v1/qa/red/javascript/solution.mjs",
+      "bytes": 208426,
+      "sha256": "9b309dc15f347f2966f2aea4011c71b3b6d543f6c187df27c54c5de1f6cdebba"
+    },
+    {
+      "path": "catalogs/shell-controls-v1/qa/red/python/grade.json",
+      "bytes": 239714,
+      "sha256": "224d3ce700707a921585994973f940f769080ebce9891154a4b3a86b335e4803"
+    },
+    {
+      "path": "catalogs/shell-controls-v1/qa/red/python/runner.py",
+      "bytes": 1673,
+      "sha256": "3d56aabe2fdebe46f7b3922cd013713b11c924c5d13dab8c999778dbd9b02add"
+    },
+    {
+      "path": "catalogs/shell-controls-v1/qa/red/python/solution.py",
+      "bytes": 135835,
+      "sha256": "08c04d8d9c2bd0718443206e1e065ca08621e902605e6f37dd5f64e91f4f4536"
+    },
+    {
+      "path": "catalogs/shell-controls-v1/qa/red/rust/grade.json",
+      "bytes": 278565,
+      "sha256": "a9c2ee89647bee47e81df483d78e244167dec209b540b84f3aa1468c771ff573"
+    },
+    {
+      "path": "catalogs/shell-controls-v1/qa/red/rust/runner.rs",
+      "bytes": 2619,
+      "sha256": "505c6328f2d245ba5289d1726988f0f78ac52183ac7c8e2e554215d13dd1d3b8"
+    },
+    {
+      "path": "catalogs/shell-controls-v1/qa/red/rust/solution.rs",
+      "bytes": 226623,
+      "sha256": "20c0dd826abd125d9b7dd8ca28d3733eee431aea67044705552fafdd0701e1c9"
+    },
+    {
+      "path": "catalogs/shell-controls-v1/qa/red/summary.json",
+      "bytes": 2021,
+      "sha256": "fae6696525017a4a6271bda73461fb72f5ac36197ec763a4eab327213d3cc7dc"
+    },
+    {
+      "path": "catalogs/shell-controls-v1/qa/red/task.json",
+      "bytes": 179289,
+      "sha256": "a6a292ff77955c3b6f3f59304890e1c355fbdb9543a79c0aaae3d0571140b673"
+    },
+    {
+      "path": "catalogs/shell-controls-v1/qa/verification.json",
+      "bytes": 6378,
+      "sha256": "65280205c4c75657ab0dc10a4e803615aa21756eaa81d86a0a2a2f63508dc32b"
+    }
+  ]
+}

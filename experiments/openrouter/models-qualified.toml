@@ -1,0 +1,47 @@
+# Qualified panel; previous Llama endpoint failures remain separate diagnostics.
+
+[models.deepseek3]
+provider = "responses"
+model = "deepseek/deepseek-chat-v3-0324"
+api_key_env = "OPENROUTER_API_KEY"
+endpoint = "https://openrouter.ai/api/v1/responses"
+[models.deepseek3.openrouter]
+only = ["siliconflow/fp8"]
+quantizations = ["fp8"]
+allow_fallbacks = false
+require_parameters = true
+
+[models.qwen14]
+provider = "responses"
+model = "qwen/qwen3-14b"
+api_key_env = "OPENROUTER_API_KEY"
+endpoint = "https://openrouter.ai/api/v1/responses"
+reasoning_effort = "none"
+[models.qwen14.openrouter]
+only = ["deepinfra/fp8"]
+quantizations = ["fp8"]
+allow_fallbacks = false
+require_parameters = true
+
+[models.qwen32]
+provider = "responses"
+model = "qwen/qwen3-32b"
+api_key_env = "OPENROUTER_API_KEY"
+endpoint = "https://openrouter.ai/api/v1/responses"
+reasoning_effort = "none"
+[models.qwen32.openrouter]
+only = ["deepinfra/fp8"]
+quantizations = ["fp8"]
+allow_fallbacks = false
+require_parameters = true
+
+[models.mistral24]
+provider = "responses"
+model = "mistralai/mistral-small-3.2-24b-instruct"
+api_key_env = "OPENROUTER_API_KEY"
+endpoint = "https://openrouter.ai/api/v1/responses"
+[models.mistral24.openrouter]
+only = ["venice/fp8"]
+quantizations = ["fp8"]
+allow_fallbacks = false
+require_parameters = true

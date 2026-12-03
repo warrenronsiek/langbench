@@ -1,0 +1,56 @@
+{
+  "recorded_at_utc": "2026-11-01T00:52:37Z",
+  "scope": "Mechanical catalog packaging; harness production behavior unchanged",
+  "runtime_build": {
+    "command": "docker build -t langbench-runtime:pilot containers/",
+    "exit_code": 0,
+    "image": "sha256:68a14ed255183884a34c196c2816d2444b21da66117798d72dd9947726479626"
+  },
+  "tracked_pre_commit_hook": {
+    "command": "./scripts/install-hooks.sh",
+    "exit_code": 0,
+    "verified_core_hooksPath": ".githooks"
+  },
+  "checks": [
+    {
+      "command": "./scripts/check.sh",
+      "exit_code": 0,
+      "unit_tests_passed": 178,
+      "integration_tests_deselected": 18,
+      "ruff_check": "passed",
+      "ruff_format_files": 74,
+      "strict_mypy_files": 59,
+      "feature_graph_harness_files": 63,
+      "git_diff_check": "passed"
+    },
+    {
+      "command": "./scripts/check.sh integration",
+      "exit_code": 0,
+      "unit_tests_passed": 178,
+      "integration_tests_passed": 18,
+      "integration_seconds": 275.04,
+      "ruff_check": "passed",
+      "ruff_format_files": 74,
+      "strict_mypy_files": 59,
+      "feature_graph_harness_files": 63,
+      "git_diff_check": "passed"
+    },
+    {
+      "command": "uv run python catalogs/runtime-v6/baseline/qa/verify.py",
+      "exit_code": 0,
+      "fixture_comparisons": 268,
+      "derived_mode_comparisons": 536,
+      "full_original_and_assembled_stdout_equal": true
+    },
+    {
+      "command": "uv run python catalogs/runtime-v6/baseline_author.py --check",
+      "exit_code": 0,
+      "exact_authored_bytes": true,
+      "frozen_v5_source_inputs": true,
+      "retained_evidence_hashes": true
+    }
+  ],
+  "public_packets": "All four exact JSON packets validated with SourcePacket.model_validate_json and matched model_dump_json byte-for-byte",
+  "assembled_source_qa_snapshots": "All retained snapshot hashes match exact Docker workspace sources",
+  "tdd_scope": "No new specimen semantics or harness production behavior; generated mechanical artifacts preserve existing bodies byte-for-byte"
+}

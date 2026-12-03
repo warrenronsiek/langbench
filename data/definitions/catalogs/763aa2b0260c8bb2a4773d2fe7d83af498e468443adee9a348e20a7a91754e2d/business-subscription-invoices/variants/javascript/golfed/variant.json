@@ -1,0 +1,9 @@
+{
+  "task": "business-subscription-invoices",
+  "language": "javascript",
+  "representation": "golfed",
+  "source": "solution.mjs",
+  "build": "node --check solution.mjs && node --check runner.mjs",
+  "run": "node runner.mjs",
+  "structure": "flattened-records-compressed-expressions"
+}

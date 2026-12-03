@@ -1,0 +1,3251 @@
+{
+  "policy": "Eligible feature: contrasting database bags, differs from every applicable scalarNULL/0/1,EXISTS0/1,INNULL/0/1 constant surrogate, and from at least one outer-referenceNULL/0 erasure. Fixed before model calls; exact complete matching output required.",
+  "eligible_stdin_sha256": {
+    "d17bcb757f5fb3a1240a27bc7888812d948e3536c2405bee0815b4a0bab64438": true,
+    "1f1a34c5de733591d7a79936f0cd0e30c1dba158913568a205625120e83ecf88": true,
+    "287be23989671eda2659660727547f84de4bb2c01406fcd88e56d15de5c2da04": true,
+    "8383eda87e5bdf8a5c1f1e6d1c9e695ee000f2aef3822ca6e6db37c877e09410": true,
+    "df59474968a2a45c27733a8ac317536326ca20527078d0f2be9e5b1039dac9e2": true,
+    "78524ccba98e23f75e571074cf71743690c00f5783a5a4f929929ca64bc4cda5": true,
+    "4220bf93ec77047c000a605386cd5d0b94236a1c822f5bbd787809ef044698ae": true,
+    "15722786f25575746c6d2807f291712f3d33623d45a67ecc457b4da952d3bfe9": true,
+    "520d983a20531fbfd758456d2100b60709d644b6efe57ff2de4e20ace8a719d0": true,
+    "a3c83c894c9d3c02dbbca084da2eafae7baa8bc7c43c13148a021e2e45bc3daa": true,
+    "f85ca5910efa9473c4d6e2eeed469bc4756c64d40843dd0309cf0dcb7a39d699": true,
+    "7507192a74075c3db7dfcc13401f0e26a902ae9be6ab1653f6809f0b97ddfb73": true,
+    "7884808ced6416a069320e11fd0f334a9c83f1cdc58219faaeea9b9a5cf10bc5": true,
+    "83ffbcfadb008b8d53777b380c96a4d085762ae8d3cda91cb78afca7e7a66a15": true,
+    "6936960d3fc219923cc10b1d6fd686cdc8580516bb05890c81a9f10748d21314": true,
+    "463cfed94e276a4c89441d0c524fb7391343277e1f42e3908347ad1467986ea1": true,
+    "b9b5a72c03b12a15e3e6311aea4d7a7a608cb56e9ce0918a2090f561351fe618": true,
+    "bb8d79e9a7262d691edddb16f9587d95439de05bfb24c0bcfee5d4849352dc98": true,
+    "0a3b16b976db6eccf4bee8931f12fff0cdc2218aa3018e7d3d098a0f16167fd3": true,
+    "42f4cd51672d3f6f059a00f93c1e9530a692f573bd21ec7584f55ff9d3d210b4": true,
+    "6a43f6c38972b45ac73758ade12cb2ca9e372611d6543ee06d9ba596cf563f23": true,
+    "21612c3aed8ed2297cd9ebca4b3839b4bd28fa42cf1fbd53916d4be152ddbb59": true,
+    "b17f47b4f951fb6b752acc9aad2e782a7ead3da4980e7500c016708896ba53e8": true,
+    "61852f65ee4560a094a6e0d91b567b9a2168feb7fda9cf295b0bf9ec26395e47": true,
+    "631cfb35386e0090bffddfe2bc7e9e3bd8bcacc531847725f94d11eb3763814c": true,
+    "62c0c77d44de790c4de0750f8dc46fd9cf5c431cd053f42d9fb71e944b7f1e3e": true,
+    "56ff39db4921f943aeb3110a128dec7035b25e0cf5806a60b6e997bdfa5d2928": true,
+    "3a49359b86ab0e72a958135d5ef4e3fe632a4ad002d2e6893b511760441d31f0": true,
+    "e161dace248faa4c4ce9f59b018658b2d2523560acef6b9ec6c2614f37c82b7a": true,
+    "49f611c55c211e0acd950b37e246deaa42ced6bc8ccceac8ea318ae6e4dea107": true,
+    "2271953f00230f36d437ca5eb56bc3b999f08ec901e07e1e9fab1c87f040acd7": true,
+    "bbadee61ed108ca9365a66d5315fa9773c2899db6557d959928a3d2f79c0649b": false,
+    "6087f22c88e9d66e804c1d56e9656cd89db62b53af35c5fd9919f649e50b9b42": true,
+    "e4e5acb4dbb7684650448fb4da2f6a9cba6cdf6a8d9397545c62119235da7af2": true,
+    "1e50568525f1b689b2a0e42eb92716e5b0fdc22b451f446f1eb5f6741bec8d0b": true,
+    "0a1e3a9a901f977f1dc688895fdb965d3f5028aa1aa44aeda115458291796916": true,
+    "019342ad42dde382bc1f5a56377b1f8773d6813f3249e45f09242a0861144a62": true,
+    "ae3ba416e75cd938343489dac4eabcfab79d49ce0842c0f5e938e1d025b861a6": true,
+    "f4472eeb3b188d7aef9f0e145082157fe05b1025b495c70c7bbc67fd32b81822": true,
+    "35dec4bbbcb22af4486e3990d36351e269becc3047d1982bd24af58b00d9ffb1": true,
+    "265dd9612a53b9b6c387014a8684e4008d93a8f972ff3d857747428d7aca456c": true,
+    "8f79d7efae3e5c6aa40804b93335af150591ad5af2ad875f21e3f45f3636b7f1": true,
+    "35ff14d8c7cf9997f25be0eb4405085be3cd4b7c19a6ba705ebf9a4dbd81388f": true,
+    "c3c0d4d2658c1a97ff7e829d1283e0adec31032654a0bd62601213e6bc463456": true,
+    "2fc44eb97db4d6f318e5f98dc49091f9def29ab0730135d03bf3673d4b9db634": true,
+    "ad94a44b7071ffbbcf85c86f77cbe743b2e6ebc62140cc0a35ddc206e512ef4b": true,
+    "e28b789569b9efd75ca3d1edeca1fc25179869276f468b7195f49925603281fb": true,
+    "1504dbe296f6479c6b8bceb6d1264e0bcc2774b2c0e52a325dd2894169ff5cb8": true,
+    "96bc6e365084084b0d753994ae12cec9e6dc25c48587dfa8f6625f672f5158d1": true,
+    "8b189f60076495956865a0abda1bd10f61faa151706dd3460347db98a5ef523c": true,
+    "e7c20951842087c9b9db8703c44254cd1a0c4278cc98dd401cbe1d9bec2bc7e2": true,
+    "e1e99016e23f551b952d67f8e20e57157dd8c06f3dbc780d9aba5fc145346277": true,
+    "8e796aaaf52064c6da31eca27743aba7aaff137b669379aec06499bcbc2587f2": true,
+    "756a07b469e63215716230f34a736b3c035580e847e9185c14d462d485f01181": true,
+    "d0da521ecb022926049ec6460dc85ab407dea5c4f4d533d6d4bb27f9885a97e4": true,
+    "363de315be2ce966d1b6ae56868b3ec8de05b51aa135e4329060adc2f4d8bd36": true,
+    "7864570cb954e2823bb63c62bdaf60d1d17b2eb5f12e67007037735dc8f4242b": true,
+    "605a2776bff931cccedc62f32789242a58f3bd520bca1bbe79ee54b1b432d8ae": true,
+    "8c34d01bbc2c88f5c19b2ae2e4ea027dddd740afeecda2195dee4d75805a68b0": true,
+    "0d642b0683d9e776dee59f9bdae3de9c83f4689c6c4f974d9429642cff252e5c": true,
+    "7b1aa3bbdf38ef01f3091b0a59d6a3b98ab0d02c595e82ab8063d8d497335648": true,
+    "3d3b399ef843b681037707c8a37f3b245e8ea8e95e2da5668846847216f0a5b0": true,
+    "f4528c3133f564627524a7993da8591be5539cf6d21d443fc2445e09bd2d95de": false,
+    "2a5e9a7ec0a66d9594020122d42960e4550b7a410b5da9d4b74a80a6ab97537f": true,
+    "d146ca243f4f334b90451312f2e0b14e31df69033c3229964d29ca1ee4c5fd33": true,
+    "4a96162a0c8cd43bd03b0b78e5440c6c3bd5c97bf86a0e2a28a3aeaab27cac4e": false,
+    "67cdfe136892142cec9117444ace6ace1acf3f7855e30a725247ee06582a37a7": true,
+    "459597d7f5269247aee0bef0cc7b6b6dcfb69162fc03534624457b3b56a6ca48": true,
+    "f5c498d9dc51b70cc42900286f1bdd1d7e22488f9dd1e2a75a1ddd2c7890139e": false,
+    "5836154a2c471445fa80c768f5761f0792aab7caef04db1fe6862de3a2af2d81": true,
+    "4ebea655275f8790c9005a6d26bb3c44f0f5e89f724f60fa606ae4693f4fd637": true,
+    "c1eeb7666449da939621efc55933db9a6128065f77d853260b17baa78f7aafe2": true,
+    "ba7b6fbada2f97ea77cab29f9d1712011c05c1d2e9bbcfc3d9e755056ac7de80": true,
+    "6d44fc927bf9de672baf1a63fbb901b046d53c373c04c4dfac4716ccd90f57c6": true,
+    "32d44efc14a92701bf97447892125247753d376a1edad34b638443ae005aa3ee": true,
+    "9787e72a76395d8f206ed63bd32023d853029bedb61a47f2e2d87329f6bb9071": true,
+    "0adeeca62934c3d617a9d1cf611debcefbe795ee0942675ffaaac123d030d899": true,
+    "2ef36d948b3dcf1e15a5572a18576e68623faf22a80681f9ee9953fa16e508e0": true,
+    "4684c79a5c91afd4489e9c0008ba9b7a7ae0113e078cf8f04cfe2da648af4b34": true,
+    "97bd4764ce5b9699438ba9dae5eb6f40b0de0ed1d4c4a1a97744ec9b976799c7": true,
+    "b630dee419d7005b8aa77a598b4fc626a5ec083352a39bd4a3b6537ed25ce71c": true,
+    "942eed59528942347053f28b55058b7bfec72c71efc03f0a43de794e71519b44": true,
+    "0dc23bdce95d3b307b28405e2ff793c85fa1cec006da2169101eb38c4a68d20a": true,
+    "6682e0413af067a0ac8a8c960aac04c09d75fba1f014f10832eec24b30c94cc7": true,
+    "f1aad318a5f4ed16ad5197ac55e65e406ac38764a1affc9dde147d7d861646b4": false,
+    "c646f2939053280d649b914f84f25d1623adc1a0b2c6bdfa516e9e89c40a9a25": true,
+    "763b8bfd685c80b2869bc08257deb9456742e8a08bf3261788aa0027de91e71e": true,
+    "f8342b99a0620d2089e5baf4e2eb2583de3c9e765507ef3e84ff95ad9e764d5e": true
+  },
+  "cases": [
+    {
+      "id": "h-domain-bags-00",
+      "public": false,
+      "qualifies": true,
+      "constant_surrogates": [
+        {
+          "mutant": "scalar=None",
+          "killed": true
+        },
+        {
+          "mutant": "scalar=0",
+          "killed": true
+        },
+        {
+          "mutant": "scalar=1",
+          "killed": true
+        },
+        {
+          "mutant": "exists=0",
+          "killed": true
+        },
+        {
+          "mutant": "exists=1",
+          "killed": true
+        },
+        {
+          "mutant": "in=None",
+          "killed": true
+        },
+        {
+          "mutant": "in=0",
+          "killed": true
+        },
+        {
+          "mutant": "in=1",
+          "killed": true
+        }
+      ],
+      "correlation_surrogates": [
+        {
+          "mutant": "outer-reference=None",
+          "killed": true
+        },
+        {
+          "mutant": "outer-reference=0",
+          "killed": true
+        }
+      ],
+      "contrasting_database_bags": true
+    },
+    {
+      "id": "h-domain-bags-01",
+      "public": false,
+      "qualifies": true,
+      "constant_surrogates": [
+        {
+          "mutant": "scalar=None",
+          "killed": true
+        },
+        {
+          "mutant": "scalar=0",
+          "killed": true
+        },
+        {
+          "mutant": "scalar=1",
+          "killed": true
+        },
+        {
+          "mutant": "exists=0",
+          "killed": true
+        },
+        {
+          "mutant": "exists=1",
+          "killed": true
+        },
+        {
+          "mutant": "in=None",
+          "killed": true
+        },
+        {
+          "mutant": "in=0",
+          "killed": true
+        },
+        {
+          "mutant": "in=1",
+          "killed": true
+        }
+      ],
+      "correlation_surrogates": [
+        {
+          "mutant": "outer-reference=None",
+          "killed": true
+        },
+        {
+          "mutant": "outer-reference=0",
+          "killed": true
+        }
+      ],
+      "contrasting_database_bags": true
+    },
+    {
+      "id": "h-domain-bags-02",
+      "public": false,
+      "qualifies": true,
+      "constant_surrogates": [
+        {
+          "mutant": "scalar=None",
+          "killed": true
+        },
+        {
+          "mutant": "scalar=0",
+          "killed": true
+        },
+        {
+          "mutant": "scalar=1",
+          "killed": true
+        },
+        {
+          "mutant": "exists=0",
+          "killed": true
+        },
+        {
+          "mutant": "exists=1",
+          "killed": true
+        },
+        {
+          "mutant": "in=None",
+          "killed": true
+        },
+        {
+          "mutant": "in=0",
+          "killed": true
+        },
+        {
+          "mutant": "in=1",
+          "killed": true
+        }
+      ],
+      "correlation_surrogates": [
+        {
+          "mutant": "outer-reference=None",
+          "killed": true
+        },
+        {
+          "mutant": "outer-reference=0",
+          "killed": true
+        }
+      ],
+      "contrasting_database_bags": true
+    },
+    {
+      "id": "h-domain-bags-03",
+      "public": false,
+      "qualifies": true,
+      "constant_surrogates": [
+        {
+          "mutant": "scalar=None",
+          "killed": true
+        },
+        {
+          "mutant": "scalar=0",
+          "killed": true
+        },
+        {
+          "mutant": "scalar=1",
+          "killed": true
+        },
+        {
+          "mutant": "exists=0",
+          "killed": true
+        },
+        {
+          "mutant": "exists=1",
+          "killed": true
+        },
+        {
+          "mutant": "in=None",
+          "killed": true
+        },
+        {
+          "mutant": "in=0",
+          "killed": true
+        },
+        {
+          "mutant": "in=1",
+          "killed": true
+        }
+      ],
+      "correlation_surrogates": [
+        {
+          "mutant": "outer-reference=None",
+          "killed": true
+        },
+        {
+          "mutant": "outer-reference=0",
+          "killed": true
+        }
+      ],
+      "contrasting_database_bags": true
+    },
+    {
+      "id": "h-domain-bags-04",
+      "public": false,
+      "qualifies": true,
+      "constant_surrogates": [
+        {
+          "mutant": "scalar=None",
+          "killed": true
+        },
+        {
+          "mutant": "scalar=0",
+          "killed": true
+        },
+        {
+          "mutant": "scalar=1",
+          "killed": true
+        },
+        {
+          "mutant": "exists=0",
+          "killed": true
+        },
+        {
+          "mutant": "exists=1",
+          "killed": true
+        },
+        {
+          "mutant": "in=None",
+          "killed": true
+        },
+        {
+          "mutant": "in=0",
+          "killed": true
+        },
+        {
+          "mutant": "in=1",
+          "killed": true
+        }
+      ],
+      "correlation_surrogates": [
+        {
+          "mutant": "outer-reference=None",
+          "killed": true
+        },
+        {
+          "mutant": "outer-reference=0",
+          "killed": true
+        }
+      ],
+      "contrasting_database_bags": true
+    },
+    {
+      "id": "h-domain-bags-05",
+      "public": false,
+      "qualifies": true,
+      "constant_surrogates": [
+        {
+          "mutant": "scalar=None",
+          "killed": true
+        },
+        {
+          "mutant": "scalar=0",
+          "killed": true
+        },
+        {
+          "mutant": "scalar=1",
+          "killed": true
+        },
+        {
+          "mutant": "exists=0",
+          "killed": true
+        },
+        {
+          "mutant": "exists=1",
+          "killed": true
+        },
+        {
+          "mutant": "in=None",
+          "killed": true
+        },
+        {
+          "mutant": "in=0",
+          "killed": true
+        },
+        {
+          "mutant": "in=1",
+          "killed": true
+        }
+      ],
+      "correlation_surrogates": [
+        {
+          "mutant": "outer-reference=None",
+          "killed": true
+        },
+        {
+          "mutant": "outer-reference=0",
+          "killed": true
+        }
+      ],
+      "contrasting_database_bags": true
+    },
+    {
+      "id": "h-domain-bags-06",
+      "public": false,
+      "qualifies": true,
+      "constant_surrogates": [
+        {
+          "mutant": "scalar=None",
+          "killed": true
+        },
+        {
+          "mutant": "scalar=0",
+          "killed": true
+        },
+        {
+          "mutant": "scalar=1",
+          "killed": true
+        },
+        {
+          "mutant": "exists=0",
+          "killed": true
+        },
+        {
+          "mutant": "exists=1",
+          "killed": true
+        },
+        {
+          "mutant": "in=None",
+          "killed": true
+        },
+        {
+          "mutant": "in=0",
+          "killed": true
+        },
+        {
+          "mutant": "in=1",
+          "killed": true
+        }
+      ],
+      "correlation_surrogates": [
+        {
+          "mutant": "outer-reference=None",
+          "killed": true
+        },
+        {
+          "mutant": "outer-reference=0",
+          "killed": true
+        }
+      ],
+      "contrasting_database_bags": true
+    },
+    {
+      "id": "h-domain-bags-07",
+      "public": false,
+      "qualifies": true,
+      "constant_surrogates": [
+        {
+          "mutant": "scalar=None",
+          "killed": true
+        },
+        {
+          "mutant": "scalar=0",
+          "killed": true
+        },
+        {
+          "mutant": "scalar=1",
+          "killed": true
+        },
+        {
+          "mutant": "exists=0",
+          "killed": true
+        },
+        {
+          "mutant": "exists=1",
+          "killed": true
+        },
+        {
+          "mutant": "in=None",
+          "killed": true
+        },
+        {
+          "mutant": "in=0",
+          "killed": true
+        },
+        {
+          "mutant": "in=1",
+          "killed": true
+        }
+      ],
+      "correlation_surrogates": [
+        {
+          "mutant": "outer-reference=None",
+          "killed": true
+        },
+        {
+          "mutant": "outer-reference=0",
+          "killed": true
+        }
+      ],
+      "contrasting_database_bags": true
+    },
+    {
+      "id": "h-domain-bags-08",
+      "public": false,
+      "qualifies": true,
+      "constant_surrogates": [
+        {
+          "mutant": "scalar=None",
+          "killed": true
+        },
+        {
+          "mutant": "scalar=0",
+          "killed": true
+        },
+        {
+          "mutant": "scalar=1",
+          "killed": true
+        },
+        {
+          "mutant": "exists=0",
+          "killed": true
+        },
+        {
+          "mutant": "exists=1",
+          "killed": true
+        },
+        {
+          "mutant": "in=None",
+          "killed": true
+        },
+        {
+          "mutant": "in=0",
+          "killed": true
+        },
+        {
+          "mutant": "in=1",
+          "killed": true
+        }
+      ],
+      "correlation_surrogates": [
+        {
+          "mutant": "outer-reference=None",
+          "killed": true
+        },
+        {
+          "mutant": "outer-reference=0",
+          "killed": true
+        }
+      ],
+      "contrasting_database_bags": true
+    },
+    {
+      "id": "h-domain-bags-09",
+      "public": false,
+      "qualifies": true,
+      "constant_surrogates": [
+        {
+          "mutant": "scalar=None",
+          "killed": true
+        },
+        {
+          "mutant": "scalar=0",
+          "killed": true
+        },
+        {
+          "mutant": "scalar=1",
+          "killed": true
+        },
+        {
+          "mutant": "exists=0",
+          "killed": true
+        },
+        {
+          "mutant": "exists=1",
+          "killed": true
+        },
+        {
+          "mutant": "in=None",
+          "killed": true
+        },
+        {
+          "mutant": "in=0",
+          "killed": true
+        },
+        {
+          "mutant": "in=1",
+          "killed": true
+        }
+      ],
+      "correlation_surrogates": [
+        {
+          "mutant": "outer-reference=None",
+          "killed": true
+        },
+        {
+          "mutant": "outer-reference=0",
+          "killed": true
+        }
+      ],
+      "contrasting_database_bags": true
+    },
+    {
+      "id": "h-empty-groups-00",
+      "public": false,
+      "qualifies": true,
+      "constant_surrogates": [
+        {
+          "mutant": "scalar=None",
+          "killed": true
+        },
+        {
+          "mutant": "scalar=0",
+          "killed": true
+        },
+        {
+          "mutant": "scalar=1",
+          "killed": true
+        }
+      ],
+      "correlation_surrogates": [
+        {
+          "mutant": "outer-reference=None",
+          "killed": true
+        },
+        {
+          "mutant": "outer-reference=0",
+          "killed": true
+        }
+      ],
+      "contrasting_database_bags": true
+    },
+    {
+      "id": "h-empty-groups-01",
+      "public": false,
+      "qualifies": true,
+      "constant_surrogates": [
+        {
+          "mutant": "scalar=None",
+          "killed": true
+        },
+        {
+          "mutant": "scalar=0",
+          "killed": true
+        },
+        {
+          "mutant": "scalar=1",
+          "killed": true
+        }
+      ],
+      "correlation_surrogates": [
+        {
+          "mutant": "outer-reference=None",
+          "killed": true
+        },
+        {
+          "mutant": "outer-reference=0",
+          "killed": true
+        }
+      ],
+      "contrasting_database_bags": true
+    },
+    {
+      "id": "h-empty-groups-02",
+      "public": false,
+      "qualifies": true,
+      "constant_surrogates": [
+        {
+          "mutant": "scalar=None",
+          "killed": true
+        },
+        {
+          "mutant": "scalar=0",
+          "killed": true
+        },
+        {
+          "mutant": "scalar=1",
+          "killed": true
+        }
+      ],
+      "correlation_surrogates": [
+        {
+          "mutant": "outer-reference=None",
+          "killed": true
+        },
+        {
+          "mutant": "outer-reference=0",
+          "killed": true
+        }
+      ],
+      "contrasting_database_bags": true
+    },
+    {
+      "id": "h-empty-groups-03",
+      "public": false,
+      "qualifies": true,
+      "constant_surrogates": [
+        {
+          "mutant": "scalar=None",
+          "killed": true
+        },
+        {
+          "mutant": "scalar=0",
+          "killed": true
+        },
+        {
+          "mutant": "scalar=1",
+          "killed": true
+        }
+      ],
+      "correlation_surrogates": [
+        {
+          "mutant": "outer-reference=None",
+          "killed": true
+        },
+        {
+          "mutant": "outer-reference=0",
+          "killed": true
+        }
+      ],
+      "contrasting_database_bags": true
+    },
+    {
+      "id": "h-empty-groups-04",
+      "public": false,
+      "qualifies": true,
+      "constant_surrogates": [
+        {
+          "mutant": "scalar=None",
+          "killed": true
+        },
+        {
+          "mutant": "scalar=0",
+          "killed": true
+        },
+        {
+          "mutant": "scalar=1",
+          "killed": true
+        }
+      ],
+      "correlation_surrogates": [
+        {
+          "mutant": "outer-reference=None",
+          "killed": true
+        },
+        {
+          "mutant": "outer-reference=0",
+          "killed": true
+        }
+      ],
+      "contrasting_database_bags": true
+    },
+    {
+      "id": "h-empty-groups-05",
+      "public": false,
+      "qualifies": true,
+      "constant_surrogates": [
+        {
+          "mutant": "scalar=None",
+          "killed": true
+        },
+        {
+          "mutant": "scalar=0",
+          "killed": true
+        },
+        {
+          "mutant": "scalar=1",
+          "killed": true
+        }
+      ],
+      "correlation_surrogates": [
+        {
+          "mutant": "outer-reference=None",
+          "killed": true
+        },
+        {
+          "mutant": "outer-reference=0",
+          "killed": true
+        }
+      ],
+      "contrasting_database_bags": true
+    },
+    {
+      "id": "h-empty-groups-06",
+      "public": false,
+      "qualifies": true,
+      "constant_surrogates": [
+        {
+          "mutant": "scalar=None",
+          "killed": true
+        },
+        {
+          "mutant": "scalar=0",
+          "killed": true
+        },
+        {
+          "mutant": "scalar=1",
+          "killed": true
+        }
+      ],
+      "correlation_surrogates": [
+        {
+          "mutant": "outer-reference=None",
+          "killed": true
+        },
+        {
+          "mutant": "outer-reference=0",
+          "killed": true
+        }
+      ],
+      "contrasting_database_bags": true
+    },
+    {
+      "id": "h-empty-groups-07",
+      "public": false,
+      "qualifies": true,
+      "constant_surrogates": [
+        {
+          "mutant": "scalar=None",
+          "killed": true
+        },
+        {
+          "mutant": "scalar=0",
+          "killed": true
+        },
+        {
+          "mutant": "scalar=1",
+          "killed": true
+        }
+      ],
+      "correlation_surrogates": [
+        {
+          "mutant": "outer-reference=None",
+          "killed": true
+        },
+        {
+          "mutant": "outer-reference=0",
+          "killed": true
+        }
+      ],
+      "contrasting_database_bags": true
+    },
+    {
+      "id": "h-empty-groups-08",
+      "public": false,
+      "qualifies": true,
+      "constant_surrogates": [
+        {
+          "mutant": "scalar=None",
+          "killed": true
+        },
+        {
+          "mutant": "scalar=0",
+          "killed": true
+        },
+        {
+          "mutant": "scalar=1",
+          "killed": true
+        }
+      ],
+      "correlation_surrogates": [
+        {
+          "mutant": "outer-reference=None",
+          "killed": true
+        },
+        {
+          "mutant": "outer-reference=0",
+          "killed": true
+        }
+      ],
+      "contrasting_database_bags": true
+    },
+    {
+      "id": "h-empty-groups-09",
+      "public": false,
+      "qualifies": true,
+      "constant_surrogates": [
+        {
+          "mutant": "scalar=None",
+          "killed": true
+        },
+        {
+          "mutant": "scalar=0",
+          "killed": true
+        },
+        {
+          "mutant": "scalar=1",
+          "killed": true
+        }
+      ],
+      "correlation_surrogates": [
+        {
+          "mutant": "outer-reference=None",
+          "killed": true
+        },
+        {
+          "mutant": "outer-reference=0",
+          "killed": true
+        }
+      ],
+      "contrasting_database_bags": true
+    },
+    {
+      "id": "h-nullable-membership-00",
+      "public": false,
+      "qualifies": true,
+      "constant_surrogates": [
+        {
+          "mutant": "in=None",
+          "killed": true
+        },
+        {
+          "mutant": "in=0",
+          "killed": true
+        },
+        {
+          "mutant": "in=1",
+          "killed": true
+        }
+      ],
+      "correlation_surrogates": [
+        {
+          "mutant": "outer-reference=None",
+          "killed": true
+        },
+        {
+          "mutant": "outer-reference=0",
+          "killed": true
+        }
+      ],
+      "contrasting_database_bags": true
+    },
+    {
+      "id": "h-nullable-membership-01",
+      "public": false,
+      "qualifies": true,
+      "constant_surrogates": [
+        {
+          "mutant": "in=None",
+          "killed": true
+        },
+        {
+          "mutant": "in=0",
+          "killed": true
+        },
+        {
+          "mutant": "in=1",
+          "killed": true
+        }
+      ],
+      "correlation_surrogates": [
+        {
+          "mutant": "outer-reference=None",
+          "killed": true
+        },
+        {
+          "mutant": "outer-reference=0",
+          "killed": true
+        }
+      ],
+      "contrasting_database_bags": true
+    },
+    {
+      "id": "h-nullable-membership-02",
+      "public": false,
+      "qualifies": true,
+      "constant_surrogates": [
+        {
+          "mutant": "in=None",
+          "killed": true
+        },
+        {
+          "mutant": "in=0",
+          "killed": true
+        },
+        {
+          "mutant": "in=1",
+          "killed": true
+        }
+      ],
+      "correlation_surrogates": [
+        {
+          "mutant": "outer-reference=None",
+          "killed": true
+        },
+        {
+          "mutant": "outer-reference=0",
+          "killed": true
+        }
+      ],
+      "contrasting_database_bags": true
+    },
+    {
+      "id": "h-nullable-membership-03",
+      "public": false,
+      "qualifies": true,
+      "constant_surrogates": [
+        {
+          "mutant": "in=None",
+          "killed": true
+        },
+        {
+          "mutant": "in=0",
+          "killed": true
+        },
+        {
+          "mutant": "in=1",
+          "killed": true
+        }
+      ],
+      "correlation_surrogates": [
+        {
+          "mutant": "outer-reference=None",
+          "killed": true
+        },
+        {
+          "mutant": "outer-reference=0",
+          "killed": true
+        }
+      ],
+      "contrasting_database_bags": true
+    },
+    {
+      "id": "h-nullable-membership-04",
+      "public": false,
+      "qualifies": true,
+      "constant_surrogates": [
+        {
+          "mutant": "in=None",
+          "killed": true
+        },
+        {
+          "mutant": "in=0",
+          "killed": true
+        },
+        {
+          "mutant": "in=1",
+          "killed": true
+        }
+      ],
+      "correlation_surrogates": [
+        {
+          "mutant": "outer-reference=None",
+          "killed": true
+        },
+        {
+          "mutant": "outer-reference=0",
+          "killed": true
+        }
+      ],
+      "contrasting_database_bags": true
+    },
+    {
+      "id": "h-nullable-membership-05",
+      "public": false,
+      "qualifies": true,
+      "constant_surrogates": [
+        {
+          "mutant": "in=None",
+          "killed": true
+        },
+        {
+          "mutant": "in=0",
+          "killed": true
+        },
+        {
+          "mutant": "in=1",
+          "killed": true
+        }
+      ],
+      "correlation_surrogates": [
+        {
+          "mutant": "outer-reference=None",
+          "killed": true
+        },
+        {
+          "mutant": "outer-reference=0",
+          "killed": true
+        }
+      ],
+      "contrasting_database_bags": true
+    },
+    {
+      "id": "h-nullable-membership-06",
+      "public": false,
+      "qualifies": true,
+      "constant_surrogates": [
+        {
+          "mutant": "in=None",
+          "killed": true
+        },
+        {
+          "mutant": "in=0",
+          "killed": true
+        },
+        {
+          "mutant": "in=1",
+          "killed": true
+        }
+      ],
+      "correlation_surrogates": [
+        {
+          "mutant": "outer-reference=None",
+          "killed": true
+        },
+        {
+          "mutant": "outer-reference=0",
+          "killed": true
+        }
+      ],
+      "contrasting_database_bags": true
+    },
+    {
+      "id": "h-nullable-membership-07",
+      "public": false,
+      "qualifies": true,
+      "constant_surrogates": [
+        {
+          "mutant": "in=None",
+          "killed": true
+        },
+        {
+          "mutant": "in=0",
+          "killed": true
+        },
+        {
+          "mutant": "in=1",
+          "killed": true
+        }
+      ],
+      "correlation_surrogates": [
+        {
+          "mutant": "outer-reference=None",
+          "killed": true
+        },
+        {
+          "mutant": "outer-reference=0",
+          "killed": true
+        }
+      ],
+      "contrasting_database_bags": true
+    },
+    {
+      "id": "h-nullable-membership-08",
+      "public": false,
+      "qualifies": true,
+      "constant_surrogates": [
+        {
+          "mutant": "in=None",
+          "killed": true
+        },
+        {
+          "mutant": "in=0",
+          "killed": true
+        },
+        {
+          "mutant": "in=1",
+          "killed": true
+        }
+      ],
+      "correlation_surrogates": [
+        {
+          "mutant": "outer-reference=None",
+          "killed": true
+        },
+        {
+          "mutant": "outer-reference=0",
+          "killed": true
+        }
+      ],
+      "contrasting_database_bags": true
+    },
+    {
+      "id": "h-nullable-membership-09",
+      "public": false,
+      "qualifies": true,
+      "constant_surrogates": [
+        {
+          "mutant": "in=None",
+          "killed": true
+        },
+        {
+          "mutant": "in=0",
+          "killed": true
+        },
+        {
+          "mutant": "in=1",
+          "killed": true
+        }
+      ],
+      "correlation_surrogates": [
+        {
+          "mutant": "outer-reference=None",
+          "killed": true
+        },
+        {
+          "mutant": "outer-reference=0",
+          "killed": true
+        }
+      ],
+      "contrasting_database_bags": true
+    },
+    {
+      "id": "h-join-predicates-00",
+      "public": false,
+      "qualifies": true,
+      "constant_surrogates": [
+        {
+          "mutant": "scalar=None",
+          "killed": true
+        },
+        {
+          "mutant": "scalar=0",
+          "killed": true
+        },
+        {
+          "mutant": "scalar=1",
+          "killed": true
+        },
+        {
+          "mutant": "exists=0",
+          "killed": true
+        },
+        {
+          "mutant": "exists=1",
+          "killed": true
+        }
+      ],
+      "correlation_surrogates": [
+        {
+          "mutant": "outer-reference=None",
+          "killed": true
+        },
+        {
+          "mutant": "outer-reference=0",
+          "killed": true
+        }
+      ],
+      "contrasting_database_bags": true
+    },
+    {
+      "id": "h-join-predicates-01",
+      "public": false,
+      "qualifies": false,
+      "constant_surrogates": [
+        {
+          "mutant": "scalar=None",
+          "killed": true
+        },
+        {
+          "mutant": "scalar=0",
+          "killed": true
+        },
+        {
+          "mutant": "scalar=1",
+          "killed": true
+        },
+        {
+          "mutant": "exists=0",
+          "killed": true
+        },
+        {
+          "mutant": "exists=1",
+          "killed": false
+        }
+      ],
+      "correlation_surrogates": [
+        {
+          "mutant": "outer-reference=None",
+          "killed": true
+        },
+        {
+          "mutant": "outer-reference=0",
+          "killed": true
+        }
+      ],
+      "contrasting_database_bags": true
+    },
+    {
+      "id": "h-join-predicates-02",
+      "public": false,
+      "qualifies": true,
+      "constant_surrogates": [
+        {
+          "mutant": "scalar=None",
+          "killed": true
+        },
+        {
+          "mutant": "scalar=0",
+          "killed": true
+        },
+        {
+          "mutant": "scalar=1",
+          "killed": true
+        },
+        {
+          "mutant": "exists=0",
+          "killed": true
+        },
+        {
+          "mutant": "exists=1",
+          "killed": true
+        }
+      ],
+      "correlation_surrogates": [
+        {
+          "mutant": "outer-reference=None",
+          "killed": true
+        },
+        {
+          "mutant": "outer-reference=0",
+          "killed": true
+        }
+      ],
+      "contrasting_database_bags": true
+    },
+    {
+      "id": "h-join-predicates-03",
+      "public": false,
+      "qualifies": true,
+      "constant_surrogates": [
+        {
+          "mutant": "scalar=None",
+          "killed": true
+        },
+        {
+          "mutant": "scalar=0",
+          "killed": true
+        },
+        {
+          "mutant": "scalar=1",
+          "killed": true
+        },
+        {
+          "mutant": "exists=0",
+          "killed": true
+        },
+        {
+          "mutant": "exists=1",
+          "killed": true
+        }
+      ],
+      "correlation_surrogates": [
+        {
+          "mutant": "outer-reference=None",
+          "killed": true
+        },
+        {
+          "mutant": "outer-reference=0",
+          "killed": true
+        }
+      ],
+      "contrasting_database_bags": true
+    },
+    {
+      "id": "h-join-predicates-04",
+      "public": false,
+      "qualifies": true,
+      "constant_surrogates": [
+        {
+          "mutant": "scalar=None",
+          "killed": true
+        },
+        {
+          "mutant": "scalar=0",
+          "killed": true
+        },
+        {
+          "mutant": "scalar=1",
+          "killed": true
+        },
+        {
+          "mutant": "exists=0",
+          "killed": true
+        },
+        {
+          "mutant": "exists=1",
+          "killed": true
+        }
+      ],
+      "correlation_surrogates": [
+        {
+          "mutant": "outer-reference=None",
+          "killed": true
+        },
+        {
+          "mutant": "outer-reference=0",
+          "killed": true
+        }
+      ],
+      "contrasting_database_bags": true
+    },
+    {
+      "id": "h-join-predicates-05",
+      "public": false,
+      "qualifies": true,
+      "constant_surrogates": [
+        {
+          "mutant": "scalar=None",
+          "killed": true
+        },
+        {
+          "mutant": "scalar=0",
+          "killed": true
+        },
+        {
+          "mutant": "scalar=1",
+          "killed": true
+        },
+        {
+          "mutant": "exists=0",
+          "killed": true
+        },
+        {
+          "mutant": "exists=1",
+          "killed": true
+        }
+      ],
+      "correlation_surrogates": [
+        {
+          "mutant": "outer-reference=None",
+          "killed": true
+        },
+        {
+          "mutant": "outer-reference=0",
+          "killed": true
+        }
+      ],
+      "contrasting_database_bags": true
+    },
+    {
+      "id": "h-join-predicates-06",
+      "public": false,
+      "qualifies": true,
+      "constant_surrogates": [
+        {
+          "mutant": "scalar=None",
+          "killed": true
+        },
+        {
+          "mutant": "scalar=0",
+          "killed": true
+        },
+        {
+          "mutant": "scalar=1",
+          "killed": true
+        },
+        {
+          "mutant": "exists=0",
+          "killed": true
+        },
+        {
+          "mutant": "exists=1",
+          "killed": true
+        }
+      ],
+      "correlation_surrogates": [
+        {
+          "mutant": "outer-reference=None",
+          "killed": true
+        },
+        {
+          "mutant": "outer-reference=0",
+          "killed": true
+        }
+      ],
+      "contrasting_database_bags": true
+    },
+    {
+      "id": "h-join-predicates-07",
+      "public": false,
+      "qualifies": true,
+      "constant_surrogates": [
+        {
+          "mutant": "scalar=None",
+          "killed": true
+        },
+        {
+          "mutant": "scalar=0",
+          "killed": true
+        },
+        {
+          "mutant": "scalar=1",
+          "killed": true
+        },
+        {
+          "mutant": "exists=0",
+          "killed": true
+        },
+        {
+          "mutant": "exists=1",
+          "killed": true
+        }
+      ],
+      "correlation_surrogates": [
+        {
+          "mutant": "outer-reference=None",
+          "killed": true
+        },
+        {
+          "mutant": "outer-reference=0",
+          "killed": true
+        }
+      ],
+      "contrasting_database_bags": true
+    },
+    {
+      "id": "h-join-predicates-08",
+      "public": false,
+      "qualifies": true,
+      "constant_surrogates": [
+        {
+          "mutant": "scalar=None",
+          "killed": true
+        },
+        {
+          "mutant": "scalar=0",
+          "killed": true
+        },
+        {
+          "mutant": "scalar=1",
+          "killed": true
+        },
+        {
+          "mutant": "exists=0",
+          "killed": true
+        },
+        {
+          "mutant": "exists=1",
+          "killed": true
+        }
+      ],
+      "correlation_surrogates": [
+        {
+          "mutant": "outer-reference=None",
+          "killed": true
+        },
+        {
+          "mutant": "outer-reference=0",
+          "killed": true
+        }
+      ],
+      "contrasting_database_bags": true
+    },
+    {
+      "id": "h-join-predicates-09",
+      "public": false,
+      "qualifies": true,
+      "constant_surrogates": [
+        {
+          "mutant": "scalar=None",
+          "killed": true
+        },
+        {
+          "mutant": "scalar=0",
+          "killed": true
+        },
+        {
+          "mutant": "scalar=1",
+          "killed": true
+        },
+        {
+          "mutant": "exists=0",
+          "killed": true
+        },
+        {
+          "mutant": "exists=1",
+          "killed": true
+        }
+      ],
+      "correlation_surrogates": [
+        {
+          "mutant": "outer-reference=None",
+          "killed": true
+        },
+        {
+          "mutant": "outer-reference=0",
+          "killed": true
+        }
+      ],
+      "contrasting_database_bags": true
+    },
+    {
+      "id": "h-nested-shadowing-00",
+      "public": false,
+      "qualifies": true,
+      "constant_surrogates": [
+        {
+          "mutant": "scalar=None",
+          "killed": true
+        },
+        {
+          "mutant": "scalar=0",
+          "killed": true
+        },
+        {
+          "mutant": "scalar=1",
+          "killed": true
+        },
+        {
+          "mutant": "exists=0",
+          "killed": true
+        },
+        {
+          "mutant": "exists=1",
+          "killed": true
+        }
+      ],
+      "correlation_surrogates": [
+        {
+          "mutant": "outer-reference=None",
+          "killed": true
+        },
+        {
+          "mutant": "outer-reference=0",
+          "killed": true
+        }
+      ],
+      "contrasting_database_bags": true
+    },
+    {
+      "id": "h-nested-shadowing-01",
+      "public": false,
+      "qualifies": true,
+      "constant_surrogates": [
+        {
+          "mutant": "scalar=None",
+          "killed": true
+        },
+        {
+          "mutant": "scalar=0",
+          "killed": true
+        },
+        {
+          "mutant": "scalar=1",
+          "killed": true
+        },
+        {
+          "mutant": "exists=0",
+          "killed": true
+        },
+        {
+          "mutant": "exists=1",
+          "killed": true
+        }
+      ],
+      "correlation_surrogates": [
+        {
+          "mutant": "outer-reference=None",
+          "killed": true
+        },
+        {
+          "mutant": "outer-reference=0",
+          "killed": true
+        }
+      ],
+      "contrasting_database_bags": true
+    },
+    {
+      "id": "h-nested-shadowing-02",
+      "public": false,
+      "qualifies": true,
+      "constant_surrogates": [
+        {
+          "mutant": "scalar=None",
+          "killed": true
+        },
+        {
+          "mutant": "scalar=0",
+          "killed": true
+        },
+        {
+          "mutant": "scalar=1",
+          "killed": true
+        },
+        {
+          "mutant": "exists=0",
+          "killed": true
+        },
+        {
+          "mutant": "exists=1",
+          "killed": true
+        }
+      ],
+      "correlation_surrogates": [
+        {
+          "mutant": "outer-reference=None",
+          "killed": true
+        },
+        {
+          "mutant": "outer-reference=0",
+          "killed": true
+        }
+      ],
+      "contrasting_database_bags": true
+    },
+    {
+      "id": "h-nested-shadowing-03",
+      "public": false,
+      "qualifies": true,
+      "constant_surrogates": [
+        {
+          "mutant": "scalar=None",
+          "killed": true
+        },
+        {
+          "mutant": "scalar=0",
+          "killed": true
+        },
+        {
+          "mutant": "scalar=1",
+          "killed": true
+        },
+        {
+          "mutant": "exists=0",
+          "killed": true
+        },
+        {
+          "mutant": "exists=1",
+          "killed": true
+        }
+      ],
+      "correlation_surrogates": [
+        {
+          "mutant": "outer-reference=None",
+          "killed": true
+        },
+        {
+          "mutant": "outer-reference=0",
+          "killed": true
+        }
+      ],
+      "contrasting_database_bags": true
+    },
+    {
+      "id": "h-nested-shadowing-04",
+      "public": false,
+      "qualifies": true,
+      "constant_surrogates": [
+        {
+          "mutant": "scalar=None",
+          "killed": true
+        },
+        {
+          "mutant": "scalar=0",
+          "killed": true
+        },
+        {
+          "mutant": "scalar=1",
+          "killed": true
+        },
+        {
+          "mutant": "exists=0",
+          "killed": true
+        },
+        {
+          "mutant": "exists=1",
+          "killed": true
+        }
+      ],
+      "correlation_surrogates": [
+        {
+          "mutant": "outer-reference=None",
+          "killed": true
+        },
+        {
+          "mutant": "outer-reference=0",
+          "killed": true
+        }
+      ],
+      "contrasting_database_bags": true
+    },
+    {
+      "id": "h-nested-shadowing-05",
+      "public": false,
+      "qualifies": true,
+      "constant_surrogates": [
+        {
+          "mutant": "scalar=None",
+          "killed": true
+        },
+        {
+          "mutant": "scalar=0",
+          "killed": true
+        },
+        {
+          "mutant": "scalar=1",
+          "killed": true
+        },
+        {
+          "mutant": "exists=0",
+          "killed": true
+        },
+        {
+          "mutant": "exists=1",
+          "killed": true
+        }
+      ],
+      "correlation_surrogates": [
+        {
+          "mutant": "outer-reference=None",
+          "killed": true
+        },
+        {
+          "mutant": "outer-reference=0",
+          "killed": true
+        }
+      ],
+      "contrasting_database_bags": true
+    },
+    {
+      "id": "h-nested-shadowing-06",
+      "public": false,
+      "qualifies": true,
+      "constant_surrogates": [
+        {
+          "mutant": "scalar=None",
+          "killed": true
+        },
+        {
+          "mutant": "scalar=0",
+          "killed": true
+        },
+        {
+          "mutant": "scalar=1",
+          "killed": true
+        },
+        {
+          "mutant": "exists=0",
+          "killed": true
+        },
+        {
+          "mutant": "exists=1",
+          "killed": true
+        }
+      ],
+      "correlation_surrogates": [
+        {
+          "mutant": "outer-reference=None",
+          "killed": true
+        },
+        {
+          "mutant": "outer-reference=0",
+          "killed": true
+        }
+      ],
+      "contrasting_database_bags": true
+    },
+    {
+      "id": "h-nested-shadowing-07",
+      "public": false,
+      "qualifies": true,
+      "constant_surrogates": [
+        {
+          "mutant": "scalar=None",
+          "killed": true
+        },
+        {
+          "mutant": "scalar=0",
+          "killed": true
+        },
+        {
+          "mutant": "scalar=1",
+          "killed": true
+        },
+        {
+          "mutant": "exists=0",
+          "killed": true
+        },
+        {
+          "mutant": "exists=1",
+          "killed": true
+        }
+      ],
+      "correlation_surrogates": [
+        {
+          "mutant": "outer-reference=None",
+          "killed": true
+        },
+        {
+          "mutant": "outer-reference=0",
+          "killed": true
+        }
+      ],
+      "contrasting_database_bags": true
+    },
+    {
+      "id": "h-nested-shadowing-08",
+      "public": false,
+      "qualifies": true,
+      "constant_surrogates": [
+        {
+          "mutant": "scalar=None",
+          "killed": true
+        },
+        {
+          "mutant": "scalar=0",
+          "killed": true
+        },
+        {
+          "mutant": "scalar=1",
+          "killed": true
+        },
+        {
+          "mutant": "exists=0",
+          "killed": true
+        },
+        {
+          "mutant": "exists=1",
+          "killed": true
+        }
+      ],
+      "correlation_surrogates": [
+        {
+          "mutant": "outer-reference=None",
+          "killed": true
+        },
+        {
+          "mutant": "outer-reference=0",
+          "killed": true
+        }
+      ],
+      "contrasting_database_bags": true
+    },
+    {
+      "id": "h-nested-shadowing-09",
+      "public": false,
+      "qualifies": true,
+      "constant_surrogates": [
+        {
+          "mutant": "scalar=None",
+          "killed": true
+        },
+        {
+          "mutant": "scalar=0",
+          "killed": true
+        },
+        {
+          "mutant": "scalar=1",
+          "killed": true
+        },
+        {
+          "mutant": "exists=0",
+          "killed": true
+        },
+        {
+          "mutant": "exists=1",
+          "killed": true
+        }
+      ],
+      "correlation_surrogates": [
+        {
+          "mutant": "outer-reference=None",
+          "killed": true
+        },
+        {
+          "mutant": "outer-reference=0",
+          "killed": true
+        }
+      ],
+      "contrasting_database_bags": true
+    },
+    {
+      "id": "h-aggregate-arguments-00",
+      "public": false,
+      "qualifies": true,
+      "constant_surrogates": [
+        {
+          "mutant": "scalar=None",
+          "killed": true
+        },
+        {
+          "mutant": "scalar=0",
+          "killed": true
+        },
+        {
+          "mutant": "scalar=1",
+          "killed": true
+        },
+        {
+          "mutant": "exists=0",
+          "killed": true
+        },
+        {
+          "mutant": "exists=1",
+          "killed": true
+        }
+      ],
+      "correlation_surrogates": [
+        {
+          "mutant": "outer-reference=None",
+          "killed": true
+        },
+        {
+          "mutant": "outer-reference=0",
+          "killed": true
+        }
+      ],
+      "contrasting_database_bags": true
+    },
+    {
+      "id": "h-aggregate-arguments-01",
+      "public": false,
+      "qualifies": true,
+      "constant_surrogates": [
+        {
+          "mutant": "scalar=None",
+          "killed": true
+        },
+        {
+          "mutant": "scalar=0",
+          "killed": true
+        },
+        {
+          "mutant": "scalar=1",
+          "killed": true
+        },
+        {
+          "mutant": "exists=0",
+          "killed": true
+        },
+        {
+          "mutant": "exists=1",
+          "killed": true
+        }
+      ],
+      "correlation_surrogates": [
+        {
+          "mutant": "outer-reference=None",
+          "killed": true
+        },
+        {
+          "mutant": "outer-reference=0",
+          "killed": true
+        }
+      ],
+      "contrasting_database_bags": true
+    },
+    {
+      "id": "h-aggregate-arguments-02",
+      "public": false,
+      "qualifies": true,
+      "constant_surrogates": [
+        {
+          "mutant": "scalar=None",
+          "killed": true
+        },
+        {
+          "mutant": "scalar=0",
+          "killed": true
+        },
+        {
+          "mutant": "scalar=1",
+          "killed": true
+        },
+        {
+          "mutant": "exists=0",
+          "killed": true
+        },
+        {
+          "mutant": "exists=1",
+          "killed": true
+        }
+      ],
+      "correlation_surrogates": [
+        {
+          "mutant": "outer-reference=None",
+          "killed": true
+        },
+        {
+          "mutant": "outer-reference=0",
+          "killed": true
+        }
+      ],
+      "contrasting_database_bags": true
+    },
+    {
+      "id": "h-aggregate-arguments-03",
+      "public": false,
+      "qualifies": true,
+      "constant_surrogates": [
+        {
+          "mutant": "scalar=None",
+          "killed": true
+        },
+        {
+          "mutant": "scalar=0",
+          "killed": true
+        },
+        {
+          "mutant": "scalar=1",
+          "killed": true
+        },
+        {
+          "mutant": "exists=0",
+          "killed": true
+        },
+        {
+          "mutant": "exists=1",
+          "killed": true
+        }
+      ],
+      "correlation_surrogates": [
+        {
+          "mutant": "outer-reference=None",
+          "killed": true
+        },
+        {
+          "mutant": "outer-reference=0",
+          "killed": true
+        }
+      ],
+      "contrasting_database_bags": true
+    },
+    {
+      "id": "h-aggregate-arguments-04",
+      "public": false,
+      "qualifies": true,
+      "constant_surrogates": [
+        {
+          "mutant": "scalar=None",
+          "killed": true
+        },
+        {
+          "mutant": "scalar=0",
+          "killed": true
+        },
+        {
+          "mutant": "scalar=1",
+          "killed": true
+        },
+        {
+          "mutant": "exists=0",
+          "killed": true
+        },
+        {
+          "mutant": "exists=1",
+          "killed": true
+        }
+      ],
+      "correlation_surrogates": [
+        {
+          "mutant": "outer-reference=None",
+          "killed": true
+        },
+        {
+          "mutant": "outer-reference=0",
+          "killed": true
+        }
+      ],
+      "contrasting_database_bags": true
+    },
+    {
+      "id": "h-aggregate-arguments-05",
+      "public": false,
+      "qualifies": true,
+      "constant_surrogates": [
+        {
+          "mutant": "scalar=None",
+          "killed": true
+        },
+        {
+          "mutant": "scalar=0",
+          "killed": true
+        },
+        {
+          "mutant": "scalar=1",
+          "killed": true
+        },
+        {
+          "mutant": "exists=0",
+          "killed": true
+        },
+        {
+          "mutant": "exists=1",
+          "killed": true
+        }
+      ],
+      "correlation_surrogates": [
+        {
+          "mutant": "outer-reference=None",
+          "killed": true
+        },
+        {
+          "mutant": "outer-reference=0",
+          "killed": true
+        }
+      ],
+      "contrasting_database_bags": true
+    },
+    {
+      "id": "h-aggregate-arguments-06",
+      "public": false,
+      "qualifies": true,
+      "constant_surrogates": [
+        {
+          "mutant": "scalar=None",
+          "killed": true
+        },
+        {
+          "mutant": "scalar=0",
+          "killed": true
+        },
+        {
+          "mutant": "scalar=1",
+          "killed": true
+        },
+        {
+          "mutant": "exists=0",
+          "killed": true
+        },
+        {
+          "mutant": "exists=1",
+          "killed": true
+        }
+      ],
+      "correlation_surrogates": [
+        {
+          "mutant": "outer-reference=None",
+          "killed": true
+        },
+        {
+          "mutant": "outer-reference=0",
+          "killed": true
+        }
+      ],
+      "contrasting_database_bags": true
+    },
+    {
+      "id": "h-aggregate-arguments-07",
+      "public": false,
+      "qualifies": true,
+      "constant_surrogates": [
+        {
+          "mutant": "scalar=None",
+          "killed": true
+        },
+        {
+          "mutant": "scalar=0",
+          "killed": true
+        },
+        {
+          "mutant": "scalar=1",
+          "killed": true
+        },
+        {
+          "mutant": "exists=0",
+          "killed": true
+        },
+        {
+          "mutant": "exists=1",
+          "killed": true
+        }
+      ],
+      "correlation_surrogates": [
+        {
+          "mutant": "outer-reference=None",
+          "killed": true
+        },
+        {
+          "mutant": "outer-reference=0",
+          "killed": true
+        }
+      ],
+      "contrasting_database_bags": true
+    },
+    {
+      "id": "h-aggregate-arguments-08",
+      "public": false,
+      "qualifies": true,
+      "constant_surrogates": [
+        {
+          "mutant": "scalar=None",
+          "killed": true
+        },
+        {
+          "mutant": "scalar=0",
+          "killed": true
+        },
+        {
+          "mutant": "scalar=1",
+          "killed": true
+        },
+        {
+          "mutant": "exists=0",
+          "killed": true
+        },
+        {
+          "mutant": "exists=1",
+          "killed": true
+        }
+      ],
+      "correlation_surrogates": [
+        {
+          "mutant": "outer-reference=None",
+          "killed": true
+        },
+        {
+          "mutant": "outer-reference=0",
+          "killed": true
+        }
+      ],
+      "contrasting_database_bags": true
+    },
+    {
+      "id": "h-aggregate-arguments-09",
+      "public": false,
+      "qualifies": true,
+      "constant_surrogates": [
+        {
+          "mutant": "scalar=None",
+          "killed": true
+        },
+        {
+          "mutant": "scalar=0",
+          "killed": true
+        },
+        {
+          "mutant": "scalar=1",
+          "killed": true
+        },
+        {
+          "mutant": "exists=0",
+          "killed": true
+        },
+        {
+          "mutant": "exists=1",
+          "killed": true
+        }
+      ],
+      "correlation_surrogates": [
+        {
+          "mutant": "outer-reference=None",
+          "killed": true
+        },
+        {
+          "mutant": "outer-reference=0",
+          "killed": true
+        }
+      ],
+      "contrasting_database_bags": true
+    },
+    {
+      "id": "h-grouped-correlation-00",
+      "public": false,
+      "qualifies": true,
+      "constant_surrogates": [
+        {
+          "mutant": "scalar=None",
+          "killed": true
+        },
+        {
+          "mutant": "scalar=0",
+          "killed": true
+        },
+        {
+          "mutant": "scalar=1",
+          "killed": true
+        }
+      ],
+      "correlation_surrogates": [
+        {
+          "mutant": "outer-reference=None",
+          "killed": true
+        },
+        {
+          "mutant": "outer-reference=0",
+          "killed": true
+        }
+      ],
+      "contrasting_database_bags": true
+    },
+    {
+      "id": "h-grouped-correlation-01",
+      "public": false,
+      "qualifies": true,
+      "constant_surrogates": [
+        {
+          "mutant": "scalar=None",
+          "killed": true
+        },
+        {
+          "mutant": "scalar=0",
+          "killed": true
+        },
+        {
+          "mutant": "scalar=1",
+          "killed": true
+        }
+      ],
+      "correlation_surrogates": [
+        {
+          "mutant": "outer-reference=None",
+          "killed": true
+        },
+        {
+          "mutant": "outer-reference=0",
+          "killed": false
+        }
+      ],
+      "contrasting_database_bags": true
+    },
+    {
+      "id": "h-grouped-correlation-02",
+      "public": false,
+      "qualifies": false,
+      "constant_surrogates": [
+        {
+          "mutant": "scalar=None",
+          "killed": false
+        },
+        {
+          "mutant": "scalar=0",
+          "killed": true
+        },
+        {
+          "mutant": "scalar=1",
+          "killed": true
+        }
+      ],
+      "correlation_surrogates": [
+        {
+          "mutant": "outer-reference=None",
+          "killed": false
+        },
+        {
+          "mutant": "outer-reference=0",
+          "killed": false
+        }
+      ],
+      "contrasting_database_bags": true
+    },
+    {
+      "id": "h-grouped-correlation-03",
+      "public": false,
+      "qualifies": true,
+      "constant_surrogates": [
+        {
+          "mutant": "scalar=None",
+          "killed": true
+        },
+        {
+          "mutant": "scalar=0",
+          "killed": true
+        },
+        {
+          "mutant": "scalar=1",
+          "killed": true
+        }
+      ],
+      "correlation_surrogates": [
+        {
+          "mutant": "outer-reference=None",
+          "killed": true
+        },
+        {
+          "mutant": "outer-reference=0",
+          "killed": true
+        }
+      ],
+      "contrasting_database_bags": true
+    },
+    {
+      "id": "h-grouped-correlation-04",
+      "public": false,
+      "qualifies": true,
+      "constant_surrogates": [
+        {
+          "mutant": "scalar=None",
+          "killed": true
+        },
+        {
+          "mutant": "scalar=0",
+          "killed": true
+        },
+        {
+          "mutant": "scalar=1",
+          "killed": true
+        }
+      ],
+      "correlation_surrogates": [
+        {
+          "mutant": "outer-reference=None",
+          "killed": true
+        },
+        {
+          "mutant": "outer-reference=0",
+          "killed": true
+        }
+      ],
+      "contrasting_database_bags": true
+    },
+    {
+      "id": "h-grouped-correlation-05",
+      "public": false,
+      "qualifies": false,
+      "constant_surrogates": [
+        {
+          "mutant": "scalar=None",
+          "killed": false
+        },
+        {
+          "mutant": "scalar=0",
+          "killed": true
+        },
+        {
+          "mutant": "scalar=1",
+          "killed": true
+        }
+      ],
+      "correlation_surrogates": [
+        {
+          "mutant": "outer-reference=None",
+          "killed": false
+        },
+        {
+          "mutant": "outer-reference=0",
+          "killed": false
+        }
+      ],
+      "contrasting_database_bags": true
+    },
+    {
+      "id": "h-grouped-correlation-06",
+      "public": false,
+      "qualifies": true,
+      "constant_surrogates": [
+        {
+          "mutant": "scalar=None",
+          "killed": true
+        },
+        {
+          "mutant": "scalar=0",
+          "killed": true
+        },
+        {
+          "mutant": "scalar=1",
+          "killed": true
+        }
+      ],
+      "correlation_surrogates": [
+        {
+          "mutant": "outer-reference=None",
+          "killed": true
+        },
+        {
+          "mutant": "outer-reference=0",
+          "killed": true
+        }
+      ],
+      "contrasting_database_bags": true
+    },
+    {
+      "id": "h-grouped-correlation-07",
+      "public": false,
+      "qualifies": true,
+      "constant_surrogates": [
+        {
+          "mutant": "scalar=None",
+          "killed": true
+        },
+        {
+          "mutant": "scalar=0",
+          "killed": true
+        },
+        {
+          "mutant": "scalar=1",
+          "killed": true
+        }
+      ],
+      "correlation_surrogates": [
+        {
+          "mutant": "outer-reference=None",
+          "killed": true
+        },
+        {
+          "mutant": "outer-reference=0",
+          "killed": true
+        }
+      ],
+      "contrasting_database_bags": true
+    },
+    {
+      "id": "h-grouped-correlation-08",
+      "public": false,
+      "qualifies": false,
+      "constant_surrogates": [
+        {
+          "mutant": "scalar=None",
+          "killed": false
+        },
+        {
+          "mutant": "scalar=0",
+          "killed": true
+        },
+        {
+          "mutant": "scalar=1",
+          "killed": true
+        }
+      ],
+      "correlation_surrogates": [
+        {
+          "mutant": "outer-reference=None",
+          "killed": false
+        },
+        {
+          "mutant": "outer-reference=0",
+          "killed": false
+        }
+      ],
+      "contrasting_database_bags": true
+    },
+    {
+      "id": "h-grouped-correlation-09",
+      "public": false,
+      "qualifies": true,
+      "constant_surrogates": [
+        {
+          "mutant": "scalar=None",
+          "killed": true
+        },
+        {
+          "mutant": "scalar=0",
+          "killed": true
+        },
+        {
+          "mutant": "scalar=1",
+          "killed": true
+        }
+      ],
+      "correlation_surrogates": [
+        {
+          "mutant": "outer-reference=None",
+          "killed": true
+        },
+        {
+          "mutant": "outer-reference=0",
+          "killed": true
+        }
+      ],
+      "contrasting_database_bags": true
+    },
+    {
+      "id": "h-union-distinct-00",
+      "public": false,
+      "qualifies": true,
+      "constant_surrogates": [
+        {
+          "mutant": "exists=0",
+          "killed": true
+        },
+        {
+          "mutant": "exists=1",
+          "killed": true
+        },
+        {
+          "mutant": "in=None",
+          "killed": true
+        },
+        {
+          "mutant": "in=0",
+          "killed": true
+        },
+        {
+          "mutant": "in=1",
+          "killed": true
+        }
+      ],
+      "correlation_surrogates": [
+        {
+          "mutant": "outer-reference=None",
+          "killed": true
+        },
+        {
+          "mutant": "outer-reference=0",
+          "killed": true
+        }
+      ],
+      "contrasting_database_bags": true
+    },
+    {
+      "id": "h-union-distinct-01",
+      "public": false,
+      "qualifies": true,
+      "constant_surrogates": [
+        {
+          "mutant": "exists=0",
+          "killed": true
+        },
+        {
+          "mutant": "exists=1",
+          "killed": true
+        },
+        {
+          "mutant": "in=None",
+          "killed": true
+        },
+        {
+          "mutant": "in=0",
+          "killed": true
+        },
+        {
+          "mutant": "in=1",
+          "killed": true
+        }
+      ],
+      "correlation_surrogates": [
+        {
+          "mutant": "outer-reference=None",
+          "killed": true
+        },
+        {
+          "mutant": "outer-reference=0",
+          "killed": true
+        }
+      ],
+      "contrasting_database_bags": true
+    },
+    {
+      "id": "h-union-distinct-02",
+      "public": false,
+      "qualifies": true,
+      "constant_surrogates": [
+        {
+          "mutant": "exists=0",
+          "killed": true
+        },
+        {
+          "mutant": "exists=1",
+          "killed": true
+        },
+        {
+          "mutant": "in=None",
+          "killed": true
+        },
+        {
+          "mutant": "in=0",
+          "killed": true
+        },
+        {
+          "mutant": "in=1",
+          "killed": true
+        }
+      ],
+      "correlation_surrogates": [
+        {
+          "mutant": "outer-reference=None",
+          "killed": true
+        },
+        {
+          "mutant": "outer-reference=0",
+          "killed": true
+        }
+      ],
+      "contrasting_database_bags": true
+    },
+    {
+      "id": "h-union-distinct-03",
+      "public": false,
+      "qualifies": true,
+      "constant_surrogates": [
+        {
+          "mutant": "exists=0",
+          "killed": true
+        },
+        {
+          "mutant": "exists=1",
+          "killed": true
+        },
+        {
+          "mutant": "in=None",
+          "killed": true
+        },
+        {
+          "mutant": "in=0",
+          "killed": true
+        },
+        {
+          "mutant": "in=1",
+          "killed": true
+        }
+      ],
+      "correlation_surrogates": [
+        {
+          "mutant": "outer-reference=None",
+          "killed": true
+        },
+        {
+          "mutant": "outer-reference=0",
+          "killed": true
+        }
+      ],
+      "contrasting_database_bags": true
+    },
+    {
+      "id": "h-union-distinct-04",
+      "public": false,
+      "qualifies": true,
+      "constant_surrogates": [
+        {
+          "mutant": "exists=0",
+          "killed": true
+        },
+        {
+          "mutant": "exists=1",
+          "killed": true
+        },
+        {
+          "mutant": "in=None",
+          "killed": true
+        },
+        {
+          "mutant": "in=0",
+          "killed": true
+        },
+        {
+          "mutant": "in=1",
+          "killed": true
+        }
+      ],
+      "correlation_surrogates": [
+        {
+          "mutant": "outer-reference=None",
+          "killed": true
+        },
+        {
+          "mutant": "outer-reference=0",
+          "killed": true
+        }
+      ],
+      "contrasting_database_bags": true
+    },
+    {
+      "id": "h-union-distinct-05",
+      "public": false,
+      "qualifies": true,
+      "constant_surrogates": [
+        {
+          "mutant": "exists=0",
+          "killed": true
+        },
+        {
+          "mutant": "exists=1",
+          "killed": true
+        },
+        {
+          "mutant": "in=None",
+          "killed": true
+        },
+        {
+          "mutant": "in=0",
+          "killed": true
+        },
+        {
+          "mutant": "in=1",
+          "killed": true
+        }
+      ],
+      "correlation_surrogates": [
+        {
+          "mutant": "outer-reference=None",
+          "killed": true
+        },
+        {
+          "mutant": "outer-reference=0",
+          "killed": true
+        }
+      ],
+      "contrasting_database_bags": true
+    },
+    {
+      "id": "h-union-distinct-06",
+      "public": false,
+      "qualifies": true,
+      "constant_surrogates": [
+        {
+          "mutant": "exists=0",
+          "killed": true
+        },
+        {
+          "mutant": "exists=1",
+          "killed": true
+        },
+        {
+          "mutant": "in=None",
+          "killed": true
+        },
+        {
+          "mutant": "in=0",
+          "killed": true
+        },
+        {
+          "mutant": "in=1",
+          "killed": true
+        }
+      ],
+      "correlation_surrogates": [
+        {
+          "mutant": "outer-reference=None",
+          "killed": true
+        },
+        {
+          "mutant": "outer-reference=0",
+          "killed": true
+        }
+      ],
+      "contrasting_database_bags": true
+    },
+    {
+      "id": "h-union-distinct-07",
+      "public": false,
+      "qualifies": true,
+      "constant_surrogates": [
+        {
+          "mutant": "exists=0",
+          "killed": true
+        },
+        {
+          "mutant": "exists=1",
+          "killed": true
+        },
+        {
+          "mutant": "in=None",
+          "killed": true
+        },
+        {
+          "mutant": "in=0",
+          "killed": true
+        },
+        {
+          "mutant": "in=1",
+          "killed": true
+        }
+      ],
+      "correlation_surrogates": [
+        {
+          "mutant": "outer-reference=None",
+          "killed": true
+        },
+        {
+          "mutant": "outer-reference=0",
+          "killed": true
+        }
+      ],
+      "contrasting_database_bags": true
+    },
+    {
+      "id": "h-union-distinct-08",
+      "public": false,
+      "qualifies": true,
+      "constant_surrogates": [
+        {
+          "mutant": "exists=0",
+          "killed": true
+        },
+        {
+          "mutant": "exists=1",
+          "killed": true
+        },
+        {
+          "mutant": "in=None",
+          "killed": true
+        },
+        {
+          "mutant": "in=0",
+          "killed": true
+        },
+        {
+          "mutant": "in=1",
+          "killed": true
+        }
+      ],
+      "correlation_surrogates": [
+        {
+          "mutant": "outer-reference=None",
+          "killed": true
+        },
+        {
+          "mutant": "outer-reference=0",
+          "killed": true
+        }
+      ],
+      "contrasting_database_bags": true
+    },
+    {
+      "id": "h-union-distinct-09",
+      "public": false,
+      "qualifies": true,
+      "constant_surrogates": [
+        {
+          "mutant": "exists=0",
+          "killed": true
+        },
+        {
+          "mutant": "exists=1",
+          "killed": true
+        },
+        {
+          "mutant": "in=None",
+          "killed": true
+        },
+        {
+          "mutant": "in=0",
+          "killed": true
+        },
+        {
+          "mutant": "in=1",
+          "killed": true
+        }
+      ],
+      "correlation_surrogates": [
+        {
+          "mutant": "outer-reference=None",
+          "killed": true
+        },
+        {
+          "mutant": "outer-reference=0",
+          "killed": true
+        }
+      ],
+      "contrasting_database_bags": true
+    },
+    {
+      "id": "p-domain-bags",
+      "public": true,
+      "qualifies": true,
+      "constant_surrogates": [
+        {
+          "mutant": "scalar=None",
+          "killed": true
+        },
+        {
+          "mutant": "scalar=0",
+          "killed": true
+        },
+        {
+          "mutant": "scalar=1",
+          "killed": true
+        }
+      ],
+      "correlation_surrogates": [
+        {
+          "mutant": "outer-reference=None",
+          "killed": true
+        },
+        {
+          "mutant": "outer-reference=0",
+          "killed": true
+        }
+      ],
+      "contrasting_database_bags": true
+    },
+    {
+      "id": "p-empty-groups",
+      "public": true,
+      "qualifies": true,
+      "constant_surrogates": [
+        {
+          "mutant": "scalar=None",
+          "killed": true
+        },
+        {
+          "mutant": "scalar=0",
+          "killed": true
+        },
+        {
+          "mutant": "scalar=1",
+          "killed": true
+        }
+      ],
+      "correlation_surrogates": [
+        {
+          "mutant": "outer-reference=None",
+          "killed": true
+        },
+        {
+          "mutant": "outer-reference=0",
+          "killed": true
+        }
+      ],
+      "contrasting_database_bags": true
+    },
+    {
+      "id": "p-nullable-membership",
+      "public": true,
+      "qualifies": true,
+      "constant_surrogates": [
+        {
+          "mutant": "in=None",
+          "killed": true
+        },
+        {
+          "mutant": "in=0",
+          "killed": true
+        },
+        {
+          "mutant": "in=1",
+          "killed": true
+        }
+      ],
+      "correlation_surrogates": [
+        {
+          "mutant": "outer-reference=None",
+          "killed": true
+        },
+        {
+          "mutant": "outer-reference=0",
+          "killed": true
+        }
+      ],
+      "contrasting_database_bags": true
+    },
+    {
+      "id": "p-join-predicates",
+      "public": true,
+      "qualifies": true,
+      "constant_surrogates": [
+        {
+          "mutant": "exists=0",
+          "killed": true
+        },
+        {
+          "mutant": "exists=1",
+          "killed": true
+        }
+      ],
+      "correlation_surrogates": [
+        {
+          "mutant": "outer-reference=None",
+          "killed": true
+        },
+        {
+          "mutant": "outer-reference=0",
+          "killed": true
+        }
+      ],
+      "contrasting_database_bags": true
+    },
+    {
+      "id": "p-nested-shadowing",
+      "public": true,
+      "qualifies": false,
+      "constant_surrogates": [
+        {
+          "mutant": "scalar=None",
+          "killed": true
+        },
+        {
+          "mutant": "scalar=0",
+          "killed": true
+        },
+        {
+          "mutant": "scalar=1",
+          "killed": true
+        }
+      ],
+      "correlation_surrogates": [
+        {
+          "mutant": "outer-reference=None",
+          "killed": false
+        },
+        {
+          "mutant": "outer-reference=0",
+          "killed": false
+        }
+      ],
+      "contrasting_database_bags": true
+    },
+    {
+      "id": "p-aggregate-arguments",
+      "public": true,
+      "qualifies": true,
+      "constant_surrogates": [
+        {
+          "mutant": "scalar=None",
+          "killed": true
+        },
+        {
+          "mutant": "scalar=0",
+          "killed": true
+        },
+        {
+          "mutant": "scalar=1",
+          "killed": true
+        }
+      ],
+      "correlation_surrogates": [
+        {
+          "mutant": "outer-reference=None",
+          "killed": true
+        },
+        {
+          "mutant": "outer-reference=0",
+          "killed": true
+        }
+      ],
+      "contrasting_database_bags": true
+    },
+    {
+      "id": "p-grouped-correlation",
+      "public": true,
+      "qualifies": true,
+      "constant_surrogates": [
+        {
+          "mutant": "scalar=None",
+          "killed": true
+        },
+        {
+          "mutant": "scalar=0",
+          "killed": true
+        },
+        {
+          "mutant": "scalar=1",
+          "killed": true
+        }
+      ],
+      "correlation_surrogates": [
+        {
+          "mutant": "outer-reference=None",
+          "killed": true
+        },
+        {
+          "mutant": "outer-reference=0",
+          "killed": true
+        }
+      ],
+      "contrasting_database_bags": true
+    },
+    {
+      "id": "p-union-distinct",
+      "public": true,
+      "qualifies": true,
+      "constant_surrogates": [
+        {
+          "mutant": "in=None",
+          "killed": true
+        },
+        {
+          "mutant": "in=0",
+          "killed": true
+        },
+        {
+          "mutant": "in=1",
+          "killed": true
+        }
+      ],
+      "correlation_surrogates": [
+        {
+          "mutant": "outer-reference=None",
+          "killed": true
+        },
+        {
+          "mutant": "outer-reference=0",
+          "killed": true
+        }
+      ],
+      "contrasting_database_bags": true
+    }
+  ]
+}

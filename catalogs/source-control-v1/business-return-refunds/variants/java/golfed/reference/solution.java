@@ -1,0 +1,2 @@
+import java.util.Arrays;import static java.lang.Math.*;
+class Solution{static String solve(String s){long[]x=Arrays.stream(s.strip().split("\\s+")).mapToLong(Long::parseLong).toArray();long v0=min(x[2],(x[0]-x[1])),v1=(x[1]+v0),v2=(((x[3]*v1)/x[0])-((x[3]*x[1])/x[0])),v3=(((x[4]*v1)/x[0])-((x[4]*x[1])/x[0])),v4=((x[6]!=0)?0:((v2*x[5])/10000)),v5=(((x[6]!=0)&&(v0>0)&&(v1==x[0]))?x[7]:0),v6=(((v2+v3)-v4)+v5);return (v0)+" "+(v2)+" "+(v3)+" "+(v4)+" "+(v5)+" "+(v6);}}

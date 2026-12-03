@@ -1,0 +1,75 @@
+{
+  "catalog": "/Users/warrenronsiek/Projects/langbench-source-control-v1.zrntzvj3/catalogs/source-control-v1",
+  "arms": [
+    {
+      "label": "cs-existing-raw-openrouter",
+      "population": "cs-existing",
+      "transport": "openrouter",
+      "plan": "/Users/warrenronsiek/Projects/langbench/results/source-control-v1/cs-existing-raw-openrouter/plan.json",
+      "output": "/Users/warrenronsiek/Projects/langbench/results/source-control-v1/cs-existing-raw-openrouter",
+      "definition": "/Users/warrenronsiek/Projects/langbench/results/source-control-v1/cs-existing-raw-openrouter/attempts/_definition/nexus-plan.json"
+    },
+    {
+      "label": "cs-existing-raw-haiku",
+      "population": "cs-existing",
+      "transport": "haiku",
+      "plan": "/Users/warrenronsiek/Projects/langbench/results/source-control-v1/cs-existing-raw-haiku/plan.json",
+      "output": "/Users/warrenronsiek/Projects/langbench/results/source-control-v1/cs-existing-raw-haiku",
+      "definition": "/Users/warrenronsiek/Projects/langbench/results/source-control-v1/cs-existing-raw-haiku/attempts/_definition/nexus-plan.json"
+    },
+    {
+      "label": "cs-existing-checked-openrouter",
+      "population": "cs-existing",
+      "transport": "openrouter",
+      "plan": "/Users/warrenronsiek/Projects/langbench/results/source-control-v1/cs-existing-checked-openrouter/plan.json",
+      "output": "/Users/warrenronsiek/Projects/langbench/results/source-control-v1/cs-existing-checked-openrouter",
+      "definition": "/Users/warrenronsiek/Projects/langbench/results/source-control-v1/cs-existing-checked-openrouter/attempts/_definition/nexus-plan.json"
+    },
+    {
+      "label": "cs-existing-checked-haiku",
+      "population": "cs-existing",
+      "transport": "haiku",
+      "plan": "/Users/warrenronsiek/Projects/langbench/results/source-control-v1/cs-existing-checked-haiku/plan.json",
+      "output": "/Users/warrenronsiek/Projects/langbench/results/source-control-v1/cs-existing-checked-haiku",
+      "definition": "/Users/warrenronsiek/Projects/langbench/results/source-control-v1/cs-existing-checked-haiku/attempts/_definition/nexus-plan.json"
+    },
+    {
+      "label": "no-implementation-raw-openrouter",
+      "population": "no-implementation",
+      "transport": "openrouter",
+      "plan": "/Users/warrenronsiek/Projects/langbench/results/source-control-v1/no-implementation-raw-openrouter/plan.json",
+      "output": "/Users/warrenronsiek/Projects/langbench/results/source-control-v1/no-implementation-raw-openrouter",
+      "definition": "/Users/warrenronsiek/Projects/langbench/results/source-control-v1/no-implementation-raw-openrouter/attempts/_definition/nexus-plan.json"
+    },
+    {
+      "label": "no-implementation-raw-haiku",
+      "population": "no-implementation",
+      "transport": "haiku",
+      "plan": "/Users/warrenronsiek/Projects/langbench/results/source-control-v1/no-implementation-raw-haiku/plan.json",
+      "output": "/Users/warrenronsiek/Projects/langbench/results/source-control-v1/no-implementation-raw-haiku",
+      "definition": "/Users/warrenronsiek/Projects/langbench/results/source-control-v1/no-implementation-raw-haiku/attempts/_definition/nexus-plan.json"
+    },
+    {
+      "label": "no-implementation-checked-openrouter",
+      "population": "no-implementation",
+      "transport": "openrouter",
+      "plan": "/Users/warrenronsiek/Projects/langbench/results/source-control-v1/no-implementation-checked-openrouter/plan.json",
+      "output": "/Users/warrenronsiek/Projects/langbench/results/source-control-v1/no-implementation-checked-openrouter",
+      "definition": "/Users/warrenronsiek/Projects/langbench/results/source-control-v1/no-implementation-checked-openrouter/attempts/_definition/nexus-plan.json"
+    },
+    {
+      "label": "no-implementation-checked-haiku",
+      "population": "no-implementation",
+      "transport": "haiku",
+      "plan": "/Users/warrenronsiek/Projects/langbench/results/source-control-v1/no-implementation-checked-haiku/plan.json",
+      "output": "/Users/warrenronsiek/Projects/langbench/results/source-control-v1/no-implementation-checked-haiku",
+      "definition": "/Users/warrenronsiek/Projects/langbench/results/source-control-v1/no-implementation-checked-haiku/attempts/_definition/nexus-plan.json"
+    }
+  ],
+  "baseline": "/Users/warrenronsiek/Projects/langbench/results/source-control-v1/spend-baseline.json",
+  "runtime": "/Users/warrenronsiek/Projects/langbench/results/source-control-v1/runtime.json",
+  "spend_limit_usd": "50",
+  "api_workers": 8,
+  "haiku_workers": 8,
+  "minimum_free_bytes": 2147483648
+}

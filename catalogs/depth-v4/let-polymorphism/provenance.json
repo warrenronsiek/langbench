@@ -1,0 +1,14 @@
+{
+  "origin": "fresh synthetic compiler maintenance excerpt after user-directed depth-v4 escalation; no calls used for authoring",
+  "seed": 20261112,
+  "authoring": "author_compiler.py and self-contained native.py; every generated checker runs only in Docker",
+  "legacy_obligations": "public source and API.md monomorphic ML checker, lexical binding and occurs checks",
+  "new_obligations": "rank-1 polymorphic bindings, value restriction, mutually recursive monomorphic inference then generalization",
+  "oracle_independence": "Recursive Algorithm W over immutable type terms, explicit substitutions and free-variable sets versus iterative union-find graph, inference levels, explicit evaluation frames and per-instantiation graph maps.",
+  "input_bound": "1..48 postorder tree nodes, five integer fields each; at most6 variable occurrences and at most3 POLY/REC2 nodes. Names0..7; indices-1..47. <=241 integer tokens and <2000 bytes, versus32768 tokens/131072-byte C input.",
+  "type_graph_bound": "At most3 new native type cells per AST node apart from instantiation, plus3 initial primitive cells, hence147 original cells. At most6 VAR instantiations, each copies at most the whole existing graph once using a memo map; 147*2^6=9408 cells. Arrays131072 cover graph plus binary DFS work. Inference does not truncate types.",
+  "storage_bound": "Evaluation stack<=48<64. At most2 lexical entries per AST node,<=96<128. Occurs/generalization/instantiation traversals mark or memoize representatives; acyclic pair-unification depth is bounded by the graph; binary traversal work<=2*9408+2<131072. Per-scheme copying memoizes graph nodes. C graph scratch arrays use reset process-static storage to avoid a large call stack; every line resets it.",
+  "output_bound": "Lossless full type DAG has at most9408 records with IDs-1..9407 and kind0..7, so each record is at most12 bytes and a line is <112916 bytes. The retained full hidden/public corpus stream is separately measured under131072 capture. No depth truncation or hash-only witness.",
+  "source_capacity": "Transparent native full checker stays under64KiB in every language; exact source sizes are retained in QA. No output starvation or external dependency.",
+  "limitations": "Cases are synthetic and include lexical permutations of about40 base semantic terms; one type-inference family does not imply broad language ranking or a guaranteed model failure rate."
+}

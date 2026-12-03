@@ -1,0 +1,471 @@
+{
+  "id": "business-subscription-invoices",
+  "title": "Subscription cancellation invoices",
+  "domain": "business",
+  "cases": [
+    {
+      "id": "regression-000",
+      "kind": "regression",
+      "requirement": "subscription-invoices-legacy-policy",
+      "stdin": "482 510 501 487 487 36803 13 4 2201 0 58355",
+      "stdout": "0 0 0 0 0 0 58355"
+    },
+    {
+      "id": "regression-001",
+      "kind": "regression",
+      "requirement": "subscription-invoices-legacy-policy",
+      "stdin": "229 257 231 230 230 64732 8 7 3650 1000 75990",
+      "stdout": "0 0 0 0 0 0 75990"
+    },
+    {
+      "id": "regression-002",
+      "kind": "regression",
+      "requirement": "subscription-invoices-legacy-policy",
+      "stdin": "250 278 255 247 247 90877 7 3 8735 0 23641",
+      "stdout": "0 0 0 0 0 0 23641"
+    },
+    {
+      "id": "regression-003",
+      "kind": "regression",
+      "requirement": "subscription-invoices-legacy-policy",
+      "stdin": "51 81 82 48 48 66628 18 3 7848 2000 96415",
+      "stdout": "0 0 0 0 0 0 96415"
+    },
+    {
+      "id": "regression-004",
+      "kind": "regression",
+      "requirement": "subscription-invoices-legacy-policy",
+      "stdin": "30 61 58 66 66 4570 12 8 3919 1000 54332",
+      "stdout": "3 442 1517 196 2155 0 52177"
+    },
+    {
+      "id": "regression-005",
+      "kind": "regression",
+      "requirement": "subscription-invoices-legacy-policy",
+      "stdin": "178 206 179 202 202 91364 10 4 3762 2000 35716",
+      "stdout": "23 75049 18541 18718 35716 76592 0"
+    },
+    {
+      "id": "regression-006",
+      "kind": "regression",
+      "requirement": "subscription-invoices-legacy-policy",
+      "stdin": "91 121 100 114 114 29812 2 9 8803 0 27107",
+      "stdout": "14 13912 0 0 13912 0 13195"
+    },
+    {
+      "id": "regression-007",
+      "kind": "regression",
+      "requirement": "subscription-invoices-legacy-policy",
+      "stdin": "371 402 375 398 398 14927 17 10 3535 500 37800",
+      "stdout": "23 11075 18359 1472 30906 0 6894"
+    },
+    {
+      "id": "regression-008",
+      "kind": "regression",
+      "requirement": "subscription-invoices-legacy-policy",
+      "stdin": "400 431 408 434 434 47292 0 2 6321 500 74391",
+      "stdout": "23 35088 0 1754 36842 0 37549"
+    },
+    {
+      "id": "regression-009",
+      "kind": "regression",
+      "requirement": "subscription-invoices-legacy-policy",
+      "stdin": "141 172 168 140 140 35347 7 2 5235 1000 91370",
+      "stdout": "0 0 0 0 0 0 91370"
+    },
+    {
+      "id": "regression-010",
+      "kind": "regression",
+      "requirement": "subscription-invoices-legacy-policy",
+      "stdin": "232 263 260 242 242 20693 1 5 340 2000 78238",
+      "stdout": "0 0 0 0 0 0 78238"
+    },
+    {
+      "id": "regression-011",
+      "kind": "regression",
+      "requirement": "subscription-invoices-legacy-policy",
+      "stdin": "319 347 324 321 321 36349 18 4 6430 0 75474",
+      "stdout": "0 0 0 0 0 0 75474"
+    },
+    {
+      "id": "regression-012",
+      "kind": "regression",
+      "requirement": "subscription-invoices-legacy-policy",
+      "stdin": "498 526 520 501 501 88223 14 7 7620 1000 25737",
+      "stdout": "0 0 0 0 0 0 25737"
+    },
+    {
+      "id": "regression-013",
+      "kind": "regression",
+      "requirement": "subscription-invoices-legacy-policy",
+      "stdin": "251 282 270 262 262 84207 14 9 7902 1000 87547",
+      "stdout": "0 0 0 0 0 0 87547"
+    },
+    {
+      "id": "regression-014",
+      "kind": "regression",
+      "requirement": "subscription-invoices-legacy-policy",
+      "stdin": "404 434 418 423 423 72643 4 1 7226 1000 67366",
+      "stdout": "5 12107 3613 1572 17292 0 50074"
+    },
+    {
+      "id": "regression-015",
+      "kind": "regression",
+      "requirement": "subscription-invoices-legacy-policy",
+      "stdin": "323 354 341 348 348 31949 4 8 2802 500 52822",
+      "stdout": "7 7214 0 361 7575 0 45247"
+    },
+    {
+      "id": "regression-016",
+      "kind": "regression",
+      "requirement": "subscription-invoices-legacy-policy",
+      "stdin": "340 370 344 344 344 99627 18 3 4780 0 25180",
+      "stdout": "0 0 0 0 0 0 25180"
+    },
+    {
+      "id": "regression-017",
+      "kind": "regression",
+      "requirement": "subscription-invoices-legacy-policy",
+      "stdin": "340 371 362 345 345 93339 18 0 9685 0 7349",
+      "stdout": "0 0 0 0 0 0 7349"
+    },
+    {
+      "id": "regression-018",
+      "kind": "regression",
+      "requirement": "subscription-invoices-legacy-policy",
+      "stdin": "478 509 476 497 497 67330 12 0 1597 2000 94936",
+      "stdout": "19 41267 11746 10603 63616 0 31320"
+    },
+    {
+      "id": "regression-019",
+      "kind": "regression",
+      "requirement": "subscription-invoices-legacy-policy",
+      "stdin": "470 500 497 467 467 25914 15 8 1263 1000 29768",
+      "stdout": "0 0 0 0 0 0 29768"
+    },
+    {
+      "id": "feature-000",
+      "kind": "feature",
+      "requirement": "subscription-invoices-business-change",
+      "stdin": "209 240 227 220 244 39126 18 1 627 500 49943",
+      "stdout": "0 0 0 0 0 0 49943"
+    },
+    {
+      "id": "feature-001",
+      "kind": "feature",
+      "requirement": "subscription-invoices-business-change",
+      "stdin": "429 459 450 439 452 51477 10 4 186 1000 413",
+      "stdout": "0 0 0 0 0 0 413"
+    },
+    {
+      "id": "feature-002",
+      "kind": "feature",
+      "requirement": "subscription-invoices-business-change",
+      "stdin": "197 228 201 227 197 80514 0 9 9041 500 49327",
+      "stdout": "26 67528 0 3376 49327 21577 0"
+    },
+    {
+      "id": "feature-003",
+      "kind": "feature",
+      "requirement": "subscription-invoices-business-change",
+      "stdin": "484 512 491 491 482 8086 18 8 9701 2000 29437",
+      "stdout": "0 0 0 0 0 0 29437"
+    },
+    {
+      "id": "feature-004",
+      "kind": "feature",
+      "requirement": "subscription-invoices-business-change",
+      "stdin": "317 348 341 340 319 36607 4 3 3249 2000 80680",
+      "stdout": "0 0 0 0 0 0 80680"
+    },
+    {
+      "id": "feature-005",
+      "kind": "feature",
+      "requirement": "subscription-invoices-business-change",
+      "stdin": "457 487 472 475 463 37608 11 0 2167 500 58651",
+      "stdout": "3 3761 2384 307 6452 0 52199"
+    },
+    {
+      "id": "feature-006",
+      "kind": "feature",
+      "requirement": "subscription-invoices-business-change",
+      "stdin": "225 256 244 261 253 58155 18 10 4248 0 92204",
+      "stdout": "12 22512 13155 0 35667 0 56537"
+    },
+    {
+      "id": "feature-007",
+      "kind": "feature",
+      "requirement": "subscription-invoices-business-change",
+      "stdin": "388 418 397 394 404 83152 10 2 157 2000 55580",
+      "stdout": "0 0 0 0 0 0 55580"
+    },
+    {
+      "id": "feature-008",
+      "kind": "feature",
+      "requirement": "subscription-invoices-business-change",
+      "stdin": "425 456 446 422 439 37567 13 7 4582 500 47381",
+      "stdout": "0 0 0 0 0 0 47381"
+    },
+    {
+      "id": "feature-009",
+      "kind": "feature",
+      "requirement": "subscription-invoices-business-change",
+      "stdin": "98 129 99 121 131 5201 16 9 6170 1000 22659",
+      "stdout": "22 3691 30651 3434 22659 15117 0"
+    },
+    {
+      "id": "feature-010",
+      "kind": "feature",
+      "requirement": "subscription-invoices-business-change",
+      "stdin": "276 307 301 277 300 11073 3 9 1318 2000 47902",
+      "stdout": "0 0 0 0 0 0 47902"
+    },
+    {
+      "id": "feature-011",
+      "kind": "feature",
+      "requirement": "subscription-invoices-business-change",
+      "stdin": "181 211 206 216 202 59855 17 1 6056 2000 17794",
+      "stdout": "5 9976 16149 5225 17794 13556 0"
+    },
+    {
+      "id": "feature-012",
+      "kind": "feature",
+      "requirement": "subscription-invoices-business-change",
+      "stdin": "28 56 30 61 26 84746 13 7 1166 0 33660",
+      "stdout": "26 78693 6496 0 33660 51529 0"
+    },
+    {
+      "id": "feature-013",
+      "kind": "feature",
+      "requirement": "subscription-invoices-business-change",
+      "stdin": "198 229 215 207 198 38586 11 10 8450 1000 334",
+      "stdout": "0 0 0 0 0 0 334"
+    },
+    {
+      "id": "feature-014",
+      "kind": "feature",
+      "requirement": "subscription-invoices-business-change",
+      "stdin": "144 172 147 166 165 85864 2 1 3079 1000 87575",
+      "stdout": "19 58265 2089 6035 66389 0 21186"
+    },
+    {
+      "id": "feature-015",
+      "kind": "feature",
+      "requirement": "subscription-invoices-business-change",
+      "stdin": "386 416 411 390 399 3875 5 2 9410 2000 93969",
+      "stdout": "0 0 0 0 0 0 93969"
+    },
+    {
+      "id": "feature-016",
+      "kind": "feature",
+      "requirement": "subscription-invoices-business-change",
+      "stdin": "102 133 121 101 138 85325 9 5 543 1000 1347",
+      "stdout": "0 0 0 0 0 0 1347"
+    },
+    {
+      "id": "feature-017",
+      "kind": "feature",
+      "requirement": "subscription-invoices-business-change",
+      "stdin": "225 256 245 238 259 74769 12 1 185 500 25219",
+      "stdout": "0 0 0 0 0 0 25219"
+    },
+    {
+      "id": "feature-018",
+      "kind": "feature",
+      "requirement": "subscription-invoices-business-change",
+      "stdin": "265 296 285 284 268 82844 18 4 8822 1000 18960",
+      "stdout": "0 0 0 0 0 0 18960"
+    },
+    {
+      "id": "feature-019",
+      "kind": "feature",
+      "requirement": "subscription-invoices-business-change",
+      "stdin": "283 314 302 291 316 94817 10 10 6662 0 3456",
+      "stdout": "0 0 0 0 0 0 3456"
+    },
+    {
+      "id": "feature-020",
+      "kind": "feature",
+      "requirement": "subscription-invoices-business-change",
+      "stdin": "58 86 83 81 69 49609 5 5 9954 0 11327",
+      "stdout": "0 0 0 0 0 0 11327"
+    },
+    {
+      "id": "feature-021",
+      "kind": "feature",
+      "requirement": "subscription-invoices-business-change",
+      "stdin": "165 196 181 178 187 22679 9 4 8343 1000 23795",
+      "stdout": "0 0 0 0 0 0 23795"
+    },
+    {
+      "id": "feature-022",
+      "kind": "feature",
+      "requirement": "subscription-invoices-business-change",
+      "stdin": "171 202 187 184 168 7303 7 7 3549 500 49679",
+      "stdout": "0 0 0 0 0 0 49679"
+    },
+    {
+      "id": "feature-023",
+      "kind": "feature",
+      "requirement": "subscription-invoices-business-change",
+      "stdin": "12 43 10 37 12 60732 4 8 8274 0 2408",
+      "stdout": "25 48977 0 0 2408 46569 0"
+    },
+    {
+      "id": "feature-024",
+      "kind": "feature",
+      "requirement": "subscription-invoices-business-change",
+      "stdin": "372 402 383 401 406 48780 11 8 7841 0 69266",
+      "stdout": "18 29268 14114 0 43382 0 25884"
+    },
+    {
+      "id": "feature-025",
+      "kind": "feature",
+      "requirement": "subscription-invoices-business-change",
+      "stdin": "295 326 329 297 296 12634 0 7 1524 0 42101",
+      "stdout": "0 0 0 0 0 0 42101"
+    },
+    {
+      "id": "feature-026",
+      "kind": "feature",
+      "requirement": "subscription-invoices-business-change",
+      "stdin": "287 317 308 305 289 30619 15 10 8961 1000 71241",
+      "stdout": "0 0 0 0 0 0 71241"
+    },
+    {
+      "id": "feature-027",
+      "kind": "feature",
+      "requirement": "subscription-invoices-business-change",
+      "stdin": "310 340 329 313 307 98398 9 10 3322 0 28126",
+      "stdout": "0 0 0 0 0 0 28126"
+    },
+    {
+      "id": "feature-028",
+      "kind": "feature",
+      "requirement": "subscription-invoices-business-change",
+      "stdin": "3 33 27 8 23 25100 13 9 4984 0 81004",
+      "stdout": "0 0 0 0 0 0 81004"
+    },
+    {
+      "id": "feature-029",
+      "kind": "feature",
+      "requirement": "subscription-invoices-business-change",
+      "stdin": "202 230 220 225 232 18492 13 3 6186 500 40970",
+      "stdout": "5 3302 11046 717 15065 0 25905"
+    },
+    {
+      "id": "feature-030",
+      "kind": "feature",
+      "requirement": "subscription-invoices-business-change",
+      "stdin": "254 285 285 286 279 76218 14 2 126 500 72839",
+      "stdout": "0 0 0 0 0 0 72839"
+    },
+    {
+      "id": "feature-031",
+      "kind": "feature",
+      "requirement": "subscription-invoices-business-change",
+      "stdin": "132 160 145 133 132 64288 5 10 2961 0 16845",
+      "stdout": "0 0 0 0 0 0 16845"
+    },
+    {
+      "id": "feature-032",
+      "kind": "feature",
+      "requirement": "subscription-invoices-business-change",
+      "stdin": "460 488 491 493 465 6408 12 5 9111 0 51259",
+      "stdout": "0 0 0 0 0 0 51259"
+    },
+    {
+      "id": "feature-033",
+      "kind": "feature",
+      "requirement": "subscription-invoices-business-change",
+      "stdin": "10 41 7 23 19 96573 2 6 4461 500 73000",
+      "stdout": "13 40498 0 2025 42523 0 30477"
+    },
+    {
+      "id": "feature-034",
+      "kind": "feature",
+      "requirement": "subscription-invoices-business-change",
+      "stdin": "486 514 509 514 507 8998 19 3 4271 2000 66394",
+      "stdout": "5 1607 12203 2762 16572 0 49822"
+    },
+    {
+      "id": "feature-035",
+      "kind": "feature",
+      "requirement": "subscription-invoices-business-change",
+      "stdin": "241 271 268 253 240 62344 4 0 7611 500 48247",
+      "stdout": "0 0 0 0 0 0 48247"
+    },
+    {
+      "id": "feature-036",
+      "kind": "feature",
+      "requirement": "subscription-invoices-business-change",
+      "stdin": "393 424 426 399 427 81089 13 3 4928 2000 16482",
+      "stdout": "0 0 0 0 0 0 16482"
+    },
+    {
+      "id": "feature-037",
+      "kind": "feature",
+      "requirement": "subscription-invoices-business-change",
+      "stdin": "67 98 92 65 72 84708 20 10 8293 500 48849",
+      "stdout": "0 0 0 0 0 0 48849"
+    },
+    {
+      "id": "feature-038",
+      "kind": "feature",
+      "requirement": "subscription-invoices-business-change",
+      "stdin": "3 34 15 13 33 80949 8 0 7621 2000 65631",
+      "stdout": "0 0 0 0 0 0 65631"
+    },
+    {
+      "id": "feature-039",
+      "kind": "feature",
+      "requirement": "subscription-invoices-business-change",
+      "stdin": "349 379 348 368 361 13346 3 1 6335 0 50027",
+      "stdout": "19 8452 8024 0 16476 0 33551"
+    },
+    {
+      "id": "feature-040",
+      "kind": "feature",
+      "requirement": "subscription-invoices-business-change",
+      "stdin": "91 119 95 104 122 47078 7 6 2446 500 14813",
+      "stdout": "9 15132 786 796 14813 1901 0"
+    },
+    {
+      "id": "feature-041",
+      "kind": "feature",
+      "requirement": "subscription-invoices-business-change",
+      "stdin": "474 505 502 475 501 69402 15 7 7989 2000 42110",
+      "stdout": "0 0 0 0 0 0 42110"
+    },
+    {
+      "id": "feature-042",
+      "kind": "feature",
+      "requirement": "subscription-invoices-business-change",
+      "stdin": "297 328 313 324 326 5268 11 6 7675 0 74906",
+      "stdout": "11 1869 13617 0 15486 0 59420"
+    },
+    {
+      "id": "feature-043",
+      "kind": "feature",
+      "requirement": "subscription-invoices-business-change",
+      "stdin": "268 298 268 271 270 20098 5 1 5409 0 17977",
+      "stdout": "3 2010 2164 0 4174 0 13803"
+    },
+    {
+      "id": "feature-044",
+      "kind": "feature",
+      "requirement": "subscription-invoices-business-change",
+      "stdin": "303 333 302 315 330 83240 2 6 5054 0 14919",
+      "stdout": "12 33296 0 0 14919 18377 0"
+    }
+  ],
+  "examples": [
+    {
+      "id": "public-business-receipt",
+      "kind": "feature",
+      "requirement": "subscription-invoices-business-change",
+      "stdin": "0 30 0 20 10 3000 3 1 600 1000 500",
+      "stdout": "20 2000 800 280 500 2580 0"
+    }
+  ]
+}

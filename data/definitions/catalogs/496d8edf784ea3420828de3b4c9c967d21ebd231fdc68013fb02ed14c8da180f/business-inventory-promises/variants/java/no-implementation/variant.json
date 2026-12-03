@@ -1,0 +1,9 @@
+{
+  "task": "business-inventory-promises",
+  "language": "java",
+  "representation": "no-implementation",
+  "source": "solution.java",
+  "build": "javac --release 21 -encoding UTF-8 -d /work/classes Runner.java solution.java",
+  "run": "java -XX:+UseSerialGC -Xms16m -Xmx128m -cp /work/classes Runner",
+  "structure": "minimal-entrypoint"
+}

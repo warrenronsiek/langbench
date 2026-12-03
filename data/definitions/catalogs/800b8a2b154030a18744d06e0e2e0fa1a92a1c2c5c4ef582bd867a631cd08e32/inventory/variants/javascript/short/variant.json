@@ -1,0 +1,8 @@
+{
+  "task": "inventory",
+  "language": "javascript",
+  "naming": "short",
+  "source": "solution.mjs",
+  "build": "",
+  "run": "node runner.mjs"
+}

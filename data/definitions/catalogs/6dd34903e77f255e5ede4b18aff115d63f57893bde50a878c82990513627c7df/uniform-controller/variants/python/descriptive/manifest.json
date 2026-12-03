@@ -1,0 +1,33 @@
+{
+  "language": "python",
+  "baseline": {
+    "path": "catalogs/interaction-v9/uniform-controller/variants/python/descriptive/reference/solution.py",
+    "bytes": 10469,
+    "sha256": "3ac83290caaa70483617cc037d5b023f79202caef4a18cd3eb096d95c71ca922"
+  },
+  "extension": {
+    "path": "results/difficulty-v10-development/fairness-native/extensions/python.py.txt",
+    "bytes": 6702,
+    "sha256": "79ddbba4c5b196682cc48b4ee5fdeb306b34bbe2a7c51ea94ddeb0a3efe1acc6"
+  },
+  "original_runner": {
+    "path": "catalogs/interaction-v9/uniform-controller/variants/python/descriptive/starter/runner.py",
+    "bytes": 3915,
+    "sha256": "4a1f668fd0eb33ff75cb60ccc027edb8450dd761ea358b5db3bfe334a285af70"
+  },
+  "runner_branch": {
+    "path": "results/difficulty-v10-development/fairness-native/runner-branches/python.txt",
+    "bytes": 1502,
+    "sha256": "06d294095910fac1b7980094b26a29ba4dc6e219db51c97e288c5b18a30ce402"
+  },
+  "reference_sha256": "7d97555b1c482cade25818a78743f30442dd90477f2cb3ae882c687ae9b57135",
+  "starter_sha256": "2f526cb67b8b84e31f1bae800a5397f5adaf0c4a5715d412591353191d8faaf8",
+  "runner_sha256": "5a96fa622e1ac2d7ab0a5c445966011d1c5028c4be9d8ad34a98031a0eab9b10",
+  "reference_bytes": 17171,
+  "starter_bytes": 11081,
+  "baseline_body_preserved": true,
+  "packaging": "Append declared types+independent gold extension or new-API-only placeholders. C inserts before final existing #endif. Runner extends mode range, adds isolated7/8 branch/imports, and expands C output buffer; alloldbranches retained.",
+  "synthesis_reuse": "Existing CEGAR cell-blocking pattern. Rust/C call baseline private SAT; Python/JS use fair-only bitmask SAT with local monotone lex floor. AlloldSATbodies unchanged. Fair checker is independently written seen-event product BFS.",
+  "oracle_source_read": false,
+  "oracle_expected_phase": "Fourinitialgoldsourcesheldblind beforefirstsavedanswerread; performance-onlyrevisions retaininitialsource/QA andcompareall104 unchanged."
+}

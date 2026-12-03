@@ -1,0 +1,8 @@
+{
+  "task": "fixed-compiler-vm",
+  "language": "c",
+  "naming": "descriptive",
+  "source": "vm.h",
+  "build": "gcc -std=c11 -O0 runner.c -o program",
+  "run": "./program"
+}

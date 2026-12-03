@@ -1,0 +1,8 @@
+{
+  "task": "dependency-resolution",
+  "language": "python",
+  "naming": "short",
+  "source": "solution.py",
+  "build": "",
+  "run": "python3 runner.py"
+}

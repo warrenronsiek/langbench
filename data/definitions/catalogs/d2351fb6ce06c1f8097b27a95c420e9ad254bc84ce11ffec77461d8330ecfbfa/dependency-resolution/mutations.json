@@ -1,0 +1,17 @@
+[
+  {
+    "id": "ignore-exclusions",
+    "old": "rule_kind[rule_index] == 1 and inside",
+    "new": "rule_kind[rule_index] == 9 and inside"
+  },
+  {
+    "id": "skip-absent-alternative",
+    "old": "next_version = assignment[depth] + 1",
+    "new": "next_version = assignment[depth] + 2"
+  },
+  {
+    "id": "accept-cyclic-assignment",
+    "old": "if selected < 0:\n                valid = 0",
+    "new": "if selected < 0:\n                valid = 1"
+  }
+]

@@ -1,0 +1,1 @@
+export function solve(i){const a=i.trim().split(/\s+/);const[b,c]=a;let d=false;for(let j=3;j<3+Number(a[2])*3;j+=3){const[e,f,g]=a.slice(j,j+3);let h=g==="*"||g===c;if(g.endsWith("/*"))h=c.startsWith(g.slice(0,-1));if((f==="*"||f===b)&&h){if(e==="deny")return 0;d=true;}}return Number(d);}

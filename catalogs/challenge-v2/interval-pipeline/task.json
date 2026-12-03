@@ -1,0 +1,729 @@
+{
+  "id": "interval-pipeline",
+  "title": "Piecewise translation pipeline and source preimages",
+  "cases": [
+    {
+      "id": "regression-000",
+      "kind": "regression",
+      "requirement": "interval-pipeline/prior-behavior",
+      "stdin": "2 1 0 -16 6 -19 13 0",
+      "stdout": "1 -19 13 0"
+    },
+    {
+      "id": "regression-001",
+      "kind": "regression",
+      "requirement": "interval-pipeline/prior-behavior",
+      "stdin": "1 1 5 -14 -3 3 -26 24 -3 -28 -12 6 -20 18 -1 -60 21 -52 -25 -14 54 -18 50 -17 29",
+      "stdout": "1 -17 -6 1 -14 -3"
+    },
+    {
+      "id": "regression-002",
+      "kind": "regression",
+      "requirement": "interval-pipeline/prior-behavior",
+      "stdin": "0 1 1 3 32 37 -2 -44 -36 -4 -27 44 7 -54 40",
+      "stdout": "0 0"
+    },
+    {
+      "id": "regression-003",
+      "kind": "regression",
+      "requirement": "interval-pipeline/prior-behavior",
+      "stdin": "2 1 4 -20 -3 -13 19 0 -33 50 -56 -24 -42 -39 55 60",
+      "stdout": "1 -20 19 1 -20 19"
+    },
+    {
+      "id": "regression-004",
+      "kind": "regression",
+      "requirement": "interval-pipeline/prior-behavior",
+      "stdin": "2 1 3 -14 -2 -8 -2 0 -47 -19 -59 9 -46 10",
+      "stdout": "1 -14 -2 1 -14 -2"
+    },
+    {
+      "id": "regression-005",
+      "kind": "regression",
+      "requirement": "interval-pipeline/prior-behavior",
+      "stdin": "1 1 4 -17 0 2 5 34 -7 -39 41 9 10 36 11 16 -55 -18 19 40",
+      "stdout": "1 -8 9 0"
+    },
+    {
+      "id": "regression-006",
+      "kind": "regression",
+      "requirement": "interval-pipeline/prior-behavior",
+      "stdin": "4 1 1 3 8 -14 16 -9 -6 -4 10 2 14 19 3 26 38 10 -25 44",
+      "stdout": "2 -14 14 17 19 1 -14 16"
+    },
+    {
+      "id": "regression-007",
+      "kind": "regression",
+      "requirement": "interval-pipeline/prior-behavior",
+      "stdin": "2 1 2 -600000 -50000 -400000 500000 3 -250000 1850000 -400000 -450000 -350000 150000 -1600000 900000 -150000 -1800000 -400000 -1900000 2100000",
+      "stdout": "1 -750000 100000 1 -600000 500000"
+    },
+    {
+      "id": "regression-008",
+      "kind": "regression",
+      "requirement": "interval-pipeline/prior-behavior",
+      "stdin": "0 1 3 3 41 42 3 18 19 -8 7 23 5 -20 19 -9 -4 -2 19",
+      "stdout": "0 0"
+    },
+    {
+      "id": "regression-009",
+      "kind": "regression",
+      "requirement": "interval-pipeline/prior-behavior",
+      "stdin": "3 1 0 -50000 70000 -130000 -30000 -80000 40000 2 190000 320000 50000 -190000 220000 70000",
+      "stdout": "1 -60000 140000 0"
+    },
+    {
+      "id": "regression-010",
+      "kind": "regression",
+      "requirement": "interval-pipeline/prior-behavior",
+      "stdin": "3 1 5 -200000 700000 -150000 1000000 -900000 550000 1 -800000 -800000 -500000 -1100000 1550000 -2750000 2750000 -50000 100000 600000 750000 -1650000 2600000",
+      "stdout": "1 -900000 1000000 1 -900000 1000000"
+    },
+    {
+      "id": "regression-011",
+      "kind": "regression",
+      "requirement": "interval-pipeline/prior-behavior",
+      "stdin": "4 1 4 20000 150000 10000 180000 -160000 -80000 -140000 110000 3 -450000 -400000 -70000 80000 90000 -70000 280000 410000 -60000 330000 430000 -240000 20000 -510000 260000 -340000 190000",
+      "stdout": "2 -160000 80000 90000 180000 1 -160000 180000"
+    },
+    {
+      "id": "regression-012",
+      "kind": "regression",
+      "requirement": "interval-pipeline/prior-behavior",
+      "stdin": "3 1 0 80000 200000 -150000 -30000 160000 180000 0",
+      "stdout": "2 -150000 -30000 80000 200000 0"
+    },
+    {
+      "id": "regression-013",
+      "kind": "regression",
+      "requirement": "interval-pipeline/prior-behavior",
+      "stdin": "4 1 1 12 17 9 20 -17 -3 17 18 2 -14 36 10 -1 15 -10 -14 32",
+      "stdout": "3 -17 -14 -4 7 19 30 2 -14 -3 9 20"
+    },
+    {
+      "id": "regression-014",
+      "kind": "regression",
+      "requirement": "interval-pipeline/prior-behavior",
+      "stdin": "1 1 1 -130000 200000 3 -330000 70000 20000 -430000 -330000 -90000 130000 340000 70000 480000 520000",
+      "stdout": "2 -110000 130000 200000 270000 0"
+    },
+    {
+      "id": "regression-015",
+      "kind": "regression",
+      "requirement": "interval-pipeline/prior-behavior",
+      "stdin": "2 1 1 100000 450000 -850000 850000 0 -750000 1700000",
+      "stdout": "1 -850000 850000 1 -750000 850000"
+    },
+    {
+      "id": "regression-016",
+      "kind": "regression",
+      "requirement": "interval-pipeline/prior-behavior",
+      "stdin": "0 1 0 0",
+      "stdout": "0 0"
+    },
+    {
+      "id": "regression-017",
+      "kind": "regression",
+      "requirement": "interval-pipeline/prior-behavior",
+      "stdin": "4 1 1 250000 400000 -150000 650000 -350000 600000 -100000 -50000 0 650000 1450000",
+      "stdout": "1 -350000 650000 0"
+    },
+    {
+      "id": "regression-018",
+      "kind": "regression",
+      "requirement": "interval-pipeline/prior-behavior",
+      "stdin": "3 1 2 750000 1000000 -350000 -350000 -200000 0 3 600000 1400000 -450000 400000 1050000 -500000 -1350000 2100000 -500000 1950000 2450000 -2800000 -1500000",
+      "stdout": "2 -700000 -500000 300000 550000 0"
+    },
+    {
+      "id": "regression-019",
+      "kind": "regression",
+      "requirement": "interval-pipeline/prior-behavior",
+      "stdin": "1 1 5 -10000 180000 1 300000 330000 -90000 -20000 570000 170000 320000 370000 420000 -240000 -170000 40000 580000",
+      "stdout": "1 -10000 180000 1 -10000 180000"
+    },
+    {
+      "id": "feature-000",
+      "kind": "feature",
+      "requirement": "interval-pipeline/state-boundary-and-composition",
+      "stdin": "1 2 1 0 4 1 0 4 3 1 3 7 4 7 11",
+      "stdout": "1 7 11 1 0 4"
+    },
+    {
+      "id": "feature-001",
+      "kind": "feature",
+      "requirement": "interval-pipeline/state-boundary-and-composition",
+      "stdin": "1 2 1 0 6 2 0 5 5 2 6 -2 1 5 10 -4 1 4",
+      "stdout": "1 1 6 2 0 3 5 6"
+    },
+    {
+      "id": "feature-002",
+      "kind": "feature",
+      "requirement": "interval-pipeline/state-boundary-and-composition",
+      "stdin": "2 3 1 -5 -1 4 8 1 4 8 -9 0 1 -5 -3 6 1 3",
+      "stdout": "2 -3 -1 1 3 2 -5 -3 4 6"
+    },
+    {
+      "id": "feature-003",
+      "kind": "feature",
+      "requirement": "interval-pipeline/state-boundary-and-composition",
+      "stdin": "2 3 2 -1000000 -50000 -550000 100000 1 -1550000 -600000 400000 1 -850000 2000000 -500000 3 100000 1550000 -150000 -1450000 200000 300000 -1850000 -200000 450000 -1500000 150000 -3000000 -200000",
+      "stdout": "1 -800000 -100000 1 -1000000 100000"
+    },
+    {
+      "id": "feature-004",
+      "kind": "feature",
+      "requirement": "interval-pipeline/state-boundary-and-composition",
+      "stdin": "0 3 0 3 -120000 -110000 -50000 80000 290000 -40000 -170000 50000 -90000 1 30000 70000 80000 0",
+      "stdout": "0 0"
+    },
+    {
+      "id": "feature-005",
+      "kind": "feature",
+      "requirement": "interval-pipeline/state-boundary-and-composition",
+      "stdin": "0 3 5 1 220000 420000 -40000 0 2 -360000 270000 80000 -340000 -90000 -70000 -600000 -560000 -590000 50000 -240000 600000 -170000 120000 -580000 260000",
+      "stdout": "0 0"
+    },
+    {
+      "id": "feature-006",
+      "kind": "feature",
+      "requirement": "interval-pipeline/state-boundary-and-composition",
+      "stdin": "0 3 4 3 -1650000 -500000 -50000 -2250000 1150000 100000 900000 1200000 0 0 1 -2200000 -850000 -300000 1650000 2050000 -2900000 -150000 -650000 350000 -1650000 -750000",
+      "stdout": "0 0"
+    },
+    {
+      "id": "feature-007",
+      "kind": "feature",
+      "requirement": "interval-pipeline/state-boundary-and-composition",
+      "stdin": "1 3 0 -13 11 0 3 5 13 -6 -39 17 -9 -43 36 6 2 -20 40 1 -35 10 1",
+      "stdout": "2 -21 -3 0 6 0"
+    },
+    {
+      "id": "feature-008",
+      "kind": "feature",
+      "requirement": "interval-pipeline/state-boundary-and-composition",
+      "stdin": "1 3 0 -300000 1000000 2 700000 1600000 -400000 -2250000 1900000 -350000 1 -2100000 -800000 -250000 1 -450000 -50000 300000",
+      "stdout": "2 -650000 -450000 -150000 600000 0"
+    },
+    {
+      "id": "feature-009",
+      "kind": "feature",
+      "requirement": "interval-pipeline/state-boundary-and-composition",
+      "stdin": "2 3 4 -60000 150000 -50000 200000 1 30000 110000 -10000 1 -250000 -40000 -50000 2 360000 430000 -90000 -200000 140000 10000 -60000 410000 -580000 -100000 80000 170000 390000 400000",
+      "stdout": "3 -100000 -80000 -30000 110000 120000 200000 1 -40000 200000"
+    },
+    {
+      "id": "feature-010",
+      "kind": "feature",
+      "requirement": "interval-pipeline/state-boundary-and-composition",
+      "stdin": "3 2 3 -6 7 3 5 -10 12 1 -29 0 7 1 -35 43 10 -9 -2 44 54 -54 -1",
+      "stdout": "1 7 22 0"
+    },
+    {
+      "id": "feature-011",
+      "kind": "feature",
+      "requirement": "interval-pipeline/state-boundary-and-composition",
+      "stdin": "0 2 4 1 160000 290000 10000 2 160000 170000 30000 100000 370000 40000 -40000 240000 -130000 190000 30000 500000 -360000 330000",
+      "stdout": "0 0"
+    },
+    {
+      "id": "feature-012",
+      "kind": "feature",
+      "requirement": "interval-pipeline/state-boundary-and-composition",
+      "stdin": "3 3 3 -11 19 1 16 3 13 1 -45 -28 4 1 -31 -1 -7 0 28 48 -51 49 -30 -8",
+      "stdout": "2 -18 -8 -1 19 1 -11 19"
+    },
+    {
+      "id": "feature-013",
+      "kind": "feature",
+      "requirement": "interval-pipeline/state-boundary-and-composition",
+      "stdin": "3 3 4 -100000 -60000 -190000 140000 -50000 120000 0 0 1 110000 190000 -100000 -360000 -130000 -40000 -10000 -210000 -50000 -470000 270000",
+      "stdout": "1 -190000 110000 1 -190000 140000"
+    },
+    {
+      "id": "feature-014",
+      "kind": "feature",
+      "requirement": "interval-pipeline/state-boundary-and-composition",
+      "stdin": "3 3 4 -180000 80000 -80000 -40000 -100000 -60000 2 290000 330000 -60000 -250000 110000 -40000 0 2 -20000 400000 -20000 -220000 300000 -50000 -290000 -240000 -480000 -140000 -80000 270000 130000 210000",
+      "stdout": "2 -270000 -70000 -40000 20000 2 -180000 -50000 10000 80000"
+    },
+    {
+      "id": "feature-015",
+      "kind": "feature",
+      "requirement": "interval-pipeline/state-boundary-and-composition",
+      "stdin": "0 3 3 3 -410000 -150000 30000 -310000 -280000 100000 -350000 130000 -30000 0 2 -20000 380000 -30000 -190000 -60000 -90000 -530000 580000 0 370000 -240000 430000",
+      "stdout": "0 0"
+    },
+    {
+      "id": "feature-016",
+      "kind": "feature",
+      "requirement": "interval-pipeline/state-boundary-and-composition",
+      "stdin": "3 2 1 -900000 -200000 -400000 150000 100000 900000 2 -900000 1000000 200000 -1900000 1500000 500000 0 -850000 -700000",
+      "stdout": "1 -700000 1100000 0"
+    },
+    {
+      "id": "feature-017",
+      "kind": "feature",
+      "requirement": "interval-pipeline/state-boundary-and-composition",
+      "stdin": "0 3 5 2 -450000 2100000 50000 -1750000 400000 350000 3 -1450000 1100000 150000 -450000 500000 -100000 -1350000 -150000 0 0 -950000 2250000 -2550000 1500000 400000 2750000 -550000 2700000 -3000000 -400000",
+      "stdout": "0 0"
+    },
+    {
+      "id": "feature-018",
+      "kind": "feature",
+      "requirement": "interval-pipeline/state-boundary-and-composition",
+      "stdin": "3 3 4 -50000 160000 -140000 180000 -50000 -10000 0 2 -380000 140000 70000 -330000 -310000 30000 0 380000 440000 -130000 -110000 -440000 -420000 -70000 -60000",
+      "stdout": "1 -70000 210000 1 -140000 -130000"
+    },
+    {
+      "id": "feature-019",
+      "kind": "feature",
+      "requirement": "interval-pipeline/state-boundary-and-composition",
+      "stdin": "1 3 0 -900000 400000 3 -950000 1600000 300000 -2050000 -250000 500000 -2050000 -750000 -150000 1 -2000000 -550000 50000 0",
+      "stdout": "1 -550000 700000 0"
+    },
+    {
+      "id": "feature-020",
+      "kind": "feature",
+      "requirement": "interval-pipeline/state-boundary-and-composition",
+      "stdin": "3 3 0 10 17 -14 -1 4 14 1 -33 -27 -6 0 0",
+      "stdout": "2 -14 -1 4 17 0"
+    },
+    {
+      "id": "feature-021",
+      "kind": "feature",
+      "requirement": "interval-pipeline/state-boundary-and-composition",
+      "stdin": "0 2 2 0 3 110000 450000 50000 -290000 -60000 10000 190000 330000 -80000 -440000 -70000 -260000 360000",
+      "stdout": "0 0"
+    },
+    {
+      "id": "feature-022",
+      "kind": "feature",
+      "requirement": "interval-pipeline/state-boundary-and-composition",
+      "stdin": "3 3 0 -400000 1000000 -350000 500000 50000 600000 1 -1600000 1700000 400000 3 1200000 1800000 250000 -300000 1750000 -50000 -700000 1300000 100000 3 600000 1500000 350000 -200000 1800000 -50000 1400000 1550000 150000",
+      "stdout": "3 -100000 550000 950000 1600000 1800000 1850000 0"
+    },
+    {
+      "id": "feature-023",
+      "kind": "feature",
+      "requirement": "interval-pipeline/state-boundary-and-composition",
+      "stdin": "0 2 1 3 30 36 1 21 38 -1 -30 -8 3 2 -40 33 3 15 35 -8 -22 34",
+      "stdout": "0 0"
+    },
+    {
+      "id": "feature-024",
+      "kind": "feature",
+      "requirement": "interval-pipeline/state-boundary-and-composition",
+      "stdin": "1 3 0 -5 -1 1 14 28 6 2 -24 28 8 -30 -3 -9 3 -11 20 4 -25 9 -1 -20 -9 -4",
+      "stdout": "1 7 11 0"
+    },
+    {
+      "id": "feature-025",
+      "kind": "feature",
+      "requirement": "interval-pipeline/state-boundary-and-composition",
+      "stdin": "3 2 5 -140000 90000 0 70000 -150000 10000 2 260000 450000 -40000 -380000 -360000 40000 3 -300000 -60000 80000 130000 250000 20000 200000 340000 10000 390000 470000 -550000 460000 -450000 330000 -150000 210000 -300000 -180000",
+      "stdout": "1 -70000 90000 1 -150000 90000"
+    },
+    {
+      "id": "feature-026",
+      "kind": "feature",
+      "requirement": "interval-pipeline/state-boundary-and-composition",
+      "stdin": "3 3 5 -7 -4 6 15 13 20 0 0 2 -23 -17 3 -10 11 6 -14 37 -26 27 -51 24 -56 48 -44 33",
+      "stdout": "2 -1 2 11 20 2 -7 -4 6 20"
+    },
+    {
+      "id": "feature-027",
+      "kind": "feature",
+      "requirement": "interval-pipeline/state-boundary-and-composition",
+      "stdin": "3 2 1 -190000 10000 -130000 50000 -100000 150000 2 -10000 310000 30000 -360000 -100000 -50000 3 140000 150000 -30000 -430000 10000 -40000 -310000 220000 80000 -590000 60000",
+      "stdout": "4 -280000 -190000 -140000 -50000 100000 220000 230000 260000 1 -190000 -10000"
+    },
+    {
+      "id": "feature-028",
+      "kind": "feature",
+      "requirement": "interval-pipeline/state-boundary-and-composition",
+      "stdin": "4 2 3 -14 -5 3 20 -20 16 -19 -11 0 0 31 37 -42 -24 8 20",
+      "stdout": "1 -20 20 1 8 20"
+    },
+    {
+      "id": "feature-029",
+      "kind": "feature",
+      "requirement": "interval-pipeline/state-boundary-and-composition",
+      "stdin": "3 3 3 -150000 -130000 30000 90000 -110000 100000 0 0 1 -380000 -250000 20000 -50000 340000 -310000 160000 -490000 -410000",
+      "stdout": "2 -150000 -130000 -110000 100000 2 -150000 -130000 -110000 100000"
+    },
+    {
+      "id": "feature-030",
+      "kind": "feature",
+      "requirement": "interval-pipeline/state-boundary-and-composition",
+      "stdin": "3 2 0 20000 50000 -180000 140000 -90000 100000 2 -340000 -330000 0 20000 380000 -30000 3 -330000 -100000 -70000 90000 200000 -90000 -260000 420000 0",
+      "stdout": "2 -250000 -170000 -100000 90000 0"
+    },
+    {
+      "id": "feature-031",
+      "kind": "feature",
+      "requirement": "interval-pipeline/state-boundary-and-composition",
+      "stdin": "2 2 3 120000 140000 -100000 -80000 0 2 -10000 300000 80000 -110000 210000 70000 -460000 70000 -130000 540000 -40000 80000",
+      "stdout": "2 -30000 -10000 200000 220000 2 -100000 -80000 120000 140000"
+    },
+    {
+      "id": "feature-032",
+      "kind": "feature",
+      "requirement": "interval-pipeline/state-boundary-and-composition",
+      "stdin": "1 3 3 -150000 20000 1 270000 310000 -30000 0 0 -430000 420000 -490000 120000 -520000 270000",
+      "stdout": "1 -150000 20000 1 -150000 20000"
+    },
+    {
+      "id": "feature-033",
+      "kind": "feature",
+      "requirement": "interval-pipeline/state-boundary-and-composition",
+      "stdin": "4 3 1 -550000 900000 300000 900000 -450000 250000 -900000 -300000 0 0 0 -2300000 450000",
+      "stdout": "1 -900000 900000 1 -900000 450000"
+    },
+    {
+      "id": "feature-034",
+      "kind": "feature",
+      "requirement": "interval-pipeline/state-boundary-and-composition",
+      "stdin": "3 2 4 -110000 30000 20000 170000 10000 40000 3 -340000 80000 -50000 -450000 100000 70000 -150000 230000 70000 1 -440000 -430000 40000 -150000 -30000 -600000 -460000 -370000 250000 -420000 -360000",
+      "stdout": "2 -160000 30000 150000 240000 1 -110000 170000"
+    },
+    {
+      "id": "feature-035",
+      "kind": "feature",
+      "requirement": "interval-pipeline/state-boundary-and-composition",
+      "stdin": "4 3 1 -3 9 -15 4 -8 4 13 19 3 -17 40 4 -43 -11 -5 -17 2 -8 0 2 0 32 9 -44 10 -5 10 17",
+      "stdout": "3 -16 -5 9 22 26 32 1 -3 4"
+    },
+    {
+      "id": "feature-036",
+      "kind": "feature",
+      "requirement": "interval-pipeline/state-boundary-and-composition",
+      "stdin": "2 3 5 -90000 40000 0 90000 3 380000 430000 0 -310000 -80000 30000 140000 380000 20000 0 0 -30000 210000 320000 420000 -500000 -330000 350000 500000 -40000 100000",
+      "stdout": "1 -80000 90000 1 -40000 90000"
+    },
+    {
+      "id": "feature-037",
+      "kind": "feature",
+      "requirement": "interval-pipeline/state-boundary-and-composition",
+      "stdin": "4 3 1 -170000 120000 -150000 -90000 -150000 90000 -80000 140000 0 0 0 -450000 20000",
+      "stdout": "1 -170000 140000 1 -170000 20000"
+    },
+    {
+      "id": "feature-038",
+      "kind": "feature",
+      "requirement": "interval-pipeline/state-boundary-and-composition",
+      "stdin": "4 2 1 -190000 -50000 -140000 -110000 -70000 -30000 60000 150000 1 -60000 240000 -10000 3 30000 220000 10000 -410000 280000 -100000 -410000 290000 10000 -340000 490000",
+      "stdout": "2 -290000 -140000 60000 150000 2 -190000 -30000 60000 150000"
+    },
+    {
+      "id": "feature-039",
+      "kind": "feature",
+      "requirement": "interval-pipeline/state-boundary-and-composition",
+      "stdin": "0 3 3 3 1200000 2150000 150000 -1900000 -450000 -450000 1150000 2200000 450000 1 100000 950000 -350000 2 -1600000 1550000 -50000 650000 1800000 300000 -2150000 400000 -850000 650000 -1450000 1400000",
+      "stdout": "0 0"
+    },
+    {
+      "id": "feature-040",
+      "kind": "feature",
+      "requirement": "interval-pipeline/state-boundary-and-composition",
+      "stdin": "3 3 4 -50000 -50000 -160000 40000 -90000 200000 3 -110000 450000 90000 -440000 -390000 40000 -130000 90000 -30000 0 2 -180000 70000 -80000 10000 410000 -80000 -110000 -30000 -560000 -520000 -500000 -160000 -260000 450000",
+      "stdout": "2 -240000 -210000 -100000 210000 1 -160000 200000"
+    },
+    {
+      "id": "feature-041",
+      "kind": "feature",
+      "requirement": "interval-pipeline/state-boundary-and-composition",
+      "stdin": "0 2 3 1 -29 -7 -5 2 -40 -40 7 -45 -11 3 3 5 2 56 -27 43",
+      "stdout": "0 0"
+    },
+    {
+      "id": "feature-042",
+      "kind": "feature",
+      "requirement": "interval-pipeline/state-boundary-and-composition",
+      "stdin": "0 3 5 3 -550000 -350000 0 -1400000 -750000 -200000 -1000000 500000 100000 1 -2000000 -700000 -250000 0 -2500000 1050000 1100000 1500000 900000 2600000 350000 850000 -2400000 -1600000",
+      "stdout": "0 0"
+    },
+    {
+      "id": "feature-043",
+      "kind": "feature",
+      "requirement": "interval-pipeline/state-boundary-and-composition",
+      "stdin": "3 2 1 -13 -2 1 17 15 16 0 3 -1 45 -5 -37 -19 0 -19 -7 -6 -26 50",
+      "stdout": "2 -19 -13 -7 12 2 -13 -2 1 17"
+    },
+    {
+      "id": "feature-044",
+      "kind": "feature",
+      "requirement": "interval-pipeline/state-boundary-and-composition",
+      "stdin": "0 2 2 2 -37 -27 0 -24 -13 2 2 25 33 0 -2 8 -10 -20 -5 -47 7",
+      "stdout": "0 0"
+    },
+    {
+      "id": "feature-045",
+      "kind": "feature",
+      "requirement": "interval-pipeline/state-boundary-and-composition",
+      "stdin": "3 3 3 -130000 110000 -20000 10000 -70000 70000 1 280000 400000 90000 3 -210000 -160000 -10000 -150000 40000 -30000 50000 300000 20000 0 240000 470000 -270000 -20000 -100000 50000",
+      "stdout": "3 -160000 10000 40000 50000 70000 130000 1 -130000 50000"
+    },
+    {
+      "id": "feature-046",
+      "kind": "feature",
+      "requirement": "interval-pipeline/state-boundary-and-composition",
+      "stdin": "1 2 4 -500000 800000 3 -2200000 2200000 350000 -1900000 -1350000 350000 700000 1700000 -100000 0 600000 2450000 1600000 2200000 -2700000 350000 1950000 2450000",
+      "stdout": "1 -150000 1150000 2 -500000 0 250000 800000"
+    },
+    {
+      "id": "feature-047",
+      "kind": "feature",
+      "requirement": "interval-pipeline/state-boundary-and-composition",
+      "stdin": "3 2 5 -4 9 -8 3 17 17 1 -1 20 -10 2 14 32 9 -39 -26 -1 3 30 -51 8 -4 16 -42 -25 -1 19",
+      "stdout": "1 -11 -1 1 -8 9"
+    },
+    {
+      "id": "feature-048",
+      "kind": "feature",
+      "requirement": "interval-pipeline/state-boundary-and-composition",
+      "stdin": "2 2 2 -10000 30000 -170000 -60000 0 1 -160000 60000 -50000 -160000 530000 -420000 -200000",
+      "stdout": "2 -210000 -110000 -60000 -20000 3 -160000 -150000 -110000 -60000 -10000 30000"
+    },
+    {
+      "id": "feature-049",
+      "kind": "feature",
+      "requirement": "interval-pipeline/state-boundary-and-composition",
+      "stdin": "0 2 1 3 -28 -19 0 -39 -16 9 30 37 9 3 22 44 -9 1 4 -1 9 13 10 -56 60",
+      "stdout": "0 0"
+    },
+    {
+      "id": "feature-050",
+      "kind": "feature",
+      "requirement": "interval-pipeline/state-boundary-and-composition",
+      "stdin": "4 3 4 -850000 -400000 -750000 100000 -400000 600000 -450000 1000000 1 350000 1150000 300000 0 2 900000 2150000 -300000 -150000 400000 -350000 -2950000 -450000 250000 2050000 -1250000 -1100000 -2400000 -350000",
+      "stdout": "2 -850000 0 600000 1000000 3 -850000 -350000 -150000 0 350000 1000000"
+    },
+    {
+      "id": "feature-051",
+      "kind": "feature",
+      "requirement": "interval-pipeline/state-boundary-and-composition",
+      "stdin": "4 2 0 -160000 190000 10000 170000 120000 150000 10000 100000 1 -370000 100000 -70000 0",
+      "stdout": "2 -230000 30000 100000 190000 0"
+    },
+    {
+      "id": "feature-052",
+      "kind": "feature",
+      "requirement": "interval-pipeline/state-boundary-and-composition",
+      "stdin": "4 2 5 -750000 600000 -450000 700000 -150000 750000 100000 200000 3 -1600000 -1550000 0 -1500000 1650000 -300000 100000 1150000 200000 0 -1800000 2400000 350000 3000000 100000 1100000 -950000 1600000 -2250000 1750000",
+      "stdout": "1 -1050000 450000 1 -750000 750000"
+    },
+    {
+      "id": "feature-053",
+      "kind": "feature",
+      "requirement": "interval-pipeline/state-boundary-and-composition",
+      "stdin": "1 2 3 -140000 60000 3 -260000 210000 -100000 -230000 180000 80000 -290000 -20000 30000 3 30000 90000 -50000 -150000 340000 -90000 -380000 -320000 100000 -200000 60000 -570000 -450000 -420000 430000",
+      "stdout": "1 -240000 -130000 1 -140000 60000"
+    },
+    {
+      "id": "feature-054",
+      "kind": "feature",
+      "requirement": "interval-pipeline/state-boundary-and-composition",
+      "stdin": "4 3 4 -80000 40000 20000 100000 -130000 120000 -160000 180000 2 -400000 -330000 0 -440000 360000 -30000 0 0 -60000 570000 -330000 10000 30000 450000 320000 360000",
+      "stdout": "1 -190000 150000 1 -160000 180000"
+    },
+    {
+      "id": "feature-055",
+      "kind": "feature",
+      "requirement": "interval-pipeline/state-boundary-and-composition",
+      "stdin": "0 3 4 0 3 120000 240000 -40000 -10000 150000 -40000 -320000 50000 -30000 0 -270000 510000 -250000 -110000 380000 390000 -510000 -340000",
+      "stdout": "0 0"
+    },
+    {
+      "id": "feature-056",
+      "kind": "feature",
+      "requirement": "interval-pipeline/state-boundary-and-composition",
+      "stdin": "1 2 3 100000 950000 3 -1850000 900000 200000 -1000000 -550000 400000 -300000 1200000 100000 3 -1150000 -650000 400000 50000 2250000 -250000 1750000 2100000 -100000 -2350000 700000 -2700000 450000 -2750000 3000000",
+      "stdout": "1 50000 850000 1 100000 950000"
+    },
+    {
+      "id": "feature-057",
+      "kind": "feature",
+      "requirement": "interval-pipeline/state-boundary-and-composition",
+      "stdin": "4 2 0 -20000 0 -90000 -40000 60000 90000 0 140000 1 -190000 -80000 10000 0",
+      "stdout": "2 -80000 -40000 -20000 140000 0"
+    },
+    {
+      "id": "feature-058",
+      "kind": "feature",
+      "requirement": "interval-pipeline/state-boundary-and-composition",
+      "stdin": "3 3 0 -110000 -90000 10000 190000 -200000 60000 2 70000 270000 -90000 -430000 310000 -60000 1 -290000 230000 -60000 1 -440000 180000 100000",
+      "stdout": "1 -220000 140000 0"
+    },
+    {
+      "id": "feature-059",
+      "kind": "feature",
+      "requirement": "interval-pipeline/state-boundary-and-composition",
+      "stdin": "0 3 2 1 -440000 220000 50000 0 1 -30000 230000 30000 -460000 10000 -240000 190000",
+      "stdout": "0 0"
+    },
+    {
+      "id": "feature-060",
+      "kind": "feature",
+      "requirement": "interval-pipeline/state-boundary-and-composition",
+      "stdin": "3 2 0 -900000 100000 -450000 -50000 -950000 -50000 1 -2250000 600000 350000 2 -150000 800000 200000 -750000 1950000 500000",
+      "stdout": "1 -100000 650000 0"
+    },
+    {
+      "id": "feature-061",
+      "kind": "feature",
+      "requirement": "interval-pipeline/state-boundary-and-composition",
+      "stdin": "3 2 4 -600000 0 -850000 600000 -850000 750000 3 -900000 2100000 -450000 250000 1150000 150000 -1150000 -300000 -300000 1 -200000 -100000 -150000 -2200000 1650000 1300000 2850000 -650000 700000 -2150000 -1650000",
+      "stdout": "2 -1300000 -200000 -100000 300000 1 -850000 750000"
+    },
+    {
+      "id": "feature-062",
+      "kind": "feature",
+      "requirement": "interval-pipeline/state-boundary-and-composition",
+      "stdin": "0 3 1 2 -1000000 -350000 500000 -850000 -800000 -100000 2 -2150000 -150000 -250000 -1200000 1100000 -450000 1 -1700000 -700000 150000 600000 1150000",
+      "stdout": "0 0"
+    },
+    {
+      "id": "feature-063",
+      "kind": "feature",
+      "requirement": "interval-pipeline/state-boundary-and-composition",
+      "stdin": "2 3 1 -500000 -500000 -150000 600000 2 -1800000 1950000 300000 -2250000 1600000 400000 0 2 1000000 1400000 250000 -1950000 350000 -450000 600000 1250000",
+      "stdout": "2 -300000 -100000 350000 900000 1 300000 600000"
+    },
+    {
+      "id": "feature-064",
+      "kind": "feature",
+      "requirement": "interval-pipeline/state-boundary-and-composition",
+      "stdin": "4 2 4 -11 2 -18 11 -4 6 -7 11 1 1 17 -1 0 -9 55 5 44 -56 -38 -17 10",
+      "stdout": "1 -18 10 1 -17 11"
+    },
+    {
+      "id": "feature-065",
+      "kind": "feature",
+      "requirement": "interval-pipeline/state-boundary-and-composition",
+      "stdin": "2 2 4 50000 800000 50000 950000 0 1 -1650000 1700000 -250000 -2100000 1500000 -2650000 -2450000 2000000 2300000 -550000 2600000",
+      "stdout": "1 -200000 700000 1 50000 950000"
+    },
+    {
+      "id": "feature-066",
+      "kind": "feature",
+      "requirement": "interval-pipeline/state-boundary-and-composition",
+      "stdin": "3 3 1 -4 5 -14 -13 -13 3 2 -42 -37 10 -19 -10 -7 2 -34 28 -9 11 41 -6 0 -20 13",
+      "stdout": "2 -30 -26 -19 -4 1 -10 5"
+    },
+    {
+      "id": "feature-067",
+      "kind": "feature",
+      "requirement": "interval-pipeline/state-boundary-and-composition",
+      "stdin": "4 3 4 -16 16 -14 -13 11 12 -14 19 0 0 3 -22 21 -4 2 11 5 -22 29 -4 -31 -1 32 38 21 26 -46 -17",
+      "stdout": "1 -20 15 1 -16 3"
+    },
+    {
+      "id": "feature-068",
+      "kind": "feature",
+      "requirement": "interval-pipeline/state-boundary-and-composition",
+      "stdin": "1 3 5 -190000 -40000 2 -360000 -50000 50000 -310000 400000 -100000 2 320000 430000 -20000 10000 200000 60000 1 30000 40000 80000 170000 360000 240000 480000 -480000 400000 -380000 130000 -50000 150000",
+      "stdout": "1 -150000 0 1 -190000 -40000"
+    },
+    {
+      "id": "feature-069",
+      "kind": "feature",
+      "requirement": "interval-pipeline/state-boundary-and-composition",
+      "stdin": "2 2 3 -500000 950000 -100000 750000 2 1250000 2050000 350000 50000 1700000 -200000 0 -1800000 -1450000 -250000 1850000 -1950000 2300000",
+      "stdout": "1 -500000 750000 1 -500000 950000"
+    },
+    {
+      "id": "feature-070",
+      "kind": "feature",
+      "requirement": "interval-pipeline/state-boundary-and-composition",
+      "stdin": "0 3 1 3 -180000 230000 20000 -260000 20000 30000 -410000 300000 50000 0 2 -120000 170000 70000 20000 60000 70000 40000 140000",
+      "stdout": "0 0"
+    },
+    {
+      "id": "feature-071",
+      "kind": "feature",
+      "requirement": "interval-pipeline/state-boundary-and-composition",
+      "stdin": "4 2 4 -170000 -170000 40000 170000 -130000 40000 -170000 -30000 1 10000 200000 -70000 1 -320000 130000 -30000 -290000 400000 -330000 220000 -540000 150000 120000 230000",
+      "stdout": "1 -200000 70000 1 -170000 170000"
+    },
+    {
+      "id": "feature-072",
+      "kind": "feature",
+      "requirement": "interval-pipeline/state-boundary-and-composition",
+      "stdin": "1 3 2 -140000 200000 1 -160000 -70000 -90000 3 330000 360000 -50000 60000 110000 30000 -130000 100000 -70000 0 240000 300000 -270000 10000",
+      "stdout": "3 -230000 -160000 -140000 -10000 90000 200000 1 -140000 60000"
+    },
+    {
+      "id": "feature-073",
+      "kind": "feature",
+      "requirement": "interval-pipeline/state-boundary-and-composition",
+      "stdin": "2 2 2 -650000 50000 -750000 800000 3 300000 1100000 -400000 350000 400000 500000 -1550000 0 0 0 -1400000 -1300000 -1400000 1900000",
+      "stdout": "1 -750000 400000 1 -750000 800000"
+    },
+    {
+      "id": "feature-074",
+      "kind": "feature",
+      "requirement": "interval-pipeline/state-boundary-and-composition",
+      "stdin": "1 3 3 -900000 600000 3 -300000 1050000 -200000 -1400000 1400000 100000 -850000 750000 450000 3 -1550000 100000 50000 350000 1750000 400000 -1050000 1250000 -400000 1 -2250000 -1450000 -350000 -1300000 -1150000 200000 1550000 -1000000 -600000",
+      "stdout": "2 -750000 150000 750000 800000 2 -900000 -750000 550000 600000"
+    },
+    {
+      "id": "feature-075",
+      "kind": "feature",
+      "requirement": "interval-pipeline/state-boundary-and-composition",
+      "stdin": "3 2 1 -750000 -300000 -400000 500000 0 100000 3 -1550000 1900000 -300000 -350000 100000 -300000 -1750000 1600000 -100000 2 -1600000 2000000 350000 -1300000 1150000 -500000 -2750000 -300000",
+      "stdout": "1 -700000 550000 1 -750000 -350000"
+    },
+    {
+      "id": "feature-076",
+      "kind": "feature",
+      "requirement": "interval-pipeline/state-boundary-and-composition",
+      "stdin": "1 2 0 190000 200000 0 0",
+      "stdout": "1 190000 200000 0"
+    },
+    {
+      "id": "feature-077",
+      "kind": "feature",
+      "requirement": "interval-pipeline/state-boundary-and-composition",
+      "stdin": "2 3 3 -100000 -30000 150000 170000 2 -90000 160000 100000 140000 230000 70000 3 -250000 -20000 40000 -200000 -10000 -90000 -310000 340000 -90000 1 140000 300000 -10000 -370000 -190000 -230000 320000 130000 250000",
+      "stdout": "3 -80000 -20000 130000 140000 150000 160000 2 -100000 -30000 150000 170000"
+    },
+    {
+      "id": "feature-078",
+      "kind": "feature",
+      "requirement": "interval-pipeline/state-boundary-and-composition",
+      "stdin": "0 2 1 0 1 -1650000 1050000 50000 -950000 -250000",
+      "stdout": "0 0"
+    },
+    {
+      "id": "feature-079",
+      "kind": "feature",
+      "requirement": "interval-pipeline/state-boundary-and-composition",
+      "stdin": "1 2 2 -700000 500000 0 2 -2200000 -2000000 -200000 -550000 -150000 400000 -2450000 1500000 -1300000 1000000",
+      "stdout": "2 -700000 -550000 -150000 500000 1 -700000 500000"
+    }
+  ],
+  "examples": [
+    {
+      "id": "public-0",
+      "kind": "feature",
+      "requirement": "interval-pipeline/public-example",
+      "stdin": "1 2 1 -2 4 1 -2 1 4 1 2 5 -3 -1 2",
+      "stdout": "1 -1 2 1 -2 4"
+    },
+    {
+      "id": "public-1",
+      "kind": "feature",
+      "requirement": "interval-pipeline/public-example",
+      "stdin": "2 2 1 0 3 5 8 1 5 8 -5 1 0 2 7 7 9",
+      "stdout": "2 2 3 7 9 2 0 2 5 7"
+    },
+    {
+      "id": "public-2",
+      "kind": "feature",
+      "requirement": "interval-pipeline/public-example",
+      "stdin": "1 2 1 -4 5 2 -2 3 5 0 5 -2 0 3 8",
+      "stdout": "2 -4 -2 1 8 1 -2 3"
+    }
+  ]
+}

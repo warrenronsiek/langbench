@@ -1,0 +1,9 @@
+{
+  "task": "business-inventory-promises",
+  "language": "c",
+  "representation": "golfed",
+  "source": "solution.h",
+  "build": "gcc -std=c11 -O0 runner.c -o program",
+  "run": "./program",
+  "structure": "flattened-records-compressed-expressions"
+}

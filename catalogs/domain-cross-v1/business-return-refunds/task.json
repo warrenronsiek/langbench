@@ -1,0 +1,471 @@
+{
+  "id": "business-return-refunds",
+  "title": "Customer return credit notes",
+  "domain": "business",
+  "cases": [
+    {
+      "id": "regression-000",
+      "kind": "regression",
+      "requirement": "return-refunds-legacy-policy",
+      "stdin": "4 2 1 39616 7524 500 0 941",
+      "stdout": "1 9904 1881 495 0 11290"
+    },
+    {
+      "id": "regression-001",
+      "kind": "regression",
+      "requirement": "return-refunds-legacy-policy",
+      "stdin": "2 0 0 8044 1018 0 0 470",
+      "stdout": "0 0 0 0 0 0"
+    },
+    {
+      "id": "regression-002",
+      "kind": "regression",
+      "requirement": "return-refunds-legacy-policy",
+      "stdin": "3 2 5 6966 345 500 0 51",
+      "stdout": "1 2322 115 116 0 2321"
+    },
+    {
+      "id": "regression-003",
+      "kind": "regression",
+      "requirement": "return-refunds-legacy-policy",
+      "stdin": "11 6 12 14740 15719 500 0 2904",
+      "stdout": "5 6700 7145 335 0 13510"
+    },
+    {
+      "id": "regression-004",
+      "kind": "regression",
+      "requirement": "return-refunds-legacy-policy",
+      "stdin": "2 1 5 11402 3802 2500 0 829",
+      "stdout": "1 5701 1901 1425 0 6177"
+    },
+    {
+      "id": "regression-005",
+      "kind": "regression",
+      "requirement": "return-refunds-legacy-policy",
+      "stdin": "10 1 7 3040 9620 2500 0 673",
+      "stdout": "7 2128 6734 532 0 8330"
+    },
+    {
+      "id": "regression-006",
+      "kind": "regression",
+      "requirement": "return-refunds-legacy-policy",
+      "stdin": "10 8 4 83290 6690 500 0 2445",
+      "stdout": "2 16658 1338 832 0 17164"
+    },
+    {
+      "id": "regression-007",
+      "kind": "regression",
+      "requirement": "return-refunds-legacy-policy",
+      "stdin": "3 0 5 5385 3255 2500 0 1007",
+      "stdout": "3 5385 3255 1346 0 7294"
+    },
+    {
+      "id": "regression-008",
+      "kind": "regression",
+      "requirement": "return-refunds-legacy-policy",
+      "stdin": "9 8 6 24300 17397 0 0 1325",
+      "stdout": "1 2700 1933 0 0 4633"
+    },
+    {
+      "id": "regression-009",
+      "kind": "regression",
+      "requirement": "return-refunds-legacy-policy",
+      "stdin": "6 5 3 50856 132 0 0 2597",
+      "stdout": "1 8476 22 0 0 8498"
+    },
+    {
+      "id": "regression-010",
+      "kind": "regression",
+      "requirement": "return-refunds-legacy-policy",
+      "stdin": "4 0 7 32588 2460 0 0 903",
+      "stdout": "4 32588 2460 0 0 35048"
+    },
+    {
+      "id": "regression-011",
+      "kind": "regression",
+      "requirement": "return-refunds-legacy-policy",
+      "stdin": "5 0 1 48110 8020 1000 0 159",
+      "stdout": "1 9622 1604 962 0 10264"
+    },
+    {
+      "id": "regression-012",
+      "kind": "regression",
+      "requirement": "return-refunds-legacy-policy",
+      "stdin": "1 0 1 4228 1204 1000 0 491",
+      "stdout": "1 4228 1204 422 0 5010"
+    },
+    {
+      "id": "regression-013",
+      "kind": "regression",
+      "requirement": "return-refunds-legacy-policy",
+      "stdin": "12 0 9 43644 18576 0 0 173",
+      "stdout": "9 32733 13932 0 0 46665"
+    },
+    {
+      "id": "regression-014",
+      "kind": "regression",
+      "requirement": "return-refunds-legacy-policy",
+      "stdin": "6 5 9 1248 8586 2500 0 196",
+      "stdout": "1 208 1431 52 0 1587"
+    },
+    {
+      "id": "regression-015",
+      "kind": "regression",
+      "requirement": "return-refunds-legacy-policy",
+      "stdin": "1 0 0 6259 966 0 0 38",
+      "stdout": "0 0 0 0 0 0"
+    },
+    {
+      "id": "regression-016",
+      "kind": "regression",
+      "requirement": "return-refunds-legacy-policy",
+      "stdin": "6 0 3 2340 11496 0 0 2140",
+      "stdout": "3 1170 5748 0 0 6918"
+    },
+    {
+      "id": "regression-017",
+      "kind": "regression",
+      "requirement": "return-refunds-legacy-policy",
+      "stdin": "8 6 8 2312 4816 0 0 2156",
+      "stdout": "2 578 1204 0 0 1782"
+    },
+    {
+      "id": "regression-018",
+      "kind": "regression",
+      "requirement": "return-refunds-legacy-policy",
+      "stdin": "2 0 4 7584 1412 500 0 2159",
+      "stdout": "2 7584 1412 379 0 8617"
+    },
+    {
+      "id": "regression-019",
+      "kind": "regression",
+      "requirement": "return-refunds-legacy-policy",
+      "stdin": "7 5 3 53956 7798 2500 0 1620",
+      "stdout": "2 15416 2228 3854 0 13790"
+    },
+    {
+      "id": "feature-000",
+      "kind": "feature",
+      "requirement": "return-refunds-business-change",
+      "stdin": "4 2 4 70434 7682 2500 1 1856",
+      "stdout": "2 35217 3841 0 1856 40914"
+    },
+    {
+      "id": "feature-001",
+      "kind": "feature",
+      "requirement": "return-refunds-business-change",
+      "stdin": "12 11 2 93714 3512 1000 0 1970",
+      "stdout": "1 7810 293 781 0 7322"
+    },
+    {
+      "id": "feature-002",
+      "kind": "feature",
+      "requirement": "return-refunds-business-change",
+      "stdin": "10 0 0 66720 2113 1000 0 1979",
+      "stdout": "0 0 0 0 0 0"
+    },
+    {
+      "id": "feature-003",
+      "kind": "feature",
+      "requirement": "return-refunds-business-change",
+      "stdin": "8 5 1 51444 15270 500 1 788",
+      "stdout": "1 6431 1909 0 0 8340"
+    },
+    {
+      "id": "feature-004",
+      "kind": "feature",
+      "requirement": "return-refunds-business-change",
+      "stdin": "6 4 0 90075 11662 2500 1 166",
+      "stdout": "0 0 0 0 0 0"
+    },
+    {
+      "id": "feature-005",
+      "kind": "feature",
+      "requirement": "return-refunds-business-change",
+      "stdin": "8 1 1 32101 13865 0 1 2741",
+      "stdout": "1 4013 1733 0 0 5746"
+    },
+    {
+      "id": "feature-006",
+      "kind": "feature",
+      "requirement": "return-refunds-business-change",
+      "stdin": "12 3 2 93787 8884 2500 0 279",
+      "stdout": "2 15631 1480 3907 0 13204"
+    },
+    {
+      "id": "feature-007",
+      "kind": "feature",
+      "requirement": "return-refunds-business-change",
+      "stdin": "12 7 11 59579 19113 2500 1 378",
+      "stdout": "5 24825 7964 0 378 33167"
+    },
+    {
+      "id": "feature-008",
+      "kind": "feature",
+      "requirement": "return-refunds-business-change",
+      "stdin": "7 1 3 22222 5308 500 1 2015",
+      "stdout": "3 9524 2275 0 0 11799"
+    },
+    {
+      "id": "feature-009",
+      "kind": "feature",
+      "requirement": "return-refunds-business-change",
+      "stdin": "8 0 10 13640 2643 1000 0 2447",
+      "stdout": "8 13640 2643 1364 0 14919"
+    },
+    {
+      "id": "feature-010",
+      "kind": "feature",
+      "requirement": "return-refunds-business-change",
+      "stdin": "11 5 11 18712 11078 0 1 1878",
+      "stdout": "6 10207 6043 0 1878 18128"
+    },
+    {
+      "id": "feature-011",
+      "kind": "feature",
+      "requirement": "return-refunds-business-change",
+      "stdin": "3 2 2 48251 15084 2500 0 782",
+      "stdout": "1 16084 5028 4021 0 17091"
+    },
+    {
+      "id": "feature-012",
+      "kind": "feature",
+      "requirement": "return-refunds-business-change",
+      "stdin": "10 8 1 2407 7049 0 1 3",
+      "stdout": "1 241 705 0 0 946"
+    },
+    {
+      "id": "feature-013",
+      "kind": "feature",
+      "requirement": "return-refunds-business-change",
+      "stdin": "3 0 3 13037 4898 1000 0 404",
+      "stdout": "3 13037 4898 1303 0 16632"
+    },
+    {
+      "id": "feature-014",
+      "kind": "feature",
+      "requirement": "return-refunds-business-change",
+      "stdin": "12 5 0 80209 15840 1000 1 309",
+      "stdout": "0 0 0 0 0 0"
+    },
+    {
+      "id": "feature-015",
+      "kind": "feature",
+      "requirement": "return-refunds-business-change",
+      "stdin": "9 0 12 95434 14944 2500 1 136",
+      "stdout": "9 95434 14944 0 136 110514"
+    },
+    {
+      "id": "feature-016",
+      "kind": "feature",
+      "requirement": "return-refunds-business-change",
+      "stdin": "4 0 0 91639 14942 2500 0 928",
+      "stdout": "0 0 0 0 0 0"
+    },
+    {
+      "id": "feature-017",
+      "kind": "feature",
+      "requirement": "return-refunds-business-change",
+      "stdin": "6 0 4 56109 19330 1000 0 1747",
+      "stdout": "4 37406 12886 3740 0 46552"
+    },
+    {
+      "id": "feature-018",
+      "kind": "feature",
+      "requirement": "return-refunds-business-change",
+      "stdin": "3 2 3 13424 3315 1000 1 336",
+      "stdout": "1 4475 1105 0 336 5916"
+    },
+    {
+      "id": "feature-019",
+      "kind": "feature",
+      "requirement": "return-refunds-business-change",
+      "stdin": "7 1 2 36589 11966 1000 0 2722",
+      "stdout": "2 10454 3419 1045 0 12828"
+    },
+    {
+      "id": "feature-020",
+      "kind": "feature",
+      "requirement": "return-refunds-business-change",
+      "stdin": "10 6 6 20603 2690 500 1 960",
+      "stdout": "4 8242 1076 0 960 10278"
+    },
+    {
+      "id": "feature-021",
+      "kind": "feature",
+      "requirement": "return-refunds-business-change",
+      "stdin": "10 7 3 63700 3206 500 0 2360",
+      "stdout": "3 19110 962 955 0 19117"
+    },
+    {
+      "id": "feature-022",
+      "kind": "feature",
+      "requirement": "return-refunds-business-change",
+      "stdin": "7 0 2 21740 9867 1000 1 1326",
+      "stdout": "2 6211 2819 0 0 9030"
+    },
+    {
+      "id": "feature-023",
+      "kind": "feature",
+      "requirement": "return-refunds-business-change",
+      "stdin": "8 4 10 32179 8526 500 1 1862",
+      "stdout": "4 16090 4263 0 1862 22215"
+    },
+    {
+      "id": "feature-024",
+      "kind": "feature",
+      "requirement": "return-refunds-business-change",
+      "stdin": "11 0 1 32653 18028 2500 0 1868",
+      "stdout": "1 2968 1638 742 0 3864"
+    },
+    {
+      "id": "feature-025",
+      "kind": "feature",
+      "requirement": "return-refunds-business-change",
+      "stdin": "9 5 10 62804 14073 500 1 1963",
+      "stdout": "4 27913 6255 0 1963 36131"
+    },
+    {
+      "id": "feature-026",
+      "kind": "feature",
+      "requirement": "return-refunds-business-change",
+      "stdin": "10 0 10 34985 5261 1000 0 2891",
+      "stdout": "10 34985 5261 3498 0 36748"
+    },
+    {
+      "id": "feature-027",
+      "kind": "feature",
+      "requirement": "return-refunds-business-change",
+      "stdin": "8 3 0 27356 4642 0 1 469",
+      "stdout": "0 0 0 0 0 0"
+    },
+    {
+      "id": "feature-028",
+      "kind": "feature",
+      "requirement": "return-refunds-business-change",
+      "stdin": "11 0 11 68219 1025 2500 1 428",
+      "stdout": "11 68219 1025 0 428 69672"
+    },
+    {
+      "id": "feature-029",
+      "kind": "feature",
+      "requirement": "return-refunds-business-change",
+      "stdin": "7 4 7 95008 5172 500 1 2247",
+      "stdout": "3 40718 2217 0 2247 45182"
+    },
+    {
+      "id": "feature-030",
+      "kind": "feature",
+      "requirement": "return-refunds-business-change",
+      "stdin": "5 4 3 28197 2636 500 1 997",
+      "stdout": "1 5640 528 0 997 7165"
+    },
+    {
+      "id": "feature-031",
+      "kind": "feature",
+      "requirement": "return-refunds-business-change",
+      "stdin": "12 10 15 3332 1503 500 0 1677",
+      "stdout": "2 556 251 27 0 780"
+    },
+    {
+      "id": "feature-032",
+      "kind": "feature",
+      "requirement": "return-refunds-business-change",
+      "stdin": "5 1 2 73165 18364 2500 1 114",
+      "stdout": "2 29266 7346 0 0 36612"
+    },
+    {
+      "id": "feature-033",
+      "kind": "feature",
+      "requirement": "return-refunds-business-change",
+      "stdin": "9 8 11 5253 19787 500 0 1750",
+      "stdout": "1 584 2199 29 0 2754"
+    },
+    {
+      "id": "feature-034",
+      "kind": "feature",
+      "requirement": "return-refunds-business-change",
+      "stdin": "11 2 4 31566 1617 2500 0 1443",
+      "stdout": "4 11478 588 2869 0 9197"
+    },
+    {
+      "id": "feature-035",
+      "kind": "feature",
+      "requirement": "return-refunds-business-change",
+      "stdin": "6 5 0 41342 9833 1000 0 129",
+      "stdout": "0 0 0 0 0 0"
+    },
+    {
+      "id": "feature-036",
+      "kind": "feature",
+      "requirement": "return-refunds-business-change",
+      "stdin": "4 3 7 67549 10050 1000 0 1206",
+      "stdout": "1 16888 2513 1688 0 17713"
+    },
+    {
+      "id": "feature-037",
+      "kind": "feature",
+      "requirement": "return-refunds-business-change",
+      "stdin": "2 0 2 28554 13833 500 1 963",
+      "stdout": "2 28554 13833 0 963 43350"
+    },
+    {
+      "id": "feature-038",
+      "kind": "feature",
+      "requirement": "return-refunds-business-change",
+      "stdin": "2 0 3 41466 1043 1000 1 1503",
+      "stdout": "2 41466 1043 0 1503 44012"
+    },
+    {
+      "id": "feature-039",
+      "kind": "feature",
+      "requirement": "return-refunds-business-change",
+      "stdin": "4 2 3 99165 2628 500 0 2761",
+      "stdout": "2 49583 1314 2479 0 48418"
+    },
+    {
+      "id": "feature-040",
+      "kind": "feature",
+      "requirement": "return-refunds-business-change",
+      "stdin": "8 4 9 7811 15978 1000 1 2636",
+      "stdout": "4 3906 7989 0 2636 14531"
+    },
+    {
+      "id": "feature-041",
+      "kind": "feature",
+      "requirement": "return-refunds-business-change",
+      "stdin": "11 0 2 25828 947 500 0 2798",
+      "stdout": "2 4696 172 234 0 4634"
+    },
+    {
+      "id": "feature-042",
+      "kind": "feature",
+      "requirement": "return-refunds-business-change",
+      "stdin": "11 4 9 45471 15387 0 1 2218",
+      "stdout": "7 28937 9792 0 2218 40947"
+    },
+    {
+      "id": "feature-043",
+      "kind": "feature",
+      "requirement": "return-refunds-business-change",
+      "stdin": "9 5 5 14672 10851 500 0 356",
+      "stdout": "4 6521 4823 326 0 11018"
+    },
+    {
+      "id": "feature-044",
+      "kind": "feature",
+      "requirement": "return-refunds-business-change",
+      "stdin": "3 2 4 8424 4882 500 1 1594",
+      "stdout": "1 2808 1628 0 1594 6030"
+    }
+  ],
+  "examples": [
+    {
+      "id": "public-business-receipt",
+      "kind": "feature",
+      "requirement": "return-refunds-business-change",
+      "stdin": "3 2 1 100 11 1000 1 25",
+      "stdout": "1 34 4 0 25 63"
+    }
+  ]
+}

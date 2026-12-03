@@ -1,0 +1,205 @@
+{
+  "scope": "Unregistered pre-call299case construction revision; task/provenance/origins retained; oldnativeCrunner preserved in separate input-snapshot revision; allgold/source bytes unchanged.",
+  "files": [
+    {
+      "path": "reentrant-control/task.json",
+      "sha256": "b70f3cf5b894aaad7d3e9a0f5417f6f232d61539003d2b9ed44c004166317cfb",
+      "bytes": 178150
+    },
+    {
+      "path": "reentrant-control/contract.md",
+      "sha256": "c7240604922d7df21ce9a217bff9a073b4d30be3924e80501782d15895296bab",
+      "bytes": 1947
+    },
+    {
+      "path": "qa/case-origins.json",
+      "sha256": "1ce11ae1851e1e66752ae6dfbbd50a0324ada12efc96c58ee8a3c7836e5b717a",
+      "bytes": 76197
+    },
+    {
+      "path": "reentrant-control/variants/python/descriptive/variant.json",
+      "sha256": "bfa11604884ed166544e17ae6c040f9bb4345b3b5baaf0dfd51707fd64f62058",
+      "bytes": 157
+    },
+    {
+      "path": "reentrant-control/variants/python/descriptive/starter/solution.py",
+      "sha256": "833bc9adc61f21e6bfae6b7260d29bd72ab3d560e113f89cde612d2300a5729f",
+      "bytes": 56536
+    },
+    {
+      "path": "reentrant-control/variants/python/descriptive/reference/solution.py",
+      "sha256": "41a9b81c19f329677241103ab773e5a117db79f57e1f921beec3395bc120df0e",
+      "bytes": 135788
+    },
+    {
+      "path": "reentrant-control/variants/python/descriptive/starter/runner.py",
+      "sha256": "67a46b07aae9dba27bd1a56e997cef6bc1bd8cc83d4ac2350adbc16cf2b9cc73",
+      "bytes": 1592
+    },
+    {
+      "path": "reentrant-control/variants/python/descriptive/starter/API.md",
+      "sha256": "8334cf850dbdc7d363a2dd514737232f1e15b54beb323bdcb83b7c43f75d0d41",
+      "bytes": 6193
+    },
+    {
+      "path": "reentrant-control/variants/python/descriptive/starter/COMPILER_ABI.md",
+      "sha256": "4417389e20012e9303fc3704265b0955eae164ad2f442db708a1bcfa905b8a55",
+      "bytes": 10346
+    },
+    {
+      "path": "reentrant-control/variants/python/descriptive/starter/VM_API.md",
+      "sha256": "860f5cc6dd02faf7e020f7103f474aa9cf6dc150cad89be7d7042dc4bd07a7c4",
+      "bytes": 5432
+    },
+    {
+      "path": "reentrant-control/variants/python/descriptive/starter/CONTROL_API.md",
+      "sha256": "addb25af5a9c4fd4b5689b61c7dddf2c77c91bb2139d957a0d2e1c0a56930308",
+      "bytes": 14053
+    },
+    {
+      "path": "reentrant-control/variants/python/descriptive/starter/TOOLCHAIN.md",
+      "sha256": "a5c15fcc924dabb689d976f6ced786e82bf684ebd32102614b1572158b7d2788",
+      "bytes": 1916
+    },
+    {
+      "path": "reentrant-control/variants/javascript/descriptive/variant.json",
+      "sha256": "456a29b50aae3bddbb2dbe5c08edc5cfd6b395b41eb470fb6b4a0b5950de5720",
+      "bytes": 160
+    },
+    {
+      "path": "reentrant-control/variants/javascript/descriptive/starter/solution.mjs",
+      "sha256": "5adfeb3548fd9ec3310679a243932e5561d3e33cdae6d6ccfe3a0aed714753b0",
+      "bytes": 109968
+    },
+    {
+      "path": "reentrant-control/variants/javascript/descriptive/reference/solution.mjs",
+      "sha256": "10b7de545d28f7a061e069b9d2d532261f8553f864bc248177ce94444a761866",
+      "bytes": 208363
+    },
+    {
+      "path": "reentrant-control/variants/javascript/descriptive/starter/runner.mjs",
+      "sha256": "0c78deea068a397b53c503ce6ccc7f487f1c293cd0fdcf9a7d7e5914b1ad565e",
+      "bytes": 1789
+    },
+    {
+      "path": "reentrant-control/variants/javascript/descriptive/starter/API.md",
+      "sha256": "8334cf850dbdc7d363a2dd514737232f1e15b54beb323bdcb83b7c43f75d0d41",
+      "bytes": 6193
+    },
+    {
+      "path": "reentrant-control/variants/javascript/descriptive/starter/COMPILER_ABI.md",
+      "sha256": "4417389e20012e9303fc3704265b0955eae164ad2f442db708a1bcfa905b8a55",
+      "bytes": 10346
+    },
+    {
+      "path": "reentrant-control/variants/javascript/descriptive/starter/VM_API.md",
+      "sha256": "860f5cc6dd02faf7e020f7103f474aa9cf6dc150cad89be7d7042dc4bd07a7c4",
+      "bytes": 5432
+    },
+    {
+      "path": "reentrant-control/variants/javascript/descriptive/starter/CONTROL_API.md",
+      "sha256": "addb25af5a9c4fd4b5689b61c7dddf2c77c91bb2139d957a0d2e1c0a56930308",
+      "bytes": 14053
+    },
+    {
+      "path": "reentrant-control/variants/javascript/descriptive/starter/TOOLCHAIN.md",
+      "sha256": "a5c15fcc924dabb689d976f6ced786e82bf684ebd32102614b1572158b7d2788",
+      "bytes": 1916
+    },
+    {
+      "path": "reentrant-control/variants/rust/descriptive/variant.json",
+      "sha256": "a7295bd3ddb05612d0999d5605c2065175ae3bc543a937ea4a0aefaaf9c2941c",
+      "bytes": 188
+    },
+    {
+      "path": "reentrant-control/variants/rust/descriptive/starter/solution.rs",
+      "sha256": "bebaef60af1bb0e58d87f4ca4d61d504fa070493c89152e98eccf23716ff97ec",
+      "bytes": 117482
+    },
+    {
+      "path": "reentrant-control/variants/rust/descriptive/reference/solution.rs",
+      "sha256": "da8347f2c7ef50446d374582165b8d7dcab60aeda490bf6a20ae5c546553a7b0",
+      "bytes": 226565
+    },
+    {
+      "path": "reentrant-control/variants/rust/descriptive/starter/runner.rs",
+      "sha256": "a6f6353b5e3361514ba20dda7332809407813279dd576b8f9882cef071abe49d",
+      "bytes": 2514
+    },
+    {
+      "path": "reentrant-control/variants/rust/descriptive/starter/API.md",
+      "sha256": "8334cf850dbdc7d363a2dd514737232f1e15b54beb323bdcb83b7c43f75d0d41",
+      "bytes": 6193
+    },
+    {
+      "path": "reentrant-control/variants/rust/descriptive/starter/COMPILER_ABI.md",
+      "sha256": "4417389e20012e9303fc3704265b0955eae164ad2f442db708a1bcfa905b8a55",
+      "bytes": 10346
+    },
+    {
+      "path": "reentrant-control/variants/rust/descriptive/starter/VM_API.md",
+      "sha256": "860f5cc6dd02faf7e020f7103f474aa9cf6dc150cad89be7d7042dc4bd07a7c4",
+      "bytes": 5432
+    },
+    {
+      "path": "reentrant-control/variants/rust/descriptive/starter/CONTROL_API.md",
+      "sha256": "addb25af5a9c4fd4b5689b61c7dddf2c77c91bb2139d957a0d2e1c0a56930308",
+      "bytes": 14053
+    },
+    {
+      "path": "reentrant-control/variants/rust/descriptive/starter/TOOLCHAIN.md",
+      "sha256": "a5c15fcc924dabb689d976f6ced786e82bf684ebd32102614b1572158b7d2788",
+      "bytes": 1916
+    },
+    {
+      "path": "reentrant-control/variants/c/descriptive/variant.json",
+      "sha256": "dd18d1ac340cd6c508a75f66731835b426be2c0bb99f07cf0fa31acf58861cf8",
+      "bytes": 179
+    },
+    {
+      "path": "reentrant-control/variants/c/descriptive/starter/solution.h",
+      "sha256": "b0730f3a7c484fd543649cc9045680a12441bce86d317b841409181e3380b0b0",
+      "bytes": 111847
+    },
+    {
+      "path": "reentrant-control/variants/c/descriptive/reference/solution.h",
+      "sha256": "1a1ca6b0f44ff5249331e8ffca2bac856570e5ab38bd3c8963bdb63e770ebdfe",
+      "bytes": 217822
+    },
+    {
+      "path": "reentrant-control/variants/c/descriptive/starter/runner.c",
+      "sha256": "afbb0cc08c16214820bd4013b56625aac9d45bbb8238ca38e98cbe0decc91c9d",
+      "bytes": 3755
+    },
+    {
+      "path": "reentrant-control/variants/c/descriptive/starter/API.md",
+      "sha256": "8334cf850dbdc7d363a2dd514737232f1e15b54beb323bdcb83b7c43f75d0d41",
+      "bytes": 6193
+    },
+    {
+      "path": "reentrant-control/variants/c/descriptive/starter/COMPILER_ABI.md",
+      "sha256": "4417389e20012e9303fc3704265b0955eae164ad2f442db708a1bcfa905b8a55",
+      "bytes": 10346
+    },
+    {
+      "path": "reentrant-control/variants/c/descriptive/starter/VM_API.md",
+      "sha256": "860f5cc6dd02faf7e020f7103f474aa9cf6dc150cad89be7d7042dc4bd07a7c4",
+      "bytes": 5432
+    },
+    {
+      "path": "reentrant-control/variants/c/descriptive/starter/CONTROL_API.md",
+      "sha256": "addb25af5a9c4fd4b5689b61c7dddf2c77c91bb2139d957a0d2e1c0a56930308",
+      "bytes": 14053
+    },
+    {
+      "path": "reentrant-control/variants/c/descriptive/starter/TOOLCHAIN.md",
+      "sha256": "a5c15fcc924dabb689d976f6ced786e82bf684ebd32102614b1572158b7d2788",
+      "bytes": 1916
+    },
+    {
+      "path": "reentrant-control/provenance.json",
+      "sha256": "f0b91dff9c44faae71e0fb09fb73fbf1517593d7b7d5edd3c6958bc85539d543",
+      "bytes": 5923
+    }
+  ]
+}

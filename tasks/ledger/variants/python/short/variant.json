@@ -1,0 +1,8 @@
+{
+  "task": "ledger",
+  "language": "python",
+  "naming": "short",
+  "source": "solution.py",
+  "build": "",
+  "run": "python3 runner.py"
+}

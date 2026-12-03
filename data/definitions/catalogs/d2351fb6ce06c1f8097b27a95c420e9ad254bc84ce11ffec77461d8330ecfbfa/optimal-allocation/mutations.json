@@ -1,0 +1,8 @@
+[
+  {
+    "id": "prefer-more-expensive-equal-reward",
+    "language": "python",
+    "old": "reward == best_reward and cost < best_cost",
+    "new": "reward == best_reward and cost > best_cost"
+  }
+]

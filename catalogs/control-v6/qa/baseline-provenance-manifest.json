@@ -1,0 +1,6 @@
+{
+  "source": "catalogs/runtime-v6/baseline/provenance.json",
+  "target": "inputs/baseline-provenance.json",
+  "sha256": "8cae57385c300c8605f0098af1a30a0cffdb9e78d6907fbb86360c139e36ec02",
+  "bytes": 16361
+}

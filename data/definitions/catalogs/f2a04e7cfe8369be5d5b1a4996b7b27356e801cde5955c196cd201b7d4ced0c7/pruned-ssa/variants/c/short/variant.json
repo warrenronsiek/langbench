@@ -1,0 +1,8 @@
+{
+  "task": "pruned-ssa",
+  "language": "c",
+  "naming": "short",
+  "source": "solution.h",
+  "build": "gcc -std=c11 -O0 runner.c -o program",
+  "run": "./program"
+}

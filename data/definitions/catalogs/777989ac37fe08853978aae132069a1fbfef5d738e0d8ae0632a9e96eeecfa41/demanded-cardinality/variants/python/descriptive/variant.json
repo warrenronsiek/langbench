@@ -1,0 +1,8 @@
+{
+  "task": "demanded-cardinality",
+  "language": "python",
+  "naming": "descriptive",
+  "source": "solution.py",
+  "build": "python3 -m py_compile solution.py relational.py values.py runner.py",
+  "run": "python3 runner.py"
+}

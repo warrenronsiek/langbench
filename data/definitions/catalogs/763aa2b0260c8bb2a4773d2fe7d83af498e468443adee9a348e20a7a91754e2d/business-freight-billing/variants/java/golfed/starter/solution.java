@@ -1,0 +1,2 @@
+import java.util.Arrays;import static java.lang.Math.*;
+class Solution{static String solve(String s){long[]x=Arrays.stream(s.strip().split("\\s+")).mapToLong(Long::parseLong).toArray();long k=0,a=0,d=0;for(int i=6;i<x.length;i+=4){a+=x[i];d+=(x[i+1]*x[i+2]*x[i+3]+4)/5;}k=(max(a,d)+999)/1000;long b=max(x[2],k*x[1]),f=(2*b*x[3]+10000)/20000,t=b+f+x[4];return k+" "+b+" "+f+" "+t+" "+max(0,t-x[5])+" "+max(0,x[5]-t);}}

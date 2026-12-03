@@ -1,0 +1,47 @@
+{
+  "id": "internal-CR-mode4",
+  "image": "sha256:e9e1bf7231cb9a6d7f38b1b5b34841ab3affb05abfad1c262675ec02f533b754",
+  "stdin": "4 16 2\r1 2 0 1 -1 -1 0 0 3 0 0 3 0 30 0 0\n",
+  "expected": "IR 2 1 2 0 1 -1 -1 0 0 3 0 0 3 0 30 0 RUN OK U F 1 T 0 H 0 K 0 W 0 A 0\n",
+  "reason": "ASCII CR is internal IR whitespace; source/input framing remains ordinary spaces.",
+  "rows": [
+    {
+      "language": "python",
+      "runner_sha256": "67a46b07aae9dba27bd1a56e997cef6bc1bd8cc83d4ac2350adbc16cf2b9cc73",
+      "source_sha256": "41a9b81c19f329677241103ab773e5a117db79f57e1f921beec3395bc120df0e",
+      "build": {
+        "status": "exited",
+        "exit_code": 0,
+        "stdout": "",
+        "stderr": "",
+        "seconds": 0.12261041603051126
+      },
+      "execution": {
+        "status": "exited",
+        "exit_code": 0,
+        "stdout": "IR 2 1 2 0 1 -1 -1 0 0 3 0 0 3 0 30 0 RUN OK U F 1 T 0 H 0 K 0 W 0 A 0\n",
+        "stderr": "",
+        "seconds": 0.17057958291843534
+      }
+    },
+    {
+      "language": "c",
+      "runner_sha256": "afbb0cc08c16214820bd4013b56625aac9d45bbb8238ca38e98cbe0decc91c9d",
+      "source_sha256": "1a1ca6b0f44ff5249331e8ffca2bac856570e5ab38bd3c8963bdb63e770ebdfe",
+      "build": {
+        "status": "exited",
+        "exit_code": 0,
+        "stdout": "",
+        "stderr": "",
+        "seconds": 0.25610237498767674
+      },
+      "execution": {
+        "status": "exited",
+        "exit_code": 139,
+        "stdout": "",
+        "stderr": "Segmentation fault\n",
+        "seconds": 0.12737374985590577
+      }
+    }
+  ]
+}

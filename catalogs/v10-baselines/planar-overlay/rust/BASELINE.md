@@ -1,0 +1,1 @@
+This is the complete working legacy module, including the previously requested V8 features. Its source and fixed callers are copied byte-for-byte from the independently validated V9 reference environment. Preserve all behavior documented by the old contracts and APIs. The next feature has a separate specification.

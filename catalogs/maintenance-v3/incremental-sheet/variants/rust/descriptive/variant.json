@@ -1,0 +1,8 @@
+{
+  "task": "incremental-sheet",
+  "language": "rust",
+  "naming": "descriptive",
+  "source": "solution.rs",
+  "build": "rustc --edition=2021 runner.rs -o program",
+  "run": "./program"
+}

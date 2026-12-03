@@ -1,0 +1,14 @@
+name: check
+on: [push, pull_request]
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v6
+        with:
+          version: "0.10.12"
+          python-version: "3.12"
+      - run: docker build -t langbench-runtime:pilot containers/
+      - run: docker build -f containers/Dockerfile.java -t langbench-runtime:java-v1 containers/
+      - run: ./scripts/check.sh integration

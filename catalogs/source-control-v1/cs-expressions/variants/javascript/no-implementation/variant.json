@@ -1,0 +1,9 @@
+{
+  "task": "cs-expressions",
+  "language": "javascript",
+  "representation": "no-implementation",
+  "source": "solution.mjs",
+  "build": "node --check solution.mjs && node --check runner.mjs",
+  "run": "node runner.mjs",
+  "structure": "minimal-entrypoint"
+}

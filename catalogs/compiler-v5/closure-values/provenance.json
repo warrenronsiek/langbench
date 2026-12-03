@@ -1,0 +1,19 @@
+{
+  "origin": "Fresh compiler feature specified only after the independently blind-authored legacy core was frozen in Nexus.",
+  "legacy_artifact": "langbench-compiler-v5-legacy-1ca432bafa505697f2ffc704",
+  "legacy_receipt_sha256": "7398df0f0ff422e5af6d13d98d50eab937f096e9605616df5719472427dcec68",
+  "related_levels": "closure-values and closure-cells share the same language, baseline, compiler and VM; they are two related feature levels, not independent problem families.",
+  "seed": 20261114,
+  "hidden_count": 64,
+  "regression_count": 24,
+  "feature_count": 40,
+  "public_count": 3,
+  "expected_stream_bytes": 11579,
+  "oracle_independence": "Recursive lexical dictionaries and declarative free-binder sets plus recursive canonical emitter versus flat native ancestor walks, propagated capture flags and explicit code-emission frames. VM execution is independently checked against the blind legacy object/store oracle.",
+  "starter_authenticity": "Every starter begins with exact bytes of the frozen language-specific legacy module and appends only the unsupported compile_program endpoint. No capture classifier, binder resolver, copier, boxing analysis, compiler phase, or future algorithm helper is added to the editable starter.",
+  "naming_limit": "Both lexical labels preserve the exact frozen baseline and unsupported endpoint, so their public starter stimuli are identical. No naming-effect inference is supported by these duplicate labels; calibration selects descriptive only.",
+  "domain": "Mode1 excludes lexical binding assignment(opcode7) and recursive groups(opcode8). ALL other legacy constructs, including mutable reference contents, remain valid. Mode0 accepts the entire legacy domain without this restriction.",
+  "input_bound": "At most243 integer tokens including outer mode, N<=48,F<=300, constants[-1000,1000],names0..7. Public IR scanner max16384bytes/8192tokens; canonical bound is separately retained in COMPILER_ABI.md.",
+  "native_storage": "48 source nodes,144 possible binderIDs,49functions,49*144capture/local flags,1024instruction cells and64emission frames; every actual tree node is compiled once across lifted functions.",
+  "limitations": "Synthetic bounded excerpts with common native emission and shared authoring. Complete IR is an additional exact artifact obligation; strict IR and actual VM-behavior correctness are separate metrics. Known faults do not prove general correctness."
+}

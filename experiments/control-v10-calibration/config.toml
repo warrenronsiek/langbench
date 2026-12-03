@@ -1,0 +1,35 @@
+# Prospective V10 new feature integration; no primary calls before the complete freeze.
+name = "control-v10-calibration"
+interaction = "agentic-shell"
+repetitions = 3
+parallelism = 4
+seed = 20261104
+variants = [
+  "planar-overlay/c/descriptive",
+  "planar-overlay/javascript/descriptive",
+  "planar-overlay/python/descriptive",
+  "planar-overlay/rust/descriptive",
+  "trace-deoptimization/c/descriptive",
+  "trace-deoptimization/javascript/descriptive",
+  "trace-deoptimization/python/descriptive",
+  "trace-deoptimization/rust/descriptive",
+  "uniform-controller/c/descriptive",
+  "uniform-controller/javascript/descriptive",
+  "uniform-controller/python/descriptive",
+  "uniform-controller/rust/descriptive",
+]
+
+[models.terra]
+provider = "codex"
+model = "gpt-6.1-terra"
+reasoning_effort = "medium"
+codex = {version = "codex-cli 0.162.1", sha256 = "74c6a6d263f40d65f99c27a815275f5b4ed0bcc2baecc396b4cf3255498bdfc0"}
+
+[budget]
+max_turns = 60
+max_output_tokens = "provider-default"
+max_reported_tokens = 720000
+max_seconds = 1200
+tool_seconds = 90
+runtime_output_bytes = 1048576
+program_seconds = 30

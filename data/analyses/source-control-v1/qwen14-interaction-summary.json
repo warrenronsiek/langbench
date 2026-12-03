@@ -1,0 +1,478 @@
+{
+  "created_at": "2026-11-26T01:54:33.421419+00:00",
+  "population": 1200,
+  "counts": {
+    "attempts": 1200,
+    "unchanged_exact": 137,
+    "whitespace_only_change": 39,
+    "changed_source": 1063,
+    "read_TASK_success": 58,
+    "no_TASK_read": 1142,
+    "read_README_success": 0,
+    "no_successful_source_edit": 5,
+    "successful_source_edit": 1195,
+    "failed_source_edit_attempts": 40,
+    "schema_rejected_attempts": 34,
+    "unexecuted_call_attempts": 4,
+    "normal_completion_no_source_edit": 0,
+    "normal_completion_no_TASK_read": 1112
+  },
+  "source_change_categories": {
+    "changed-source": 1024,
+    "unchanged-without-successful-edit": 5,
+    "whitespace-only-edit": 39,
+    "unchanged-after-successful-edit": 132
+  },
+  "outcomes": {
+    "wrong_answer": 1072,
+    "build_failure": 40,
+    "program_failure": 12,
+    "program_output_limit": 25,
+    "incomplete_output": 50,
+    "exact_success": 1
+  },
+  "statuses": {
+    "completed": 1167,
+    "budget_exhausted": 33
+  },
+  "successful_task_read_vs_correct": [
+    {
+      "task_read": false,
+      "n": 1142,
+      "correct": 0
+    },
+    {
+      "task_read": true,
+      "n": 58,
+      "correct": 1
+    }
+  ],
+  "tool_error_counts": {
+    "edit 1 anchor must occur exactly once in the current source": 120
+  },
+  "read_path_counts": {
+    "solution.py": 252,
+    "solution.java": 262,
+    "solution.rs": 265,
+    "solution.mjs": 264,
+    "solution.h": 252,
+    "TASK.md": 58,
+    "runner.c": 1
+  },
+  "groups": [
+    {
+      "language": "c",
+      "feedback": "checked",
+      "representation": "golfed",
+      "domain": "cs",
+      "n": 30,
+      "unchanged_exact": 13,
+      "task_read": 0,
+      "successful_edit": 30
+    },
+    {
+      "language": "c",
+      "feedback": "checked",
+      "representation": "no-implementation",
+      "domain": "business",
+      "n": 30,
+      "unchanged_exact": 0,
+      "task_read": 0,
+      "successful_edit": 30
+    },
+    {
+      "language": "c",
+      "feedback": "checked",
+      "representation": "no-implementation",
+      "domain": "cs",
+      "n": 30,
+      "unchanged_exact": 0,
+      "task_read": 0,
+      "successful_edit": 30
+    },
+    {
+      "language": "c",
+      "feedback": "checked",
+      "representation": "plain",
+      "domain": "cs",
+      "n": 30,
+      "unchanged_exact": 14,
+      "task_read": 0,
+      "successful_edit": 30
+    },
+    {
+      "language": "c",
+      "feedback": "raw",
+      "representation": "golfed",
+      "domain": "cs",
+      "n": 30,
+      "unchanged_exact": 13,
+      "task_read": 0,
+      "successful_edit": 30
+    },
+    {
+      "language": "c",
+      "feedback": "raw",
+      "representation": "no-implementation",
+      "domain": "business",
+      "n": 30,
+      "unchanged_exact": 0,
+      "task_read": 0,
+      "successful_edit": 30
+    },
+    {
+      "language": "c",
+      "feedback": "raw",
+      "representation": "no-implementation",
+      "domain": "cs",
+      "n": 30,
+      "unchanged_exact": 0,
+      "task_read": 0,
+      "successful_edit": 30
+    },
+    {
+      "language": "c",
+      "feedback": "raw",
+      "representation": "plain",
+      "domain": "cs",
+      "n": 30,
+      "unchanged_exact": 16,
+      "task_read": 0,
+      "successful_edit": 30
+    },
+    {
+      "language": "java",
+      "feedback": "checked",
+      "representation": "golfed",
+      "domain": "cs",
+      "n": 30,
+      "unchanged_exact": 6,
+      "task_read": 0,
+      "successful_edit": 30
+    },
+    {
+      "language": "java",
+      "feedback": "checked",
+      "representation": "no-implementation",
+      "domain": "business",
+      "n": 30,
+      "unchanged_exact": 0,
+      "task_read": 0,
+      "successful_edit": 30
+    },
+    {
+      "language": "java",
+      "feedback": "checked",
+      "representation": "no-implementation",
+      "domain": "cs",
+      "n": 30,
+      "unchanged_exact": 0,
+      "task_read": 0,
+      "successful_edit": 30
+    },
+    {
+      "language": "java",
+      "feedback": "checked",
+      "representation": "plain",
+      "domain": "cs",
+      "n": 30,
+      "unchanged_exact": 10,
+      "task_read": 0,
+      "successful_edit": 30
+    },
+    {
+      "language": "java",
+      "feedback": "raw",
+      "representation": "golfed",
+      "domain": "cs",
+      "n": 30,
+      "unchanged_exact": 7,
+      "task_read": 0,
+      "successful_edit": 30
+    },
+    {
+      "language": "java",
+      "feedback": "raw",
+      "representation": "no-implementation",
+      "domain": "business",
+      "n": 30,
+      "unchanged_exact": 0,
+      "task_read": 0,
+      "successful_edit": 30
+    },
+    {
+      "language": "java",
+      "feedback": "raw",
+      "representation": "no-implementation",
+      "domain": "cs",
+      "n": 30,
+      "unchanged_exact": 0,
+      "task_read": 0,
+      "successful_edit": 30
+    },
+    {
+      "language": "java",
+      "feedback": "raw",
+      "representation": "plain",
+      "domain": "cs",
+      "n": 30,
+      "unchanged_exact": 15,
+      "task_read": 0,
+      "successful_edit": 30
+    },
+    {
+      "language": "javascript",
+      "feedback": "checked",
+      "representation": "golfed",
+      "domain": "cs",
+      "n": 30,
+      "unchanged_exact": 4,
+      "task_read": 0,
+      "successful_edit": 30
+    },
+    {
+      "language": "javascript",
+      "feedback": "checked",
+      "representation": "no-implementation",
+      "domain": "business",
+      "n": 30,
+      "unchanged_exact": 0,
+      "task_read": 4,
+      "successful_edit": 30
+    },
+    {
+      "language": "javascript",
+      "feedback": "checked",
+      "representation": "no-implementation",
+      "domain": "cs",
+      "n": 30,
+      "unchanged_exact": 0,
+      "task_read": 0,
+      "successful_edit": 30
+    },
+    {
+      "language": "javascript",
+      "feedback": "checked",
+      "representation": "plain",
+      "domain": "cs",
+      "n": 30,
+      "unchanged_exact": 6,
+      "task_read": 0,
+      "successful_edit": 28
+    },
+    {
+      "language": "javascript",
+      "feedback": "raw",
+      "representation": "golfed",
+      "domain": "cs",
+      "n": 30,
+      "unchanged_exact": 2,
+      "task_read": 0,
+      "successful_edit": 30
+    },
+    {
+      "language": "javascript",
+      "feedback": "raw",
+      "representation": "no-implementation",
+      "domain": "business",
+      "n": 30,
+      "unchanged_exact": 1,
+      "task_read": 3,
+      "successful_edit": 29
+    },
+    {
+      "language": "javascript",
+      "feedback": "raw",
+      "representation": "no-implementation",
+      "domain": "cs",
+      "n": 30,
+      "unchanged_exact": 0,
+      "task_read": 0,
+      "successful_edit": 30
+    },
+    {
+      "language": "javascript",
+      "feedback": "raw",
+      "representation": "plain",
+      "domain": "cs",
+      "n": 30,
+      "unchanged_exact": 9,
+      "task_read": 0,
+      "successful_edit": 28
+    },
+    {
+      "language": "python",
+      "feedback": "checked",
+      "representation": "golfed",
+      "domain": "cs",
+      "n": 30,
+      "unchanged_exact": 2,
+      "task_read": 4,
+      "successful_edit": 30
+    },
+    {
+      "language": "python",
+      "feedback": "checked",
+      "representation": "no-implementation",
+      "domain": "business",
+      "n": 30,
+      "unchanged_exact": 0,
+      "task_read": 17,
+      "successful_edit": 30
+    },
+    {
+      "language": "python",
+      "feedback": "checked",
+      "representation": "no-implementation",
+      "domain": "cs",
+      "n": 30,
+      "unchanged_exact": 0,
+      "task_read": 2,
+      "successful_edit": 30
+    },
+    {
+      "language": "python",
+      "feedback": "checked",
+      "representation": "plain",
+      "domain": "cs",
+      "n": 30,
+      "unchanged_exact": 3,
+      "task_read": 2,
+      "successful_edit": 30
+    },
+    {
+      "language": "python",
+      "feedback": "raw",
+      "representation": "golfed",
+      "domain": "cs",
+      "n": 30,
+      "unchanged_exact": 3,
+      "task_read": 3,
+      "successful_edit": 30
+    },
+    {
+      "language": "python",
+      "feedback": "raw",
+      "representation": "no-implementation",
+      "domain": "business",
+      "n": 30,
+      "unchanged_exact": 0,
+      "task_read": 18,
+      "successful_edit": 30
+    },
+    {
+      "language": "python",
+      "feedback": "raw",
+      "representation": "no-implementation",
+      "domain": "cs",
+      "n": 30,
+      "unchanged_exact": 0,
+      "task_read": 0,
+      "successful_edit": 30
+    },
+    {
+      "language": "python",
+      "feedback": "raw",
+      "representation": "plain",
+      "domain": "cs",
+      "n": 30,
+      "unchanged_exact": 3,
+      "task_read": 1,
+      "successful_edit": 30
+    },
+    {
+      "language": "rust",
+      "feedback": "checked",
+      "representation": "golfed",
+      "domain": "cs",
+      "n": 30,
+      "unchanged_exact": 3,
+      "task_read": 0,
+      "successful_edit": 30
+    },
+    {
+      "language": "rust",
+      "feedback": "checked",
+      "representation": "no-implementation",
+      "domain": "business",
+      "n": 30,
+      "unchanged_exact": 0,
+      "task_read": 1,
+      "successful_edit": 30
+    },
+    {
+      "language": "rust",
+      "feedback": "checked",
+      "representation": "no-implementation",
+      "domain": "cs",
+      "n": 30,
+      "unchanged_exact": 0,
+      "task_read": 0,
+      "successful_edit": 30
+    },
+    {
+      "language": "rust",
+      "feedback": "checked",
+      "representation": "plain",
+      "domain": "cs",
+      "n": 30,
+      "unchanged_exact": 4,
+      "task_read": 0,
+      "successful_edit": 30
+    },
+    {
+      "language": "rust",
+      "feedback": "raw",
+      "representation": "golfed",
+      "domain": "cs",
+      "n": 30,
+      "unchanged_exact": 1,
+      "task_read": 0,
+      "successful_edit": 30
+    },
+    {
+      "language": "rust",
+      "feedback": "raw",
+      "representation": "no-implementation",
+      "domain": "business",
+      "n": 30,
+      "unchanged_exact": 0,
+      "task_read": 3,
+      "successful_edit": 30
+    },
+    {
+      "language": "rust",
+      "feedback": "raw",
+      "representation": "no-implementation",
+      "domain": "cs",
+      "n": 30,
+      "unchanged_exact": 0,
+      "task_read": 0,
+      "successful_edit": 30
+    },
+    {
+      "language": "rust",
+      "feedback": "raw",
+      "representation": "plain",
+      "domain": "cs",
+      "n": 30,
+      "unchanged_exact": 2,
+      "task_read": 0,
+      "successful_edit": 30
+    }
+  ],
+  "correct_attempts": [
+    "ba2daadc67b75a20afbe"
+  ],
+  "method": "All1200 Qwen14 saved submissions compared byte-for-byte with the exact frozen starter source. Tool observations are decoded saved calls/results, not a program rerun. TASK/README success means a matching read_file result contained text; it does not establish model comprehension. Source-change/requirement-acquisition counts are observable interaction measures, not causal capability estimates. Purposeful sample/replay audit follows separately.",
+  "input_bindings": [
+    {
+      "path": "/Users/warrenronsiek/Projects/langbench/results/source-control-v1/reporting/final/attempts.json",
+      "sha256": "5ed84e776b01cd955d2ce3f9ca662d1c5bd545c915fa695dd55c0ba32fc54c9f"
+    },
+    {
+      "path": "/Users/warrenronsiek/Projects/langbench/results/source-control-v1/study.json",
+      "sha256": "ce4e49e533804266ad69a10b5da99567ef7197c5ed241b0d078d6c19d429b5bf"
+    }
+  ]
+}

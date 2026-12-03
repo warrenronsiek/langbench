@@ -1,0 +1,54 @@
+{
+  "handwritten": {
+    "image": "sha256:68a14ed255183884a34c196c2816d2444b21da66117798d72dd9947726479626",
+    "cases": 68,
+    "languages": {
+      "python": {
+        "checks": 68,
+        "maximum_batch_seconds": 0.2047239171806723,
+        "status": "passed"
+      },
+      "javascript": {
+        "checks": 68,
+        "maximum_batch_seconds": 0.36327770887874067,
+        "status": "passed"
+      },
+      "rust": {
+        "checks": 68,
+        "maximum_batch_seconds": 0.15244520897977054,
+        "status": "passed"
+      },
+      "c": {
+        "checks": 68,
+        "maximum_batch_seconds": 0.1665004170499742,
+        "status": "passed"
+      }
+    }
+  },
+  "differential": {
+    "image": "sha256:68a14ed255183884a34c196c2816d2444b21da66117798d72dd9947726479626",
+    "cases": 557,
+    "languages": {
+      "python": {
+        "checks": 557,
+        "maximum_batch_seconds": 0.1502762921154499,
+        "status": "passed"
+      },
+      "javascript": {
+        "checks": 557,
+        "maximum_batch_seconds": 0.33843933301977813,
+        "status": "passed"
+      },
+      "rust": {
+        "checks": 557,
+        "maximum_batch_seconds": 0.20990191702730954,
+        "status": "passed"
+      },
+      "c": {
+        "checks": 557,
+        "maximum_batch_seconds": 0.1866474999114871,
+        "status": "passed"
+      }
+    }
+  }
+}

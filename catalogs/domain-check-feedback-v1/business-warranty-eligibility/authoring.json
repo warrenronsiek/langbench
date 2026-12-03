@@ -1,0 +1,28 @@
+{
+  "origin": "model-generated synthetic business maintenance excerpt",
+  "generator": "author_business_b.py",
+  "shared_renderer": "author_business_a.py:account_source; pure native source emission, not oracle execution",
+  "seed": 2026110802,
+  "oracle": "independent rational-cent and account eligibility calculations; generated native programs never execute on host",
+  "hand_checked_example": {
+    "input": [
+      100,
+      200,
+      500,
+      365,
+      30,
+      10000,
+      20000,
+      30000,
+      20000,
+      5000,
+      1,
+      100000,
+      10000
+    ],
+    "expected": "0 0 5000 0"
+  },
+  "baseline_fault": "Dealer transfers appear to restart the customer's warranty. Preserve the original delivery-based calendar and mileage coverage through an allowed transfer, including purchased extensions. Keep ownership eligibility, deductible handling and non-transferred claims unchanged.",
+  "representation": "domain records/helpers versus flattened and compressed expressions; not lexical renaming alone",
+  "held_out_claim": false
+}

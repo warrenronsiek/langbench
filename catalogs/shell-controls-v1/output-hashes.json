@@ -1,0 +1,166 @@
+{
+  "catalogs/shell-controls-v1/large-baseline/contract.md": {
+    "sha256": "d309d1db9cedf1223cd2877b49073b33556885b0ebc8fe76d31a85646345d465",
+    "bytes": 1076
+  },
+  "catalogs/shell-controls-v1/large-baseline/task.json": {
+    "sha256": "a6a292ff77955c3b6f3f59304890e1c355fbdb9543a79c0aaae3d0571140b673",
+    "bytes": 179289
+  },
+  "catalogs/shell-controls-v1/large-baseline/variants/c/descriptive/reference/solution.h": {
+    "sha256": "e48cdead10679402fde803c990acea26abb250d96ef9d86e212ab2329b60f08a",
+    "bytes": 217900
+  },
+  "catalogs/shell-controls-v1/large-baseline/variants/c/descriptive/starter/API.md": {
+    "sha256": "8334cf850dbdc7d363a2dd514737232f1e15b54beb323bdcb83b7c43f75d0d41",
+    "bytes": 6193
+  },
+  "catalogs/shell-controls-v1/large-baseline/variants/c/descriptive/starter/COMPILER_ABI.md": {
+    "sha256": "4417389e20012e9303fc3704265b0955eae164ad2f442db708a1bcfa905b8a55",
+    "bytes": 10346
+  },
+  "catalogs/shell-controls-v1/large-baseline/variants/c/descriptive/starter/CONTROL_API.md": {
+    "sha256": "addb25af5a9c4fd4b5689b61c7dddf2c77c91bb2139d957a0d2e1c0a56930308",
+    "bytes": 14053
+  },
+  "catalogs/shell-controls-v1/large-baseline/variants/c/descriptive/starter/TOOLCHAIN.md": {
+    "sha256": "3c66d6cf0feb1dfdce39be30b174063f5ada1104be92834432768dd8a96332e1",
+    "bytes": 2231
+  },
+  "catalogs/shell-controls-v1/large-baseline/variants/c/descriptive/starter/VM_API.md": {
+    "sha256": "860f5cc6dd02faf7e020f7103f474aa9cf6dc150cad89be7d7042dc4bd07a7c4",
+    "bytes": 5432
+  },
+  "catalogs/shell-controls-v1/large-baseline/variants/c/descriptive/starter/runner.c": {
+    "sha256": "fff48f73c7e2f00170a29910f43a6a85d7a1647f42b8269eb402618b48367cfa",
+    "bytes": 4140
+  },
+  "catalogs/shell-controls-v1/large-baseline/variants/c/descriptive/starter/solution.h": {
+    "sha256": "121d651228e733633a564ed574612a6f11f548635227ed3dc3e3bdb01b9ff72a",
+    "bytes": 217896
+  },
+  "catalogs/shell-controls-v1/large-baseline/variants/c/descriptive/variant.json": {
+    "sha256": "08106c1fe9590d597d3583644cb7a01744d72f4cafbcbf03029ada501ee048c5",
+    "bytes": 176
+  },
+  "catalogs/shell-controls-v1/large-baseline/variants/javascript/descriptive/reference/solution.mjs": {
+    "sha256": "07fea843d465d2f5f3230d9875f68b32c0f33a5fa39ea686f0de8aca44e74925",
+    "bytes": 208430
+  },
+  "catalogs/shell-controls-v1/large-baseline/variants/javascript/descriptive/starter/API.md": {
+    "sha256": "8334cf850dbdc7d363a2dd514737232f1e15b54beb323bdcb83b7c43f75d0d41",
+    "bytes": 6193
+  },
+  "catalogs/shell-controls-v1/large-baseline/variants/javascript/descriptive/starter/COMPILER_ABI.md": {
+    "sha256": "4417389e20012e9303fc3704265b0955eae164ad2f442db708a1bcfa905b8a55",
+    "bytes": 10346
+  },
+  "catalogs/shell-controls-v1/large-baseline/variants/javascript/descriptive/starter/CONTROL_API.md": {
+    "sha256": "addb25af5a9c4fd4b5689b61c7dddf2c77c91bb2139d957a0d2e1c0a56930308",
+    "bytes": 14053
+  },
+  "catalogs/shell-controls-v1/large-baseline/variants/javascript/descriptive/starter/TOOLCHAIN.md": {
+    "sha256": "3c66d6cf0feb1dfdce39be30b174063f5ada1104be92834432768dd8a96332e1",
+    "bytes": 2231
+  },
+  "catalogs/shell-controls-v1/large-baseline/variants/javascript/descriptive/starter/VM_API.md": {
+    "sha256": "860f5cc6dd02faf7e020f7103f474aa9cf6dc150cad89be7d7042dc4bd07a7c4",
+    "bytes": 5432
+  },
+  "catalogs/shell-controls-v1/large-baseline/variants/javascript/descriptive/starter/runner.mjs": {
+    "sha256": "7000a5b79e24dbb9beca6dfdab7f7d52550ee92715c3fd56ec5b5ae81781dac0",
+    "bytes": 1874
+  },
+  "catalogs/shell-controls-v1/large-baseline/variants/javascript/descriptive/starter/solution.mjs": {
+    "sha256": "9b309dc15f347f2966f2aea4011c71b3b6d543f6c187df27c54c5de1f6cdebba",
+    "bytes": 208426
+  },
+  "catalogs/shell-controls-v1/large-baseline/variants/javascript/descriptive/variant.json": {
+    "sha256": "2efd9137f1f263114078eb81330706ec6ac8472824960c6ffdbf4bf2e5da3225",
+    "bytes": 209
+  },
+  "catalogs/shell-controls-v1/large-baseline/variants/python/descriptive/reference/solution.py": {
+    "sha256": "0a63e9cb6fa96f2c5aba0bdffde526eef2b34bec72df55fbc8dacfab967f7885",
+    "bytes": 135839
+  },
+  "catalogs/shell-controls-v1/large-baseline/variants/python/descriptive/starter/API.md": {
+    "sha256": "8334cf850dbdc7d363a2dd514737232f1e15b54beb323bdcb83b7c43f75d0d41",
+    "bytes": 6193
+  },
+  "catalogs/shell-controls-v1/large-baseline/variants/python/descriptive/starter/COMPILER_ABI.md": {
+    "sha256": "4417389e20012e9303fc3704265b0955eae164ad2f442db708a1bcfa905b8a55",
+    "bytes": 10346
+  },
+  "catalogs/shell-controls-v1/large-baseline/variants/python/descriptive/starter/CONTROL_API.md": {
+    "sha256": "addb25af5a9c4fd4b5689b61c7dddf2c77c91bb2139d957a0d2e1c0a56930308",
+    "bytes": 14053
+  },
+  "catalogs/shell-controls-v1/large-baseline/variants/python/descriptive/starter/TOOLCHAIN.md": {
+    "sha256": "3c66d6cf0feb1dfdce39be30b174063f5ada1104be92834432768dd8a96332e1",
+    "bytes": 2231
+  },
+  "catalogs/shell-controls-v1/large-baseline/variants/python/descriptive/starter/VM_API.md": {
+    "sha256": "860f5cc6dd02faf7e020f7103f474aa9cf6dc150cad89be7d7042dc4bd07a7c4",
+    "bytes": 5432
+  },
+  "catalogs/shell-controls-v1/large-baseline/variants/python/descriptive/starter/runner.py": {
+    "sha256": "3d56aabe2fdebe46f7b3922cd013713b11c924c5d13dab8c999778dbd9b02add",
+    "bytes": 1673
+  },
+  "catalogs/shell-controls-v1/large-baseline/variants/python/descriptive/starter/solution.py": {
+    "sha256": "08c04d8d9c2bd0718443206e1e065ca08621e902605e6f37dd5f64e91f4f4536",
+    "bytes": 135835
+  },
+  "catalogs/shell-controls-v1/large-baseline/variants/python/descriptive/variant.json": {
+    "sha256": "1f28f9b2220759677a36269433c7cbf04799a1b9843206cba37fde29cbb0722c",
+    "bytes": 197
+  },
+  "catalogs/shell-controls-v1/large-baseline/variants/rust/descriptive/reference/solution.rs": {
+    "sha256": "87b03deeb95616681f5158376170035bb19c05328942df72827af62ad70b2682",
+    "bytes": 226627
+  },
+  "catalogs/shell-controls-v1/large-baseline/variants/rust/descriptive/starter/API.md": {
+    "sha256": "8334cf850dbdc7d363a2dd514737232f1e15b54beb323bdcb83b7c43f75d0d41",
+    "bytes": 6193
+  },
+  "catalogs/shell-controls-v1/large-baseline/variants/rust/descriptive/starter/COMPILER_ABI.md": {
+    "sha256": "4417389e20012e9303fc3704265b0955eae164ad2f442db708a1bcfa905b8a55",
+    "bytes": 10346
+  },
+  "catalogs/shell-controls-v1/large-baseline/variants/rust/descriptive/starter/CONTROL_API.md": {
+    "sha256": "addb25af5a9c4fd4b5689b61c7dddf2c77c91bb2139d957a0d2e1c0a56930308",
+    "bytes": 14053
+  },
+  "catalogs/shell-controls-v1/large-baseline/variants/rust/descriptive/starter/TOOLCHAIN.md": {
+    "sha256": "3c66d6cf0feb1dfdce39be30b174063f5ada1104be92834432768dd8a96332e1",
+    "bytes": 2231
+  },
+  "catalogs/shell-controls-v1/large-baseline/variants/rust/descriptive/starter/VM_API.md": {
+    "sha256": "860f5cc6dd02faf7e020f7103f474aa9cf6dc150cad89be7d7042dc4bd07a7c4",
+    "bytes": 5432
+  },
+  "catalogs/shell-controls-v1/large-baseline/variants/rust/descriptive/starter/runner.rs": {
+    "sha256": "505c6328f2d245ba5289d1726988f0f78ac52183ac7c8e2e554215d13dd1d3b8",
+    "bytes": 2619
+  },
+  "catalogs/shell-controls-v1/large-baseline/variants/rust/descriptive/starter/solution.rs": {
+    "sha256": "20c0dd826abd125d9b7dd8ca28d3733eee431aea67044705552fafdd0701e1c9",
+    "bytes": 226623
+  },
+  "catalogs/shell-controls-v1/large-baseline/variants/rust/descriptive/variant.json": {
+    "sha256": "2256d6a79c75f10bfea2e410937bb39ae7c0265bfdbe5af9ebaa290532f380bc",
+    "bytes": 185
+  },
+  "catalogs/shell-controls-v1/provenance.json": {
+    "sha256": "748cb1673618a880c98b6710f3cb171f8afc3f0ce7db3ae3c97beae50ad92604",
+    "bytes": 6839
+  },
+  "results/control-v7-development/shell-controls-config.toml": {
+    "sha256": "adf18b176537063a816fad2045afe875de54386ea9164982a22c2c6106bcf2ff",
+    "bytes": 929
+  },
+  "results/control-v7-development/shell-controls-metric-proposal.json": {
+    "sha256": "5a8309c27aee4bae0c5dddc1ad38fd68ee56dc339b8563caaca18c98de654251",
+    "bytes": 2285
+  }
+}

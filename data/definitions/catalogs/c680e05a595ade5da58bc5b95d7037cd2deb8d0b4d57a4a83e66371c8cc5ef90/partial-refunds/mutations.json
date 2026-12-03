@@ -1,0 +1,27 @@
+[
+  {
+    "id": "original-unit-denominator",
+    "old": "remaining_net[item] * amount // old_item_units",
+    "new": "remaining_net[item] * amount // purchased_units[item]"
+  },
+  {
+    "id": "forget-service-refund",
+    "old": "refund_service = remaining_service * amount // all_remaining_units",
+    "new": "refund_service = 0"
+  },
+  {
+    "id": "early-shipping-refund",
+    "old": "if all_remaining_units == amount:",
+    "new": "if remaining_units[item] == 0:"
+  },
+  {
+    "id": "round-tax-up",
+    "old": "remaining_tax[item] * amount // old_item_units",
+    "new": "(remaining_tax[item] * amount + old_item_units - 1) // old_item_units"
+  },
+  {
+    "id": "reapply-duplicate",
+    "old": "if seen_commands[command_id] != 0:",
+    "new": "if command_id == 999:"
+  }
+]

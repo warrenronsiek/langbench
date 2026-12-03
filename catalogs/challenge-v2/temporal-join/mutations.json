@@ -1,0 +1,8 @@
+[
+  {
+    "id": "reject-equal-lateness-boundary",
+    "language": "python",
+    "old": "timestamp >= watermarks[side] - lateness",
+    "new": "timestamp > watermarks[side] - lateness"
+  }
+]

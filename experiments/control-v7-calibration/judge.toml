@@ -1,0 +1,7 @@
+# Secondary unblinded interpretation only; never changes primary grades.
+# Four workers; unchanged assess() deadline 120s; no outer retries/API fallback.
+[judge]
+provider = "codex"
+model = "gpt-6.1-sol"
+reasoning_effort = "medium"
+codex = {version = "codex-cli 0.162.1", sha256 = "74c6a6d263f40d65f99c27a815275f5b4ed0bcc2baecc396b4cf3255498bdfc0"}

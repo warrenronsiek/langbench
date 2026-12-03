@@ -1,0 +1,90 @@
+{
+  "scope": "Fixed-runner-only routing preflight with tiny exact-string probe; independent of all AST/IR runtime semantics and not an implementing-model attempt.",
+  "image": "sha256:e9e1bf7231cb9a6d7f38b1b5b34841ab3affb05abfad1c262675ec02f533b754",
+  "stdin": "4 16 2\r1 2 0 1 -1 -1 0 0 3 0 0 3 0 30 0 0",
+  "expected": "IR 2 1 2 0 1 -1 -1 0 0 3 0 0 3 0 30 0 RUN OK U F 1 T 0 H 0 K 0 W 0 A 0",
+  "raw_ir": "2\r1 2 0 1 -1 -1 0 0 3 0 0 3 0 30 0",
+  "rows": [
+    {
+      "language": "python",
+      "passed": true,
+      "source_sha256": "4141b2fb6f82ea10d19e2b5a69b0bb75df897189c9fedd0c9848f5fcdf2a28ba",
+      "runner_sha256": "67a46b07aae9dba27bd1a56e997cef6bc1bd8cc83d4ac2350adbc16cf2b9cc73",
+      "build": {
+        "status": "exited",
+        "exit_code": 0,
+        "stdout": "",
+        "stderr": "",
+        "seconds": 0.19884270802140236
+      },
+      "execution": {
+        "status": "exited",
+        "exit_code": 0,
+        "stdout": "IR 2 1 2 0 1 -1 -1 0 0 3 0 0 3 0 30 0 RUN OK U F 1 T 0 H 0 K 0 W 0 A 0\n",
+        "stderr": "",
+        "seconds": 0.17534912517294288
+      }
+    },
+    {
+      "language": "javascript",
+      "passed": true,
+      "source_sha256": "708a07760226ce97111f5e5bc8713c04f5d7a46dd420c3f3c393d3c8731c207e",
+      "runner_sha256": "0c78deea068a397b53c503ce6ccc7f487f1c293cd0fdcf9a7d7e5914b1ad565e",
+      "build": {
+        "status": "exited",
+        "exit_code": 0,
+        "stdout": "",
+        "stderr": "",
+        "seconds": 0.16377387498505414
+      },
+      "execution": {
+        "status": "exited",
+        "exit_code": 0,
+        "stdout": "IR 2 1 2 0 1 -1 -1 0 0 3 0 0 3 0 30 0 RUN OK U F 1 T 0 H 0 K 0 W 0 A 0\n",
+        "stderr": "",
+        "seconds": 0.19764979206956923
+      }
+    },
+    {
+      "language": "rust",
+      "passed": true,
+      "source_sha256": "321113636b7422a2c034af877642e808292d9c8fcaf7aa680fc02094ff8383e6",
+      "runner_sha256": "a6f6353b5e3361514ba20dda7332809407813279dd576b8f9882cef071abe49d",
+      "build": {
+        "status": "exited",
+        "exit_code": 0,
+        "stdout": "",
+        "stderr": "",
+        "seconds": 0.5737400830257684
+      },
+      "execution": {
+        "status": "exited",
+        "exit_code": 0,
+        "stdout": "IR 2 1 2 0 1 -1 -1 0 0 3 0 0 3 0 30 0 RUN OK U F 1 T 0 H 0 K 0 W 0 A 0\n",
+        "stderr": "",
+        "seconds": 0.13105762493796647
+      }
+    },
+    {
+      "language": "c",
+      "passed": true,
+      "source_sha256": "abaf5e7da8a961bf830a63c6d2e30e43c0f9e236e969968e407d55c7523bcf84",
+      "runner_sha256": "590e7277b2194bbbbb4c22e64ebbb739241a8ad861274aeb32b84f6f2d6a1c33",
+      "build": {
+        "status": "exited",
+        "exit_code": 0,
+        "stdout": "",
+        "stderr": "",
+        "seconds": 0.17349887499585748
+      },
+      "execution": {
+        "status": "exited",
+        "exit_code": 0,
+        "stdout": "IR 2 1 2 0 1 -1 -1 0 0 3 0 0 3 0 30 0 RUN OK U F 1 T 0 H 0 K 0 W 0 A 0\n",
+        "stderr": "",
+        "seconds": 0.1485181669704616
+      }
+    }
+  ],
+  "passed": true
+}

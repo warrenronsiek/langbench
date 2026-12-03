@@ -1,0 +1,90 @@
+{
+  "schema_version": 1,
+  "scope": "Published structured measurements, aggregate tables and provenance receipts. No implementer source, conversation or tool payload is copied. Historical absolute paths in receipts describe the original execution; they are not rerun instructions.",
+  "files": [
+    {
+      "file": "report.md",
+      "source": "results/source-control-v1/reporting/final/report.md",
+      "sha256": "03484cf8a5b60e011cad83a133f4d01f54f159977a85d2f94ba94a40c8645d75",
+      "bytes": 13668
+    },
+    {
+      "file": "report.json",
+      "source": "results/source-control-v1/reporting/final/report.json",
+      "sha256": "60e3aceddc2d36a4a844e80161d2a112c8abe82424b98b62a201a499f4877527",
+      "bytes": 3388743
+    },
+    {
+      "file": "business-secondary.json",
+      "source": "results/source-control-v1/reporting/final/business-secondary.json",
+      "sha256": "e25e511c5ecf09686c50ac34a25e49aee81a940bc24cdc0cfe267937817960e5",
+      "bytes": 1784455
+    },
+    {
+      "file": "addendum.md",
+      "source": "results/source-control-v1/scheduling-amendment-001/reporting-addendum/final/addendum.md",
+      "sha256": "6b08571115c8f9d4611e4931d04e121d99e6502def578e95b3254e7c317b99d7",
+      "bytes": 3081
+    },
+    {
+      "file": "compiler-exposure.json",
+      "source": "results/source-control-v1/scheduling-amendment-001/reporting-addendum/final/compiler-exposure.json",
+      "sha256": "6580ab84a81a9e476a9209450a7c4adf30cfdff9ee2856a9dbd357eab2d78181",
+      "bytes": 1098909
+    },
+    {
+      "file": "plain-golfed.json",
+      "source": "results/source-control-v1/scheduling-amendment-001/reporting-addendum/final/plain-golfed.json",
+      "sha256": "fc28175626741202d1ec904ca136d9cb0dc5bad7f9d880caf2c3e4d492ec48dc",
+      "bytes": 694079
+    },
+    {
+      "file": "acquisition-summary.json",
+      "source": "results/source-control-v1/scheduling-amendment-001/progress/qwen14-floor-audit/all-model-acquisition-v2/results/summary.json",
+      "sha256": "9969870f0cd5409941d3bfa30a191eb61fe1746bcba46a61c43361fb0da01f67",
+      "bytes": 478269
+    },
+    {
+      "file": "qwen14-interaction-summary.json",
+      "source": "results/source-control-v1/scheduling-amendment-001/progress/qwen14-floor-audit/population-summary.json",
+      "sha256": "6c667323a28ce644c9233046a7ae2d9913062b1a413d49f18a261ee42b8bc7eb",
+      "bytes": 11355
+    },
+    {
+      "file": "study.json",
+      "source": "results/source-control-v1/study.json",
+      "sha256": "ce4e49e533804266ad69a10b5da99567ef7197c5ed241b0d078d6c19d429b5bf",
+      "bytes": 4596
+    },
+    {
+      "file": "release.json",
+      "source": "results/source-control-v1/release.json",
+      "sha256": "9914ee055147e6b729696cc378f65902f5baf8e34aea739156ceae827967014f",
+      "bytes": 2693
+    },
+    {
+      "file": "scheduling-amendment.md",
+      "source": "results/source-control-v1/scheduling-amendment-001/README.md",
+      "sha256": "5229f9c9d4615fcc40910c14fa4b614e9d4dcada3d6348deaa524a0a96079798",
+      "bytes": 2694
+    },
+    {
+      "file": "closure-verification.json",
+      "source": "results/source-control-v1/scheduling-amendment-001/progress/final-gate-verification.json",
+      "sha256": "c7c11806f59cf2e6019bed76ee75d810f3d224bd1effaa51780c21e945397a01",
+      "bytes": 7913
+    },
+    {
+      "file": "archive-verification.json",
+      "source": "results/source-control-v1/audit/final/verification.json",
+      "sha256": "251e750775a0dd337f82ddbd8350be70f40d3c07e2242c415fef77b5dacc0f66",
+      "bytes": 4135980
+    },
+    {
+      "file": "nexus-publication.json",
+      "source": "results/source-control-v1/completion/verification.json",
+      "sha256": "7609e6233ccb18a3549d03b054583c28ef2a720bf6072325befc264898a71232",
+      "bytes": 6177
+    }
+  ]
+}

@@ -1,0 +1,462 @@
+{
+  "id": "cs-policy",
+  "title": "Access policy: descendant scopes",
+  "cases": [
+    {
+      "id": "regression-000",
+      "kind": "regression",
+      "requirement": "exact-and-global-policy",
+      "stdin": "read team/doc 0",
+      "stdout": "0"
+    },
+    {
+      "id": "regression-001",
+      "kind": "regression",
+      "requirement": "exact-and-global-policy",
+      "stdin": "read team/doc 0",
+      "stdout": "0"
+    },
+    {
+      "id": "regression-002",
+      "kind": "regression",
+      "requirement": "exact-and-global-policy",
+      "stdin": "read team/doc 7 allow write other allow write * allow * other deny read other deny * * allow write * deny * other",
+      "stdout": "0"
+    },
+    {
+      "id": "regression-003",
+      "kind": "regression",
+      "requirement": "exact-and-global-policy",
+      "stdin": "read team/doc 3 allow write other allow read * allow read *",
+      "stdout": "1"
+    },
+    {
+      "id": "regression-004",
+      "kind": "regression",
+      "requirement": "exact-and-global-policy",
+      "stdin": "read team/doc 5 allow * * deny read * allow read * allow write team/doc allow read team/doc",
+      "stdout": "0"
+    },
+    {
+      "id": "regression-005",
+      "kind": "regression",
+      "requirement": "exact-and-global-policy",
+      "stdin": "read team/doc 5 deny * other allow read other allow write team/doc allow * * allow read other",
+      "stdout": "1"
+    },
+    {
+      "id": "regression-006",
+      "kind": "regression",
+      "requirement": "exact-and-global-policy",
+      "stdin": "read team/doc 9 deny write * allow * team/doc allow * other deny * other deny read other deny read * deny read other deny read other deny write team/doc",
+      "stdout": "0"
+    },
+    {
+      "id": "regression-007",
+      "kind": "regression",
+      "requirement": "exact-and-global-policy",
+      "stdin": "read team/doc 5 allow * * deny write * deny read * allow read * allow read team/doc",
+      "stdout": "0"
+    },
+    {
+      "id": "regression-008",
+      "kind": "regression",
+      "requirement": "exact-and-global-policy",
+      "stdin": "read team/doc 4 deny * other allow * team/doc allow write other deny * other",
+      "stdout": "1"
+    },
+    {
+      "id": "regression-009",
+      "kind": "regression",
+      "requirement": "exact-and-global-policy",
+      "stdin": "read team/doc 4 deny read * deny * * deny * team/doc allow * other",
+      "stdout": "0"
+    },
+    {
+      "id": "regression-010",
+      "kind": "regression",
+      "requirement": "exact-and-global-policy",
+      "stdin": "read team/doc 10 deny write team/doc deny write * allow * other allow * * allow read * deny read * allow read * allow read other allow read team/doc deny write *",
+      "stdout": "0"
+    },
+    {
+      "id": "regression-011",
+      "kind": "regression",
+      "requirement": "exact-and-global-policy",
+      "stdin": "read team/doc 6 deny read * deny read * allow write team/doc allow write other allow * team/doc deny read team/doc",
+      "stdout": "0"
+    },
+    {
+      "id": "regression-012",
+      "kind": "regression",
+      "requirement": "exact-and-global-policy",
+      "stdin": "read team/doc 7 deny read other allow write team/doc allow read team/doc allow read * deny * other deny * other deny * *",
+      "stdout": "0"
+    },
+    {
+      "id": "feature-013",
+      "kind": "feature",
+      "requirement": "descendant-deny-precedence",
+      "stdin": "read team/doc 1 allow read team/*",
+      "stdout": "1"
+    },
+    {
+      "id": "feature-014",
+      "kind": "feature",
+      "requirement": "descendant-deny-precedence",
+      "stdin": "read team 1 allow read team/*",
+      "stdout": "0"
+    },
+    {
+      "id": "feature-015",
+      "kind": "feature",
+      "requirement": "descendant-deny-precedence",
+      "stdin": "read teammate/doc 1 allow read team/*",
+      "stdout": "0"
+    },
+    {
+      "id": "feature-016",
+      "kind": "feature",
+      "requirement": "descendant-deny-precedence",
+      "stdin": "read team/doc/part 1 allow read team/*",
+      "stdout": "1"
+    },
+    {
+      "id": "feature-017",
+      "kind": "feature",
+      "requirement": "descendant-deny-precedence",
+      "stdin": "read team/doc 2 allow * * deny read team/*",
+      "stdout": "0"
+    },
+    {
+      "id": "feature-018",
+      "kind": "feature",
+      "requirement": "descendant-deny-precedence",
+      "stdin": "read team/doc 2 deny read team/* allow * *",
+      "stdout": "0"
+    },
+    {
+      "id": "feature-019",
+      "kind": "feature",
+      "requirement": "descendant-deny-precedence",
+      "stdin": "read team/doc 1 allow write team/*",
+      "stdout": "0"
+    },
+    {
+      "id": "feature-020",
+      "kind": "feature",
+      "requirement": "descendant-deny-precedence",
+      "stdin": "read team/doc/part 8 allow write other/* deny write team/doc deny read * deny * team/doc/* allow write team/* deny read other/* deny write other/* allow read team/doc",
+      "stdout": "0"
+    },
+    {
+      "id": "feature-021",
+      "kind": "feature",
+      "requirement": "descendant-deny-precedence",
+      "stdin": "write team/doc 6 deny write * allow * team/doc deny write team/doc/* deny write team/* deny * * deny read team/doc/*",
+      "stdout": "0"
+    },
+    {
+      "id": "feature-022",
+      "kind": "feature",
+      "requirement": "descendant-deny-precedence",
+      "stdin": "write teammate/doc 2 deny read team/doc/* deny write teammate/*",
+      "stdout": "0"
+    },
+    {
+      "id": "feature-023",
+      "kind": "feature",
+      "requirement": "descendant-deny-precedence",
+      "stdin": "read other/doc 3 deny write teammate/* allow read team/doc/* allow write other/*",
+      "stdout": "0"
+    },
+    {
+      "id": "feature-024",
+      "kind": "feature",
+      "requirement": "descendant-deny-precedence",
+      "stdin": "write other/doc 5 allow write other/* allow write * allow * teammate/* allow write team/doc allow * teammate/*",
+      "stdout": "1"
+    },
+    {
+      "id": "feature-025",
+      "kind": "feature",
+      "requirement": "descendant-deny-precedence",
+      "stdin": "write team 3 deny * team/doc/* deny write * allow read team/*",
+      "stdout": "0"
+    },
+    {
+      "id": "feature-026",
+      "kind": "feature",
+      "requirement": "descendant-deny-precedence",
+      "stdin": "read team/doc 7 deny read teammate/* deny read teammate/* deny * team/* allow read team/doc/* allow * other/* allow read team/* allow * team/doc",
+      "stdout": "0"
+    },
+    {
+      "id": "feature-027",
+      "kind": "feature",
+      "requirement": "descendant-deny-precedence",
+      "stdin": "read team 2 allow * * allow read team/doc/*",
+      "stdout": "1"
+    },
+    {
+      "id": "feature-028",
+      "kind": "feature",
+      "requirement": "descendant-deny-precedence",
+      "stdin": "read team/doc/part 11 allow * * allow write teammate/* allow write team/doc/* deny read team/doc/* deny read team/* deny * teammate/* allow * teammate/* deny read * deny read * deny * teammate/* deny read *",
+      "stdout": "0"
+    },
+    {
+      "id": "feature-029",
+      "kind": "feature",
+      "requirement": "descendant-deny-precedence",
+      "stdin": "write team/doc 8 deny * team/* deny * team/doc allow write team/doc/* allow write * allow * other/* deny * team/* allow write team/doc/* allow write team/doc",
+      "stdout": "0"
+    },
+    {
+      "id": "feature-030",
+      "kind": "feature",
+      "requirement": "descendant-deny-precedence",
+      "stdin": "write team 8 allow write * allow * other/* deny * teammate/* deny write team/* deny read team/doc/* deny * team/doc deny * * deny write teammate/*",
+      "stdout": "0"
+    },
+    {
+      "id": "feature-031",
+      "kind": "feature",
+      "requirement": "descendant-deny-precedence",
+      "stdin": "write other/doc 12 allow read team/doc/* allow write team/* deny read teammate/* allow read teammate/* allow read * allow read team/* deny read team/doc allow read teammate/* allow write team/doc deny write team/doc allow * team/doc allow * *",
+      "stdout": "1"
+    },
+    {
+      "id": "feature-032",
+      "kind": "feature",
+      "requirement": "descendant-deny-precedence",
+      "stdin": "read other/doc 11 allow write team/doc deny write team/doc/* allow * team/* deny * * allow write * allow write * allow write team/doc/* deny read team/doc deny read other/* allow write team/* deny write teammate/*",
+      "stdout": "0"
+    },
+    {
+      "id": "feature-033",
+      "kind": "feature",
+      "requirement": "descendant-deny-precedence",
+      "stdin": "read team/doc 6 allow write team/doc deny * team/* deny write teammate/* deny write teammate/* deny read * deny write teammate/*",
+      "stdout": "0"
+    },
+    {
+      "id": "feature-034",
+      "kind": "feature",
+      "requirement": "descendant-deny-precedence",
+      "stdin": "write team/doc/part 1 deny write other/*",
+      "stdout": "0"
+    },
+    {
+      "id": "feature-035",
+      "kind": "feature",
+      "requirement": "descendant-deny-precedence",
+      "stdin": "write other/doc 5 deny * team/* deny read other/* allow read other/* allow write other/* deny read teammate/*",
+      "stdout": "1"
+    },
+    {
+      "id": "feature-036",
+      "kind": "feature",
+      "requirement": "descendant-deny-precedence",
+      "stdin": "write other/doc 9 deny * team/* deny write team/doc/* allow * team/doc allow write team/* deny * teammate/* allow read * allow write team/doc/* allow write other/* deny write team/doc",
+      "stdout": "1"
+    },
+    {
+      "id": "feature-037",
+      "kind": "feature",
+      "requirement": "descendant-deny-precedence",
+      "stdin": "read teammate/doc 1 deny * other/*",
+      "stdout": "0"
+    },
+    {
+      "id": "feature-038",
+      "kind": "feature",
+      "requirement": "descendant-deny-precedence",
+      "stdin": "read team/doc/part 6 deny * team/doc deny write other/* deny * other/* allow * team/doc deny * team/doc/* deny write team/*",
+      "stdout": "0"
+    },
+    {
+      "id": "feature-039",
+      "kind": "feature",
+      "requirement": "descendant-deny-precedence",
+      "stdin": "read teammate/doc 12 allow write * allow read teammate/* deny write * allow read other/* allow * * deny read teammate/* deny read team/* allow * team/* deny read other/* allow write other/* deny * teammate/* allow write team/doc/*",
+      "stdout": "0"
+    },
+    {
+      "id": "feature-040",
+      "kind": "feature",
+      "requirement": "descendant-deny-precedence",
+      "stdin": "write team/doc 12 allow read other/* allow write * deny * teammate/* deny * other/* allow write other/* allow write team/* allow write team/doc deny read team/* allow write team/doc deny write team/doc/* allow * teammate/* deny read team/*",
+      "stdout": "1"
+    },
+    {
+      "id": "feature-041",
+      "kind": "feature",
+      "requirement": "descendant-deny-precedence",
+      "stdin": "read teammate/doc 1 allow read team/doc",
+      "stdout": "0"
+    },
+    {
+      "id": "feature-042",
+      "kind": "feature",
+      "requirement": "descendant-deny-precedence",
+      "stdin": "write teammate/doc 5 allow write other/* deny read team/doc allow read team/* allow write teammate/* deny write other/*",
+      "stdout": "1"
+    },
+    {
+      "id": "feature-043",
+      "kind": "feature",
+      "requirement": "descendant-deny-precedence",
+      "stdin": "write team/doc 5 allow read other/* deny read team/doc/* allow read teammate/* allow read team/doc allow write *",
+      "stdout": "1"
+    },
+    {
+      "id": "feature-044",
+      "kind": "feature",
+      "requirement": "descendant-deny-precedence",
+      "stdin": "read team/doc 5 allow * teammate/* deny * team/doc/* allow write team/doc/* deny * other/* deny * teammate/*",
+      "stdout": "0"
+    },
+    {
+      "id": "feature-045",
+      "kind": "feature",
+      "requirement": "descendant-deny-precedence",
+      "stdin": "write team/doc 6 deny write * deny read * deny write team/doc/* allow * teammate/* deny * * allow write *",
+      "stdout": "0"
+    },
+    {
+      "id": "feature-046",
+      "kind": "feature",
+      "requirement": "descendant-deny-precedence",
+      "stdin": "read teammate/doc 6 deny read team/doc/* allow * team/* deny read team/doc deny write team/doc allow read team/doc/* allow read team/*",
+      "stdout": "0"
+    },
+    {
+      "id": "feature-047",
+      "kind": "feature",
+      "requirement": "descendant-deny-precedence",
+      "stdin": "read teammate/doc 5 allow read other/* deny write team/* allow read team/* allow read team/* allow * teammate/*",
+      "stdout": "1"
+    },
+    {
+      "id": "feature-048",
+      "kind": "feature",
+      "requirement": "descendant-deny-precedence",
+      "stdin": "write teammate/doc 6 allow * team/* allow * team/* allow read team/* deny write team/doc deny * team/doc allow * team/doc/*",
+      "stdout": "0"
+    },
+    {
+      "id": "feature-049",
+      "kind": "feature",
+      "requirement": "descendant-deny-precedence",
+      "stdin": "write team/doc 11 allow write teammate/* deny write teammate/* allow write teammate/* allow * team/doc/* deny read team/doc/* deny * team/doc/* deny read team/* allow * teammate/* deny read team/* deny * * deny read *",
+      "stdout": "0"
+    },
+    {
+      "id": "feature-050",
+      "kind": "feature",
+      "requirement": "descendant-deny-precedence",
+      "stdin": "read other/doc 7 allow read team/doc allow write other/* deny write team/doc/* allow read team/doc deny read * deny write team/doc deny read team/doc",
+      "stdout": "0"
+    },
+    {
+      "id": "feature-051",
+      "kind": "feature",
+      "requirement": "descendant-deny-precedence",
+      "stdin": "write team 3 deny read team/doc/* allow * team/doc/* deny * *",
+      "stdout": "0"
+    },
+    {
+      "id": "feature-052",
+      "kind": "feature",
+      "requirement": "descendant-deny-precedence",
+      "stdin": "read other/doc 5 deny * team/* deny write team/doc deny * other/* allow write * allow write team/doc/*",
+      "stdout": "0"
+    },
+    {
+      "id": "feature-053",
+      "kind": "feature",
+      "requirement": "descendant-deny-precedence",
+      "stdin": "write team/doc/part 10 deny * other/* deny write * deny write teammate/* deny write other/* deny write other/* allow read team/doc deny read team/* allow write team/doc/* allow read team/doc/* allow read team/doc",
+      "stdout": "0"
+    },
+    {
+      "id": "feature-054",
+      "kind": "feature",
+      "requirement": "descendant-deny-precedence",
+      "stdin": "read other/doc 8 deny read * allow read teammate/* deny read other/* deny write * allow write other/* allow * team/doc/* deny write other/* allow write teammate/*",
+      "stdout": "0"
+    },
+    {
+      "id": "feature-055",
+      "kind": "feature",
+      "requirement": "descendant-deny-precedence",
+      "stdin": "read other/doc 10 allow * other/* allow * team/doc allow write team/doc allow write other/* deny write team/doc/* deny * team/doc/* deny * team/doc allow * * deny * * allow * team/doc",
+      "stdout": "0"
+    },
+    {
+      "id": "feature-056",
+      "kind": "feature",
+      "requirement": "descendant-deny-precedence",
+      "stdin": "write team 2 allow read team/* deny write team/doc",
+      "stdout": "0"
+    },
+    {
+      "id": "feature-057",
+      "kind": "feature",
+      "requirement": "descendant-deny-precedence",
+      "stdin": "read team 2 allow read * deny * team/*",
+      "stdout": "1"
+    },
+    {
+      "id": "feature-058",
+      "kind": "feature",
+      "requirement": "descendant-deny-precedence",
+      "stdin": "read team/doc/part 10 allow * team/doc allow read * allow * team/doc allow * team/* allow read team/doc/* deny * team/doc deny * team/doc allow write team/* allow * teammate/* deny * team/*",
+      "stdout": "0"
+    },
+    {
+      "id": "feature-059",
+      "kind": "feature",
+      "requirement": "descendant-deny-precedence",
+      "stdin": "write other/doc 10 allow * team/doc/* allow read * deny * team/* allow * team/doc deny * other/* allow write * allow * teammate/* allow * team/doc/* allow read teammate/* allow read teammate/*",
+      "stdout": "0"
+    },
+    {
+      "id": "feature-060",
+      "kind": "feature",
+      "requirement": "descendant-deny-precedence",
+      "stdin": "read team 10 deny read other/* allow * teammate/* deny * team/* allow read teammate/* deny write team/* allow * teammate/* deny write team/doc/* allow write teammate/* allow * team/doc deny read other/*",
+      "stdout": "0"
+    },
+    {
+      "id": "feature-061",
+      "kind": "feature",
+      "requirement": "descendant-deny-precedence",
+      "stdin": "read team/doc/part 12 allow read team/* allow write teammate/* deny read team/doc deny * * deny read teammate/* deny read teammate/* deny write other/* deny write teammate/* allow read team/doc deny write team/doc/* deny read team/doc/* allow read other/*",
+      "stdout": "0"
+    },
+    {
+      "id": "feature-062",
+      "kind": "feature",
+      "requirement": "descendant-deny-precedence",
+      "stdin": "read team/doc 10 allow read other/* deny read teammate/* deny * team/doc allow read team/doc/* deny write team/* allow * team/* allow write team/doc allow read * deny read team/doc allow read *",
+      "stdout": "0"
+    },
+    {
+      "id": "feature-063",
+      "kind": "feature",
+      "requirement": "descendant-deny-precedence",
+      "stdin": "write team 10 allow * team/doc/* deny * * deny * * deny write team/* deny read team/doc allow * * allow read * deny read other/* deny read team/doc deny * team/*",
+      "stdout": "0"
+    },
+    {
+      "id": "feature-064",
+      "kind": "feature",
+      "requirement": "descendant-deny-precedence",
+      "stdin": "read team/doc 6 allow write * deny read team/doc/* allow * * allow * teammate/* deny * team/doc deny read team/*",
+      "stdout": "0"
+    }
+  ],
+  "domain": "cs"
+}

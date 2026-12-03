@@ -1,0 +1,471 @@
+{
+  "id": "business-hotel-stay-charges",
+  "title": "Actual-stay hotel closing folios",
+  "domain": "business",
+  "cases": [
+    {
+      "id": "regression-000",
+      "kind": "regression",
+      "requirement": "hotel-stay-charges-legacy-policy",
+      "stdin": "181 190 190 39406 15 500 500 3718 476019",
+      "stdout": "9 9 336921 16846 357485 0 118534"
+    },
+    {
+      "id": "regression-001",
+      "kind": "regression",
+      "requirement": "hotel-stay-charges-legacy-policy",
+      "stdin": "292 295 295 35950 6 0 1750 2239 401816",
+      "stdout": "3 3 107850 18874 128963 0 272853"
+    },
+    {
+      "id": "regression-002",
+      "kind": "regression",
+      "requirement": "hotel-stay-charges-legacy-policy",
+      "stdin": "72 83 83 6039 19 2500 1750 9320 392234",
+      "stdout": "11 11 49822 8719 67861 0 324373"
+    },
+    {
+      "id": "regression-003",
+      "kind": "regression",
+      "requirement": "hotel-stay-charges-legacy-policy",
+      "stdin": "479 484 484 45391 5 500 1750 3996 345025",
+      "stdout": "5 5 215607 37731 257334 0 87691"
+    },
+    {
+      "id": "regression-004",
+      "kind": "regression",
+      "requirement": "hotel-stay-charges-legacy-policy",
+      "stdin": "221 222 222 28509 11 500 500 9103 388792",
+      "stdout": "1 1 27084 1354 37541 0 351251"
+    },
+    {
+      "id": "regression-005",
+      "kind": "regression",
+      "requirement": "hotel-stay-charges-legacy-policy",
+      "stdin": "433 443 443 5049 1 2500 0 6310 437430",
+      "stdout": "10 10 37868 0 44178 0 393252"
+    },
+    {
+      "id": "regression-006",
+      "kind": "regression",
+      "requirement": "hotel-stay-charges-legacy-policy",
+      "stdin": "431 438 438 37538 2 500 500 2613 15413",
+      "stdout": "7 7 249628 12481 264722 249309 0"
+    },
+    {
+      "id": "regression-007",
+      "kind": "regression",
+      "requirement": "hotel-stay-charges-legacy-policy",
+      "stdin": "101 104 104 44766 8 0 1000 1323 499808",
+      "stdout": "3 3 134298 13430 149051 0 350757"
+    },
+    {
+      "id": "regression-008",
+      "kind": "regression",
+      "requirement": "hotel-stay-charges-legacy-policy",
+      "stdin": "142 148 148 2578 14 0 1750 1630 80911",
+      "stdout": "6 6 15468 2707 19805 0 61106"
+    },
+    {
+      "id": "regression-009",
+      "kind": "regression",
+      "requirement": "hotel-stay-charges-legacy-policy",
+      "stdin": "54 59 59 8644 3 500 500 71 305942",
+      "stdout": "5 5 41059 2053 43183 0 262759"
+    },
+    {
+      "id": "regression-010",
+      "kind": "regression",
+      "requirement": "hotel-stay-charges-legacy-policy",
+      "stdin": "419 433 433 41185 16 1000 500 9671 366801",
+      "stdout": "14 14 518931 25947 554549 187748 0"
+    },
+    {
+      "id": "regression-011",
+      "kind": "regression",
+      "requirement": "hotel-stay-charges-legacy-policy",
+      "stdin": "353 354 354 36683 7 0 1750 9984 103349",
+      "stdout": "1 1 36683 6420 53087 0 50262"
+    },
+    {
+      "id": "regression-012",
+      "kind": "regression",
+      "requirement": "hotel-stay-charges-legacy-policy",
+      "stdin": "498 499 499 47696 18 1000 500 4732 284320",
+      "stdout": "1 1 42926 2146 49804 0 234516"
+    },
+    {
+      "id": "regression-013",
+      "kind": "regression",
+      "requirement": "hotel-stay-charges-legacy-policy",
+      "stdin": "39 49 49 24217 4 0 0 4516 108203",
+      "stdout": "10 10 242170 0 246686 138483 0"
+    },
+    {
+      "id": "regression-014",
+      "kind": "regression",
+      "requirement": "hotel-stay-charges-legacy-policy",
+      "stdin": "5 12 12 38144 5 2500 1000 5996 402987",
+      "stdout": "7 7 200256 20026 226278 0 176709"
+    },
+    {
+      "id": "regression-015",
+      "kind": "regression",
+      "requirement": "hotel-stay-charges-legacy-policy",
+      "stdin": "252 256 256 26741 15 1000 500 9261 167061",
+      "stdout": "4 4 96268 4813 110342 0 56719"
+    },
+    {
+      "id": "regression-016",
+      "kind": "regression",
+      "requirement": "hotel-stay-charges-legacy-policy",
+      "stdin": "382 393 393 12835 3 1000 0 6911 436184",
+      "stdout": "11 11 127067 0 133978 0 302206"
+    },
+    {
+      "id": "regression-017",
+      "kind": "regression",
+      "requirement": "hotel-stay-charges-legacy-policy",
+      "stdin": "254 261 261 41735 20 1000 500 9730 427987",
+      "stdout": "7 7 262931 13147 285808 0 142179"
+    },
+    {
+      "id": "regression-018",
+      "kind": "regression",
+      "requirement": "hotel-stay-charges-legacy-policy",
+      "stdin": "482 487 487 31122 13 1000 0 5593 352581",
+      "stdout": "5 5 140049 0 145642 0 206939"
+    },
+    {
+      "id": "regression-019",
+      "kind": "regression",
+      "requirement": "hotel-stay-charges-legacy-policy",
+      "stdin": "78 84 84 26500 2 0 1750 7931 471126",
+      "stdout": "6 6 159000 27825 194756 0 276370"
+    },
+    {
+      "id": "feature-000",
+      "kind": "feature",
+      "requirement": "hotel-stay-charges-business-change",
+      "stdin": "162 165 168 27962 15 0 1000 1100 187029",
+      "stdout": "3 6 167772 16777 185649 0 1380"
+    },
+    {
+      "id": "feature-001",
+      "kind": "feature",
+      "requirement": "hotel-stay-charges-business-change",
+      "stdin": "147 155 166 12888 5 0 500 878 22014",
+      "stdout": "8 19 244872 12244 257994 235980 0"
+    },
+    {
+      "id": "feature-002",
+      "kind": "feature",
+      "requirement": "hotel-stay-charges-business-change",
+      "stdin": "454 462 466 5261 19 2500 0 9182 203379",
+      "stdout": "8 12 47349 0 56531 0 146848"
+    },
+    {
+      "id": "feature-003",
+      "kind": "feature",
+      "requirement": "hotel-stay-charges-business-change",
+      "stdin": "107 118 122 18535 19 2500 1750 4898 99167",
+      "stdout": "11 15 208519 36491 249908 150741 0"
+    },
+    {
+      "id": "feature-004",
+      "kind": "feature",
+      "requirement": "hotel-stay-charges-business-change",
+      "stdin": "225 239 245 26098 10 1000 1000 9794 280921",
+      "stdout": "14 20 469764 46976 526534 245613 0"
+    },
+    {
+      "id": "feature-005",
+      "kind": "feature",
+      "requirement": "hotel-stay-charges-business-change",
+      "stdin": "219 224 225 12859 9 0 1000 3367 274751",
+      "stdout": "5 6 77154 7715 88236 0 186515"
+    },
+    {
+      "id": "feature-006",
+      "kind": "feature",
+      "requirement": "hotel-stay-charges-business-change",
+      "stdin": "320 323 335 9246 10 0 1000 4536 70658",
+      "stdout": "3 15 138690 13869 157095 86437 0"
+    },
+    {
+      "id": "feature-007",
+      "kind": "feature",
+      "requirement": "hotel-stay-charges-business-change",
+      "stdin": "498 508 515 17146 13 1000 1750 7134 20212",
+      "stdout": "10 17 262334 45908 315376 295164 0"
+    },
+    {
+      "id": "feature-008",
+      "kind": "feature",
+      "requirement": "hotel-stay-charges-business-change",
+      "stdin": "230 231 245 34351 13 0 1750 978 92879",
+      "stdout": "1 15 515265 90171 606414 513535 0"
+    },
+    {
+      "id": "feature-009",
+      "kind": "feature",
+      "requirement": "hotel-stay-charges-business-change",
+      "stdin": "276 288 296 39390 12 0 1750 9774 226738",
+      "stdout": "12 20 787800 137865 935439 708701 0"
+    },
+    {
+      "id": "feature-010",
+      "kind": "feature",
+      "requirement": "hotel-stay-charges-business-change",
+      "stdin": "473 474 478 42360 2 2500 1000 3622 209248",
+      "stdout": "1 5 158850 15885 178357 0 30891"
+    },
+    {
+      "id": "feature-011",
+      "kind": "feature",
+      "requirement": "hotel-stay-charges-business-change",
+      "stdin": "202 206 219 45227 13 0 1000 9959 139923",
+      "stdout": "4 17 768859 76886 855704 715781 0"
+    },
+    {
+      "id": "feature-012",
+      "kind": "feature",
+      "requirement": "hotel-stay-charges-business-change",
+      "stdin": "209 221 226 5850 6 0 500 3503 317667",
+      "stdout": "12 17 99450 4973 107926 0 209741"
+    },
+    {
+      "id": "feature-013",
+      "kind": "feature",
+      "requirement": "hotel-stay-charges-business-change",
+      "stdin": "328 333 336 2154 6 2500 1750 7278 277486",
+      "stdout": "5 8 12924 2262 22464 0 255022"
+    },
+    {
+      "id": "feature-014",
+      "kind": "feature",
+      "requirement": "hotel-stay-charges-business-change",
+      "stdin": "441 448 442 31312 0 500 1750 5479 382380",
+      "stdout": "7 1 29746 5206 40431 0 341949"
+    },
+    {
+      "id": "feature-015",
+      "kind": "feature",
+      "requirement": "hotel-stay-charges-business-change",
+      "stdin": "294 299 311 43577 15 500 1000 5977 429037",
+      "stdout": "5 17 703769 70377 780123 351086 0"
+    },
+    {
+      "id": "feature-016",
+      "kind": "feature",
+      "requirement": "hotel-stay-charges-business-change",
+      "stdin": "143 146 151 40474 10 1000 500 8714 233589",
+      "stdout": "3 8 291413 14571 314698 81109 0"
+    },
+    {
+      "id": "feature-017",
+      "kind": "feature",
+      "requirement": "hotel-stay-charges-business-change",
+      "stdin": "112 113 131 38931 20 2500 1000 2730 62774",
+      "stdout": "1 19 554767 55477 612974 550200 0"
+    },
+    {
+      "id": "feature-018",
+      "kind": "feature",
+      "requirement": "hotel-stay-charges-business-change",
+      "stdin": "40 50 60 9305 5 500 500 285 458290",
+      "stdout": "10 20 176795 8840 185920 0 272370"
+    },
+    {
+      "id": "feature-019",
+      "kind": "feature",
+      "requirement": "hotel-stay-charges-business-change",
+      "stdin": "190 200 199 6096 2 1000 1000 3004 49142",
+      "stdout": "10 9 49378 4938 57320 8178 0"
+    },
+    {
+      "id": "feature-020",
+      "kind": "feature",
+      "requirement": "hotel-stay-charges-business-change",
+      "stdin": "246 259 264 28643 5 500 1000 8770 155976",
+      "stdout": "13 18 489795 48980 547545 391569 0"
+    },
+    {
+      "id": "feature-021",
+      "kind": "feature",
+      "requirement": "hotel-stay-charges-business-change",
+      "stdin": "24 29 44 48095 2 0 0 1469 220606",
+      "stdout": "5 20 961900 0 963369 742763 0"
+    },
+    {
+      "id": "feature-022",
+      "kind": "feature",
+      "requirement": "hotel-stay-charges-business-change",
+      "stdin": "435 438 456 31981 9 2500 1000 6923 253181",
+      "stdout": "3 21 503701 50370 560994 307813 0"
+    },
+    {
+      "id": "feature-023",
+      "kind": "feature",
+      "requirement": "hotel-stay-charges-business-change",
+      "stdin": "322 328 332 36127 5 2500 1000 6661 57098",
+      "stdout": "6 10 270953 27095 304709 247611 0"
+    },
+    {
+      "id": "feature-024",
+      "kind": "feature",
+      "requirement": "hotel-stay-charges-business-change",
+      "stdin": "266 268 285 25748 16 0 1000 1996 18349",
+      "stdout": "2 19 489212 48921 540129 521780 0"
+    },
+    {
+      "id": "feature-025",
+      "kind": "feature",
+      "requirement": "hotel-stay-charges-business-change",
+      "stdin": "394 401 402 25099 6 500 1000 3223 11792",
+      "stdout": "7 8 190752 19075 213050 201258 0"
+    },
+    {
+      "id": "feature-026",
+      "kind": "feature",
+      "requirement": "hotel-stay-charges-business-change",
+      "stdin": "75 80 79 2236 3 500 1000 3559 461577",
+      "stdout": "5 4 8497 850 12906 0 448671"
+    },
+    {
+      "id": "feature-027",
+      "kind": "feature",
+      "requirement": "hotel-stay-charges-business-change",
+      "stdin": "471 484 479 40380 9 2500 0 6542 121790",
+      "stdout": "13 9 272565 0 279107 157317 0"
+    },
+    {
+      "id": "feature-028",
+      "kind": "feature",
+      "requirement": "hotel-stay-charges-business-change",
+      "stdin": "268 277 283 42238 9 1000 1000 2527 419175",
+      "stdout": "9 15 570213 57021 629761 210586 0"
+    },
+    {
+      "id": "feature-029",
+      "kind": "feature",
+      "requirement": "hotel-stay-charges-business-change",
+      "stdin": "63 68 78 39541 9 500 0 6588 309003",
+      "stdout": "5 15 563459 0 570047 261044 0"
+    },
+    {
+      "id": "feature-030",
+      "kind": "feature",
+      "requirement": "hotel-stay-charges-business-change",
+      "stdin": "87 101 87 1057 6 1000 500 3176 321154",
+      "stdout": "14 6 5708 285 9169 0 311985"
+    },
+    {
+      "id": "feature-031",
+      "kind": "feature",
+      "requirement": "hotel-stay-charges-business-change",
+      "stdin": "257 260 259 5889 2 0 0 5169 378016",
+      "stdout": "3 2 11778 0 16947 0 361069"
+    },
+    {
+      "id": "feature-032",
+      "kind": "feature",
+      "requirement": "hotel-stay-charges-business-change",
+      "stdin": "392 401 409 47245 2 0 0 7803 9760",
+      "stdout": "9 17 803165 0 810968 801208 0"
+    },
+    {
+      "id": "feature-033",
+      "kind": "feature",
+      "requirement": "hotel-stay-charges-business-change",
+      "stdin": "420 431 441 21612 8 0 1750 2541 159254",
+      "stdout": "11 21 453852 79424 535817 376563 0"
+    },
+    {
+      "id": "feature-034",
+      "kind": "feature",
+      "requirement": "hotel-stay-charges-business-change",
+      "stdin": "201 213 222 26273 1 1000 1000 1499 216322",
+      "stdout": "12 21 496560 49656 547715 331393 0"
+    },
+    {
+      "id": "feature-035",
+      "kind": "feature",
+      "requirement": "hotel-stay-charges-business-change",
+      "stdin": "215 222 229 4426 3 2500 0 2496 92278",
+      "stdout": "7 14 46473 0 48969 0 43309"
+    },
+    {
+      "id": "feature-036",
+      "kind": "feature",
+      "requirement": "hotel-stay-charges-business-change",
+      "stdin": "441 451 456 23951 20 2500 500 9030 270837",
+      "stdout": "10 15 269449 13472 291951 21114 0"
+    },
+    {
+      "id": "feature-037",
+      "kind": "feature",
+      "requirement": "hotel-stay-charges-business-change",
+      "stdin": "440 452 445 5877 10 500 1750 5155 117491",
+      "stdout": "12 10 55832 9771 70758 0 46733"
+    },
+    {
+      "id": "feature-038",
+      "kind": "feature",
+      "requirement": "hotel-stay-charges-business-change",
+      "stdin": "158 161 168 32990 5 2500 1000 7313 153465",
+      "stdout": "3 10 247425 24743 279481 126016 0"
+    },
+    {
+      "id": "feature-039",
+      "kind": "feature",
+      "requirement": "hotel-stay-charges-business-change",
+      "stdin": "189 195 205 30102 3 2500 500 5614 228833",
+      "stdout": "6 16 361224 18061 384899 156066 0"
+    },
+    {
+      "id": "feature-040",
+      "kind": "feature",
+      "requirement": "hotel-stay-charges-business-change",
+      "stdin": "212 214 229 30565 10 500 500 2909 92912",
+      "stdout": "2 17 493625 24681 521215 428303 0"
+    },
+    {
+      "id": "feature-041",
+      "kind": "feature",
+      "requirement": "hotel-stay-charges-business-change",
+      "stdin": "440 452 458 25772 13 0 1750 402 247779",
+      "stdout": "12 18 463896 81182 545480 297701 0"
+    },
+    {
+      "id": "feature-042",
+      "kind": "feature",
+      "requirement": "hotel-stay-charges-business-change",
+      "stdin": "311 324 329 10399 16 1000 500 6135 435221",
+      "stdout": "13 18 168464 8423 183022 0 252199"
+    },
+    {
+      "id": "feature-043",
+      "kind": "feature",
+      "requirement": "hotel-stay-charges-business-change",
+      "stdin": "363 367 371 17824 10 500 1000 39 481757",
+      "stdout": "4 8 135462 13546 149047 0 332710"
+    },
+    {
+      "id": "feature-044",
+      "kind": "feature",
+      "requirement": "hotel-stay-charges-business-change",
+      "stdin": "417 422 428 47689 19 0 0 2984 469289",
+      "stdout": "5 11 524579 0 527563 58274 0"
+    }
+  ],
+  "examples": [
+    {
+      "id": "public-account-receipt",
+      "kind": "feature",
+      "requirement": "hotel-stay-charges-business-change",
+      "stdin": "10 15 12 10000 3 1000 1000 2000 50000",
+      "stdout": "5 3 27000 2700 31700 0 18300"
+    }
+  ]
+}

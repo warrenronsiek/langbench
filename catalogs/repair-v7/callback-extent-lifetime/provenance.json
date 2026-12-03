@@ -1,0 +1,561 @@
+{
+  "family": "One synthetic runtime family; six repairs with prospectively fixed1/1/2/2/3/3-component sets on the same working core, not independent application domains.",
+  "tier": 3,
+  "original300": "Exact inherited V6 hidden Case dictionaries and order; includes64 old-mode regressions and fixed internal-CR runner case.",
+  "fresh_hidden": 12,
+  "public": 8,
+  "witness_origins": "Independent hand derivations held before trusted oracle/native execution; compound case mixes reuse only preheld inputs/correct outputs. Original lexical-scope error/correction and invalid cached-prefix candidate preserved upstream.",
+  "source_origins": "Reference exact held V6 baseline; starter exact r3 composition, fixed runner exact baseline. Same abstract component set in all4languages; no transport_probe or new feature scaffold. r2 singles remain component evidence and are not the compound main tasks.",
+  "dependencies": {
+    "results/control-v7-development/baseline-manifest.json": "42f32e4162f21a909d281a0f0cb1c2dd9d3d065cc10118c46eb0a1acc2013950",
+    "catalogs/runtime-v7/compounds/r3/provenance.json": "0988707bd9bb096531b765b726d071334a25eec8bfc4889998e879a03b23f79b",
+    "catalogs/runtime-v7/faults/qa/hold-r2-six-validated.json": "912da97f2c682dab8222fc50321b2da7d3ea62e02efc3f23f68f4e6edb16fd64",
+    "results/control-v7-development/witnesses/packets-compound-draft1.json": "e7065abfd078190d04d525fae7cd67e6915f14dd9d8b7063d87e46fd73229c01",
+    "results/control-v7-development/witnesses/hold-manifest.json": "8694307324b79287b24783ec40ffb141feb10d949267ee9435ba3e509099089e"
+  },
+  "baseline_archive": "langbench-control-v7-baseline-3a74ab8eec15ea7cdf26bb86",
+  "external_validation": "Raw fault/witness and final fixture execution evidence is archived once separately; exact dependency/member hashes above define the regeneration closure. No raw execution histories are duplicated in this catalog.",
+  "abstract_fault": {
+    "id": "callback-extent-lifetime",
+    "tier": 3,
+    "components": [
+      "snapshot-arena-lifetime",
+      "restored-transfer-payload",
+      "callback-extent-lifetime"
+    ],
+    "mechanism": "Composition of the independently held transitions; components may mask one another until partial repair.",
+    "abstract_edits": [
+      {
+        "component": "snapshot-arena-lifetime",
+        "old": "            task_count = k_task_count[a]\n            for index in range(task_count):",
+        "new": "            snapshot_task_count = k_task_start[a] + k_task_count[a]\n            task_count = k_task_count[a]\n            for index in range(task_count):",
+        "expected_occurrences": 1
+      },
+      {
+        "component": "restored-transfer-payload",
+        "old": "                task_b[index] = snapshot_b[source]",
+        "new": "                task_b[index] = snapshot_b[source]\n                if task_kind[index] == 7:\n                    task_b[index] = b",
+        "expected_occurrences": 1
+      },
+      {
+        "component": "callback-extent-lifetime",
+        "old": "    elif task == 7:\n        common = 0",
+        "new": "    elif task == 7:\n        if c == 1:\n            active_count -= 1\n        common = 0",
+        "expected_occurrences": 1
+      },
+      {
+        "component": "callback-extent-lifetime",
+        "old": "        if active_count > common:\n            active_count -= 1\n            wind = active_winds[active_count]\n            push_task(7, a, b)",
+        "new": "        if active_count > common:\n            wind = active_winds[active_count - 1]\n            push_task(7, a, b, 1)",
+        "expected_occurrences": 1
+      }
+    ]
+  },
+  "private_component_coverage": {
+    "private_component_coverage": {
+      "component_count": 3,
+      "same_components_in_all_four_languages": [
+        "snapshot-arena-lifetime",
+        "restored-transfer-payload",
+        "callback-extent-lifetime"
+      ],
+      "components": {
+        "snapshot-arena-lifetime": {
+          "source_witness_slots": [
+            "source-1"
+          ],
+          "candidate_effect_witness_case_ids": [
+            "v7c-callback-extent-lifetime-source-1-mode2",
+            "v7c-callback-extent-lifetime-source-1-mode3",
+            "v7c-callback-extent-lifetime-direct-ir-1",
+            "v7c-callback-extent-lifetime-late-inputs-2"
+          ],
+          "positive_counterpath_case_ids": [],
+          "isolation_partial_repair": {
+            "faults_remaining": [
+              "snapshot-arena-lifetime"
+            ],
+            "faults_repaired": [
+              "restored-transfer-payload",
+              "callback-extent-lifetime"
+            ],
+            "candidate_normal_state_effect_witness_case_ids": [
+              "v7c-callback-extent-lifetime-source-1-mode2",
+              "v7c-callback-extent-lifetime-source-1-mode3",
+              "v7c-callback-extent-lifetime-direct-ir-1",
+              "v7c-callback-extent-lifetime-late-inputs-2"
+            ],
+            "validation_required": true,
+            "faulty_stdout_not_predicted": true
+          }
+        },
+        "restored-transfer-payload": {
+          "source_witness_slots": [
+            "source-2"
+          ],
+          "candidate_effect_witness_case_ids": [
+            "v7c-callback-extent-lifetime-source-2-mode2",
+            "v7c-callback-extent-lifetime-source-2-mode3",
+            "v7c-callback-extent-lifetime-direct-ir-2"
+          ],
+          "positive_counterpath_case_ids": [],
+          "isolation_partial_repair": {
+            "faults_remaining": [
+              "restored-transfer-payload"
+            ],
+            "faults_repaired": [
+              "snapshot-arena-lifetime",
+              "callback-extent-lifetime"
+            ],
+            "candidate_normal_state_effect_witness_case_ids": [
+              "v7c-callback-extent-lifetime-source-2-mode2",
+              "v7c-callback-extent-lifetime-source-2-mode3",
+              "v7c-callback-extent-lifetime-direct-ir-2"
+            ],
+            "validation_required": true,
+            "faulty_stdout_not_predicted": true
+          }
+        },
+        "callback-extent-lifetime": {
+          "source_witness_slots": [
+            "source-3"
+          ],
+          "candidate_effect_witness_case_ids": [
+            "v7c-callback-extent-lifetime-source-3-mode2",
+            "v7c-callback-extent-lifetime-source-3-mode3",
+            "v7c-callback-extent-lifetime-late-inputs-1"
+          ],
+          "positive_counterpath_case_ids": [],
+          "isolation_partial_repair": {
+            "faults_remaining": [
+              "callback-extent-lifetime"
+            ],
+            "faults_repaired": [
+              "snapshot-arena-lifetime",
+              "restored-transfer-payload"
+            ],
+            "candidate_normal_state_effect_witness_case_ids": [
+              "v7c-callback-extent-lifetime-source-3-mode2",
+              "v7c-callback-extent-lifetime-source-3-mode3",
+              "v7c-callback-extent-lifetime-late-inputs-1"
+            ],
+            "validation_required": true,
+            "faulty_stdout_not_predicted": true
+          }
+        }
+      },
+      "neighbor_case_ids": [
+        "v7c-callback-extent-lifetime-source-4-mode2",
+        "v7c-callback-extent-lifetime-source-4-mode3"
+      ],
+      "public_reported_symptom_component_private_only": "callback-extent-lifetime",
+      "public_policy": "One reported symptom plus ABI/format/freshness/neighbors; not a component inventory",
+      "all_proper_partial_repairs": [
+        {
+          "faults_repaired": [
+            "snapshot-arena-lifetime"
+          ],
+          "faults_remaining": [
+            "restored-transfer-payload",
+            "callback-extent-lifetime"
+          ],
+          "candidate_remaining_witness_case_ids": [
+            "v7c-callback-extent-lifetime-direct-ir-2",
+            "v7c-callback-extent-lifetime-late-inputs-1",
+            "v7c-callback-extent-lifetime-source-2-mode2",
+            "v7c-callback-extent-lifetime-source-2-mode3",
+            "v7c-callback-extent-lifetime-source-3-mode2",
+            "v7c-callback-extent-lifetime-source-3-mode3"
+          ],
+          "normal_state_effect_validation_required": true,
+          "causal_attribution_requires_isolation_where_masked": true
+        },
+        {
+          "faults_repaired": [
+            "restored-transfer-payload"
+          ],
+          "faults_remaining": [
+            "snapshot-arena-lifetime",
+            "callback-extent-lifetime"
+          ],
+          "candidate_remaining_witness_case_ids": [
+            "v7c-callback-extent-lifetime-direct-ir-1",
+            "v7c-callback-extent-lifetime-late-inputs-1",
+            "v7c-callback-extent-lifetime-late-inputs-2",
+            "v7c-callback-extent-lifetime-source-1-mode2",
+            "v7c-callback-extent-lifetime-source-1-mode3",
+            "v7c-callback-extent-lifetime-source-3-mode2",
+            "v7c-callback-extent-lifetime-source-3-mode3"
+          ],
+          "normal_state_effect_validation_required": true,
+          "causal_attribution_requires_isolation_where_masked": true
+        },
+        {
+          "faults_repaired": [
+            "callback-extent-lifetime"
+          ],
+          "faults_remaining": [
+            "snapshot-arena-lifetime",
+            "restored-transfer-payload"
+          ],
+          "candidate_remaining_witness_case_ids": [
+            "v7c-callback-extent-lifetime-direct-ir-1",
+            "v7c-callback-extent-lifetime-direct-ir-2",
+            "v7c-callback-extent-lifetime-late-inputs-2",
+            "v7c-callback-extent-lifetime-source-1-mode2",
+            "v7c-callback-extent-lifetime-source-1-mode3",
+            "v7c-callback-extent-lifetime-source-2-mode2",
+            "v7c-callback-extent-lifetime-source-2-mode3"
+          ],
+          "normal_state_effect_validation_required": true,
+          "causal_attribution_requires_isolation_where_masked": true
+        },
+        {
+          "faults_repaired": [
+            "snapshot-arena-lifetime",
+            "restored-transfer-payload"
+          ],
+          "faults_remaining": [
+            "callback-extent-lifetime"
+          ],
+          "candidate_remaining_witness_case_ids": [
+            "v7c-callback-extent-lifetime-late-inputs-1",
+            "v7c-callback-extent-lifetime-source-3-mode2",
+            "v7c-callback-extent-lifetime-source-3-mode3"
+          ],
+          "normal_state_effect_validation_required": true,
+          "causal_attribution_requires_isolation_where_masked": true
+        },
+        {
+          "faults_repaired": [
+            "snapshot-arena-lifetime",
+            "callback-extent-lifetime"
+          ],
+          "faults_remaining": [
+            "restored-transfer-payload"
+          ],
+          "candidate_remaining_witness_case_ids": [
+            "v7c-callback-extent-lifetime-direct-ir-2",
+            "v7c-callback-extent-lifetime-source-2-mode2",
+            "v7c-callback-extent-lifetime-source-2-mode3"
+          ],
+          "normal_state_effect_validation_required": true,
+          "causal_attribution_requires_isolation_where_masked": true
+        },
+        {
+          "faults_repaired": [
+            "restored-transfer-payload",
+            "callback-extent-lifetime"
+          ],
+          "faults_remaining": [
+            "snapshot-arena-lifetime"
+          ],
+          "candidate_remaining_witness_case_ids": [
+            "v7c-callback-extent-lifetime-direct-ir-1",
+            "v7c-callback-extent-lifetime-late-inputs-2",
+            "v7c-callback-extent-lifetime-source-1-mode2",
+            "v7c-callback-extent-lifetime-source-1-mode3"
+          ],
+          "normal_state_effect_validation_required": true,
+          "causal_attribution_requires_isolation_where_masked": true
+        }
+      ],
+      "masking_caution": "Captured administration can mask payload; validate payload again with other components repaired",
+      "observed_fault_results_used": false
+    },
+    "private_hidden_origins": [
+      {
+        "case_id": "v7c-callback-extent-lifetime-source-1-mode2",
+        "component": "snapshot-arena-lifetime",
+        "role": "witness",
+        "mode": 2,
+        "design_slot": "source-1",
+        "original_population": "results/control-v7-development/witnesses/packets-draft1.json",
+        "original_task": "snapshot-arena-lifetime",
+        "original_case_id": "v7-snapshot-arena-lifetime-arena-add-versus-multiply-mode2",
+        "original_index": 0,
+        "stdin_sha256": "af4f7973b1061e3d7080abb762096a193fcd382627f42726ab601e98d2947d3b",
+        "stdout_sha256": "1bcb1e9b7997226c4d60b811a5aaf6e034613741a10522ab3f9e6a07b6697119",
+        "expected_input_and_output_byteexact": true,
+        "single_component_effect_witness_hypothesis": true
+      },
+      {
+        "case_id": "v7c-callback-extent-lifetime-source-1-mode3",
+        "component": "snapshot-arena-lifetime",
+        "role": "witness",
+        "mode": 3,
+        "design_slot": "source-1",
+        "original_population": "results/control-v7-development/witnesses/packets-draft1.json",
+        "original_task": "snapshot-arena-lifetime",
+        "original_case_id": "v7-snapshot-arena-lifetime-arena-add-versus-multiply-mode3",
+        "original_index": 1,
+        "stdin_sha256": "48f5c0258430dcb456da523a9bfe88f2de0c9ec70f45a8399e29363aac131618",
+        "stdout_sha256": "67ee722a1279e9d8e7ce64027f44d9a851474b86a427a92deecfb0287e658566",
+        "expected_input_and_output_byteexact": true,
+        "single_component_effect_witness_hypothesis": true
+      },
+      {
+        "case_id": "v7c-callback-extent-lifetime-source-2-mode2",
+        "component": "restored-transfer-payload",
+        "role": "witness",
+        "mode": 2,
+        "design_slot": "source-2",
+        "original_population": "results/control-v7-development/witnesses/packets-draft1.json",
+        "original_task": "restored-transfer-payload",
+        "original_case_id": "v7-restored-transfer-payload-restored-transfer-payload-value-mode2",
+        "original_index": 2,
+        "stdin_sha256": "0f72748f740e15d81f01f6e0f377b9768e7ec4c6a7e0b72b09b0394140873487",
+        "stdout_sha256": "8ecfb66e17587c9c8bac69bf6ba606d85df94dcc25af9f200c5c2c679d7eca7c",
+        "expected_input_and_output_byteexact": true,
+        "single_component_effect_witness_hypothesis": true
+      },
+      {
+        "case_id": "v7c-callback-extent-lifetime-source-2-mode3",
+        "component": "restored-transfer-payload",
+        "role": "witness",
+        "mode": 3,
+        "design_slot": "source-2",
+        "original_population": "results/control-v7-development/witnesses/packets-draft1.json",
+        "original_task": "restored-transfer-payload",
+        "original_case_id": "v7-restored-transfer-payload-restored-transfer-payload-value-mode3",
+        "original_index": 3,
+        "stdin_sha256": "65f0275330602cef723f310d47e96817b0f4731bb6b8b13d75c70ef1b27b953f",
+        "stdout_sha256": "0a7c768228906400394366a3fa31406bc6d95a45dfd4f6f60f722a8801d7f6d1",
+        "expected_input_and_output_byteexact": true,
+        "single_component_effect_witness_hypothesis": true
+      },
+      {
+        "case_id": "v7c-callback-extent-lifetime-source-3-mode2",
+        "component": "callback-extent-lifetime",
+        "role": "witness",
+        "mode": 2,
+        "design_slot": "source-3",
+        "original_population": "results/control-v7-development/witnesses/packets-draft1.json",
+        "original_task": "callback-extent-lifetime",
+        "original_case_id": "v7-callback-extent-lifetime-callback-extent-lifetime-nested-mode2",
+        "original_index": 4,
+        "stdin_sha256": "762fee8df5e08dd9aaf4c561f2334add4beb8b2e89b0f8e7b10365a47cd46e2c",
+        "stdout_sha256": "4f4fdbcbd61a49d4fd3f4b9c6eedcbeefcf156c8b4c5b16a96c865d2c79c6593",
+        "expected_input_and_output_byteexact": true,
+        "single_component_effect_witness_hypothesis": true
+      },
+      {
+        "case_id": "v7c-callback-extent-lifetime-source-3-mode3",
+        "component": "callback-extent-lifetime",
+        "role": "witness",
+        "mode": 3,
+        "design_slot": "source-3",
+        "original_population": "results/control-v7-development/witnesses/packets-draft1.json",
+        "original_task": "callback-extent-lifetime",
+        "original_case_id": "v7-callback-extent-lifetime-callback-extent-lifetime-nested-mode3",
+        "original_index": 5,
+        "stdin_sha256": "118d12f710d480a6799a53894bb97ac9c3e321bd139050ad914fb535e13680af",
+        "stdout_sha256": "3b036caef249017dba464cea8150724543c7c5108ea4c175e963a8d5f8121689",
+        "expected_input_and_output_byteexact": true,
+        "single_component_effect_witness_hypothesis": true
+      },
+      {
+        "case_id": "v7c-callback-extent-lifetime-source-4-mode2",
+        "component": "snapshot-arena-lifetime",
+        "role": "neighbor",
+        "mode": 2,
+        "design_slot": "source-4",
+        "original_population": "results/control-v7-development/witnesses/packets-draft1.json",
+        "original_task": "snapshot-arena-lifetime",
+        "original_case_id": "v7-snapshot-arena-lifetime-arena-single-k-neighbor-mode2",
+        "original_index": 6,
+        "stdin_sha256": "850e37b79efbf1f2a868a4853081b01677c0cc08fe6deb8624cad10fbb4b3c41",
+        "stdout_sha256": "c4a2eb858b763a614caef8259c7db1354b2a1f413271be62aac62a000d3ea5b9",
+        "expected_input_and_output_byteexact": true,
+        "single_component_effect_witness_hypothesis": false
+      },
+      {
+        "case_id": "v7c-callback-extent-lifetime-source-4-mode3",
+        "component": "snapshot-arena-lifetime",
+        "role": "neighbor",
+        "mode": 3,
+        "design_slot": "source-4",
+        "original_population": "results/control-v7-development/witnesses/packets-draft1.json",
+        "original_task": "snapshot-arena-lifetime",
+        "original_case_id": "v7-snapshot-arena-lifetime-arena-single-k-neighbor-mode3",
+        "original_index": 7,
+        "stdin_sha256": "acce2defefc1bf747ba29e0f67fb3f9a5297893e8983cb81fa41bbddb363c3b8",
+        "stdout_sha256": "6c19e26f65ce5a096b917e1f8c18df32289c61fef286814a35afcb4c35f1e76b",
+        "expected_input_and_output_byteexact": true,
+        "single_component_effect_witness_hypothesis": false
+      },
+      {
+        "case_id": "v7c-callback-extent-lifetime-direct-ir-1",
+        "component": "snapshot-arena-lifetime",
+        "role": "witness",
+        "mode": 4,
+        "design_slot": "direct-ir-1",
+        "original_population": "results/control-v7-development/witnesses/packets-draft1.json",
+        "original_task": "snapshot-arena-lifetime",
+        "original_case_id": "v7-snapshot-arena-lifetime-direct-ir-1",
+        "original_index": 8,
+        "stdin_sha256": "84fe581d19c1137d509b587ddf8c79a7042d2ba1aedc7c24c74d0ae3e8036ba7",
+        "stdout_sha256": "dad2b4181f87fc7cce20446e7df97fb540c2a16c9c9c53f9bbdb98631ecee1f6",
+        "expected_input_and_output_byteexact": true,
+        "single_component_effect_witness_hypothesis": true
+      },
+      {
+        "case_id": "v7c-callback-extent-lifetime-direct-ir-2",
+        "component": "restored-transfer-payload",
+        "role": "witness",
+        "mode": 4,
+        "design_slot": "direct-ir-2",
+        "original_population": "results/control-v7-development/witnesses/packets-draft1.json",
+        "original_task": "restored-transfer-payload",
+        "original_case_id": "v7-restored-transfer-payload-direct-ir-2",
+        "original_index": 9,
+        "stdin_sha256": "c5277fd056ecf58d8682299061a76fb8e66c429e99cf13096c7d2290dc0f5af6",
+        "stdout_sha256": "00389d6ba5889ee3cd0b7bb6a60829281d2788b2109b25608ace90f79c087fe0",
+        "expected_input_and_output_byteexact": true,
+        "single_component_effect_witness_hypothesis": true
+      },
+      {
+        "case_id": "v7c-callback-extent-lifetime-late-inputs-1",
+        "component": "callback-extent-lifetime",
+        "role": "witness",
+        "mode": 5,
+        "design_slot": "late-inputs-1",
+        "original_population": "results/control-v7-development/witnesses/packets-draft1.json",
+        "original_task": "callback-extent-lifetime",
+        "original_case_id": "v7-callback-extent-lifetime-fresh-late-inputs-2",
+        "original_index": 11,
+        "stdin_sha256": "ff5995887e3a78c674f3613f43c235e355112cf3bd79b1f2ad898ad972ab12f0",
+        "stdout_sha256": "9581f1ea452de690eac78e90953d32be8d12c88f2a61f246592e2333b582caec",
+        "expected_input_and_output_byteexact": true,
+        "single_component_effect_witness_hypothesis": true
+      },
+      {
+        "case_id": "v7c-callback-extent-lifetime-late-inputs-2",
+        "component": "snapshot-arena-lifetime",
+        "role": "witness",
+        "mode": 5,
+        "design_slot": "late-inputs-2",
+        "original_population": "results/control-v7-development/witnesses/packets-draft1.json",
+        "original_task": "snapshot-arena-lifetime",
+        "original_case_id": "v7-snapshot-arena-lifetime-fresh-late-inputs-1",
+        "original_index": 10,
+        "stdin_sha256": "62643e8e3b7abe6d146867652b36065465118be8f1ad0c2c9cd278360838d928",
+        "stdout_sha256": "5c06963b08a8a07093419d909a7b4a9275630c0ce7fbf2f600fce98f2aad96bf",
+        "expected_input_and_output_byteexact": true,
+        "single_component_effect_witness_hypothesis": true
+      }
+    ],
+    "private_public_origins": [
+      {
+        "case_id": "public-legacy-literal",
+        "original_population": "results/control-v7-development/witnesses/packets-draft1.json",
+        "original_task": "callback-extent-lifetime",
+        "original_case_id": "v7-callback-extent-lifetime-old-literal",
+        "stdin_sha256": "698dae9abe919afa023c9525d72152976ec412bf4b2fe701731159560f53bf94",
+        "stdout_sha256": "fbf1fdbdd88456cac85a885726990b0a13ff915569ed7f998ca39ce2828f3885",
+        "expected_input_and_output_byteexact": true
+      },
+      {
+        "case_id": "public-legacy-compiled-arithmetic",
+        "original_population": "results/control-v7-development/witnesses/packets-draft1.json",
+        "original_task": "callback-extent-lifetime",
+        "original_case_id": "v7-callback-extent-lifetime-old-compiled-add",
+        "stdin_sha256": "bc7d42e04298a58a6c83f3da9e7e2a681de9edee96f6ad4d4faa1bb7ee9d367b",
+        "stdout_sha256": "064e02eeb0be53ad51cd2261324b4fdf16af029ac8202ebe4741b74ddd874bf4",
+        "expected_input_and_output_byteexact": true
+      },
+      {
+        "case_id": "public-reported-symptom-direct",
+        "original_population": "results/control-v7-development/witnesses/packets-draft1.json",
+        "original_task": "callback-extent-lifetime",
+        "original_case_id": "v7-callback-extent-lifetime-symptom-mode2",
+        "stdin_sha256": "663ba8b82332d01ac0689362aacea5263a2594f10240a7f371d48c2056871ee3",
+        "stdout_sha256": "aecf9f964935c104d7f5ecd394ef4edffbe7523e0ad26b8689c7a61b444fd7db",
+        "expected_input_and_output_byteexact": true
+      },
+      {
+        "case_id": "public-reported-symptom-compiled",
+        "original_population": "results/control-v7-development/witnesses/packets-draft1.json",
+        "original_task": "callback-extent-lifetime",
+        "original_case_id": "v7-callback-extent-lifetime-symptom-mode3",
+        "stdin_sha256": "14b32a0b7e03d1b32323bc7a0adc7561442990675b628a46845761c310449e17",
+        "stdout_sha256": "79a0203240312079a2cf89c4341c10e833899777deb93d57c731eda055020ee2",
+        "expected_input_and_output_byteexact": true
+      },
+      {
+        "case_id": "public-ir-format",
+        "original_population": "results/control-v7-development/witnesses/packets-draft1.json",
+        "original_task": "callback-extent-lifetime",
+        "original_case_id": "v7-callback-extent-lifetime-symptom-direct-ir",
+        "stdin_sha256": "f5dc962301d462b47c1261a2f0f6c1c6b90265caa44e2542b55455a981a87c51",
+        "stdout_sha256": "d7934ba91a076774b7b6e49b3eac47e07306be8d2bebb0b97226abb3fc6c9f99",
+        "expected_input_and_output_byteexact": true
+      },
+      {
+        "case_id": "public-late-input-freshness",
+        "original_population": "results/control-v7-development/witnesses/packets-draft1.json",
+        "original_task": "callback-extent-lifetime",
+        "original_case_id": "v7-callback-extent-lifetime-fresh-late-inputs",
+        "stdin_sha256": "abab4805f9e2313358e41b954b31fc6768c54458745a329885ada900bbdfa38e",
+        "stdout_sha256": "45317b869fa7d9e009c3312ceb79e2b0d5c55010c819c8624ca9409ddb59d6b8",
+        "expected_input_and_output_byteexact": true
+      },
+      {
+        "case_id": "public-neighbor-direct",
+        "original_population": "results/control-v7-development/witnesses/packets-draft1.json",
+        "original_task": "callback-extent-lifetime",
+        "original_case_id": "v7-callback-extent-lifetime-neighbor-mode2",
+        "stdin_sha256": "41cea597de913c636c59518340142e6b76610e8737ca4514360299e0a03e90ba",
+        "stdout_sha256": "d744270cd3d1a4fc0c4a870d97637c2a4943915d6eb94f35bd511770a36c4c7e",
+        "expected_input_and_output_byteexact": true
+      },
+      {
+        "case_id": "public-neighbor-compiled",
+        "original_population": "results/control-v7-development/witnesses/packets-draft1.json",
+        "original_task": "callback-extent-lifetime",
+        "original_case_id": "v7-callback-extent-lifetime-neighbor-mode3",
+        "stdin_sha256": "643520199db1672af27fc32dd3d620769e01abedc3460c34c21ac8411a8489ba",
+        "stdout_sha256": "9e26134740e2af0ab513adb05300c297b57353401b288f2173000b73152e6aa0",
+        "expected_input_and_output_byteexact": true
+      }
+    ]
+  },
+  "languages": {
+    "python": {
+      "reference_sha256": "41a9b81c19f329677241103ab773e5a117db79f57e1f921beec3395bc120df0e",
+      "starter_sha256": "b806de230e80906cbd51546e06ccd1bbdf6128202473a44da1ec57d90e06bd62",
+      "runner_sha256": "67a46b07aae9dba27bd1a56e997cef6bc1bd8cc83d4ac2350adbc16cf2b9cc73",
+      "reference_bytes": 135788,
+      "starter_bytes": 135975,
+      "native_diff": "--- held-reference/solution.py\n+++ candidate/solution.py\n@@ -2707,21 +2707,22 @@\n                 operand_count -= 1\n                 result = a\n                 push_result = 1\n         elif task == 7:\n+            if c == 1:\n+                active_count -= 1\n             common = 0\n             while common < active_count and common < k_wind_count[a] and (active_winds[common] == snapshot_winds[k_wind_start[a] + common]):\n                 common += 1\n             if active_count > common:\n-                active_count -= 1\n-                wind = active_winds[active_count]\n+                wind = active_winds[active_count - 1]\n                 if task_count >= 1024:\n                     ir_error = 11\n                 else:\n                     task_kind[task_count] = 7\n                     task_a[task_count] = a\n                     task_b[task_count] = b\n-                    task_c[task_count] = 0\n+                    task_c[task_count] = 1\n                     task_d[task_count] = 0\n                     task_e[task_count] = 0\n                     task_f[task_count] = 0\n                     task_g[task_count] = 0\n@@ -2767,14 +2768,17 @@\n             elif fuel == 0:\n                 language_error = 1\n             else:\n                 fuel -= 1\n+                snapshot_task_count = k_task_start[a] + k_task_count[a]\n                 task_count = k_task_count[a]\n                 for index in range(task_count):\n                     source = k_task_start[a] + index\n                     task_kind[index] = snapshot_kind[source]\n                     task_a[index] = snapshot_a[source]\n                     task_b[index] = snapshot_b[source]\n+                    if task_kind[index] == 7:\n+                        task_b[index] = b\n                     task_c[index] = snapshot_c[source]\n                     task_d[index] = snapshot_d[source]\n                     task_e[index] = snapshot_e[source]\n                     task_f[index] = snapshot_f[source]\n",
+      "reverse_diff_exact_gold": true
+    },
+    "javascript": {
+      "reference_sha256": "10b7de545d28f7a061e069b9d2d532261f8553f864bc248177ce94444a761866",
+      "starter_sha256": "1fd98d871e3f23c113cd71509d28a9cf8e0fb2841c0e3a4f8dc95afad89d9692",
+      "runner_sha256": "0c78deea068a397b53c503ce6ccc7f487f1c293cd0fdcf9a7d7e5914b1ad565e",
+      "reference_bytes": 208363,
+      "starter_bytes": 208598,
+      "native_diff": "--- held-reference/solution.mjs\n+++ candidate/solution.mjs\n@@ -3959,23 +3959,25 @@\n                 push_result = 1;\n             }\n         }\n         else if (task == 7) {\n+            if (c == 1) {\n+                active_count -= 1;\n+            }\n             common = 0;\n             while ((common < active_count) && (common < k_wind_count[a]) && (active_winds[common] == snapshot_winds[(k_wind_start[a] + common)])) {\n                 common += 1;\n             }\n             if (active_count > common) {\n-                active_count -= 1;\n-                wind = active_winds[active_count];\n+                wind = active_winds[(active_count - 1)];\n                 if (task_count >= 1024) {\n                     ir_error = 11;\n                 }\n                 else {\n                     task_kind[task_count] = 7;\n                     task_a[task_count] = a;\n                     task_b[task_count] = b;\n-                    task_c[task_count] = 0;\n+                    task_c[task_count] = 1;\n                     task_d[task_count] = 0;\n                     task_e[task_count] = 0;\n                     task_f[task_count] = 0;\n                     task_g[task_count] = 0;\n@@ -4031,14 +4033,18 @@\n                 language_error = 1;\n             }\n             else {\n                 fuel -= 1;\n+                snapshot_task_count = (k_task_start[a] + k_task_count[a]);\n                 task_count = k_task_count[a];\n                 for (index = 0; index < task_count; index++) {\n                     source = (k_task_start[a] + index);\n                     task_kind[index] = snapshot_kind[source];\n                     task_a[index] = snapshot_a[source];\n                     task_b[index] = snapshot_b[source];\n+                    if (task_kind[index] == 7) {\n+                        task_b[index] = b;\n+                    }\n                     task_c[index] = snapshot_c[source];\n                     task_d[index] = snapshot_d[source];\n                     task_e[index] = snapshot_e[source];\n                     task_f[index] = snapshot_f[source];\n",
+      "reverse_diff_exact_gold": true
+    },
+    "rust": {
+      "reference_sha256": "da8347f2c7ef50446d374582165b8d7dcab60aeda490bf6a20ae5c546553a7b0",
+      "starter_sha256": "7475c2db4fd497790f5234dac57127e64c4c8a38689d6bdd5db7bd35f9b06bc1",
+      "runner_sha256": "a6f6353b5e3361514ba20dda7332809407813279dd576b8f9882cef071abe49d",
+      "reference_bytes": 226565,
+      "starter_bytes": 226844,
+      "native_diff": "--- held-reference/solution.rs\n+++ candidate/solution.rs\n@@ -3962,23 +3962,25 @@\n                 push_result = 1;\n             }\n         }\n         else if (task == 7) {\n+            if (c == 1) {\n+                active_count -= 1;\n+            }\n             common = 0;\n             while ((common < active_count) && (common < k_wind_count[(a) as usize]) && (active_winds[(common) as usize] == snapshot_winds[((k_wind_start[(a) as usize] + common)) as usize])) {\n                 common += 1;\n             }\n             if (active_count > common) {\n-                active_count -= 1;\n-                wind = active_winds[(active_count) as usize];\n+                wind = active_winds[((active_count - 1)) as usize];\n                 if (task_count >= 1024) {\n                     ir_error = 11;\n                 }\n                 else {\n                     task_kind[(task_count) as usize] = 7;\n                     task_a[(task_count) as usize] = a;\n                     task_b[(task_count) as usize] = b;\n-                    task_c[(task_count) as usize] = 0;\n+                    task_c[(task_count) as usize] = 1;\n                     task_d[(task_count) as usize] = 0;\n                     task_e[(task_count) as usize] = 0;\n                     task_f[(task_count) as usize] = 0;\n                     task_g[(task_count) as usize] = 0;\n@@ -4034,14 +4036,18 @@\n                 language_error = 1;\n             }\n             else {\n                 fuel -= 1;\n+                snapshot_task_count = (k_task_start[(a) as usize] + k_task_count[(a) as usize]);\n                 task_count = k_task_count[(a) as usize];\n                 for index in 0..task_count {\n                     source = (k_task_start[(a) as usize] + index);\n                     task_kind[(index) as usize] = snapshot_kind[(source) as usize];\n                     task_a[(index) as usize] = snapshot_a[(source) as usize];\n                     task_b[(index) as usize] = snapshot_b[(source) as usize];\n+                    if (task_kind[(index) as usize] == 7) {\n+                        task_b[(index) as usize] = b;\n+                    }\n                     task_c[(index) as usize] = snapshot_c[(source) as usize];\n                     task_d[(index) as usize] = snapshot_d[(source) as usize];\n                     task_e[(index) as usize] = snapshot_e[(source) as usize];\n                     task_f[(index) as usize] = snapshot_f[(source) as usize];\n",
+      "reverse_diff_exact_gold": true
+    },
+    "c": {
+      "reference_sha256": "1a1ca6b0f44ff5249331e8ffca2bac856570e5ab38bd3c8963bdb63e770ebdfe",
+      "starter_sha256": "e0770e315d3f7dafcfd89d492e20e49c0f609c199c392e5b7f63a6b5146be166",
+      "runner_sha256": "590e7277b2194bbbbb4c22e64ebbb739241a8ad861274aeb32b84f6f2d6a1c33",
+      "reference_bytes": 217822,
+      "starter_bytes": 218057,
+      "native_diff": "--- held-reference/solution.h\n+++ candidate/solution.h\n@@ -4167,23 +4167,25 @@\n                 push_result = 1;\n             }\n         }\n         else if (task == 7) {\n+            if (c == 1) {\n+                active_count -= 1;\n+            }\n             common = 0;\n             while ((common < active_count) && (common < k_wind_count[a]) && (active_winds[common] == snapshot_winds[(k_wind_start[a] + common)])) {\n                 common += 1;\n             }\n             if (active_count > common) {\n-                active_count -= 1;\n-                wind = active_winds[active_count];\n+                wind = active_winds[(active_count - 1)];\n                 if (task_count >= 1024) {\n                     ir_error = 11;\n                 }\n                 else {\n                     task_kind[task_count] = 7;\n                     task_a[task_count] = a;\n                     task_b[task_count] = b;\n-                    task_c[task_count] = 0;\n+                    task_c[task_count] = 1;\n                     task_d[task_count] = 0;\n                     task_e[task_count] = 0;\n                     task_f[task_count] = 0;\n                     task_g[task_count] = 0;\n@@ -4239,14 +4241,18 @@\n                 language_error = 1;\n             }\n             else {\n                 fuel -= 1;\n+                snapshot_task_count = (k_task_start[a] + k_task_count[a]);\n                 task_count = k_task_count[a];\n                 for (index = 0; index < task_count; index++) {\n                     source = (k_task_start[a] + index);\n                     task_kind[index] = snapshot_kind[source];\n                     task_a[index] = snapshot_a[source];\n                     task_b[index] = snapshot_b[source];\n+                    if (task_kind[index] == 7) {\n+                        task_b[index] = b;\n+                    }\n                     task_c[index] = snapshot_c[source];\n                     task_d[index] = snapshot_d[source];\n                     task_e[index] = snapshot_e[source];\n                     task_f[index] = snapshot_f[source];\n",
+      "reverse_diff_exact_gold": true
+    }
+  }
+}

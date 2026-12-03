@@ -1,0 +1,8 @@
+{
+  "task": "causal-set",
+  "language": "python",
+  "naming": "short",
+  "source": "solution.py",
+  "build": "",
+  "run": "python3 runner.py"
+}

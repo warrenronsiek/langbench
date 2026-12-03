@@ -1,0 +1,1 @@
+export function solve(g){const a=g.trim().split(/\s+/);let b=0;const d=new Set(),e=new Map(),h=new Set();for(let i=1;i<1+Number(a[0])*3;i+=3){const[f,j,k]=a.slice(i,i+3);if(d.has(j))continue;d.add(j);if(f==="A"){const c=Number(k);e.set(j,c);b+=c;}else if(e.has(k)&&!h.has(k)){b-=e.get(k);h.add(k);}}return b;}

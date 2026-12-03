@@ -1,0 +1,11 @@
+{
+  "image": "sha256:68a14ed255183884a34c196c2816d2444b21da66117798d72dd9947726479626",
+  "cases": 625,
+  "languages": {
+    "python": {
+      "checks": 625,
+      "maximum_batch_seconds": 0.1910641249269247,
+      "status": "passed"
+    }
+  }
+}

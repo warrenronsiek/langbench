@@ -1,0 +1,8 @@
+[
+  {
+    "id": "ignore-read-conflict",
+    "language": "python",
+    "old": "reads[key] + writes[key] > 0 and versions[key] != base_versions[key]",
+    "new": "writes[key] > 0 and versions[key] != base_versions[key]"
+  }
+]

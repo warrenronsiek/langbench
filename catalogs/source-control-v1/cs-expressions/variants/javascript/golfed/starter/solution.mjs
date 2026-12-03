@@ -1,0 +1,1 @@
+export function solve(b){let d=0;function g(){if(b[d]==="("){d++;const a=f();d++;return a;}const c=d;while(d<b.length&&/[0-9]/.test(b[d]))d++;return Number(b.slice(c,d));}function e(){let a=g();while(b[d]==="*"){d++;a*=g();}return a;}function f(){let a=e();while(b[d]==="+"){d++;a+=e();}return a;}const a=f();return d===b.length?String(a):"ERROR";}

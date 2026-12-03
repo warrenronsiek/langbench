@@ -1,0 +1,485 @@
+{
+  "purpose": "source-revision engineering controls; not a benchmark cohort",
+  "origin": "legacy tasks/workflow and tasks/expressions retained before source-revision implementation",
+  "motivation": "Verify strict complete-source delivery and deterministic application after legacy agentic attempts sometimes retained unchanged starters.",
+  "public_examples": "Only the three input/output examples already visible in each unchanged contract become typed public feedback. Hidden cases remain unchanged and are never copied to the model packet.",
+  "selection": "Both naming treatments are retained byte-for-byte; config selects descriptive only across four languages and Terra/Luna, one repetition.",
+  "artifacts": [
+    {
+      "source_path": "tasks/workflow/contract.md",
+      "control_path": "catalogs/source-controls/workflow/contract.md",
+      "source_sha256": "1b8c1653abac73d4250f6237aad4e9c209c8c52716d03b0752657336e8947ebb",
+      "control_sha256": "1b8c1653abac73d4250f6237aad4e9c209c8c52716d03b0752657336e8947ebb",
+      "transformation": "byte-identical"
+    },
+    {
+      "source_path": "tasks/workflow/task.json",
+      "control_path": "catalogs/source-controls/workflow/task.json",
+      "source_sha256": "aa69c6a0104a43d3d05f6d125003ed52bbfea299b15681e696789acc6a89550e",
+      "control_sha256": "5a3d7a052a1781ff16eae5412d1be46a68572c37d87afcf26b73045c49eb0370",
+      "transformation": "add typed examples already visible in unchanged contract"
+    },
+    {
+      "source_path": "tasks/workflow/variants/c/descriptive/reference/solution.h",
+      "control_path": "catalogs/source-controls/workflow/variants/c/descriptive/reference/solution.h",
+      "source_sha256": "7ba633888b828d0ca80b2400d5eb500750cf83f7862696b64087ce304fab203b",
+      "control_sha256": "7ba633888b828d0ca80b2400d5eb500750cf83f7862696b64087ce304fab203b",
+      "transformation": "byte-identical"
+    },
+    {
+      "source_path": "tasks/workflow/variants/c/descriptive/starter/runner.c",
+      "control_path": "catalogs/source-controls/workflow/variants/c/descriptive/starter/runner.c",
+      "source_sha256": "a412979443256bb6aee519344496b1da046053ace454bf680385ec7b70152dcc",
+      "control_sha256": "a412979443256bb6aee519344496b1da046053ace454bf680385ec7b70152dcc",
+      "transformation": "byte-identical"
+    },
+    {
+      "source_path": "tasks/workflow/variants/c/descriptive/starter/solution.h",
+      "control_path": "catalogs/source-controls/workflow/variants/c/descriptive/starter/solution.h",
+      "source_sha256": "fc12f24178c9b6175e1cf5d1ee76c3a5101438aebf0f5759addc5eefe20fb887",
+      "control_sha256": "fc12f24178c9b6175e1cf5d1ee76c3a5101438aebf0f5759addc5eefe20fb887",
+      "transformation": "byte-identical"
+    },
+    {
+      "source_path": "tasks/workflow/variants/c/descriptive/variant.json",
+      "control_path": "catalogs/source-controls/workflow/variants/c/descriptive/variant.json",
+      "source_sha256": "a157620366be5d77c89612077ee60a5ec2a54703bb9b5d0709231621d6a13f9b",
+      "control_sha256": "a157620366be5d77c89612077ee60a5ec2a54703bb9b5d0709231621d6a13f9b",
+      "transformation": "byte-identical"
+    },
+    {
+      "source_path": "tasks/workflow/variants/c/short/reference/solution.h",
+      "control_path": "catalogs/source-controls/workflow/variants/c/short/reference/solution.h",
+      "source_sha256": "1dbbd7e210fe87e7e4f2ba607ab55589cad08531a8d1ce91d29603f2354145c3",
+      "control_sha256": "1dbbd7e210fe87e7e4f2ba607ab55589cad08531a8d1ce91d29603f2354145c3",
+      "transformation": "byte-identical"
+    },
+    {
+      "source_path": "tasks/workflow/variants/c/short/starter/runner.c",
+      "control_path": "catalogs/source-controls/workflow/variants/c/short/starter/runner.c",
+      "source_sha256": "a412979443256bb6aee519344496b1da046053ace454bf680385ec7b70152dcc",
+      "control_sha256": "a412979443256bb6aee519344496b1da046053ace454bf680385ec7b70152dcc",
+      "transformation": "byte-identical"
+    },
+    {
+      "source_path": "tasks/workflow/variants/c/short/starter/solution.h",
+      "control_path": "catalogs/source-controls/workflow/variants/c/short/starter/solution.h",
+      "source_sha256": "bd6d021d16f1eea1e3479d9c1055631c6c73f5127e02e2ff63591b883a4c0e2d",
+      "control_sha256": "bd6d021d16f1eea1e3479d9c1055631c6c73f5127e02e2ff63591b883a4c0e2d",
+      "transformation": "byte-identical"
+    },
+    {
+      "source_path": "tasks/workflow/variants/c/short/variant.json",
+      "control_path": "catalogs/source-controls/workflow/variants/c/short/variant.json",
+      "source_sha256": "22b54f2cbb20d8a6c822c62395fe7936b9c0220f03a6be8efc0da66f61d4355a",
+      "control_sha256": "22b54f2cbb20d8a6c822c62395fe7936b9c0220f03a6be8efc0da66f61d4355a",
+      "transformation": "byte-identical"
+    },
+    {
+      "source_path": "tasks/workflow/variants/javascript/descriptive/reference/solution.mjs",
+      "control_path": "catalogs/source-controls/workflow/variants/javascript/descriptive/reference/solution.mjs",
+      "source_sha256": "4e8cca8c229425bc50eb09d42adfaf89e843742e734231e8a0c843f3443a1518",
+      "control_sha256": "4e8cca8c229425bc50eb09d42adfaf89e843742e734231e8a0c843f3443a1518",
+      "transformation": "byte-identical"
+    },
+    {
+      "source_path": "tasks/workflow/variants/javascript/descriptive/starter/runner.mjs",
+      "control_path": "catalogs/source-controls/workflow/variants/javascript/descriptive/starter/runner.mjs",
+      "source_sha256": "449df49f006299840618bf753ea4dccf9eb737cdbc19af3f58f2c1b62433cf14",
+      "control_sha256": "449df49f006299840618bf753ea4dccf9eb737cdbc19af3f58f2c1b62433cf14",
+      "transformation": "byte-identical"
+    },
+    {
+      "source_path": "tasks/workflow/variants/javascript/descriptive/starter/solution.mjs",
+      "control_path": "catalogs/source-controls/workflow/variants/javascript/descriptive/starter/solution.mjs",
+      "source_sha256": "b3d239474e50cb88ae7c8e2ed140bb4d6c7414d8aa2d9b82e61e464ab6154641",
+      "control_sha256": "b3d239474e50cb88ae7c8e2ed140bb4d6c7414d8aa2d9b82e61e464ab6154641",
+      "transformation": "byte-identical"
+    },
+    {
+      "source_path": "tasks/workflow/variants/javascript/descriptive/variant.json",
+      "control_path": "catalogs/source-controls/workflow/variants/javascript/descriptive/variant.json",
+      "source_sha256": "7a8b745049978673dc547b7c1fdc36e84705e03373e1def64bf2cd9ab69f3277",
+      "control_sha256": "7a8b745049978673dc547b7c1fdc36e84705e03373e1def64bf2cd9ab69f3277",
+      "transformation": "byte-identical"
+    },
+    {
+      "source_path": "tasks/workflow/variants/javascript/short/reference/solution.mjs",
+      "control_path": "catalogs/source-controls/workflow/variants/javascript/short/reference/solution.mjs",
+      "source_sha256": "744fde88742bca19252187e31df4d1bd4d50919b3f766580c5c1e45528727583",
+      "control_sha256": "744fde88742bca19252187e31df4d1bd4d50919b3f766580c5c1e45528727583",
+      "transformation": "byte-identical"
+    },
+    {
+      "source_path": "tasks/workflow/variants/javascript/short/starter/runner.mjs",
+      "control_path": "catalogs/source-controls/workflow/variants/javascript/short/starter/runner.mjs",
+      "source_sha256": "449df49f006299840618bf753ea4dccf9eb737cdbc19af3f58f2c1b62433cf14",
+      "control_sha256": "449df49f006299840618bf753ea4dccf9eb737cdbc19af3f58f2c1b62433cf14",
+      "transformation": "byte-identical"
+    },
+    {
+      "source_path": "tasks/workflow/variants/javascript/short/starter/solution.mjs",
+      "control_path": "catalogs/source-controls/workflow/variants/javascript/short/starter/solution.mjs",
+      "source_sha256": "9c022ae1dc604119652c4c94a6c3034aacf687cc4dc8a76134cae7e94296a712",
+      "control_sha256": "9c022ae1dc604119652c4c94a6c3034aacf687cc4dc8a76134cae7e94296a712",
+      "transformation": "byte-identical"
+    },
+    {
+      "source_path": "tasks/workflow/variants/javascript/short/variant.json",
+      "control_path": "catalogs/source-controls/workflow/variants/javascript/short/variant.json",
+      "source_sha256": "c21e4dd0288044ea483cfbc7ec9db97f62206147fac4e6bd78520c4e40764e6e",
+      "control_sha256": "c21e4dd0288044ea483cfbc7ec9db97f62206147fac4e6bd78520c4e40764e6e",
+      "transformation": "byte-identical"
+    },
+    {
+      "source_path": "tasks/workflow/variants/python/descriptive/reference/solution.py",
+      "control_path": "catalogs/source-controls/workflow/variants/python/descriptive/reference/solution.py",
+      "source_sha256": "65ee2f1ea67aca7980fbf98dd4638706e432d9b23a4a02c2c70fae40a1ef8b44",
+      "control_sha256": "65ee2f1ea67aca7980fbf98dd4638706e432d9b23a4a02c2c70fae40a1ef8b44",
+      "transformation": "byte-identical"
+    },
+    {
+      "source_path": "tasks/workflow/variants/python/descriptive/starter/runner.py",
+      "control_path": "catalogs/source-controls/workflow/variants/python/descriptive/starter/runner.py",
+      "source_sha256": "6bea8cfb5d7bf3345714256d6429276bd17abac205f21a1293f467bba26c708a",
+      "control_sha256": "6bea8cfb5d7bf3345714256d6429276bd17abac205f21a1293f467bba26c708a",
+      "transformation": "byte-identical"
+    },
+    {
+      "source_path": "tasks/workflow/variants/python/descriptive/starter/solution.py",
+      "control_path": "catalogs/source-controls/workflow/variants/python/descriptive/starter/solution.py",
+      "source_sha256": "08aade1fa9d03b4deb7bc8cbb816b9a8fe8f38cadf5cd2c99d48c5e7897a69a7",
+      "control_sha256": "08aade1fa9d03b4deb7bc8cbb816b9a8fe8f38cadf5cd2c99d48c5e7897a69a7",
+      "transformation": "byte-identical"
+    },
+    {
+      "source_path": "tasks/workflow/variants/python/descriptive/variant.json",
+      "control_path": "catalogs/source-controls/workflow/variants/python/descriptive/variant.json",
+      "source_sha256": "8d0ebdebc0c7b52571c177577a244d79da9cfde45059a1bfb532a1bad247a04e",
+      "control_sha256": "8d0ebdebc0c7b52571c177577a244d79da9cfde45059a1bfb532a1bad247a04e",
+      "transformation": "byte-identical"
+    },
+    {
+      "source_path": "tasks/workflow/variants/python/short/reference/solution.py",
+      "control_path": "catalogs/source-controls/workflow/variants/python/short/reference/solution.py",
+      "source_sha256": "6d976607c8f6ae257e21f40d6dd7d4b51d3eb83b5c861933ef698eacbf79b4b1",
+      "control_sha256": "6d976607c8f6ae257e21f40d6dd7d4b51d3eb83b5c861933ef698eacbf79b4b1",
+      "transformation": "byte-identical"
+    },
+    {
+      "source_path": "tasks/workflow/variants/python/short/starter/runner.py",
+      "control_path": "catalogs/source-controls/workflow/variants/python/short/starter/runner.py",
+      "source_sha256": "6bea8cfb5d7bf3345714256d6429276bd17abac205f21a1293f467bba26c708a",
+      "control_sha256": "6bea8cfb5d7bf3345714256d6429276bd17abac205f21a1293f467bba26c708a",
+      "transformation": "byte-identical"
+    },
+    {
+      "source_path": "tasks/workflow/variants/python/short/starter/solution.py",
+      "control_path": "catalogs/source-controls/workflow/variants/python/short/starter/solution.py",
+      "source_sha256": "23810aa79299bbd458595f8df8d089f849354d418d833c9b920b5b3f8d01ef37",
+      "control_sha256": "23810aa79299bbd458595f8df8d089f849354d418d833c9b920b5b3f8d01ef37",
+      "transformation": "byte-identical"
+    },
+    {
+      "source_path": "tasks/workflow/variants/python/short/variant.json",
+      "control_path": "catalogs/source-controls/workflow/variants/python/short/variant.json",
+      "source_sha256": "774c8362df30a39ada540029d8b72a131ddc1de387bd00cf278202ac2defcb30",
+      "control_sha256": "774c8362df30a39ada540029d8b72a131ddc1de387bd00cf278202ac2defcb30",
+      "transformation": "byte-identical"
+    },
+    {
+      "source_path": "tasks/workflow/variants/rust/descriptive/reference/solution.rs",
+      "control_path": "catalogs/source-controls/workflow/variants/rust/descriptive/reference/solution.rs",
+      "source_sha256": "b3ae0477aa9df6ddf78058a47dce0731258305fa475390a98b6112cc2efebd91",
+      "control_sha256": "b3ae0477aa9df6ddf78058a47dce0731258305fa475390a98b6112cc2efebd91",
+      "transformation": "byte-identical"
+    },
+    {
+      "source_path": "tasks/workflow/variants/rust/descriptive/starter/runner.rs",
+      "control_path": "catalogs/source-controls/workflow/variants/rust/descriptive/starter/runner.rs",
+      "source_sha256": "d77a419fda957d69faed5cc3910e1ce781e68f56421268daf7a95d9efb89dde0",
+      "control_sha256": "d77a419fda957d69faed5cc3910e1ce781e68f56421268daf7a95d9efb89dde0",
+      "transformation": "byte-identical"
+    },
+    {
+      "source_path": "tasks/workflow/variants/rust/descriptive/starter/solution.rs",
+      "control_path": "catalogs/source-controls/workflow/variants/rust/descriptive/starter/solution.rs",
+      "source_sha256": "252e3016c5e303ae42c8778d29cef0253c3a5fbc2837442ab0a6f74bc911fc4a",
+      "control_sha256": "252e3016c5e303ae42c8778d29cef0253c3a5fbc2837442ab0a6f74bc911fc4a",
+      "transformation": "byte-identical"
+    },
+    {
+      "source_path": "tasks/workflow/variants/rust/descriptive/variant.json",
+      "control_path": "catalogs/source-controls/workflow/variants/rust/descriptive/variant.json",
+      "source_sha256": "9f8fdbb78f2bd41f348a7ba4b9315930bfdd33e55644ac5db0724cb403436f81",
+      "control_sha256": "9f8fdbb78f2bd41f348a7ba4b9315930bfdd33e55644ac5db0724cb403436f81",
+      "transformation": "byte-identical"
+    },
+    {
+      "source_path": "tasks/workflow/variants/rust/short/reference/solution.rs",
+      "control_path": "catalogs/source-controls/workflow/variants/rust/short/reference/solution.rs",
+      "source_sha256": "070d18cc2ad94ea26a89bceb7dbee2ed5084fd44f154f7ffcbab63945c813514",
+      "control_sha256": "070d18cc2ad94ea26a89bceb7dbee2ed5084fd44f154f7ffcbab63945c813514",
+      "transformation": "byte-identical"
+    },
+    {
+      "source_path": "tasks/workflow/variants/rust/short/starter/runner.rs",
+      "control_path": "catalogs/source-controls/workflow/variants/rust/short/starter/runner.rs",
+      "source_sha256": "d77a419fda957d69faed5cc3910e1ce781e68f56421268daf7a95d9efb89dde0",
+      "control_sha256": "d77a419fda957d69faed5cc3910e1ce781e68f56421268daf7a95d9efb89dde0",
+      "transformation": "byte-identical"
+    },
+    {
+      "source_path": "tasks/workflow/variants/rust/short/starter/solution.rs",
+      "control_path": "catalogs/source-controls/workflow/variants/rust/short/starter/solution.rs",
+      "source_sha256": "8fa6648b0bf175a0c54eb24015266105f581d1caa0bb43180046bf68ed044e87",
+      "control_sha256": "8fa6648b0bf175a0c54eb24015266105f581d1caa0bb43180046bf68ed044e87",
+      "transformation": "byte-identical"
+    },
+    {
+      "source_path": "tasks/workflow/variants/rust/short/variant.json",
+      "control_path": "catalogs/source-controls/workflow/variants/rust/short/variant.json",
+      "source_sha256": "9b6a4e84c188923e4d4518049bf0e7fcecbf41896537e419caee1446302a2971",
+      "control_sha256": "9b6a4e84c188923e4d4518049bf0e7fcecbf41896537e419caee1446302a2971",
+      "transformation": "byte-identical"
+    },
+    {
+      "source_path": "tasks/expressions/contract.md",
+      "control_path": "catalogs/source-controls/expressions/contract.md",
+      "source_sha256": "2d8a54a73308de815d9fb0a2f827d818c5045b4e9482b9f80ad663988fbd16be",
+      "control_sha256": "2d8a54a73308de815d9fb0a2f827d818c5045b4e9482b9f80ad663988fbd16be",
+      "transformation": "byte-identical"
+    },
+    {
+      "source_path": "tasks/expressions/task.json",
+      "control_path": "catalogs/source-controls/expressions/task.json",
+      "source_sha256": "8d8e1e9f30dc8587ac872493ba165db07e8743ce385ca617b13fa4c38ccd1982",
+      "control_sha256": "6194d9568870643266d617390352feacc57a927b076d791bec7e58470d0ab1e7",
+      "transformation": "add typed examples already visible in unchanged contract"
+    },
+    {
+      "source_path": "tasks/expressions/variants/c/descriptive/reference/solution.h",
+      "control_path": "catalogs/source-controls/expressions/variants/c/descriptive/reference/solution.h",
+      "source_sha256": "0f305a5f0f59b4a2cfd289360d6b980710439a50c9ffbd7549f76f592283872e",
+      "control_sha256": "0f305a5f0f59b4a2cfd289360d6b980710439a50c9ffbd7549f76f592283872e",
+      "transformation": "byte-identical"
+    },
+    {
+      "source_path": "tasks/expressions/variants/c/descriptive/starter/runner.c",
+      "control_path": "catalogs/source-controls/expressions/variants/c/descriptive/starter/runner.c",
+      "source_sha256": "a412979443256bb6aee519344496b1da046053ace454bf680385ec7b70152dcc",
+      "control_sha256": "a412979443256bb6aee519344496b1da046053ace454bf680385ec7b70152dcc",
+      "transformation": "byte-identical"
+    },
+    {
+      "source_path": "tasks/expressions/variants/c/descriptive/starter/solution.h",
+      "control_path": "catalogs/source-controls/expressions/variants/c/descriptive/starter/solution.h",
+      "source_sha256": "a43879faa4d7a5678dc715942f2ba07193a18861e7e8e8886aa88c5d0c8463ff",
+      "control_sha256": "a43879faa4d7a5678dc715942f2ba07193a18861e7e8e8886aa88c5d0c8463ff",
+      "transformation": "byte-identical"
+    },
+    {
+      "source_path": "tasks/expressions/variants/c/descriptive/variant.json",
+      "control_path": "catalogs/source-controls/expressions/variants/c/descriptive/variant.json",
+      "source_sha256": "aeeec32051f46834500ed54da451666f732f27aff6c03045a1638e9c5b69d311",
+      "control_sha256": "aeeec32051f46834500ed54da451666f732f27aff6c03045a1638e9c5b69d311",
+      "transformation": "byte-identical"
+    },
+    {
+      "source_path": "tasks/expressions/variants/c/short/reference/solution.h",
+      "control_path": "catalogs/source-controls/expressions/variants/c/short/reference/solution.h",
+      "source_sha256": "138ba2aa80dee02c14a90d5135985c2db98ed62cf03d0538fb3491dc2894623d",
+      "control_sha256": "138ba2aa80dee02c14a90d5135985c2db98ed62cf03d0538fb3491dc2894623d",
+      "transformation": "byte-identical"
+    },
+    {
+      "source_path": "tasks/expressions/variants/c/short/starter/runner.c",
+      "control_path": "catalogs/source-controls/expressions/variants/c/short/starter/runner.c",
+      "source_sha256": "a412979443256bb6aee519344496b1da046053ace454bf680385ec7b70152dcc",
+      "control_sha256": "a412979443256bb6aee519344496b1da046053ace454bf680385ec7b70152dcc",
+      "transformation": "byte-identical"
+    },
+    {
+      "source_path": "tasks/expressions/variants/c/short/starter/solution.h",
+      "control_path": "catalogs/source-controls/expressions/variants/c/short/starter/solution.h",
+      "source_sha256": "c01810e073e632cd2504a11dc611c248c64809596269a082914f58c60a2dcfbf",
+      "control_sha256": "c01810e073e632cd2504a11dc611c248c64809596269a082914f58c60a2dcfbf",
+      "transformation": "byte-identical"
+    },
+    {
+      "source_path": "tasks/expressions/variants/c/short/variant.json",
+      "control_path": "catalogs/source-controls/expressions/variants/c/short/variant.json",
+      "source_sha256": "5627c335a45976ee100728a3bf87cd60732cf9ece651e1909818c7c7b5d7fd86",
+      "control_sha256": "5627c335a45976ee100728a3bf87cd60732cf9ece651e1909818c7c7b5d7fd86",
+      "transformation": "byte-identical"
+    },
+    {
+      "source_path": "tasks/expressions/variants/javascript/descriptive/reference/solution.mjs",
+      "control_path": "catalogs/source-controls/expressions/variants/javascript/descriptive/reference/solution.mjs",
+      "source_sha256": "153e5d0d16fe88a4a4d31d78587c69f92d5df65acda36faa8b54fe69c85f6b57",
+      "control_sha256": "153e5d0d16fe88a4a4d31d78587c69f92d5df65acda36faa8b54fe69c85f6b57",
+      "transformation": "byte-identical"
+    },
+    {
+      "source_path": "tasks/expressions/variants/javascript/descriptive/starter/runner.mjs",
+      "control_path": "catalogs/source-controls/expressions/variants/javascript/descriptive/starter/runner.mjs",
+      "source_sha256": "449df49f006299840618bf753ea4dccf9eb737cdbc19af3f58f2c1b62433cf14",
+      "control_sha256": "449df49f006299840618bf753ea4dccf9eb737cdbc19af3f58f2c1b62433cf14",
+      "transformation": "byte-identical"
+    },
+    {
+      "source_path": "tasks/expressions/variants/javascript/descriptive/starter/solution.mjs",
+      "control_path": "catalogs/source-controls/expressions/variants/javascript/descriptive/starter/solution.mjs",
+      "source_sha256": "9c8f6b1751b0993b81ccd57328b6d32e9e4a34d0439152ec1e856423c0c25b77",
+      "control_sha256": "9c8f6b1751b0993b81ccd57328b6d32e9e4a34d0439152ec1e856423c0c25b77",
+      "transformation": "byte-identical"
+    },
+    {
+      "source_path": "tasks/expressions/variants/javascript/descriptive/variant.json",
+      "control_path": "catalogs/source-controls/expressions/variants/javascript/descriptive/variant.json",
+      "source_sha256": "b1757b628f1696ed373642adf404a7fbb1a0cc6d16e549959df49da7c7460ff2",
+      "control_sha256": "b1757b628f1696ed373642adf404a7fbb1a0cc6d16e549959df49da7c7460ff2",
+      "transformation": "byte-identical"
+    },
+    {
+      "source_path": "tasks/expressions/variants/javascript/short/reference/solution.mjs",
+      "control_path": "catalogs/source-controls/expressions/variants/javascript/short/reference/solution.mjs",
+      "source_sha256": "b49c3e1cfa4177b2f342e75b172961df71d9efecc00fd1db89721007a794b4d8",
+      "control_sha256": "b49c3e1cfa4177b2f342e75b172961df71d9efecc00fd1db89721007a794b4d8",
+      "transformation": "byte-identical"
+    },
+    {
+      "source_path": "tasks/expressions/variants/javascript/short/starter/runner.mjs",
+      "control_path": "catalogs/source-controls/expressions/variants/javascript/short/starter/runner.mjs",
+      "source_sha256": "449df49f006299840618bf753ea4dccf9eb737cdbc19af3f58f2c1b62433cf14",
+      "control_sha256": "449df49f006299840618bf753ea4dccf9eb737cdbc19af3f58f2c1b62433cf14",
+      "transformation": "byte-identical"
+    },
+    {
+      "source_path": "tasks/expressions/variants/javascript/short/starter/solution.mjs",
+      "control_path": "catalogs/source-controls/expressions/variants/javascript/short/starter/solution.mjs",
+      "source_sha256": "8e5928acd6ab2d1c83733cb7e050aa075aab5cb5a936bed1c02a2d2033cf2d2b",
+      "control_sha256": "8e5928acd6ab2d1c83733cb7e050aa075aab5cb5a936bed1c02a2d2033cf2d2b",
+      "transformation": "byte-identical"
+    },
+    {
+      "source_path": "tasks/expressions/variants/javascript/short/variant.json",
+      "control_path": "catalogs/source-controls/expressions/variants/javascript/short/variant.json",
+      "source_sha256": "ff7fb7d2c981ced4f3336077cde921a8fb8fb813df68da56d69582b4e04f32c2",
+      "control_sha256": "ff7fb7d2c981ced4f3336077cde921a8fb8fb813df68da56d69582b4e04f32c2",
+      "transformation": "byte-identical"
+    },
+    {
+      "source_path": "tasks/expressions/variants/python/descriptive/reference/solution.py",
+      "control_path": "catalogs/source-controls/expressions/variants/python/descriptive/reference/solution.py",
+      "source_sha256": "191ef459f4d77015acda9c782283c82a6ec41f8713e8d66fdb02eaa7d8d14af0",
+      "control_sha256": "191ef459f4d77015acda9c782283c82a6ec41f8713e8d66fdb02eaa7d8d14af0",
+      "transformation": "byte-identical"
+    },
+    {
+      "source_path": "tasks/expressions/variants/python/descriptive/starter/runner.py",
+      "control_path": "catalogs/source-controls/expressions/variants/python/descriptive/starter/runner.py",
+      "source_sha256": "6bea8cfb5d7bf3345714256d6429276bd17abac205f21a1293f467bba26c708a",
+      "control_sha256": "6bea8cfb5d7bf3345714256d6429276bd17abac205f21a1293f467bba26c708a",
+      "transformation": "byte-identical"
+    },
+    {
+      "source_path": "tasks/expressions/variants/python/descriptive/starter/solution.py",
+      "control_path": "catalogs/source-controls/expressions/variants/python/descriptive/starter/solution.py",
+      "source_sha256": "62c74979ddc822db3b4efb17dea7a344385b71d1d6a5deeebcec36d32ee5d4b6",
+      "control_sha256": "62c74979ddc822db3b4efb17dea7a344385b71d1d6a5deeebcec36d32ee5d4b6",
+      "transformation": "byte-identical"
+    },
+    {
+      "source_path": "tasks/expressions/variants/python/descriptive/variant.json",
+      "control_path": "catalogs/source-controls/expressions/variants/python/descriptive/variant.json",
+      "source_sha256": "c837792ffb69a2a7140a2a6e2236ddef62ffe3b1fcf969fdc32228d850cdbdf9",
+      "control_sha256": "c837792ffb69a2a7140a2a6e2236ddef62ffe3b1fcf969fdc32228d850cdbdf9",
+      "transformation": "byte-identical"
+    },
+    {
+      "source_path": "tasks/expressions/variants/python/short/reference/solution.py",
+      "control_path": "catalogs/source-controls/expressions/variants/python/short/reference/solution.py",
+      "source_sha256": "751959983d4c866a53a7ed599e8a283dd67eb4445733678e9cbb233e77defe11",
+      "control_sha256": "751959983d4c866a53a7ed599e8a283dd67eb4445733678e9cbb233e77defe11",
+      "transformation": "byte-identical"
+    },
+    {
+      "source_path": "tasks/expressions/variants/python/short/starter/runner.py",
+      "control_path": "catalogs/source-controls/expressions/variants/python/short/starter/runner.py",
+      "source_sha256": "6bea8cfb5d7bf3345714256d6429276bd17abac205f21a1293f467bba26c708a",
+      "control_sha256": "6bea8cfb5d7bf3345714256d6429276bd17abac205f21a1293f467bba26c708a",
+      "transformation": "byte-identical"
+    },
+    {
+      "source_path": "tasks/expressions/variants/python/short/starter/solution.py",
+      "control_path": "catalogs/source-controls/expressions/variants/python/short/starter/solution.py",
+      "source_sha256": "ec8a466768ac35dbfc63c11cba2b8c76603646b40d6d930e6be324413b25bc39",
+      "control_sha256": "ec8a466768ac35dbfc63c11cba2b8c76603646b40d6d930e6be324413b25bc39",
+      "transformation": "byte-identical"
+    },
+    {
+      "source_path": "tasks/expressions/variants/python/short/variant.json",
+      "control_path": "catalogs/source-controls/expressions/variants/python/short/variant.json",
+      "source_sha256": "cf09978e10952c709f954ed207a5a10d1c9fc1b7e5d47af146162f934c5f31a4",
+      "control_sha256": "cf09978e10952c709f954ed207a5a10d1c9fc1b7e5d47af146162f934c5f31a4",
+      "transformation": "byte-identical"
+    },
+    {
+      "source_path": "tasks/expressions/variants/rust/descriptive/reference/solution.rs",
+      "control_path": "catalogs/source-controls/expressions/variants/rust/descriptive/reference/solution.rs",
+      "source_sha256": "a2a50c1d47879d3c60c8ff561a2419744e4d2563e97a7c548751d649b662ec3a",
+      "control_sha256": "a2a50c1d47879d3c60c8ff561a2419744e4d2563e97a7c548751d649b662ec3a",
+      "transformation": "byte-identical"
+    },
+    {
+      "source_path": "tasks/expressions/variants/rust/descriptive/starter/runner.rs",
+      "control_path": "catalogs/source-controls/expressions/variants/rust/descriptive/starter/runner.rs",
+      "source_sha256": "d77a419fda957d69faed5cc3910e1ce781e68f56421268daf7a95d9efb89dde0",
+      "control_sha256": "d77a419fda957d69faed5cc3910e1ce781e68f56421268daf7a95d9efb89dde0",
+      "transformation": "byte-identical"
+    },
+    {
+      "source_path": "tasks/expressions/variants/rust/descriptive/starter/solution.rs",
+      "control_path": "catalogs/source-controls/expressions/variants/rust/descriptive/starter/solution.rs",
+      "source_sha256": "0c3a08965583c330bcb2d454f14b6edd542d4418b5e60112d333f76b2bad31b4",
+      "control_sha256": "0c3a08965583c330bcb2d454f14b6edd542d4418b5e60112d333f76b2bad31b4",
+      "transformation": "byte-identical"
+    },
+    {
+      "source_path": "tasks/expressions/variants/rust/descriptive/variant.json",
+      "control_path": "catalogs/source-controls/expressions/variants/rust/descriptive/variant.json",
+      "source_sha256": "65d83d1d7f748bf133f7cf14c52ffc72e68a205385969cc1863e6ad48d544c12",
+      "control_sha256": "65d83d1d7f748bf133f7cf14c52ffc72e68a205385969cc1863e6ad48d544c12",
+      "transformation": "byte-identical"
+    },
+    {
+      "source_path": "tasks/expressions/variants/rust/short/reference/solution.rs",
+      "control_path": "catalogs/source-controls/expressions/variants/rust/short/reference/solution.rs",
+      "source_sha256": "8dd2b3fec355f2ba18218ebc84f516602dacb2b3d56e4223d0055f987e212226",
+      "control_sha256": "8dd2b3fec355f2ba18218ebc84f516602dacb2b3d56e4223d0055f987e212226",
+      "transformation": "byte-identical"
+    },
+    {
+      "source_path": "tasks/expressions/variants/rust/short/starter/runner.rs",
+      "control_path": "catalogs/source-controls/expressions/variants/rust/short/starter/runner.rs",
+      "source_sha256": "d77a419fda957d69faed5cc3910e1ce781e68f56421268daf7a95d9efb89dde0",
+      "control_sha256": "d77a419fda957d69faed5cc3910e1ce781e68f56421268daf7a95d9efb89dde0",
+      "transformation": "byte-identical"
+    },
+    {
+      "source_path": "tasks/expressions/variants/rust/short/starter/solution.rs",
+      "control_path": "catalogs/source-controls/expressions/variants/rust/short/starter/solution.rs",
+      "source_sha256": "9709f2f7b3089f16db2d305f7b54e2fbaa5a92d3d50963874b7fd6ecfb02f97a",
+      "control_sha256": "9709f2f7b3089f16db2d305f7b54e2fbaa5a92d3d50963874b7fd6ecfb02f97a",
+      "transformation": "byte-identical"
+    },
+    {
+      "source_path": "tasks/expressions/variants/rust/short/variant.json",
+      "control_path": "catalogs/source-controls/expressions/variants/rust/short/variant.json",
+      "source_sha256": "a030e1bce7d0aaa2dc97604b03183f75379bfd0d86c2d971a6f1a79273960b18",
+      "control_sha256": "a030e1bce7d0aaa2dc97604b03183f75379bfd0d86c2d971a6f1a79273960b18",
+      "transformation": "byte-identical"
+    }
+  ]
+}

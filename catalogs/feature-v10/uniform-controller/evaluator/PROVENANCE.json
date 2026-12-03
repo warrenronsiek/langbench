@@ -1,0 +1,15 @@
+{
+  "input_hold": "results/difficulty-v10-development/fairness-inputs/HOLD.json",
+  "independent_hold": "results/difficulty-v10-development/fairness-oracle/HOLD.json",
+  "independent_hold_sha256": "c0e89cecb0e1498f9626c48ecf943f1a5ddeeecf709384e600784fc24db5b522",
+  "population": 104,
+  "expected_answers": "Full-table lexicographic enumeration with recurrent-region bitset closure/deletion, independently checked against200small recurrent-subset cases and21 hand answers. Canonical walks independently found by color-augmented BFS. Legacy graph/CNF derived from publicspec; oldcontrolleroracle preserved.",
+  "private_sources": {
+    "legacy_behavior.py": "3470529b961ab810aefa6d3b514317dcb19879bb76156e5dbc8a5534f9f0eb78",
+    "legacy_oracle.py": "88c939ff2826e054b766f1c47740565f61ba8891240feae6cf7f26e936f0b829",
+    "behavior.py": "56ba0368c6ef19f88870ef0aff31ba06fcbb7ac65e18686d22aacc7e48ae824b",
+    "oracle.py": "23895d3a4820e6c17d4374306cd249c9a906fcc9c5d4d5a836ba9227ea01b035"
+  },
+  "nontrivial_eligibility": "Fixed68 independently positive fair syntheses/closedwalk features; errors/NONE/winning-onlysentinels/legacy/empty/vacuous excluded. Actual behavioral correctness required.",
+  "separation": "LLM-assisted and shared-workspace procedural separation, not attested isolation. First legacy lookup failure and first checker representation-control failure preserved."
+}

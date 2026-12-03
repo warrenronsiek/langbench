@@ -1,0 +1,37 @@
+[
+  {
+    "id": "sequence-no-wrap",
+    "old": "(sequence + 1) % 16",
+    "new": "sequence + 1"
+  },
+  {
+    "id": "duplicate-not-idempotent",
+    "old": "and (duplicate == 0):",
+    "new": ":"
+  },
+  {
+    "id": "sequence-error-discards-pending",
+    "old": "assembly_error = 3",
+    "new": "assembly_error = 3\n                                                active_channel[channel] = 0"
+  },
+  {
+    "id": "reset-ignored",
+    "old": "if control == 4:\n",
+    "new": "if control == 9:\n"
+  },
+  {
+    "id": "overflow-rejects-exact-capacity",
+    "old": "assembly_length[channel] + payload_length > 128",
+    "new": "assembly_length[channel] + payload_length >= 128"
+  },
+  {
+    "id": "flush-loses-pending-escape",
+    "old": "wire_error = 8",
+    "new": "wire_error = 7"
+  },
+  {
+    "id": "checksum-ignores-payload-position",
+    "old": "(payload_index + 1) * wire_body[4 + payload_index]",
+    "new": "wire_body[4 + payload_index]"
+  }
+]

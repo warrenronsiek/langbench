@@ -1,0 +1,141 @@
+{
+  "origin": "Exact held native QA snapshots; original95source population proof and full8-program precall coverage amendment both retained. Not all evidence uses final299 stream; scopes remain explicit.",
+  "source": "catalogs/runtime-v6/control/qa/mutants",
+  "files": [
+    {
+      "path": "activate-wind-before-before-callback/evidence.json",
+      "sha256": "6b7596af3e0e91a3cf667c6e2c4afb0e91ad43aae01a72305c2bb09e59a47724",
+      "bytes": 248541
+    },
+    {
+      "path": "activate-wind-before-before-callback/runner.py",
+      "sha256": "67a46b07aae9dba27bd1a56e997cef6bc1bd8cc83d4ac2350adbc16cf2b9cc73",
+      "bytes": 1592
+    },
+    {
+      "path": "activate-wind-before-before-callback/solution.py",
+      "sha256": "b3276db8d36d7083735340e9f9d289751df1fabc58284f1c2fcb99de196ce583",
+      "bytes": 135791
+    },
+    {
+      "path": "coverage-amendment-summary.json",
+      "sha256": "a97eb63a0948848903f698400faad9426a83b87f53a985bb983f3f90544c7a67",
+      "bytes": 1646
+    },
+    {
+      "path": "nonabortive-continuation-application/evidence.json",
+      "sha256": "6c965c608d5e45b802bb1eebab0cf31f409e9e4b20f05ac9627034517206c543",
+      "bytes": 254643
+    },
+    {
+      "path": "nonabortive-continuation-application/runner.py",
+      "sha256": "67a46b07aae9dba27bd1a56e997cef6bc1bd8cc83d4ac2350adbc16cf2b9cc73",
+      "bytes": 1592
+    },
+    {
+      "path": "nonabortive-continuation-application/solution.py",
+      "sha256": "21e6cb5829f0a5941024b2352eeda40f35572e59b9ac3f4420946552866fdb95",
+      "bytes": 135207
+    },
+    {
+      "path": "reject-continuation-as-callcc-procedure/coverage-amendment-evidence.json",
+      "sha256": "0a60ac778285c61cd1043bab5f8cea58e196da4574ca81cb9a27f38fb65e21ae",
+      "bytes": 268378
+    },
+    {
+      "path": "reject-continuation-as-callcc-procedure/evidence.json",
+      "sha256": "9886d31c7a084693df4401652f191a959b076a2d4e217de6428782d52db2ec21",
+      "bytes": 246709
+    },
+    {
+      "path": "reject-continuation-as-callcc-procedure/runner.py",
+      "sha256": "67a46b07aae9dba27bd1a56e997cef6bc1bd8cc83d4ac2350adbc16cf2b9cc73",
+      "bytes": 1592
+    },
+    {
+      "path": "reject-continuation-as-callcc-procedure/solution.py",
+      "sha256": "2920c1bf11426d2f449dbf06bb605377d77019cd662400872643cce8d0e48541",
+      "bytes": 135877
+    },
+    {
+      "path": "restored-transfer-uses-new-invocation-value/evidence.json",
+      "sha256": "4678958f21a87caa3e3e727d9b0b0ac94cb25089e2e1b286de226b87eafdf2ed",
+      "bytes": 247074
+    },
+    {
+      "path": "restored-transfer-uses-new-invocation-value/runner.py",
+      "sha256": "67a46b07aae9dba27bd1a56e997cef6bc1bd8cc83d4ac2350adbc16cf2b9cc73",
+      "bytes": 1592
+    },
+    {
+      "path": "restored-transfer-uses-new-invocation-value/solution.py",
+      "sha256": "3828517f0279ffbd1a0d1bfaf4171cb68cc3f3da4da7cf64f9849b9d77c5b780",
+      "bytes": 135876
+    },
+    {
+      "path": "single-shot-continuations/evidence.json",
+      "sha256": "b0834eeae9b0eb86ac5fcfb6f20fd2bcc616aa43bcba4cbf42bd39b13b3fe69e",
+      "bytes": 249017
+    },
+    {
+      "path": "single-shot-continuations/runner.py",
+      "sha256": "67a46b07aae9dba27bd1a56e997cef6bc1bd8cc83d4ac2350adbc16cf2b9cc73",
+      "bytes": 1592
+    },
+    {
+      "path": "single-shot-continuations/solution.py",
+      "sha256": "e12fe6baee9d817ea8ac06743519dbf50aaf8eabfd8028b4866c7a6a18bd2bc1",
+      "bytes": 136044
+    },
+    {
+      "path": "skip-after-on-transfer-exit/evidence.json",
+      "sha256": "bafc0ae26db18c7407d8d9dab84b7ca43fe133043d7daf601a41a43177fc9ad2",
+      "bytes": 248038
+    },
+    {
+      "path": "skip-after-on-transfer-exit/runner.py",
+      "sha256": "67a46b07aae9dba27bd1a56e997cef6bc1bd8cc83d4ac2350adbc16cf2b9cc73",
+      "bytes": 1592
+    },
+    {
+      "path": "skip-after-on-transfer-exit/solution.py",
+      "sha256": "74de5331b4a707a98b372c4ad4eb519e755be4190745cfea3e78d128185b968d",
+      "bytes": 135295
+    },
+    {
+      "path": "skip-before-on-transfer-entry/evidence.json",
+      "sha256": "21e541c35a9f45ae5161703efca9750b2595bef4f090224c46febe410c479f78",
+      "bytes": 247805
+    },
+    {
+      "path": "skip-before-on-transfer-entry/runner.py",
+      "sha256": "67a46b07aae9dba27bd1a56e997cef6bc1bd8cc83d4ac2350adbc16cf2b9cc73",
+      "bytes": 1592
+    },
+    {
+      "path": "skip-before-on-transfer-entry/solution.py",
+      "sha256": "1b2af66d7b03e327ec97539f56d1dfea5704e062019ff032d85102e50742533b",
+      "bytes": 135375
+    },
+    {
+      "path": "summary.json",
+      "sha256": "273a56cecf4168466a71e2f420615a20cccb35193b1330ad4db0e0c35fb11437",
+      "bytes": 23795
+    },
+    {
+      "path": "v1-boxing-instead-of-all-assigned/evidence.json",
+      "sha256": "022ad0d5454a7ab6bc73687eaa9c65d68ec9a61d2cb1d7dbccfd0eedda1ccd79",
+      "bytes": 247954
+    },
+    {
+      "path": "v1-boxing-instead-of-all-assigned/runner.py",
+      "sha256": "67a46b07aae9dba27bd1a56e997cef6bc1bd8cc83d4ac2350adbc16cf2b9cc73",
+      "bytes": 1592
+    },
+    {
+      "path": "v1-boxing-instead-of-all-assigned/solution.py",
+      "sha256": "f04ceb43cebf3f576240d69ef8cbf771bb206c399625e30c77525452be5c12f7",
+      "bytes": 135823
+    }
+  ]
+}

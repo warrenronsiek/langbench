@@ -1,0 +1,1 @@
+export function solve(b){const a=b.split(/\s+/).map(Number);const[c,d,k]=a;let e=-1;const f=[],g=[];for(let n=0;n<k;n++){const[o,h,i]=a.slice(3+n*3,6+n*3);if(o===0){e=Math.max(e,h);if(h>=e-d)f.push([h,i]);}else{let j=0;for(const[l,m]of f){if(h-c<l&&l<=h)j+=m;}g.push(String(j));}}return g.join(" ")||"EMPTY";}

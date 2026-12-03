@@ -1,0 +1,8 @@
+[
+  {
+    "id": "ignore-second-resource",
+    "language": "python",
+    "old": " and (used_second + second_demand[job] <= capacity_second)",
+    "new": ""
+  }
+]

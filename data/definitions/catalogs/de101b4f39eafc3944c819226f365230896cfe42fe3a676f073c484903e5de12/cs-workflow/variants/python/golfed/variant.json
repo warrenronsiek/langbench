@@ -1,0 +1,9 @@
+{
+  "task": "cs-workflow",
+  "language": "python",
+  "source": "solution.py",
+  "build": "python3 -m py_compile solution.py runner.py",
+  "run": "python3 runner.py",
+  "representation": "golfed",
+  "structure": "mechanically-golfed-control-flow"
+}

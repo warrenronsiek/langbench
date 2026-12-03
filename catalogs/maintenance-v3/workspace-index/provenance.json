@@ -1,0 +1,37 @@
+{
+  "origin": "synthetic maintenance excerpt authored before maintenance-v3 pilot observations",
+  "generator": "catalogs/maintenance-v3/author_workspace.py",
+  "seed": 20261103,
+  "legacy_behavior_source": "public native starter implementation; contract specifies only directory-move delta",
+  "oracle": "immutable operation-prefix replay with dict/set state and recomputed cached dependency fingerprints",
+  "native": "indexed path arrays, mutable adjacency, incremental reverse invalidation and cached build totals",
+  "cases": {
+    "regression": 50,
+    "feature": 50,
+    "public": 3
+  },
+  "naming": "lexical identifier replacement; quoted text, public solve, and caller preserved",
+  "native_faults": [
+    "no-rename-reverse-invalidation",
+    "stale-rename-lookups",
+    "aliases-do-not-follow-directory"
+  ],
+  "bounds": "12 lifetime files, 4 aliases and lookup slots, 60 commands, 64-byte ASCII paths; final per-state output below 2KiB, per-line below 128KiB; authored population checked against sandbox capture cap",
+  "independently_reviewed_capacity_proof": {
+    "max_input_tokens": 181,
+    "token_capacity": 512,
+    "input_bytes_upper_bound": 7923,
+    "input_capacity": 16384,
+    "alias_expansion_max_characters": 126,
+    "normal_buffer_capacity": 192,
+    "component_stack_max": 64,
+    "component_stack_capacity": 96,
+    "candidate_path_capacity": 80,
+    "candidate_paths_over_64_rejected_before_copy": true,
+    "state_receipt_bytes_upper_bound": 1978,
+    "batch_output_bytes_upper_bound_including_newline": 118681,
+    "specimen_output_and_external_capture_capacity": 131072,
+    "derivation": "STATE: <=12 files*117 bytes including12dependencyIDs,4aliases*67,4lookup entries*68 plus headers; every other receipt is smaller; <=60 commands. Build serial<=720, generations<=60, cached totals -1188..1188."
+  },
+  "limitations": "shared LLM authorship, synthetic source-defined legacy behavior and shared explicit native emission; finite cases/mutations do not prove complete equivalence or representative maintenance difficulty"
+}

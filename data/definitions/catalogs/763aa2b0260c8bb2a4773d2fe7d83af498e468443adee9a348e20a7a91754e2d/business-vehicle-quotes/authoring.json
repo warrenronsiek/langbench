@@ -1,0 +1,23 @@
+{
+  "origin": "model-generated synthetic business maintenance excerpt",
+  "generator": "author_business_a.py",
+  "seed": 2026110700,
+  "oracle": "evaluator-only Fraction/unit-ledger calculations, distinct from emitted native integer arithmetic",
+  "hand_checked_example": {
+    "input": [
+      2000000,
+      100000,
+      50000,
+      600000,
+      800000,
+      100000,
+      1000,
+      20000,
+      1
+    ],
+    "expected": "200000 1300000 130000 2100000 0"
+  },
+  "baseline_fault": "Sales reports that quotes are wrong when a trade-in still has an outstanding loan. Correct the tax credit and customer funding reconciliation for these quotes. Preserve quotes for vehicles with no trade-in loan. Use the existing quote records and account policy; do not change the transport or output fields.",
+  "representation": "plain domain records/helpers versus flattened, compressed expressions/identifiers; not a lexical-only rename",
+  "held_out_claim": false
+}

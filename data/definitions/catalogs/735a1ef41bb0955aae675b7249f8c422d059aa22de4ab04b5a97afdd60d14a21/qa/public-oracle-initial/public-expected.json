@@ -1,0 +1,84 @@
+[
+  {
+    "id": "public-old-literal",
+    "stdin": "0 1 19 0 47 -1 -1 -1",
+    "manual_runs": [
+      "OK I 47 F 18 T 0 H 0"
+    ],
+    "manual_derivation": "One legacy AST entry; no extended effects.",
+    "origin": "fresh synthetic public input authored by catalog assembler before public oracle evaluation",
+    "stdout": "OK I 47 F 18 T 0 H 0"
+  },
+  {
+    "id": "public-old-compiled-let",
+    "stdin": "1 5 31 0 6 -1 -1 -1 3 2 -1 -1 -1 0 4 -1 -1 -1 18 0 1 2 -1 6 2 0 3 -1",
+    "manual_runs": [
+      "OK I 10 F 26 T 0 H 0"
+    ],
+    "manual_derivation": "Five old AST entries; LET has no old binding charge.",
+    "origin": "fresh synthetic public input authored by catalog assembler before public oracle evaluation",
+    "stdout": "IR 1 5 31 1 1 12 0 0 -1 -1 1 12 0 11 0 4 0 0 1 6 8 0 0 3 0 1 4 0 0 2 1 4 24 0 30 0 RUN OK I 10 F 26 T 0 H 0"
+  },
+  {
+    "id": "public-indexed-input",
+    "stdin": "2 1 23 26 1 -1 -1 -1 2 17 -4",
+    "manual_runs": [
+      "OK I -4 F 22 T 0 H 0 K 0 W 0 A 0"
+    ],
+    "manual_derivation": "INPUT index1 returns the second late value after one entry.",
+    "origin": "fresh synthetic public input authored by catalog assembler before public oracle evaluation",
+    "stdout": "OK I -4 F 22 T 0 H 0 K 0 W 0 A 0"
+  },
+  {
+    "id": "public-normal-wind",
+    "stdin": "2 9 57 0 9 -1 -1 -1 17 0 0 -1 -1 4 2 1 -1 -1 26 0 -1 -1 -1 4 2 3 -1 -1 0 8 -1 -1 -1 17 0 5 -1 -1 4 2 6 -1 -1 25 0 2 4 7 1 -6",
+    "manual_runs": [
+      "OK I -6 F 39 T 2 I 9 I 8 H 0 K 0 W 1 A 0"
+    ],
+    "manual_derivation": "Five WIND setup events, five before events, three body events, five after events.",
+    "origin": "fresh synthetic public input authored by catalog assembler before public oracle evaluation",
+    "stdout": "OK I -6 F 39 T 2 I 9 I 8 H 0 K 0 W 1 A 0"
+  },
+  {
+    "id": "public-compiled-abortive",
+    "stdin": "3 7 61 0 4 -1 -1 -1 3 0 -1 -1 -1 0 13 -1 -1 -1 5 0 1 2 -1 4 0 3 -1 -1 24 0 4 -1 -1 18 0 0 5 -1 0",
+    "manual_runs": [
+      "OK I 17 F 49 T 0 H 0 K 1 W 0 A 0"
+    ],
+    "manual_derivation": "Seven AST entries plus capture, closure APPLY, parameter, K APPLY and commit; abort supplies13 to ADD.",
+    "origin": "fresh synthetic public input authored by catalog assembler before public oracle evaluation",
+    "stdout": "IR 2 7 61 1 2 12 1 0 -1 -1 0 0 9 0 6 0 0 1 4 0 5 0 4 12 1 32 0 24 0 30 0 4 12 1 12 0 7 0 3 0 1 4 0 0 2 1 13 13 0 30 0 RUN OK I 17 F 49 T 0 H 0 K 1 W 0 A 0"
+  },
+  {
+    "id": "public-direct-ir-input",
+    "stdin": "4 16 2 1 17 0 1 -1 -1 0 0 3 0 0 34 1 30 0 2 91 -29",
+    "manual_runs": [
+      "OK I -29 F 16 T 0 H 0 K 0 W 0 A 0"
+    ],
+    "manual_derivation": "Direct IR has one TICK, INPUT1 and RETURN.",
+    "origin": "fresh synthetic public input authored by catalog assembler before public oracle evaluation",
+    "stdout": "IR 2 1 17 0 1 -1 -1 0 0 3 0 0 34 1 30 0 RUN OK I -29 F 16 T 0 H 0 K 0 W 0 A 0"
+  },
+  {
+    "id": "public-late-pair-and-k",
+    "stdin": "5 5 43 3 3 -1 -1 -1 4 3 0 -1 -1 24 0 1 -1 -1 26 0 -1 -1 -1 9 0 2 3 -1 1 6 1 -12",
+    "manual_runs": [
+      "OK P K 0 I 6 F 35 T 0 H 0 K 1 W 0 A 0",
+      "OK P K 0 I -12 F 35 T 0 H 0 K 1 W 0 A 0"
+    ],
+    "manual_derivation": "Five AST entries plus capture/APPLY/parameter per run; each fresh run allocatesK0 and reads its own input.",
+    "origin": "fresh synthetic public input authored by catalog assembler before public oracle evaluation",
+    "stdout": "IR 2 5 43 1 2 3 1 0 -1 -1 0 0 9 0 4 0 2 0 1 12 1 32 0 0 3 34 0 14 0 30 0 1 3 1 3 0 3 0 0 4 0 30 0 RUN1 OK P K 0 I 6 F 35 T 0 H 0 K 1 W 0 A 0 RUN2 OK P K 0 I -12 F 35 T 0 H 0 K 1 W 0 A 0"
+  },
+  {
+    "id": "public-fresh-ref-trace-and-k",
+    "stdin": "5 12 71 26 0 -1 -1 -1 12 0 0 -1 -1 3 0 -1 -1 -1 13 0 2 -1 -1 17 0 3 -1 -1 3 0 -1 -1 -1 3 1 -1 -1 -1 4 1 6 -1 -1 24 0 7 -1 -1 9 0 5 8 -1 16 0 4 9 -1 6 0 1 10 -1 1 -5 1 14",
+    "manual_runs": [
+      "OK P R 0 K 0 F 54 T 1 I -5 H 1 0 I -5 K 1 W 0 A 0",
+      "OK P R 0 K 0 F 54 T 1 I 14 H 1 0 I 14 K 1 W 0 A 0"
+    ],
+    "manual_derivation": "Seventeen events per run: twelve AST entries plus LET binding, EMIT append, capture/APPLY/parameter. Each fresh run getsR0/K0.",
+    "origin": "fresh synthetic public input authored by catalog assembler before public oracle evaluation",
+    "stdout": "IR 2 12 71 2 2 21 1 0 33 0 0 -1 -1 1 33 0 24 0 11 0 1 0 0 34 0 17 0 35 0 8 0 0 10 0 4 0 3 0 2 4 0 18 0 23 0 22 0 0 9 0 5 4 0 0 8 0 7 12 1 32 0 14 0 30 0 7 21 1 21 0 3 0 6 4 0 30 0 RUN1 OK P R 0 K 0 F 54 T 1 I -5 H 1 0 I -5 K 1 W 0 A 0 RUN2 OK P R 0 K 0 F 54 T 1 I 14 H 1 0 I 14 K 1 W 0 A 0"
+  }
+]

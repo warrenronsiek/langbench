@@ -1,0 +1,19 @@
+F                                                                        [100%]
+=================================== FAILURES ===================================
+_ test_prospective_r2_preserves_original_and_substitutes_only_explicit_amendment _
+
+    def test_prospective_r2_preserves_original_and_substitutes_only_explicit_amendment():
+        module = author()
+        _, old = module.authored_files("r1")
+        _, new = module.authored_files("r2")
+>       assert {f["id"] for f in old["faults"]} - {f["id"] for f in new["faults"]} == {"live-wind-reconciliation"}
+E       AssertionError: assert set() == {'live-wind-reconciliation'}
+E         
+E         Extra items in the right set:
+E         'live-wind-reconciliation'
+E         Use -v to get more diff
+
+catalogs/runtime-v7/faults/qa/test_fault_author.py:55: AssertionError
+=========================== short test summary info ============================
+FAILED catalogs/runtime-v7/faults/qa/test_fault_author.py::test_prospective_r2_preserves_original_and_substitutes_only_explicit_amendment
+1 failed, 3 deselected in 1.80s

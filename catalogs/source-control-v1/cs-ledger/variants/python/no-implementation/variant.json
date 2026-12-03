@@ -1,0 +1,9 @@
+{
+  "task": "cs-ledger",
+  "language": "python",
+  "representation": "no-implementation",
+  "source": "solution.py",
+  "build": "python3 -m py_compile solution.py runner.py",
+  "run": "python3 runner.py",
+  "structure": "minimal-entrypoint"
+}

@@ -1,0 +1,6 @@
+[judge]
+provider = "responses"
+model = "SET_EXACT_JUDGE_MODEL_ID"
+# Optional: reasoning_effort and a [judge.pricing] schedule with input_per_million,
+# cached_input_per_million, cache_write_per_million, output_per_million, and as_of.
+

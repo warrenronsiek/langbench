@@ -1,0 +1,1 @@
+pub fn solve(d:&str)->i64{let a:Vec<&str> =d.split_whitespace().collect();let mut b=0;let c:usize=a[0].parse().unwrap();for e in(1..1+c*3).step_by(3){if a[e]=="A"{b+=a[e+2].parse::<i64>().unwrap();}}b}

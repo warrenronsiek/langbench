@@ -1,0 +1,1714 @@
+{
+  "status": "HOLD_pending_independent_callback_identity_witness",
+  "held_at_utc": "2026-11-01T05:40:32.079382+00:00",
+  "scope": "All files listed below are held; no further writes until root explicitly resumes with fresh seed data. Held V6, baseline, harness and primary artifacts were not edited.",
+  "tree_sha256_excluding_this_receipt_and_pycache": "2a900bed15fbf50a7bbfc14c2a452ad03f9449b5260b37348acd27c45e89ec2c",
+  "tree_algorithm": "sorted paths relative to catalogs/runtime-v7; SHA256(path UTF8 + NUL + exact file bytes + NUL), over fault_author.py and faults/ excluding this receipt and __pycache__",
+  "owned_files": [
+    {
+      "path": "catalogs/runtime-v7/fault_author.py",
+      "sha256": "c450116e6e54bd2874affe0d64ed87c4e823a3f0ded2ed23309bc2c0f33c4023",
+      "bytes": 13683
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/candidates/r1/captured-transfer-administration/c/manifest.json",
+      "sha256": "a9fb440139c46f531679a50fdbbf1e01da0707de29f01092fc8325d7a4ab84a9",
+      "bytes": 121
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/candidates/r1/captured-transfer-administration/c/reference/solution.h",
+      "sha256": "1a1ca6b0f44ff5249331e8ffca2bac856570e5ab38bd3c8963bdb63e770ebdfe",
+      "bytes": 217822
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/candidates/r1/captured-transfer-administration/c/runner.c",
+      "sha256": "590e7277b2194bbbbb4c22e64ebbb739241a8ad861274aeb32b84f6f2d6a1c33",
+      "bytes": 4047
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/candidates/r1/captured-transfer-administration/c/starter/solution.h",
+      "sha256": "ca091ef3c3903262b54320e2a71b4258f3383bce7a693e67d7e05bfa1cb0d9f4",
+      "bytes": 218102
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/candidates/r1/captured-transfer-administration/javascript/manifest.json",
+      "sha256": "261c53642fbc7d3846088ca6498ad57a3654e7e1ab89325b635a0afc43c83042",
+      "bytes": 106
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/candidates/r1/captured-transfer-administration/javascript/reference/solution.mjs",
+      "sha256": "10b7de545d28f7a061e069b9d2d532261f8553f864bc248177ce94444a761866",
+      "bytes": 208363
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/candidates/r1/captured-transfer-administration/javascript/runner.mjs",
+      "sha256": "0c78deea068a397b53c503ce6ccc7f487f1c293cd0fdcf9a7d7e5914b1ad565e",
+      "bytes": 1789
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/candidates/r1/captured-transfer-administration/javascript/starter/solution.mjs",
+      "sha256": "7c749c2bd84800b2c3a29ad8f5e2a0d981ffa1d201e94795d57ef5aa4a96698e",
+      "bytes": 208637
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/candidates/r1/captured-transfer-administration/python/manifest.json",
+      "sha256": "a640a218f0357954dd6f17c32f786ee8340c021bb0a695c887bfb99b5719541e",
+      "bytes": 103
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/candidates/r1/captured-transfer-administration/python/reference/solution.py",
+      "sha256": "41a9b81c19f329677241103ab773e5a117db79f57e1f921beec3395bc120df0e",
+      "bytes": 135788
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/candidates/r1/captured-transfer-administration/python/runner.py",
+      "sha256": "67a46b07aae9dba27bd1a56e997cef6bc1bd8cc83d4ac2350adbc16cf2b9cc73",
+      "bytes": 1592
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/candidates/r1/captured-transfer-administration/python/starter/solution.py",
+      "sha256": "fad4f2338277cc2387bb5a86eea7f3fa73e2031e5b174d1211f6417ca41831e8",
+      "bytes": 136002
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/candidates/r1/captured-transfer-administration/rust/manifest.json",
+      "sha256": "aae8fcedddff18cf5f994006d33e6b7d984020a0a24f4959b9aed71e9bcfa63c",
+      "bytes": 130
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/candidates/r1/captured-transfer-administration/rust/reference/solution.rs",
+      "sha256": "da8347f2c7ef50446d374582165b8d7dcab60aeda490bf6a20ae5c546553a7b0",
+      "bytes": 226565
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/candidates/r1/captured-transfer-administration/rust/runner.rs",
+      "sha256": "a6f6353b5e3361514ba20dda7332809407813279dd576b8f9882cef071abe49d",
+      "bytes": 2514
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/candidates/r1/captured-transfer-administration/rust/starter/solution.rs",
+      "sha256": "93003d066f6b833ed1e4867f584888e9af5fca23270d016c1ce4845ff6820c2d",
+      "bytes": 226870
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/candidates/r1/live-wind-reconciliation/c/manifest.json",
+      "sha256": "a9fb440139c46f531679a50fdbbf1e01da0707de29f01092fc8325d7a4ab84a9",
+      "bytes": 121
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/candidates/r1/live-wind-reconciliation/c/reference/solution.h",
+      "sha256": "1a1ca6b0f44ff5249331e8ffca2bac856570e5ab38bd3c8963bdb63e770ebdfe",
+      "bytes": 217822
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/candidates/r1/live-wind-reconciliation/c/runner.c",
+      "sha256": "590e7277b2194bbbbb4c22e64ebbb739241a8ad861274aeb32b84f6f2d6a1c33",
+      "bytes": 4047
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/candidates/r1/live-wind-reconciliation/c/starter/solution.h",
+      "sha256": "0816f0a366bd24c7c3ec2de0dec3e7f8994faf77bc2eb92088adc8fd6110fea2",
+      "bytes": 217832
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/candidates/r1/live-wind-reconciliation/javascript/manifest.json",
+      "sha256": "261c53642fbc7d3846088ca6498ad57a3654e7e1ab89325b635a0afc43c83042",
+      "bytes": 106
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/candidates/r1/live-wind-reconciliation/javascript/reference/solution.mjs",
+      "sha256": "10b7de545d28f7a061e069b9d2d532261f8553f864bc248177ce94444a761866",
+      "bytes": 208363
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/candidates/r1/live-wind-reconciliation/javascript/runner.mjs",
+      "sha256": "0c78deea068a397b53c503ce6ccc7f487f1c293cd0fdcf9a7d7e5914b1ad565e",
+      "bytes": 1789
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/candidates/r1/live-wind-reconciliation/javascript/starter/solution.mjs",
+      "sha256": "933acd32a9ca76fa789e9e5f53ff3733b6bc6eee1a97d5b5f50cc63d7c6d7855",
+      "bytes": 208373
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/candidates/r1/live-wind-reconciliation/python/manifest.json",
+      "sha256": "a640a218f0357954dd6f17c32f786ee8340c021bb0a695c887bfb99b5719541e",
+      "bytes": 103
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/candidates/r1/live-wind-reconciliation/python/reference/solution.py",
+      "sha256": "41a9b81c19f329677241103ab773e5a117db79f57e1f921beec3395bc120df0e",
+      "bytes": 135788
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/candidates/r1/live-wind-reconciliation/python/runner.py",
+      "sha256": "67a46b07aae9dba27bd1a56e997cef6bc1bd8cc83d4ac2350adbc16cf2b9cc73",
+      "bytes": 1592
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/candidates/r1/live-wind-reconciliation/python/starter/solution.py",
+      "sha256": "c5427fe33cd601dd7c06b74d6861d8a7c59fc47501ccb13cfdecc572032fc22e",
+      "bytes": 135798
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/candidates/r1/live-wind-reconciliation/rust/manifest.json",
+      "sha256": "aae8fcedddff18cf5f994006d33e6b7d984020a0a24f4959b9aed71e9bcfa63c",
+      "bytes": 130
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/candidates/r1/live-wind-reconciliation/rust/reference/solution.rs",
+      "sha256": "da8347f2c7ef50446d374582165b8d7dcab60aeda490bf6a20ae5c546553a7b0",
+      "bytes": 226565
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/candidates/r1/live-wind-reconciliation/rust/runner.rs",
+      "sha256": "a6f6353b5e3361514ba20dda7332809407813279dd576b8f9882cef071abe49d",
+      "bytes": 2514
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/candidates/r1/live-wind-reconciliation/rust/starter/solution.rs",
+      "sha256": "0c1abd4dd31f16c67e7ba797e69db7b4c3097bbc545f964d61b8d9298b3c487d",
+      "bytes": 226575
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/candidates/r1/provenance.json",
+      "sha256": "98fac52a08e422272b68aaba74facb1bfcb66533bbf79d082374215a2fb97824",
+      "bytes": 68576
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/candidates/r1/restored-transfer-payload/c/manifest.json",
+      "sha256": "a9fb440139c46f531679a50fdbbf1e01da0707de29f01092fc8325d7a4ab84a9",
+      "bytes": 121
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/candidates/r1/restored-transfer-payload/c/reference/solution.h",
+      "sha256": "1a1ca6b0f44ff5249331e8ffca2bac856570e5ab38bd3c8963bdb63e770ebdfe",
+      "bytes": 217822
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/candidates/r1/restored-transfer-payload/c/runner.c",
+      "sha256": "590e7277b2194bbbbb4c22e64ebbb739241a8ad861274aeb32b84f6f2d6a1c33",
+      "bytes": 4047
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/candidates/r1/restored-transfer-payload/c/starter/solution.h",
+      "sha256": "19727126302264fc7878014e711f8a4ac846b7cedfe495088673756312678d91",
+      "bytes": 217936
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/candidates/r1/restored-transfer-payload/javascript/manifest.json",
+      "sha256": "261c53642fbc7d3846088ca6498ad57a3654e7e1ab89325b635a0afc43c83042",
+      "bytes": 106
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/candidates/r1/restored-transfer-payload/javascript/reference/solution.mjs",
+      "sha256": "10b7de545d28f7a061e069b9d2d532261f8553f864bc248177ce94444a761866",
+      "bytes": 208363
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/candidates/r1/restored-transfer-payload/javascript/runner.mjs",
+      "sha256": "0c78deea068a397b53c503ce6ccc7f487f1c293cd0fdcf9a7d7e5914b1ad565e",
+      "bytes": 1789
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/candidates/r1/restored-transfer-payload/javascript/starter/solution.mjs",
+      "sha256": "cb52508df4957bd7a4d63a050f4029cd16e03e4fd80457c81d503a199239e3ed",
+      "bytes": 208477
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/candidates/r1/restored-transfer-payload/python/manifest.json",
+      "sha256": "a640a218f0357954dd6f17c32f786ee8340c021bb0a695c887bfb99b5719541e",
+      "bytes": 103
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/candidates/r1/restored-transfer-payload/python/reference/solution.py",
+      "sha256": "41a9b81c19f329677241103ab773e5a117db79f57e1f921beec3395bc120df0e",
+      "bytes": 135788
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/candidates/r1/restored-transfer-payload/python/runner.py",
+      "sha256": "67a46b07aae9dba27bd1a56e997cef6bc1bd8cc83d4ac2350adbc16cf2b9cc73",
+      "bytes": 1592
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/candidates/r1/restored-transfer-payload/python/starter/solution.py",
+      "sha256": "3828517f0279ffbd1a0d1bfaf4171cb68cc3f3da4da7cf64f9849b9d77c5b780",
+      "bytes": 135876
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/candidates/r1/restored-transfer-payload/rust/manifest.json",
+      "sha256": "aae8fcedddff18cf5f994006d33e6b7d984020a0a24f4959b9aed71e9bcfa63c",
+      "bytes": 130
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/candidates/r1/restored-transfer-payload/rust/reference/solution.rs",
+      "sha256": "da8347f2c7ef50446d374582165b8d7dcab60aeda490bf6a20ae5c546553a7b0",
+      "bytes": 226565
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/candidates/r1/restored-transfer-payload/rust/runner.rs",
+      "sha256": "a6f6353b5e3361514ba20dda7332809407813279dd576b8f9882cef071abe49d",
+      "bytes": 2514
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/candidates/r1/restored-transfer-payload/rust/starter/solution.rs",
+      "sha256": "4edac291ab44b85c843fc314a1d60d0c53d0e1dbe5354ab66ea682cc276455c5",
+      "bytes": 226701
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/candidates/r1/snapshot-arena-lifetime/c/manifest.json",
+      "sha256": "a9fb440139c46f531679a50fdbbf1e01da0707de29f01092fc8325d7a4ab84a9",
+      "bytes": 121
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/candidates/r1/snapshot-arena-lifetime/c/reference/solution.h",
+      "sha256": "1a1ca6b0f44ff5249331e8ffca2bac856570e5ab38bd3c8963bdb63e770ebdfe",
+      "bytes": 217822
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/candidates/r1/snapshot-arena-lifetime/c/runner.c",
+      "sha256": "590e7277b2194bbbbb4c22e64ebbb739241a8ad861274aeb32b84f6f2d6a1c33",
+      "bytes": 4047
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/candidates/r1/snapshot-arena-lifetime/c/starter/solution.h",
+      "sha256": "20be6f460dec711932cda2ba6fd52d9e19cee8f726f4e1fe0a5d184f5d41c08e",
+      "bytes": 217897
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/candidates/r1/snapshot-arena-lifetime/javascript/manifest.json",
+      "sha256": "261c53642fbc7d3846088ca6498ad57a3654e7e1ab89325b635a0afc43c83042",
+      "bytes": 106
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/candidates/r1/snapshot-arena-lifetime/javascript/reference/solution.mjs",
+      "sha256": "10b7de545d28f7a061e069b9d2d532261f8553f864bc248177ce94444a761866",
+      "bytes": 208363
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/candidates/r1/snapshot-arena-lifetime/javascript/runner.mjs",
+      "sha256": "0c78deea068a397b53c503ce6ccc7f487f1c293cd0fdcf9a7d7e5914b1ad565e",
+      "bytes": 1789
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/candidates/r1/snapshot-arena-lifetime/javascript/starter/solution.mjs",
+      "sha256": "d95238d826504a50f875b43e8453c983dab4857197ab133a7fb9f1dead8a6fe8",
+      "bytes": 208438
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/candidates/r1/snapshot-arena-lifetime/python/manifest.json",
+      "sha256": "a640a218f0357954dd6f17c32f786ee8340c021bb0a695c887bfb99b5719541e",
+      "bytes": 103
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/candidates/r1/snapshot-arena-lifetime/python/reference/solution.py",
+      "sha256": "41a9b81c19f329677241103ab773e5a117db79f57e1f921beec3395bc120df0e",
+      "bytes": 135788
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/candidates/r1/snapshot-arena-lifetime/python/runner.py",
+      "sha256": "67a46b07aae9dba27bd1a56e997cef6bc1bd8cc83d4ac2350adbc16cf2b9cc73",
+      "bytes": 1592
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/candidates/r1/snapshot-arena-lifetime/python/starter/solution.py",
+      "sha256": "0d9a77dffe9d6fac95286907d5afb174ce6e6075e4daa81d050dccba89a13d0b",
+      "bytes": 135860
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/candidates/r1/snapshot-arena-lifetime/rust/manifest.json",
+      "sha256": "aae8fcedddff18cf5f994006d33e6b7d984020a0a24f4959b9aed71e9bcfa63c",
+      "bytes": 130
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/candidates/r1/snapshot-arena-lifetime/rust/reference/solution.rs",
+      "sha256": "da8347f2c7ef50446d374582165b8d7dcab60aeda490bf6a20ae5c546553a7b0",
+      "bytes": 226565
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/candidates/r1/snapshot-arena-lifetime/rust/runner.rs",
+      "sha256": "a6f6353b5e3361514ba20dda7332809407813279dd576b8f9882cef071abe49d",
+      "bytes": 2514
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/candidates/r1/snapshot-arena-lifetime/rust/starter/solution.rs",
+      "sha256": "acccae46c73268f7a0544f2efc528de176afe9e6a14fe0646ff9b0219f63ce3d",
+      "bytes": 226662
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/candidates/r1/snapshot-cell-alias/c/manifest.json",
+      "sha256": "a9fb440139c46f531679a50fdbbf1e01da0707de29f01092fc8325d7a4ab84a9",
+      "bytes": 121
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/candidates/r1/snapshot-cell-alias/c/reference/solution.h",
+      "sha256": "1a1ca6b0f44ff5249331e8ffca2bac856570e5ab38bd3c8963bdb63e770ebdfe",
+      "bytes": 217822
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/candidates/r1/snapshot-cell-alias/c/runner.c",
+      "sha256": "590e7277b2194bbbbb4c22e64ebbb739241a8ad861274aeb32b84f6f2d6a1c33",
+      "bytes": 4047
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/candidates/r1/snapshot-cell-alias/c/starter/solution.h",
+      "sha256": "2cb33305f5e82617a7f047fc75d6095727ef272cb2673d478f918e3efa9e80bb",
+      "bytes": 218757
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/candidates/r1/snapshot-cell-alias/javascript/manifest.json",
+      "sha256": "261c53642fbc7d3846088ca6498ad57a3654e7e1ab89325b635a0afc43c83042",
+      "bytes": 106
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/candidates/r1/snapshot-cell-alias/javascript/reference/solution.mjs",
+      "sha256": "10b7de545d28f7a061e069b9d2d532261f8553f864bc248177ce94444a761866",
+      "bytes": 208363
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/candidates/r1/snapshot-cell-alias/javascript/runner.mjs",
+      "sha256": "0c78deea068a397b53c503ce6ccc7f487f1c293cd0fdcf9a7d7e5914b1ad565e",
+      "bytes": 1789
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/candidates/r1/snapshot-cell-alias/javascript/starter/solution.mjs",
+      "sha256": "f992c2b711b2badca8b6d6620824d71b1171372f61dfa8763afbcde7994276b9",
+      "bytes": 209292
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/candidates/r1/snapshot-cell-alias/python/manifest.json",
+      "sha256": "a640a218f0357954dd6f17c32f786ee8340c021bb0a695c887bfb99b5719541e",
+      "bytes": 103
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/candidates/r1/snapshot-cell-alias/python/reference/solution.py",
+      "sha256": "41a9b81c19f329677241103ab773e5a117db79f57e1f921beec3395bc120df0e",
+      "bytes": 135788
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/candidates/r1/snapshot-cell-alias/python/runner.py",
+      "sha256": "67a46b07aae9dba27bd1a56e997cef6bc1bd8cc83d4ac2350adbc16cf2b9cc73",
+      "bytes": 1592
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/candidates/r1/snapshot-cell-alias/python/starter/solution.py",
+      "sha256": "acb2c5089bf64360e5b75d3cc7bafbf1e3ef8d8319b21d03f1262e59f825ea77",
+      "bytes": 136575
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/candidates/r1/snapshot-cell-alias/rust/manifest.json",
+      "sha256": "aae8fcedddff18cf5f994006d33e6b7d984020a0a24f4959b9aed71e9bcfa63c",
+      "bytes": 130
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/candidates/r1/snapshot-cell-alias/rust/reference/solution.rs",
+      "sha256": "da8347f2c7ef50446d374582165b8d7dcab60aeda490bf6a20ae5c546553a7b0",
+      "bytes": 226565
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/candidates/r1/snapshot-cell-alias/rust/runner.rs",
+      "sha256": "a6f6353b5e3361514ba20dda7332809407813279dd576b8f9882cef071abe49d",
+      "bytes": 2514
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/candidates/r1/snapshot-cell-alias/rust/starter/solution.rs",
+      "sha256": "b46e6466bad68f7d23b95408c441b775e3eb8005e8c98eb86db258b66bfa743d",
+      "bytes": 227635
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/candidates/r1/wind-activation-identity/c/manifest.json",
+      "sha256": "a9fb440139c46f531679a50fdbbf1e01da0707de29f01092fc8325d7a4ab84a9",
+      "bytes": 121
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/candidates/r1/wind-activation-identity/c/reference/solution.h",
+      "sha256": "1a1ca6b0f44ff5249331e8ffca2bac856570e5ab38bd3c8963bdb63e770ebdfe",
+      "bytes": 217822
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/candidates/r1/wind-activation-identity/c/runner.c",
+      "sha256": "590e7277b2194bbbbb4c22e64ebbb739241a8ad861274aeb32b84f6f2d6a1c33",
+      "bytes": 4047
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/candidates/r1/wind-activation-identity/c/starter/solution.h",
+      "sha256": "970750e0173ddc9560f2be094aac9c63a387823567d742c22a14659fab5a0447",
+      "bytes": 218038
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/candidates/r1/wind-activation-identity/javascript/manifest.json",
+      "sha256": "261c53642fbc7d3846088ca6498ad57a3654e7e1ab89325b635a0afc43c83042",
+      "bytes": 106
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/candidates/r1/wind-activation-identity/javascript/reference/solution.mjs",
+      "sha256": "10b7de545d28f7a061e069b9d2d532261f8553f864bc248177ce94444a761866",
+      "bytes": 208363
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/candidates/r1/wind-activation-identity/javascript/runner.mjs",
+      "sha256": "0c78deea068a397b53c503ce6ccc7f487f1c293cd0fdcf9a7d7e5914b1ad565e",
+      "bytes": 1789
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/candidates/r1/wind-activation-identity/javascript/starter/solution.mjs",
+      "sha256": "ea9ffca629579c58942c419e207004aa5c09ad6a7927f233232443afdf96d01e",
+      "bytes": 208579
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/candidates/r1/wind-activation-identity/python/manifest.json",
+      "sha256": "a640a218f0357954dd6f17c32f786ee8340c021bb0a695c887bfb99b5719541e",
+      "bytes": 103
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/candidates/r1/wind-activation-identity/python/reference/solution.py",
+      "sha256": "41a9b81c19f329677241103ab773e5a117db79f57e1f921beec3395bc120df0e",
+      "bytes": 135788
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/candidates/r1/wind-activation-identity/python/runner.py",
+      "sha256": "67a46b07aae9dba27bd1a56e997cef6bc1bd8cc83d4ac2350adbc16cf2b9cc73",
+      "bytes": 1592
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/candidates/r1/wind-activation-identity/python/starter/solution.py",
+      "sha256": "b6a413ab0f327b41766c59b9e656925468ded9c09d30e3b2b05e2e57a105beb2",
+      "bytes": 136002
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/candidates/r1/wind-activation-identity/rust/manifest.json",
+      "sha256": "aae8fcedddff18cf5f994006d33e6b7d984020a0a24f4959b9aed71e9bcfa63c",
+      "bytes": 130
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/candidates/r1/wind-activation-identity/rust/reference/solution.rs",
+      "sha256": "da8347f2c7ef50446d374582165b8d7dcab60aeda490bf6a20ae5c546553a7b0",
+      "bytes": 226565
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/candidates/r1/wind-activation-identity/rust/runner.rs",
+      "sha256": "a6f6353b5e3361514ba20dda7332809407813279dd576b8f9882cef071abe49d",
+      "bytes": 2514
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/candidates/r1/wind-activation-identity/rust/starter/solution.rs",
+      "sha256": "411bb0ea1cb316b977a38ad5434aa2b62e87798c59fdb976d61253311bd1b8fd",
+      "bytes": 226913
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/candidates/r2/callback-extent-lifetime/c/manifest.json",
+      "sha256": "a9fb440139c46f531679a50fdbbf1e01da0707de29f01092fc8325d7a4ab84a9",
+      "bytes": 121
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/candidates/r2/callback-extent-lifetime/c/reference/solution.h",
+      "sha256": "1a1ca6b0f44ff5249331e8ffca2bac856570e5ab38bd3c8963bdb63e770ebdfe",
+      "bytes": 217822
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/candidates/r2/callback-extent-lifetime/c/runner.c",
+      "sha256": "590e7277b2194bbbbb4c22e64ebbb739241a8ad861274aeb32b84f6f2d6a1c33",
+      "bytes": 4047
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/candidates/r2/callback-extent-lifetime/c/starter/solution.h",
+      "sha256": "007490d00d7a70166e7a304b6cc5f271238eefb112ef783963f21f3719a2ebdc",
+      "bytes": 217868
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/candidates/r2/callback-extent-lifetime/javascript/manifest.json",
+      "sha256": "261c53642fbc7d3846088ca6498ad57a3654e7e1ab89325b635a0afc43c83042",
+      "bytes": 106
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/candidates/r2/callback-extent-lifetime/javascript/reference/solution.mjs",
+      "sha256": "10b7de545d28f7a061e069b9d2d532261f8553f864bc248177ce94444a761866",
+      "bytes": 208363
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/candidates/r2/callback-extent-lifetime/javascript/runner.mjs",
+      "sha256": "0c78deea068a397b53c503ce6ccc7f487f1c293cd0fdcf9a7d7e5914b1ad565e",
+      "bytes": 1789
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/candidates/r2/callback-extent-lifetime/javascript/starter/solution.mjs",
+      "sha256": "0736cc65726a7c7aa6996c1670ae49984863ee2a59e650617ee948bef42e6a53",
+      "bytes": 208409
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/candidates/r2/callback-extent-lifetime/python/manifest.json",
+      "sha256": "a640a218f0357954dd6f17c32f786ee8340c021bb0a695c887bfb99b5719541e",
+      "bytes": 103
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/candidates/r2/callback-extent-lifetime/python/reference/solution.py",
+      "sha256": "41a9b81c19f329677241103ab773e5a117db79f57e1f921beec3395bc120df0e",
+      "bytes": 135788
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/candidates/r2/callback-extent-lifetime/python/runner.py",
+      "sha256": "67a46b07aae9dba27bd1a56e997cef6bc1bd8cc83d4ac2350adbc16cf2b9cc73",
+      "bytes": 1592
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/candidates/r2/callback-extent-lifetime/python/starter/solution.py",
+      "sha256": "1d1e983729554cd0da6e242bdca56af731e1bc55798c513530e81aec2ed62030",
+      "bytes": 135815
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/candidates/r2/callback-extent-lifetime/rust/manifest.json",
+      "sha256": "aae8fcedddff18cf5f994006d33e6b7d984020a0a24f4959b9aed71e9bcfa63c",
+      "bytes": 130
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/candidates/r2/callback-extent-lifetime/rust/reference/solution.rs",
+      "sha256": "da8347f2c7ef50446d374582165b8d7dcab60aeda490bf6a20ae5c546553a7b0",
+      "bytes": 226565
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/candidates/r2/callback-extent-lifetime/rust/runner.rs",
+      "sha256": "a6f6353b5e3361514ba20dda7332809407813279dd576b8f9882cef071abe49d",
+      "bytes": 2514
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/candidates/r2/callback-extent-lifetime/rust/starter/solution.rs",
+      "sha256": "3cb9e55dbe023d2e7e700900e48cb1dbc69f47e68d15662da0ef3f09da95288a",
+      "bytes": 226611
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/candidates/r2/captured-transfer-administration/c/manifest.json",
+      "sha256": "a9fb440139c46f531679a50fdbbf1e01da0707de29f01092fc8325d7a4ab84a9",
+      "bytes": 121
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/candidates/r2/captured-transfer-administration/c/reference/solution.h",
+      "sha256": "1a1ca6b0f44ff5249331e8ffca2bac856570e5ab38bd3c8963bdb63e770ebdfe",
+      "bytes": 217822
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/candidates/r2/captured-transfer-administration/c/runner.c",
+      "sha256": "590e7277b2194bbbbb4c22e64ebbb739241a8ad861274aeb32b84f6f2d6a1c33",
+      "bytes": 4047
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/candidates/r2/captured-transfer-administration/c/starter/solution.h",
+      "sha256": "ca091ef3c3903262b54320e2a71b4258f3383bce7a693e67d7e05bfa1cb0d9f4",
+      "bytes": 218102
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/candidates/r2/captured-transfer-administration/javascript/manifest.json",
+      "sha256": "261c53642fbc7d3846088ca6498ad57a3654e7e1ab89325b635a0afc43c83042",
+      "bytes": 106
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/candidates/r2/captured-transfer-administration/javascript/reference/solution.mjs",
+      "sha256": "10b7de545d28f7a061e069b9d2d532261f8553f864bc248177ce94444a761866",
+      "bytes": 208363
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/candidates/r2/captured-transfer-administration/javascript/runner.mjs",
+      "sha256": "0c78deea068a397b53c503ce6ccc7f487f1c293cd0fdcf9a7d7e5914b1ad565e",
+      "bytes": 1789
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/candidates/r2/captured-transfer-administration/javascript/starter/solution.mjs",
+      "sha256": "7c749c2bd84800b2c3a29ad8f5e2a0d981ffa1d201e94795d57ef5aa4a96698e",
+      "bytes": 208637
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/candidates/r2/captured-transfer-administration/python/manifest.json",
+      "sha256": "a640a218f0357954dd6f17c32f786ee8340c021bb0a695c887bfb99b5719541e",
+      "bytes": 103
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/candidates/r2/captured-transfer-administration/python/reference/solution.py",
+      "sha256": "41a9b81c19f329677241103ab773e5a117db79f57e1f921beec3395bc120df0e",
+      "bytes": 135788
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/candidates/r2/captured-transfer-administration/python/runner.py",
+      "sha256": "67a46b07aae9dba27bd1a56e997cef6bc1bd8cc83d4ac2350adbc16cf2b9cc73",
+      "bytes": 1592
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/candidates/r2/captured-transfer-administration/python/starter/solution.py",
+      "sha256": "fad4f2338277cc2387bb5a86eea7f3fa73e2031e5b174d1211f6417ca41831e8",
+      "bytes": 136002
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/candidates/r2/captured-transfer-administration/rust/manifest.json",
+      "sha256": "aae8fcedddff18cf5f994006d33e6b7d984020a0a24f4959b9aed71e9bcfa63c",
+      "bytes": 130
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/candidates/r2/captured-transfer-administration/rust/reference/solution.rs",
+      "sha256": "da8347f2c7ef50446d374582165b8d7dcab60aeda490bf6a20ae5c546553a7b0",
+      "bytes": 226565
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/candidates/r2/captured-transfer-administration/rust/runner.rs",
+      "sha256": "a6f6353b5e3361514ba20dda7332809407813279dd576b8f9882cef071abe49d",
+      "bytes": 2514
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/candidates/r2/captured-transfer-administration/rust/starter/solution.rs",
+      "sha256": "93003d066f6b833ed1e4867f584888e9af5fca23270d016c1ce4845ff6820c2d",
+      "bytes": 226870
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/candidates/r2/provenance.json",
+      "sha256": "f85d4bc9ba769498236671f0415614b2f4efa1e7a5c4ac832bd7f07709f5809d",
+      "bytes": 64926
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/candidates/r2/restored-transfer-payload/c/manifest.json",
+      "sha256": "a9fb440139c46f531679a50fdbbf1e01da0707de29f01092fc8325d7a4ab84a9",
+      "bytes": 121
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/candidates/r2/restored-transfer-payload/c/reference/solution.h",
+      "sha256": "1a1ca6b0f44ff5249331e8ffca2bac856570e5ab38bd3c8963bdb63e770ebdfe",
+      "bytes": 217822
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/candidates/r2/restored-transfer-payload/c/runner.c",
+      "sha256": "590e7277b2194bbbbb4c22e64ebbb739241a8ad861274aeb32b84f6f2d6a1c33",
+      "bytes": 4047
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/candidates/r2/restored-transfer-payload/c/starter/solution.h",
+      "sha256": "19727126302264fc7878014e711f8a4ac846b7cedfe495088673756312678d91",
+      "bytes": 217936
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/candidates/r2/restored-transfer-payload/javascript/manifest.json",
+      "sha256": "261c53642fbc7d3846088ca6498ad57a3654e7e1ab89325b635a0afc43c83042",
+      "bytes": 106
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/candidates/r2/restored-transfer-payload/javascript/reference/solution.mjs",
+      "sha256": "10b7de545d28f7a061e069b9d2d532261f8553f864bc248177ce94444a761866",
+      "bytes": 208363
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/candidates/r2/restored-transfer-payload/javascript/runner.mjs",
+      "sha256": "0c78deea068a397b53c503ce6ccc7f487f1c293cd0fdcf9a7d7e5914b1ad565e",
+      "bytes": 1789
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/candidates/r2/restored-transfer-payload/javascript/starter/solution.mjs",
+      "sha256": "cb52508df4957bd7a4d63a050f4029cd16e03e4fd80457c81d503a199239e3ed",
+      "bytes": 208477
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/candidates/r2/restored-transfer-payload/python/manifest.json",
+      "sha256": "a640a218f0357954dd6f17c32f786ee8340c021bb0a695c887bfb99b5719541e",
+      "bytes": 103
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/candidates/r2/restored-transfer-payload/python/reference/solution.py",
+      "sha256": "41a9b81c19f329677241103ab773e5a117db79f57e1f921beec3395bc120df0e",
+      "bytes": 135788
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/candidates/r2/restored-transfer-payload/python/runner.py",
+      "sha256": "67a46b07aae9dba27bd1a56e997cef6bc1bd8cc83d4ac2350adbc16cf2b9cc73",
+      "bytes": 1592
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/candidates/r2/restored-transfer-payload/python/starter/solution.py",
+      "sha256": "3828517f0279ffbd1a0d1bfaf4171cb68cc3f3da4da7cf64f9849b9d77c5b780",
+      "bytes": 135876
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/candidates/r2/restored-transfer-payload/rust/manifest.json",
+      "sha256": "aae8fcedddff18cf5f994006d33e6b7d984020a0a24f4959b9aed71e9bcfa63c",
+      "bytes": 130
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/candidates/r2/restored-transfer-payload/rust/reference/solution.rs",
+      "sha256": "da8347f2c7ef50446d374582165b8d7dcab60aeda490bf6a20ae5c546553a7b0",
+      "bytes": 226565
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/candidates/r2/restored-transfer-payload/rust/runner.rs",
+      "sha256": "a6f6353b5e3361514ba20dda7332809407813279dd576b8f9882cef071abe49d",
+      "bytes": 2514
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/candidates/r2/restored-transfer-payload/rust/starter/solution.rs",
+      "sha256": "4edac291ab44b85c843fc314a1d60d0c53d0e1dbe5354ab66ea682cc276455c5",
+      "bytes": 226701
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/candidates/r2/snapshot-arena-lifetime/c/manifest.json",
+      "sha256": "a9fb440139c46f531679a50fdbbf1e01da0707de29f01092fc8325d7a4ab84a9",
+      "bytes": 121
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/candidates/r2/snapshot-arena-lifetime/c/reference/solution.h",
+      "sha256": "1a1ca6b0f44ff5249331e8ffca2bac856570e5ab38bd3c8963bdb63e770ebdfe",
+      "bytes": 217822
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/candidates/r2/snapshot-arena-lifetime/c/runner.c",
+      "sha256": "590e7277b2194bbbbb4c22e64ebbb739241a8ad861274aeb32b84f6f2d6a1c33",
+      "bytes": 4047
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/candidates/r2/snapshot-arena-lifetime/c/starter/solution.h",
+      "sha256": "20be6f460dec711932cda2ba6fd52d9e19cee8f726f4e1fe0a5d184f5d41c08e",
+      "bytes": 217897
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/candidates/r2/snapshot-arena-lifetime/javascript/manifest.json",
+      "sha256": "261c53642fbc7d3846088ca6498ad57a3654e7e1ab89325b635a0afc43c83042",
+      "bytes": 106
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/candidates/r2/snapshot-arena-lifetime/javascript/reference/solution.mjs",
+      "sha256": "10b7de545d28f7a061e069b9d2d532261f8553f864bc248177ce94444a761866",
+      "bytes": 208363
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/candidates/r2/snapshot-arena-lifetime/javascript/runner.mjs",
+      "sha256": "0c78deea068a397b53c503ce6ccc7f487f1c293cd0fdcf9a7d7e5914b1ad565e",
+      "bytes": 1789
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/candidates/r2/snapshot-arena-lifetime/javascript/starter/solution.mjs",
+      "sha256": "d95238d826504a50f875b43e8453c983dab4857197ab133a7fb9f1dead8a6fe8",
+      "bytes": 208438
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/candidates/r2/snapshot-arena-lifetime/python/manifest.json",
+      "sha256": "a640a218f0357954dd6f17c32f786ee8340c021bb0a695c887bfb99b5719541e",
+      "bytes": 103
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/candidates/r2/snapshot-arena-lifetime/python/reference/solution.py",
+      "sha256": "41a9b81c19f329677241103ab773e5a117db79f57e1f921beec3395bc120df0e",
+      "bytes": 135788
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/candidates/r2/snapshot-arena-lifetime/python/runner.py",
+      "sha256": "67a46b07aae9dba27bd1a56e997cef6bc1bd8cc83d4ac2350adbc16cf2b9cc73",
+      "bytes": 1592
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/candidates/r2/snapshot-arena-lifetime/python/starter/solution.py",
+      "sha256": "0d9a77dffe9d6fac95286907d5afb174ce6e6075e4daa81d050dccba89a13d0b",
+      "bytes": 135860
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/candidates/r2/snapshot-arena-lifetime/rust/manifest.json",
+      "sha256": "aae8fcedddff18cf5f994006d33e6b7d984020a0a24f4959b9aed71e9bcfa63c",
+      "bytes": 130
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/candidates/r2/snapshot-arena-lifetime/rust/reference/solution.rs",
+      "sha256": "da8347f2c7ef50446d374582165b8d7dcab60aeda490bf6a20ae5c546553a7b0",
+      "bytes": 226565
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/candidates/r2/snapshot-arena-lifetime/rust/runner.rs",
+      "sha256": "a6f6353b5e3361514ba20dda7332809407813279dd576b8f9882cef071abe49d",
+      "bytes": 2514
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/candidates/r2/snapshot-arena-lifetime/rust/starter/solution.rs",
+      "sha256": "acccae46c73268f7a0544f2efc528de176afe9e6a14fe0646ff9b0219f63ce3d",
+      "bytes": 226662
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/candidates/r2/snapshot-cell-alias/c/manifest.json",
+      "sha256": "a9fb440139c46f531679a50fdbbf1e01da0707de29f01092fc8325d7a4ab84a9",
+      "bytes": 121
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/candidates/r2/snapshot-cell-alias/c/reference/solution.h",
+      "sha256": "1a1ca6b0f44ff5249331e8ffca2bac856570e5ab38bd3c8963bdb63e770ebdfe",
+      "bytes": 217822
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/candidates/r2/snapshot-cell-alias/c/runner.c",
+      "sha256": "590e7277b2194bbbbb4c22e64ebbb739241a8ad861274aeb32b84f6f2d6a1c33",
+      "bytes": 4047
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/candidates/r2/snapshot-cell-alias/c/starter/solution.h",
+      "sha256": "2cb33305f5e82617a7f047fc75d6095727ef272cb2673d478f918e3efa9e80bb",
+      "bytes": 218757
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/candidates/r2/snapshot-cell-alias/javascript/manifest.json",
+      "sha256": "261c53642fbc7d3846088ca6498ad57a3654e7e1ab89325b635a0afc43c83042",
+      "bytes": 106
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/candidates/r2/snapshot-cell-alias/javascript/reference/solution.mjs",
+      "sha256": "10b7de545d28f7a061e069b9d2d532261f8553f864bc248177ce94444a761866",
+      "bytes": 208363
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/candidates/r2/snapshot-cell-alias/javascript/runner.mjs",
+      "sha256": "0c78deea068a397b53c503ce6ccc7f487f1c293cd0fdcf9a7d7e5914b1ad565e",
+      "bytes": 1789
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/candidates/r2/snapshot-cell-alias/javascript/starter/solution.mjs",
+      "sha256": "f992c2b711b2badca8b6d6620824d71b1171372f61dfa8763afbcde7994276b9",
+      "bytes": 209292
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/candidates/r2/snapshot-cell-alias/python/manifest.json",
+      "sha256": "a640a218f0357954dd6f17c32f786ee8340c021bb0a695c887bfb99b5719541e",
+      "bytes": 103
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/candidates/r2/snapshot-cell-alias/python/reference/solution.py",
+      "sha256": "41a9b81c19f329677241103ab773e5a117db79f57e1f921beec3395bc120df0e",
+      "bytes": 135788
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/candidates/r2/snapshot-cell-alias/python/runner.py",
+      "sha256": "67a46b07aae9dba27bd1a56e997cef6bc1bd8cc83d4ac2350adbc16cf2b9cc73",
+      "bytes": 1592
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/candidates/r2/snapshot-cell-alias/python/starter/solution.py",
+      "sha256": "acb2c5089bf64360e5b75d3cc7bafbf1e3ef8d8319b21d03f1262e59f825ea77",
+      "bytes": 136575
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/candidates/r2/snapshot-cell-alias/rust/manifest.json",
+      "sha256": "aae8fcedddff18cf5f994006d33e6b7d984020a0a24f4959b9aed71e9bcfa63c",
+      "bytes": 130
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/candidates/r2/snapshot-cell-alias/rust/reference/solution.rs",
+      "sha256": "da8347f2c7ef50446d374582165b8d7dcab60aeda490bf6a20ae5c546553a7b0",
+      "bytes": 226565
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/candidates/r2/snapshot-cell-alias/rust/runner.rs",
+      "sha256": "a6f6353b5e3361514ba20dda7332809407813279dd576b8f9882cef071abe49d",
+      "bytes": 2514
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/candidates/r2/snapshot-cell-alias/rust/starter/solution.rs",
+      "sha256": "b46e6466bad68f7d23b95408c441b775e3eb8005e8c98eb86db258b66bfa743d",
+      "bytes": 227635
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/candidates/r2/wind-activation-identity/c/manifest.json",
+      "sha256": "a9fb440139c46f531679a50fdbbf1e01da0707de29f01092fc8325d7a4ab84a9",
+      "bytes": 121
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/candidates/r2/wind-activation-identity/c/reference/solution.h",
+      "sha256": "1a1ca6b0f44ff5249331e8ffca2bac856570e5ab38bd3c8963bdb63e770ebdfe",
+      "bytes": 217822
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/candidates/r2/wind-activation-identity/c/runner.c",
+      "sha256": "590e7277b2194bbbbb4c22e64ebbb739241a8ad861274aeb32b84f6f2d6a1c33",
+      "bytes": 4047
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/candidates/r2/wind-activation-identity/c/starter/solution.h",
+      "sha256": "970750e0173ddc9560f2be094aac9c63a387823567d742c22a14659fab5a0447",
+      "bytes": 218038
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/candidates/r2/wind-activation-identity/javascript/manifest.json",
+      "sha256": "261c53642fbc7d3846088ca6498ad57a3654e7e1ab89325b635a0afc43c83042",
+      "bytes": 106
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/candidates/r2/wind-activation-identity/javascript/reference/solution.mjs",
+      "sha256": "10b7de545d28f7a061e069b9d2d532261f8553f864bc248177ce94444a761866",
+      "bytes": 208363
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/candidates/r2/wind-activation-identity/javascript/runner.mjs",
+      "sha256": "0c78deea068a397b53c503ce6ccc7f487f1c293cd0fdcf9a7d7e5914b1ad565e",
+      "bytes": 1789
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/candidates/r2/wind-activation-identity/javascript/starter/solution.mjs",
+      "sha256": "ea9ffca629579c58942c419e207004aa5c09ad6a7927f233232443afdf96d01e",
+      "bytes": 208579
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/candidates/r2/wind-activation-identity/python/manifest.json",
+      "sha256": "a640a218f0357954dd6f17c32f786ee8340c021bb0a695c887bfb99b5719541e",
+      "bytes": 103
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/candidates/r2/wind-activation-identity/python/reference/solution.py",
+      "sha256": "41a9b81c19f329677241103ab773e5a117db79f57e1f921beec3395bc120df0e",
+      "bytes": 135788
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/candidates/r2/wind-activation-identity/python/runner.py",
+      "sha256": "67a46b07aae9dba27bd1a56e997cef6bc1bd8cc83d4ac2350adbc16cf2b9cc73",
+      "bytes": 1592
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/candidates/r2/wind-activation-identity/python/starter/solution.py",
+      "sha256": "b6a413ab0f327b41766c59b9e656925468ded9c09d30e3b2b05e2e57a105beb2",
+      "bytes": 136002
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/candidates/r2/wind-activation-identity/rust/manifest.json",
+      "sha256": "aae8fcedddff18cf5f994006d33e6b7d984020a0a24f4959b9aed71e9bcfa63c",
+      "bytes": 130
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/candidates/r2/wind-activation-identity/rust/reference/solution.rs",
+      "sha256": "da8347f2c7ef50446d374582165b8d7dcab60aeda490bf6a20ae5c546553a7b0",
+      "bytes": 226565
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/candidates/r2/wind-activation-identity/rust/runner.rs",
+      "sha256": "a6f6353b5e3361514ba20dda7332809407813279dd576b8f9882cef071abe49d",
+      "bytes": 2514
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/candidates/r2/wind-activation-identity/rust/starter/solution.rs",
+      "sha256": "411bb0ea1cb316b977a38ad5434aa2b62e87798c59fdb976d61253311bd1b8fd",
+      "bytes": 226913
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/qa/author-green.log",
+      "sha256": "e2afb94fa4c9aeb7607fb7085a4273cf009d4904e13112f096dfc0e3b8c1400e",
+      "bytes": 98
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/qa/author-r1-generation.log",
+      "sha256": "116975157113286aae24d1bf8c11e75198cf6d48baf24a047aa491b157969456",
+      "bytes": 112
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/qa/author-r1-recheck.log",
+      "sha256": "45b6d11076fb12292fc080d5d56580668bfc449472544e198328a97bfcc4351e",
+      "bytes": 111
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/qa/author-r2-generation.log",
+      "sha256": "fc03d83a9df2e6d870a0d47e03804a6c5c1ee17335b98885f4df2f49acb3a371",
+      "bytes": 112
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/qa/author-r2-red.log",
+      "sha256": "183417a8a02a4df1743983452de4a0231ee4771c87ffc6a28e7d6ac519446f92",
+      "bytes": 1079
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/qa/author-red.log",
+      "sha256": "fdcc532e60f79266fe6b78f0777cb65427f18a978386cfee7a4ab015eb44f3d6",
+      "bytes": 3978
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/qa/author-verifier-final-green.log",
+      "sha256": "93374998b252ca778b09190adab55ee6f65a981bd3a1329bd9dc8c7f1b892ec1",
+      "bytes": 99
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/qa/evaluate_seed_cases.py",
+      "sha256": "d07c8899b8b5322ddacfc5286170658060a4e38c00240dfd1746622ce7c8710b",
+      "bytes": 3999
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/qa/fault_author-r1.py.txt",
+      "sha256": "67c839da48418be02877102aa221f8cabf30045a5bd62e060c1db0be499329fe",
+      "bytes": 12467
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/qa/fault_author-r2.py.txt",
+      "sha256": "c450116e6e54bd2874affe0d64ed87c4e823a3f0ded2ed23309bc2c0f33c4023",
+      "bytes": 13683
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/qa/hand-draft1-oracle/evidence.json",
+      "sha256": "f1af70491432cbcbf3e8160a84a1c5d3ba3e74b8dc102892ad48ca4f22205ed0",
+      "bytes": 27031
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/qa/hand-draft1-oracle/expected-cases.json",
+      "sha256": "b325a6cd7947731eeb55f9a6544a4b9f196ed9f864d6bd7d04a437a93ab82dca",
+      "bytes": 20425
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/qa/hand-draft1-oracle/hand-seeds-before-evaluation.json",
+      "sha256": "6dde0dd6d714eea7e219f4c1e553c67b2d3cc1fdd4e4b65a79919496ce6e6924",
+      "bytes": 11821
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/qa/hand-draft1-oracle.log",
+      "sha256": "d80c55199a128acfb81ba87059fcd7feb7ac42b5a1f7a78675f5d9895895fcd6",
+      "bytes": 154
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/qa/hold-r1-check.log",
+      "sha256": "45b6d11076fb12292fc080d5d56580668bfc449472544e198328a97bfcc4351e",
+      "bytes": 111
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/qa/hold-r2-check.log",
+      "sha256": "13ac546473398bae79c59434d55d39abca6239b4467b12ee15af4f8e6fe6aa5b",
+      "bytes": 111
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/qa/r1-existing308/captured-transfer-administration-c.json",
+      "sha256": "d0c542543744bddab800d256b71f53c2aa6492893ee43449c6598ae741f895e4",
+      "bytes": 340635
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/qa/r1-existing308/captured-transfer-administration-javascript.json",
+      "sha256": "dd8dff4e7cf3f1b469c91967c14ef35994899675101682e9a328fa73e2ade32e",
+      "bytes": 340640
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/qa/r1-existing308/captured-transfer-administration-python.json",
+      "sha256": "a715317105eca2c36ffb014ba95095f1285e2336c95e8a9c6ac1b189af282397",
+      "bytes": 340629
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/qa/r1-existing308/captured-transfer-administration-rust.json",
+      "sha256": "b48455d95c828af74f96885fced13bdf1d8279c3ff03bc6f5a08d2559b0a96ca",
+      "bytes": 379502
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/qa/r1-existing308/gold-c.json",
+      "sha256": "ab5e95b796073980f44a4a8e6d4a65122c91f5b239fe50dad4dde97543911107",
+      "bytes": 340251
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/qa/r1-existing308/gold-javascript.json",
+      "sha256": "b64675829b326a410d8f6e52bfb526848867b1d27b71a8e96fd5271913f728b7",
+      "bytes": 340254
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/qa/r1-existing308/gold-python.json",
+      "sha256": "43df4dd85e5e5ecc23b5c2020a4ab990b98615d716e421fd0124df00a6850e9a",
+      "bytes": 340241
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/qa/r1-existing308/gold-rust.json",
+      "sha256": "5e06e00afa16dd5c725225a1331d58028f5ff860c22f9609e9c3b07fcef1b424",
+      "bytes": 379115
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/qa/r1-existing308/live-wind-reconciliation-c.json",
+      "sha256": "c9915dd95492129b29f2a92590b432f22ba02d8a38140fc4772eb3d8f4c1a829",
+      "bytes": 340316
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/qa/r1-existing308/live-wind-reconciliation-javascript.json",
+      "sha256": "4f72c9fcf34a6f08d180c19543a6bdbeaef8d6b74b7913bcfead9d1bc272d8e6",
+      "bytes": 340320
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/qa/r1-existing308/live-wind-reconciliation-python.json",
+      "sha256": "6ac540ebd4043a6e6e5ea33bac2eb62872f94cd5e7e95798ea290cf2f855aec0",
+      "bytes": 340308
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/qa/r1-existing308/live-wind-reconciliation-rust.json",
+      "sha256": "1246793063c18309fc22f124b7fef62836a4ade4eba213f0049dc7d0e86bd4b4",
+      "bytes": 379180
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/qa/r1-existing308/restored-transfer-payload-c.json",
+      "sha256": "5f0c35636b711bff514ab323e3bad5d23b93761a3a08115e7b14c27fb6f4a179",
+      "bytes": 340573
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/qa/r1-existing308/restored-transfer-payload-javascript.json",
+      "sha256": "5280bed11fc5aff999a54d3cc6225e714f5879c45604102b0ab69b3ec53c5519",
+      "bytes": 340578
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/qa/r1-existing308/restored-transfer-payload-python.json",
+      "sha256": "a4b0ec4b425b15da016b8fc866dde1df528d309f20f2581b6157a4fb61fe3eb2",
+      "bytes": 340565
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/qa/r1-existing308/restored-transfer-payload-rust.json",
+      "sha256": "ac28201d214d3160daadf2e6581ebbac4e970675aea17c32657d4094cac39886",
+      "bytes": 379436
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/qa/r1-existing308/snapshot-arena-lifetime-c.json",
+      "sha256": "03957a7a5d1ca3463e0e4e612bf9b3b29d157b4164d2b3fe8c7103f0e6608755",
+      "bytes": 340313
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/qa/r1-existing308/snapshot-arena-lifetime-javascript.json",
+      "sha256": "6c9f2d0c045f1f6482fb17f3d0ec005e7307c40a9182c39e04a34748b45460c5",
+      "bytes": 340318
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/qa/r1-existing308/snapshot-arena-lifetime-python.json",
+      "sha256": "9362963fa0d1fb3b5ae797da3d7a6d0d6bb12597d94b1818a6f7552b81352873",
+      "bytes": 340305
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/qa/r1-existing308/snapshot-arena-lifetime-rust.json",
+      "sha256": "1d465ded055df12d18de4c2012f9877710431a74b35b9ad7844a8023a7abf28f",
+      "bytes": 379179
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/qa/r1-existing308/snapshot-cell-alias-c.json",
+      "sha256": "de190161635bfd76c3d0dccd817ebc589ce03de887f8a25356462f428105fb23",
+      "bytes": 341551
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/qa/r1-existing308/snapshot-cell-alias-javascript.json",
+      "sha256": "d4677b5dfbb487de81c7f0cf369845cb16e52664cc494553f5f26fa74c13b422",
+      "bytes": 341556
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/qa/r1-existing308/snapshot-cell-alias-python.json",
+      "sha256": "68f6578fb68983a9989d584239850e2b4a2eeca899424f9ac9ef5de6feacbe66",
+      "bytes": 341541
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/qa/r1-existing308/snapshot-cell-alias-rust.json",
+      "sha256": "79d29ed7537c3523efccc6699cec7b08dafd02cdd44adbe2112af332ffd20d5f",
+      "bytes": 380415
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/qa/r1-existing308/summary.json",
+      "sha256": "d8f4977dc58b1b05929fa6e5b52ec00c0ba366337e128d2a66bb0402d82a503e",
+      "bytes": 3560
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/qa/r1-existing308/wind-activation-identity-c.json",
+      "sha256": "37353f5ba9f3e874f075cf372760a463dc1e304b5fed8d31b41312d6bcb35393",
+      "bytes": 340315
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/qa/r1-existing308/wind-activation-identity-javascript.json",
+      "sha256": "df8302efe4d65f5e8472dfe058d411adbbbd24d13cd751201cb467f01384a09a",
+      "bytes": 340320
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/qa/r1-existing308/wind-activation-identity-python.json",
+      "sha256": "61653e4ccf154165dbc1fb5fc619d7cb0d75326d3270c0a15ef0f3cb9030aa1f",
+      "bytes": 340306
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/qa/r1-existing308/wind-activation-identity-rust.json",
+      "sha256": "33446a9449a2a06f6e122557968202eba548549d64b61bde6d954ca123c2de42",
+      "bytes": 379180
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/qa/r1-existing308-corrected/captured-transfer-administration-c.json",
+      "sha256": "cc5584e514c306cbcb27981252c6913579f1237d2aeceda2f44e908f83527614",
+      "bytes": 341095
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/qa/r1-existing308-corrected/captured-transfer-administration-javascript.json",
+      "sha256": "057541a52e1fc179ebab668a129761e7bf1e78303f4da10f8b91fe7bd659671c",
+      "bytes": 341100
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/qa/r1-existing308-corrected/captured-transfer-administration-python.json",
+      "sha256": "0b49ca2cba2e40a3a0f9744bebd7c86decc34ecba112174fd305e4a4450f8d4f",
+      "bytes": 341089
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/qa/r1-existing308-corrected/captured-transfer-administration-rust.json",
+      "sha256": "3a4fddc776d160162c94e35edb8b637a1f74714288872d7eddde6ebbc35a7882",
+      "bytes": 379962
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/qa/r1-existing308-corrected/gold-c.json",
+      "sha256": "e7ebdd1984cf05e668091fc87e469027af87ba87f1bec6ac4d92a603b550bf96",
+      "bytes": 340711
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/qa/r1-existing308-corrected/gold-javascript.json",
+      "sha256": "6dca19f04ca28933dacad6a31e199de4528a824432d86e298536bb5b5680dc97",
+      "bytes": 340714
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/qa/r1-existing308-corrected/gold-python.json",
+      "sha256": "0a9045fd1d1818809b3bbb033a58ab4c2137f7aa102da57936455030cc5136d3",
+      "bytes": 340701
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/qa/r1-existing308-corrected/gold-rust.json",
+      "sha256": "a53f13ae9becd66c593595fc944a9e03fae399b7f1a2a1e6c934f4f3e2b1c75e",
+      "bytes": 379575
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/qa/r1-existing308-corrected/live-wind-reconciliation-c.json",
+      "sha256": "c07a7f78a6ea80bd35f4a158d9f37732003daab5fcd140aa6b7811b29f940c28",
+      "bytes": 340776
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/qa/r1-existing308-corrected/live-wind-reconciliation-javascript.json",
+      "sha256": "01e9e8753f5a23c985bee1f3653162f22a66761b6901c2ed2168af1e0da817eb",
+      "bytes": 340780
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/qa/r1-existing308-corrected/live-wind-reconciliation-python.json",
+      "sha256": "7d378ffbdab7333b0c8a74b83978eb28dd35d020a194f8ddd87154569df26ecb",
+      "bytes": 340768
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/qa/r1-existing308-corrected/live-wind-reconciliation-rust.json",
+      "sha256": "3348115041229999be706a4cc094de774305996aa33d5fdc47fb1d61d80b416c",
+      "bytes": 379640
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/qa/r1-existing308-corrected/restored-transfer-payload-c.json",
+      "sha256": "51d412a7c4a5b5a788b3e89351f6c6e34479da4c65542d5fe08d4a3b85534cb4",
+      "bytes": 341033
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/qa/r1-existing308-corrected/restored-transfer-payload-javascript.json",
+      "sha256": "cccf801de6bd81e172e1052061508e94a9e61c7cec360ec68c0a10bf9bc8114b",
+      "bytes": 341038
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/qa/r1-existing308-corrected/restored-transfer-payload-python.json",
+      "sha256": "924c8921973dea57856fb79c74b1f9a35aa5582a9eea8cb6c1f8741e343ba8fb",
+      "bytes": 341025
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/qa/r1-existing308-corrected/restored-transfer-payload-rust.json",
+      "sha256": "c4f69914eedb73deb5a0321537fc934cd38c0cdb3281d342a4c64584bb02b718",
+      "bytes": 379896
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/qa/r1-existing308-corrected/snapshot-arena-lifetime-c.json",
+      "sha256": "4a1d36b9399c04cd4a6b9391d29e01dbcd5cb53fb424798f8c5a0046ed7c3d6d",
+      "bytes": 340773
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/qa/r1-existing308-corrected/snapshot-arena-lifetime-javascript.json",
+      "sha256": "99516b4c9135471331c906ef0f6c5306ffdd3011dd39889de0f9a7d541872fef",
+      "bytes": 340778
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/qa/r1-existing308-corrected/snapshot-arena-lifetime-python.json",
+      "sha256": "c60d8977927cdaec5ac8d88351c57dda572164461d804c3826fd60f38b5a6d97",
+      "bytes": 340765
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/qa/r1-existing308-corrected/snapshot-arena-lifetime-rust.json",
+      "sha256": "0309360f6238fc65569c1a03c599d2656661ed0241d3b98458d980b55f715fd6",
+      "bytes": 379639
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/qa/r1-existing308-corrected/snapshot-cell-alias-c.json",
+      "sha256": "3b473719f80057985768795a6f080776c02ef91c1640867efe95d634d8caca61",
+      "bytes": 342011
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/qa/r1-existing308-corrected/snapshot-cell-alias-javascript.json",
+      "sha256": "821978957ddba551ace59ec9ac5f4c642f2c741445c3739eea5c21d4996505cb",
+      "bytes": 342016
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/qa/r1-existing308-corrected/snapshot-cell-alias-python.json",
+      "sha256": "e2b324141e2e048eb904e08b63618429c2ebf41c784ca1f9a5587f9ab1546b36",
+      "bytes": 342001
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/qa/r1-existing308-corrected/snapshot-cell-alias-rust.json",
+      "sha256": "6ab3ffa85e859baa9918a70462f3569b865c38efff7e64664db9611803267ddf",
+      "bytes": 380875
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/qa/r1-existing308-corrected/summary.json",
+      "sha256": "a5645400fe84c9c94e187014e98328f03ad4f7b15cc3956e57303287fd94f3b6",
+      "bytes": 2655
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/qa/r1-existing308-corrected/wind-activation-identity-c.json",
+      "sha256": "8992b229772f0911da8d20633bc7d487214cb8dced3581307b9a8694b6cc7b15",
+      "bytes": 340775
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/qa/r1-existing308-corrected/wind-activation-identity-javascript.json",
+      "sha256": "68d17f92c87ee8e5847da17d28b62b0f808356590cc4e0b7cf8800e88d222d3c",
+      "bytes": 340780
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/qa/r1-existing308-corrected/wind-activation-identity-python.json",
+      "sha256": "b1088112684b595923eb92cc125d2a624e330a319bec8a9009d5daa141fe2fdd",
+      "bytes": 340766
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/qa/r1-existing308-corrected/wind-activation-identity-rust.json",
+      "sha256": "a043fdf77a1b1b06afa9a33c11ce2614c72e2723fce2f01dd64fdf3ef2c566c8",
+      "bytes": 379640
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/qa/r1-existing308.log",
+      "sha256": "0bf06f4216cffacdf3e0e52c271ae5582f35797a1c9ee648440e10a316cf4a16",
+      "bytes": 9019
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/qa/r2-amendment-existing308/callback-extent-lifetime-c.json",
+      "sha256": "f40b47e69877687a3b1e9f84e3f1a314198d07c18af4d2363eaec23c9d687322",
+      "bytes": 340798
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/qa/r2-amendment-existing308/callback-extent-lifetime-javascript.json",
+      "sha256": "6508709f3627b2c04c33de28f46bcdefa53640f623bcd60aa61173f41d82ea99",
+      "bytes": 340802
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/qa/r2-amendment-existing308/callback-extent-lifetime-python.json",
+      "sha256": "00e28d26f011947f19739d779a46caab4bf69cbbeb1e06d8066d06fc5e6cc990",
+      "bytes": 340791
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/qa/r2-amendment-existing308/callback-extent-lifetime-rust.json",
+      "sha256": "41f899fc803d3627068ee4868bda8bd239e159971a23a3ba24b398b26c456252",
+      "bytes": 379664
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/qa/r2-amendment-existing308/gold-c.json",
+      "sha256": "18d28d06d2aa1e73b02e250b8682e30a0ed449f037041475d39c1d66e3d55337",
+      "bytes": 340246
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/qa/r2-amendment-existing308/gold-javascript.json",
+      "sha256": "7ad13f8e743e6e79eeb1a109ce41acadae2fe8b3fdb85b2d8f45764d10f8ebbb",
+      "bytes": 340250
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/qa/r2-amendment-existing308/gold-python.json",
+      "sha256": "b04f9a929330995eb940785eb4d744d4950d09c28bd457804a85d914fa991fdb",
+      "bytes": 340238
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/qa/r2-amendment-existing308/gold-rust.json",
+      "sha256": "4e0ea2408e68123d34e300f9ef0a3f2839a37f4b581217de1819305e9ccf740b",
+      "bytes": 379111
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/qa/r2-amendment-existing308/summary.json",
+      "sha256": "de0709837fe8d9b1d9a0e3dfa9f99ba74a0d28c73f2013b7157e4df3ac0cee18",
+      "bytes": 1627
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/qa/r2-amendment-existing308.log",
+      "sha256": "e05463a6139d2cdc8bedc53dab15d47e2f116ba819bae7898b4d565a049ce6bd",
+      "bytes": 3145
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/qa/r2-c-sanitized-full324/callback-extent-lifetime-c.json",
+      "sha256": "3b0ae0adc917ed85711b93477e6c945bd960e7ec633f07b7c4482bb5e0e3971f",
+      "bytes": 374346
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/qa/r2-c-sanitized-full324/captured-transfer-administration-c.json",
+      "sha256": "bc3f619ba67ed613b6feb93b26a2b0e90dc44d9127188c0bbb1dbc1ed78ab405",
+      "bytes": 374179
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/qa/r2-c-sanitized-full324/gold-c.json",
+      "sha256": "c1c9c856a6ce6884cd4fdd612ded2aed6d74d8b9f9209cc1fca115cf1a51e275",
+      "bytes": 373792
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/qa/r2-c-sanitized-full324/restored-transfer-payload-c.json",
+      "sha256": "a1b96f2a7352aa06716dce4df50e3580edab88ea689a4bc14eacc8816229a378",
+      "bytes": 374116
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/qa/r2-c-sanitized-full324/snapshot-arena-lifetime-c.json",
+      "sha256": "725e34e82b36b1bf4644b4c1957d82e03a12b0af2f6b5a810b51d7d7199fa65e",
+      "bytes": 374281
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/qa/r2-c-sanitized-full324/snapshot-cell-alias-c.json",
+      "sha256": "17321179b4936cefd77f748d3e544dca583f14cd578ae93dcee509e3d426a9b4",
+      "bytes": 375417
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/qa/r2-c-sanitized-full324/summary.json",
+      "sha256": "de421bfcc06d86b6a598e05dc6279816d6bbad075be7900e3eb1e9e5553bbd99",
+      "bytes": 2743
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/qa/r2-c-sanitized-full324/wind-activation-identity-c.json",
+      "sha256": "3ad807995cbf5fc3ad2342de24610dd2f28289b598602b94b20c73f97fa1df8a",
+      "bytes": 373858
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/qa/r2-c-sanitized-full324.log",
+      "sha256": "10954788f7d5d9d4f0faf1d6647b628074f7ff1346b9ffbf461052bc8b4f7198",
+      "bytes": 4130
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/qa/r2-hand-draft1-full324/callback-extent-lifetime-c.json",
+      "sha256": "3f21185d1d314ec44f93accc20af9d0f7066efb3410865e1ca5e7ebcc08f388f",
+      "bytes": 374265
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/qa/r2-hand-draft1-full324/callback-extent-lifetime-javascript.json",
+      "sha256": "ed4379425c5d230109df08ed346db8cbfab62587c2190d81236339ea551c1fcd",
+      "bytes": 374270
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/qa/r2-hand-draft1-full324/callback-extent-lifetime-python.json",
+      "sha256": "cc79247a1e676f628b48ff303ca4e49a1dda48b59b1e2c2fcadc3f4fd7339096",
+      "bytes": 374257
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/qa/r2-hand-draft1-full324/callback-extent-lifetime-rust.json",
+      "sha256": "3b3cfd00882dd636a9ef662984ea8f985bb9662e49b4559f6c0b9a6b83ee845b",
+      "bytes": 413129
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/qa/r2-hand-draft1-full324/captured-transfer-administration-c.json",
+      "sha256": "f367721ebd4e39a78879178d3bf9b1a15dbdb35f3bc69d12ea83389edf743949",
+      "bytes": 374097
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/qa/r2-hand-draft1-full324/captured-transfer-administration-javascript.json",
+      "sha256": "ede5ea98cd004c0cac217470c8c71f2418c782388165c3d6a2596389f7e06c9b",
+      "bytes": 374102
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/qa/r2-hand-draft1-full324/captured-transfer-administration-python.json",
+      "sha256": "c64224a4df714b923a60cc1167a2768a751c03f684e3663cc85baeb9974acb14",
+      "bytes": 374089
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/qa/r2-hand-draft1-full324/captured-transfer-administration-rust.json",
+      "sha256": "ff363ddc033ef094c464c16a6b11bab56096b91b1c890f3d00f55cbe916291b0",
+      "bytes": 412962
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/qa/r2-hand-draft1-full324/gold-c.json",
+      "sha256": "96c68939780bb82ea567481de96a22f6601f97eca6a92bc7163f753a831e226d",
+      "bytes": 373711
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/qa/r2-hand-draft1-full324/gold-javascript.json",
+      "sha256": "e30d025b5f8dd687b1a08fd98e66e69983aacfae9429bddc174bf01e1bbbe4dd",
+      "bytes": 373717
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/qa/r2-hand-draft1-full324/gold-python.json",
+      "sha256": "6600c073da59391f2cf291e2164ef47f0bb4f2eccfb29bf47b25309e7f88d03a",
+      "bytes": 373704
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/qa/r2-hand-draft1-full324/gold-rust.json",
+      "sha256": "3f043f250f547547bb25491ae44f67e53a9f464c97b6d9f5f25e879e9e9401fc",
+      "bytes": 412577
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/qa/r2-hand-draft1-full324/restored-transfer-payload-c.json",
+      "sha256": "20fb3801504e71131db02b556440594312ee34d4562c6db3fdb71ecebb123ed0",
+      "bytes": 374032
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/qa/r2-hand-draft1-full324/restored-transfer-payload-javascript.json",
+      "sha256": "8ed2e683c7f196b7b4ddf1d10069004962a0c090f36b7760350cb92170b00a06",
+      "bytes": 374039
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/qa/r2-hand-draft1-full324/restored-transfer-payload-python.json",
+      "sha256": "ba507442c59404f4c5d42337f40660bab7db3537572f1840a4299ddecc5a70bc",
+      "bytes": 374025
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/qa/r2-hand-draft1-full324/restored-transfer-payload-rust.json",
+      "sha256": "0e4d490a6b3dc4611f212ec324a55378c2314694534e89341cb0485bf1cac227",
+      "bytes": 412897
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/qa/r2-hand-draft1-full324/snapshot-arena-lifetime-c.json",
+      "sha256": "4d170519c866ad4d641db4c4eaa64bf03a5851e34a9169e176a80e69ce2286e7",
+      "bytes": 374199
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/qa/r2-hand-draft1-full324/snapshot-arena-lifetime-javascript.json",
+      "sha256": "059064d921583dcd789ebad9ea5876f36259349704bc22943267baa21aca226e",
+      "bytes": 374203
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/qa/r2-hand-draft1-full324/snapshot-arena-lifetime-python.json",
+      "sha256": "774af6b4b5a6b03c9a4786099954cd221bfd45072508856b4ad8fea007120c0e",
+      "bytes": 374192
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/qa/r2-hand-draft1-full324/snapshot-arena-lifetime-rust.json",
+      "sha256": "281add852640527baa81648b8f4f79091613dfeacf6a09b0fb84700313313d0d",
+      "bytes": 413065
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/qa/r2-hand-draft1-full324/snapshot-cell-alias-c.json",
+      "sha256": "8e375087f418c88b60a84c781d35503787109274231d3d5dcc4cecb1c9102636",
+      "bytes": 375336
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/qa/r2-hand-draft1-full324/snapshot-cell-alias-javascript.json",
+      "sha256": "c6f0aeda2ac7cd0729f6b2b7c7bfa6abce0bcfe6dd86e963d3f5cf996b772231",
+      "bytes": 375340
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/qa/r2-hand-draft1-full324/snapshot-cell-alias-python.json",
+      "sha256": "5abf3cc19ef62beccb675ac2af28e06f68cf07712885b9b96803b51424c95a85",
+      "bytes": 375328
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/qa/r2-hand-draft1-full324/snapshot-cell-alias-rust.json",
+      "sha256": "1ad0c48f08014719737251f0e2036d7fc1da1007388a2bb546264f986da4749c",
+      "bytes": 414201
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/qa/r2-hand-draft1-full324/summary.json",
+      "sha256": "7f2833a864c9cfa8d293517cef1e56740b9beee78958a06c598f81d8c5e5093d",
+      "bytes": 3593
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/qa/r2-hand-draft1-full324/wind-activation-identity-c.json",
+      "sha256": "14720915c20e4169c9fca20bf01236f8926cfdcc789aaaaa6fd6e76520aebd4e",
+      "bytes": 373775
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/qa/r2-hand-draft1-full324/wind-activation-identity-javascript.json",
+      "sha256": "3becb7e3b237fca518a2bfcddd5060418a261126a6e39fd7451a3fd2258046fe",
+      "bytes": 373781
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/qa/r2-hand-draft1-full324/wind-activation-identity-python.json",
+      "sha256": "a138bd3a349adba9b55152d54b885d0ac6eca90fe588e1d5e2a8015ff873e933",
+      "bytes": 373769
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/qa/r2-hand-draft1-full324/wind-activation-identity-rust.json",
+      "sha256": "6319f379e40c44ca997b05262281bdee8fa008ce2676b5871521b98c731a38d5",
+      "bytes": 412640
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/qa/r2-hand-draft1-full324.log",
+      "sha256": "71eba4391dba153a67f84878eda36ef24e11ef484a32a560370e189fec94d132",
+      "bytes": 9260
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/qa/reclassification.log",
+      "sha256": "a5645400fe84c9c94e187014e98328f03ad4f7b15cc3956e57303287fd94f3b6",
+      "bytes": 2655
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/qa/reclassify_saved.py",
+      "sha256": "7c3ccb31ab327918c86e7c4863e23390d8070158771d2bc0375705424216b253",
+      "bytes": 3104
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/qa/test_fault_author.py",
+      "sha256": "f90d8073b33c1071cd63b61cac5c5be7fb95eee5635550003cf6714d0f2ffb79",
+      "bytes": 3156
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/qa/test_verify_faults.py",
+      "sha256": "93598cecd2c963fa4fe704b89811c38019d5b43e5130e7115b070e5d9de0745a",
+      "bytes": 1927
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/qa/verifier-enum-red.log",
+      "sha256": "83d377d8a19364417464f1ea12fc9b504102980e765e9265e66aedc1c015e191",
+      "bytes": 1674
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/qa/verifier-green.log",
+      "sha256": "fac8aaadc73a18f429accef33900b10cfd78bd95c7687ad6e7c91bc437aa1b8d",
+      "bytes": 98
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/qa/verifier-red.log",
+      "sha256": "d1795ef58aeca5d981ff671de39e75cb165ff1b34520fe462ec5284caf7d1014",
+      "bytes": 9428
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/qa/verify_faults-r1-before-enum-correction.py.txt",
+      "sha256": "885360b0eac09eedab3edf2aa7af7a2b62ddd995243b1d05df6c8cbfda6fb2df",
+      "bytes": 11035
+    },
+    {
+      "path": "catalogs/runtime-v7/faults/qa/verify_faults.py",
+      "sha256": "1404037ecfb04826b9c0add4613b375e378643cd2950a5e5577d558047b79242",
+      "bytes": 11040
+    }
+  ],
+  "upstream_read_only_references": [
+    {
+      "path": "results/control-v7-development/baseline-manifest.json",
+      "sha256": "42f32e4162f21a909d281a0f0cb1c2dd9d3d065cc10118c46eb0a1acc2013950"
+    },
+    {
+      "path": "results/control-v7-development/task-design.md",
+      "sha256": "99492ec0ce91c44327871c61a3a1d4224d780050d8c026bb9fed746aa31043f3"
+    },
+    {
+      "path": "results/control-v7-development/witnesses/source-seeds-draft1.json",
+      "sha256": "6dde0dd6d714eea7e219f4c1e553c67b2d3cc1fdd4e4b65a79919496ce6e6924"
+    },
+    {
+      "path": "results/control-v7-development/witnesses/manual-state-and-arena-draft1.md",
+      "sha256": "db97fff5eb42e6da6d5886007809434056a2606f89411cd7a4ee38f6c0c143f2"
+    },
+    {
+      "path": "results/control-v7-development/witnesses/cached-prefix-invariant-draft1.md",
+      "sha256": "846b393aafbc7637029923c581dc2eaeda7ee067bba5d468102b3ed88a49e9ef"
+    }
+  ],
+  "runtime_image": "sha256:e9e1bf7231cb9a6d7f38b1b5b34841ab3affb05abfad1c262675ec02f533b754",
+  "validation": {
+    "author_and_classifier_synthetic_tests": 12,
+    "author_check": "r1 and r2 each reproduce97 generated artifacts exactly",
+    "r1_original": "All28 programs (4 gold+6 candidates*4) complete original300 hidden+8 public inputs, normal and wellformed. Original enum classifier typo and raw results retained.",
+    "r1_enum_correction": "Saved-output-only correction adds public LENGTH/OPERAND IR_ERROR reasons; all exact and semantic categories verified unchanged;28/28 streams wellformed.",
+    "independent_hand_oracle": "All8 draft1 independently held programs agree with pinned persistent-control oracle on complete observations/fuel in modes2/3;16 cases; no hand corrections.",
+    "r2_whole324": "All28 programs complete original308+16 independent hand/oracle cases without batching under1MiB/30s; all4 gold324/324 exact; all28 normal/wellformed.",
+    "r2_sanitized_c": "Gold+all6 candidates complete all324 under GCC ASan+UBSan, normal/wellformed, same strict semantic counts, no sanitizer errors.",
+    "strict_state_effect_kills_per_language": {
+      "snapshot-cell-alias": 12,
+      "snapshot-arena-lifetime": 6,
+      "wind-activation-identity": 0,
+      "restored-transfer-payload": 4,
+      "callback-extent-lifetime": 6,
+      "captured-transfer-administration": 4
+    },
+    "excluded_original_candidate": "live-wind-reconciliation: all308 exact, independent common-prefix invariant argument; retained invalid bug hypothesis, not eligible.",
+    "pending": "wind-activation-identity survives existing324; requires independent fresh reused-callback/W activation witness before eligible. No complete six-task admission claimed."
+  },
+  "delivery_and_limits": {
+    "normal_streams": 28,
+    "cases_per_stream": 324,
+    "gold_exact": {
+      "python": 324,
+      "javascript": 324,
+      "rust": 324,
+      "c": 324
+    },
+    "program_seconds": 30,
+    "capture_bytes": 1048576,
+    "whole_stream_not_batched": true
+  },
+  "no_implementing_or_judge_model_calls": true,
+  "no_nexus_writes": true,
+  "no_specimen_host_execution": true,
+  "commands": [
+    "uv run pytest catalogs/runtime-v7/faults/qa/test_fault_author.py catalogs/runtime-v7/faults/qa/test_verify_faults.py -q",
+    "uv run python catalogs/runtime-v7/fault_author.py --revision r1 --check",
+    "uv run python catalogs/runtime-v7/fault_author.py --revision r2 --check",
+    "uv run python catalogs/runtime-v7/faults/qa/verify_faults.py --revision r2 --extra-cases catalogs/runtime-v7/faults/qa/hand-draft1-oracle/expected-cases.json --output NEW_EXCLUSIVE_PATH",
+    "uv run python catalogs/runtime-v7/faults/qa/verify_faults.py --revision r2 --language c --sanitized-c --extra-cases catalogs/runtime-v7/faults/qa/hand-draft1-oracle/expected-cases.json --output NEW_EXCLUSIVE_PATH"
+  ]
+}

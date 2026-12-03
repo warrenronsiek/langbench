@@ -1,0 +1,15 @@
+{
+  "input_hold": "results/difficulty-v10-development/linked-inputs/INPUT-HOLD.json",
+  "independent_hold": "results/difficulty-v10-development/linked-oracle/FINAL-HOLD.json",
+  "independent_hold_sha256": "5ecccca9d23f7ee698aded518c2edd3e0789c5dffd51dae8f8ffd7002777f10c",
+  "population": 104,
+  "expected_answers": "Independent eager direct-trace engine and selected-source-path engine, source-shape static linking, held before new native implementation. Nine hand anchors,851controls,88reflections,2direct/compiledcomparisons; newmode Reader cap correction retainedred/green/all104answersunchanged.",
+  "private_sources": {
+    "behavior.py": "0ab9a23514e4956160f6d73f3510a3fc08f188c8829a142998f7a363243d1fc4",
+    "oracle.py": "29a1728ba177e7cac3d00efc65fb8f57f75d3d5e9ff7f8a06b613c65ac91347e",
+    "legacy/oracle.py": "373c35d98e561f479345ce6fdfcd761df7f7b342ec766c9c44b730c4238a27ac",
+    "legacy/validation.py": "23c68599fb3df86bb22373b0c77c7bb26ae6e31ec4c7b852fc78ae496ed2ca32"
+  },
+  "nontrivial_eligibility": "78fixed meaningful multiactivation/exit/stateeffect features, excludes diagnostics/LIMIT/trivialterminal/routeonlyfallback/legacy. Actual behavioral success required.",
+  "separation": "Different LLM-assisted native/oracle authors, shared-workspace procedural separation, not attested isolation."
+}

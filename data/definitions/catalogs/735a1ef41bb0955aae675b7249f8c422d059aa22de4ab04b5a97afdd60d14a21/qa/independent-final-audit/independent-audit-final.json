@@ -1,0 +1,161 @@
+{
+  "kind": "independent_pre_call_audit_final",
+  "status": "clear_for_preregistration",
+  "scope": "Repaired R2 public instrument and final300-case semantic catalog before primary calibration; no difficulty result",
+  "supersedes_interpretation": "independent-audit-initial.json",
+  "preserves_original_finding": true,
+  "primary_results_reviewed": 0,
+  "model_provider_calls_by_auditor": 0,
+  "nexus_writes_by_auditor": 0,
+  "candidate_host_execution": false,
+  "optional_fuzz": false,
+  "primary_call_state": {
+    "parent_report": "No primary control-v6 implementing-model calls; final semantic catalog and plan not yet frozen at audit time",
+    "independently_attested": false
+  },
+  "finding_resolution": {
+    "id": "fixed-c-runner-internal-cr",
+    "original_priority": 1,
+    "state": "resolved_independently_verified",
+    "old_runner_sha256": "afbb0cc08c16214820bd4013b56625aac9d45bbb8238ca38e98cbe0decc91c9d",
+    "new_runner_sha256": "590e7277b2194bbbbb4c22e64ebbb739241a8ad861274aeb32b84f6f2d6a1c33",
+    "independent_green": "independent-audit-cr-runner-green.json",
+    "check": "Exact original counterexample executed through both final catalog C runner and runtime-v6 R2 C runner with pinned Docker; each exited0 with exact complete expected output",
+    "owner_additional_evidence": "catalogs/runtime-v6/control/qa/revisions/r2-internal-cr/: all4 languages, C sanitizers, LF/CRLF regression, unchanged299 full output"
+  },
+  "final_catalog": {
+    "hidden_cases": 300,
+    "public_examples": 8,
+    "variant_count": 4,
+    "family_count": 1,
+    "first299_unchanged": true,
+    "public8_unchanged": true,
+    "contract_unchanged": true,
+    "only_added_case": "ir-internal-CR-mode4",
+    "only_public_context_change": "C runner repair; other3 full public packets byte-identical; replacing only C runner with heldR1 recreates initial packet SHA",
+    "private_artifact_leak_found": false,
+    "public_hidden_exact_stdin_overlap": 0,
+    "full_final_fixture_qa": "catalogs/control-v6/qa/verification-final.json",
+    "full_final_fixture_qa_state": "passed",
+    "hidden_stdout_bytes": 58643,
+    "capture_limit_bytes": 1048576,
+    "capture_headroom_bytes": 989933,
+    "execution_limit_seconds": 30,
+    "execution_seconds": {
+      "c": 0.48062691697850823,
+      "javascript": 2.5962690408341587,
+      "python": 7.49459662521258,
+      "rust": 1.0455291250254959
+    },
+    "source_capacity_bytes": 262144,
+    "largest_reference_source_bytes": 226565,
+    "smallest_reference_source_headroom_bytes": 35579,
+    "starter_and_gold_sources_unchanged": true,
+    "public_packets": {
+      "c": {
+        "sha256": "05d812dbf20f8378b8e0509c50e4e420ca10aadab417173517681f9db4930e49",
+        "bytes": 163136,
+        "public_files": [
+          "API.md",
+          "COMPILER_ABI.md",
+          "CONTROL_API.md",
+          "TASK.md",
+          "TOOLCHAIN.md",
+          "VM_API.md",
+          "public-tests.json",
+          "runner.c",
+          "solution.h"
+        ]
+      },
+      "javascript": {
+        "sha256": "d915bb3f7d228e83651df1b9a22b248616b3bcee6ae2ad2dd16ce845c4c02d09",
+        "bytes": 158863,
+        "public_files": [
+          "API.md",
+          "COMPILER_ABI.md",
+          "CONTROL_API.md",
+          "TASK.md",
+          "TOOLCHAIN.md",
+          "VM_API.md",
+          "public-tests.json",
+          "runner.mjs",
+          "solution.mjs"
+        ]
+      },
+      "python": {
+        "sha256": "da897e9f0001495a9c916685f8eb64bb4e744fd6087c5fa1745ce1d564911cf6",
+        "bytes": 104389,
+        "public_files": [
+          "API.md",
+          "COMPILER_ABI.md",
+          "CONTROL_API.md",
+          "TASK.md",
+          "TOOLCHAIN.md",
+          "VM_API.md",
+          "public-tests.json",
+          "runner.py",
+          "solution.py"
+        ]
+      },
+      "rust": {
+        "sha256": "1fd664d096cfbde13f04e837ebb4bfe80fa77a54af6408e7bfb3edb9381c694c",
+        "bytes": 167127,
+        "public_files": [
+          "API.md",
+          "COMPILER_ABI.md",
+          "CONTROL_API.md",
+          "TASK.md",
+          "TOOLCHAIN.md",
+          "VM_API.md",
+          "public-tests.json",
+          "runner.rs",
+          "solution.rs"
+        ]
+      }
+    }
+  },
+  "editing_controls": {
+    "report": "results/source-edits-controls-v1/report.json",
+    "replay": "results/source-edits-controls-v1/edit-replay.json",
+    "scheduled": 8,
+    "recorded": 8,
+    "graded_successes": 8,
+    "completed": 8,
+    "exact_replayed_revisions": 24,
+    "artifact_issues": [],
+    "interpretation": "Large-context exact-edit instrument check only; does not show task ease; accounting remains incomplete and subscription allocation unknown"
+  },
+  "admission_review": {
+    "no_new_unresolved_concrete_defect_found": true,
+    "primary_instrument": "Terra: every language1..5/6 exact and behavioral successes plus actual normal-exit result/trace/heap wrong witness",
+    "diagnostic_instrument": "Luna: fewer than6/6 exact and behavioral successes; retain every floor; no Luna-based language comparison for floor cells",
+    "semantic_witness_exclusions": "IR/counter/fuel/opaque identity-only differences, typed rejections, build/time/output/protocol failures cannot substitute for the substantive witness",
+    "conclusion_limit": "Only permits prospective calibration of one related synthetic maintenance family; not primary calibration admission, a hardness claim or a general language rank"
+  },
+  "limitations": [
+    "One synthetic maintenance family with clustered paired cases, not a general language ranking",
+    "Shared native generator and shared oracle semantic kernel remain systematic-error risks",
+    "No further semantic counterexample found is not a full-domain proof",
+    "Procedural blinding and reported absence of primary calls are not independently attested isolation",
+    "Independent calculator work was not repeated"
+  ],
+  "reviewed_sha256": {
+    "catalogs/runtime-v6/CONTROL_API.md": "addb25af5a9c4fd4b5689b61c7dddf2c77c91bb2139d957a0d2e1c0a56930308",
+    "catalogs/runtime-v6/TOOLCHAIN.md": "a5c15fcc924dabb689d976f6ced786e82bf684ebd32102614b1572158b7d2788",
+    "docs/control-v6.md": "406bc7af9ee379b97d0ecafd5d14214af09cc61e86fbfb6a81b252de83048fe9",
+    "catalogs/control-v6/reentrant-control/task.json": "8b1371337000c9e08e24f59f92442c7a410b9dd9a6e23216fdb3f611f3982434",
+    "catalogs/control-v6/reentrant-control/contract.md": "c7240604922d7df21ce9a217bff9a073b4d30be3924e80501782d15895296bab",
+    "catalogs/control-v6/reentrant-control/provenance.json": "5d74d06f8d3d2c4be515b4eb2a47e4e3270a3938f2a32f6a401fbc6244855197",
+    "catalogs/control-v6/qa/verification-final.json": "ebe6d534c1d8e19889a6d91422adf9233f8a093212a02977bf906c0f061aa2bd",
+    "catalogs/control-v6/qa/direct_ir_review.json": "46674ccba25446f9f2479edea2b09a398c66e228045ceef6450c8efd3362d924",
+    "catalogs/runtime-v6/control/c/runner.c": "590e7277b2194bbbbb4c22e64ebbb739241a8ad861274aeb32b84f6f2d6a1c33",
+    "catalogs/control-v6/reentrant-control/variants/c/descriptive/starter/runner.c": "590e7277b2194bbbbb4c22e64ebbb739241a8ad861274aeb32b84f6f2d6a1c33",
+    "catalogs/runtime-v6/control_author.py": "ec004acb55b881a4644b4eda9eb49036821d42244922dbd13a48c3b1765ceb75",
+    "catalogs/runtime-v6/control/qa/revisions/r2-internal-cr/rehold.json": "aafbf4e6bf31519946c65d558b85cda8dcd3286cb76af5b897d9b198fadbe5fd",
+    "results/source-edits-controls-v1/report.json": "a17e064fc7785fac8ff939dfed6e15b6c9deaa9da708e8f817fa754984438e57",
+    "results/source-edits-controls-v1/edit-replay.json": "3c0ce8dc221c2b76378cacd469d19043d5bdcfc85fe52e74755360ffe8fa4577",
+    "results/control-v6-development/independent-audit-cr-runner-red.json": "7b19890d2f9b332b5e7f3bfcc6834c0be6dfbc451fd8c81559689d1c18ef1947",
+    "results/control-v6-development/independent-audit-cr-runner-green.json": "77c3accd1b9af315afe49dd80c23a24c2f89378f1fe89cce4a1b50fff9af6b29",
+    "results/control-v6-development/independent-audit-final-inventory.json": "81c33a50dc4993968d2ac1bb1109bd56d575e85220132c2e11a4aaee16728b7d"
+  }
+}

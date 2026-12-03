@@ -1,0 +1,461 @@
+{
+  "id": "ledger",
+  "title": "Event ledger: reversals and idempotency",
+  "cases": [
+    {
+      "id": "regression-000",
+      "kind": "regression",
+      "requirement": "addition-balance",
+      "stdin": "0",
+      "stdout": "0"
+    },
+    {
+      "id": "regression-001",
+      "kind": "regression",
+      "requirement": "addition-balance",
+      "stdin": "10 A a -505 A b 564 A c 502 A d -231 A e -851 A f 49 A g -917 A h -573 A i -494 A j -26",
+      "stdout": "-2482"
+    },
+    {
+      "id": "regression-002",
+      "kind": "regression",
+      "requirement": "addition-balance",
+      "stdin": "8 A a 292 A b -676 A c -780 A d 867 A e 592 A f 174 A g 787 A h 553",
+      "stdout": "1809"
+    },
+    {
+      "id": "regression-003",
+      "kind": "regression",
+      "requirement": "addition-balance",
+      "stdin": "19 A a -934 A b -446 A c -532 A d -839 A e -532 A f 153 A g -28 A h -626 A i 582 A j 966 A k -226 A l 788 A m 374 A n -264 A o 645 A p 256 A q -510 A r -783 A s -915",
+      "stdout": "-2871"
+    },
+    {
+      "id": "regression-004",
+      "kind": "regression",
+      "requirement": "addition-balance",
+      "stdin": "14 A a -674 A b 295 A c -151 A d 2 A e 993 A f 99 A g -321 A h -69 A i -256 A j -207 A k -236 A l 328 A m -192 A n -247",
+      "stdout": "-636"
+    },
+    {
+      "id": "regression-005",
+      "kind": "regression",
+      "requirement": "addition-balance",
+      "stdin": "4 A a 125 A b 313 A c -485 A d -620",
+      "stdout": "-667"
+    },
+    {
+      "id": "regression-006",
+      "kind": "regression",
+      "requirement": "addition-balance",
+      "stdin": "2 A a -112 A b -846",
+      "stdout": "-958"
+    },
+    {
+      "id": "regression-007",
+      "kind": "regression",
+      "requirement": "addition-balance",
+      "stdin": "10 A a -228 A b 623 A c -763 A d 251 A e -511 A f 871 A g 344 A h 631 A i 835 A j -601",
+      "stdout": "1452"
+    },
+    {
+      "id": "regression-008",
+      "kind": "regression",
+      "requirement": "addition-balance",
+      "stdin": "5 A a -755 A b 131 A c 847 A d -590 A e 961",
+      "stdout": "594"
+    },
+    {
+      "id": "regression-009",
+      "kind": "regression",
+      "requirement": "addition-balance",
+      "stdin": "3 A a -657 A b 967 A c 50",
+      "stdout": "360"
+    },
+    {
+      "id": "regression-010",
+      "kind": "regression",
+      "requirement": "addition-balance",
+      "stdin": "8 A a 765 A b -817 A c 517 A d -962 A e -491 A f 728 A g 307 A h -241",
+      "stdout": "-194"
+    },
+    {
+      "id": "regression-011",
+      "kind": "regression",
+      "requirement": "addition-balance",
+      "stdin": "13 A a 82 A b 132 A c -544 A d -821 A e -326 A f 167 A g 105 A h -616 A i 973 A j -554 A k -63 A l -100 A m 294",
+      "stdout": "-1271"
+    },
+    {
+      "id": "regression-012",
+      "kind": "regression",
+      "requirement": "addition-balance",
+      "stdin": "18 A a -729 A b 28 A c 659 A d 181 A e 198 A f -889 A g 782 A h -140 A i 422 A j -690 A k -875 A l -485 A m -929 A n 880 A o -884 A p 449 A q 877 A r 624",
+      "stdout": "-521"
+    },
+    {
+      "id": "feature-013",
+      "kind": "feature",
+      "requirement": "ordered-idempotent-reversals",
+      "stdin": "2 A one 10 R undo one",
+      "stdout": "0"
+    },
+    {
+      "id": "feature-014",
+      "kind": "feature",
+      "requirement": "ordered-idempotent-reversals",
+      "stdin": "2 A one 10 A one 99",
+      "stdout": "10"
+    },
+    {
+      "id": "feature-015",
+      "kind": "feature",
+      "requirement": "ordered-idempotent-reversals",
+      "stdin": "2 R undo one A one 10",
+      "stdout": "10"
+    },
+    {
+      "id": "feature-016",
+      "kind": "feature",
+      "requirement": "ordered-idempotent-reversals",
+      "stdin": "3 A one -9 R undo one R again one",
+      "stdout": "0"
+    },
+    {
+      "id": "feature-017",
+      "kind": "feature",
+      "requirement": "ordered-idempotent-reversals",
+      "stdin": "2 R one unknown A one 10",
+      "stdout": "0"
+    },
+    {
+      "id": "feature-018",
+      "kind": "feature",
+      "requirement": "ordered-idempotent-reversals",
+      "stdin": "3 A one 10 R undo one R again undo",
+      "stdout": "0"
+    },
+    {
+      "id": "feature-019",
+      "kind": "feature",
+      "requirement": "ordered-idempotent-reversals",
+      "stdin": "3 A one 10 A one 99 R undo one",
+      "stdout": "0"
+    },
+    {
+      "id": "feature-020",
+      "kind": "feature",
+      "requirement": "ordered-idempotent-reversals",
+      "stdin": "5 A b -14 A f -20 R f f R e f A d 33",
+      "stdout": "19"
+    },
+    {
+      "id": "feature-021",
+      "kind": "feature",
+      "requirement": "ordered-idempotent-reversals",
+      "stdin": "28 A h 39 A a -44 A e 19 A e -42 A d 20 R e d R e d A h -23 A e 40 R d d A b 40 R f e R e f A g 49 A d -6 R g e A d 49 R b h A d -37 A f 46 A f 15 R f g A e 44 A c -32 A d 36 A a 32 A a 45 R e d",
+      "stdout": "72"
+    },
+    {
+      "id": "feature-022",
+      "kind": "feature",
+      "requirement": "ordered-idempotent-reversals",
+      "stdin": "10 A e -21 A g 14 A c -13 A d -20 A e 8 R e a A e -20 A a -48 R c c A f -22",
+      "stdout": "-110"
+    },
+    {
+      "id": "feature-023",
+      "kind": "feature",
+      "requirement": "ordered-idempotent-reversals",
+      "stdin": "16 A e 34 A f -5 A f 29 A b -6 A g -49 R e d R a c R a f R a b A g 22 A e 29 A e 36 R f c A e 36 R c e A f 16",
+      "stdout": "-60"
+    },
+    {
+      "id": "feature-024",
+      "kind": "feature",
+      "requirement": "ordered-idempotent-reversals",
+      "stdin": "5 R f g A e 7 R h d A a 26 R e e",
+      "stdout": "33"
+    },
+    {
+      "id": "feature-025",
+      "kind": "feature",
+      "requirement": "ordered-idempotent-reversals",
+      "stdin": "23 A f -28 R f a A b 38 R a e A e 14 R a g A f 45 R b f A g -17 R c e A b 4 A a -47 R h h A f 35 R f g R d a A a -48 A c -31 A g 47 A c 6 A e -44 A a 18 A a 48",
+      "stdout": "-7"
+    },
+    {
+      "id": "feature-026",
+      "kind": "feature",
+      "requirement": "ordered-idempotent-reversals",
+      "stdin": "21 A d -32 A f 8 A h 37 A a -8 A a 11 A e 39 A c -19 A e -33 A a 19 R h e R h e A c 39 A c 43 A a -47 A f -20 R h g A g 35 A f -1 A g -38 R a h R a h",
+      "stdout": "60"
+    },
+    {
+      "id": "feature-027",
+      "kind": "feature",
+      "requirement": "ordered-idempotent-reversals",
+      "stdin": "11 A d 44 R g e A e -36 R g b R d a A d -10 A b -35 R a h A b -34 R g a A g -13",
+      "stdout": "-27"
+    },
+    {
+      "id": "feature-028",
+      "kind": "feature",
+      "requirement": "ordered-idempotent-reversals",
+      "stdin": "3 R h e A f -42 A e 36",
+      "stdout": "-6"
+    },
+    {
+      "id": "feature-029",
+      "kind": "feature",
+      "requirement": "ordered-idempotent-reversals",
+      "stdin": "17 R d d A d 19 A c 45 A b 32 R h f R f d A c -3 A d -1 R g g A e -7 R b e A h -43 A f 7 A h -9 R d h A e 34 R g d",
+      "stdout": "70"
+    },
+    {
+      "id": "feature-030",
+      "kind": "feature",
+      "requirement": "ordered-idempotent-reversals",
+      "stdin": "25 R f a A e -15 A b 9 A f -47 A h -32 R d b A b 8 A d 38 A h -15 A b -40 A f 7 A f 49 A f -34 A g 5 A h -9 R h d A d -43 A b 17 A c 3 A b 0 A g 24 A b -12 A f 24 A h 2 A h -14",
+      "stdout": "-39"
+    },
+    {
+      "id": "feature-031",
+      "kind": "feature",
+      "requirement": "ordered-idempotent-reversals",
+      "stdin": "22 A f -28 A d 12 R h c R d f A g -24 A d -6 R g h R e h R d f A d 25 R h b R c c A a -42 A d 20 R c d A h 6 R g h R e e R a c A f -10 A d 26 A h 1",
+      "stdout": "-82"
+    },
+    {
+      "id": "feature-032",
+      "kind": "feature",
+      "requirement": "ordered-idempotent-reversals",
+      "stdin": "21 A h 15 A b 26 R d d R h d A e 16 A c 7 A d 21 A e 15 R e e A f -36 A c 31 A h 6 A e 18 A e -25 A b 8 R h f R c c R a b A c -9 A f 43 A g -25",
+      "stdout": "-23"
+    },
+    {
+      "id": "feature-033",
+      "kind": "feature",
+      "requirement": "ordered-idempotent-reversals",
+      "stdin": "9 A b -15 A d 6 A d -13 A a -13 A a -34 R e b A g -39 A c 2 R e b",
+      "stdout": "-44"
+    },
+    {
+      "id": "feature-034",
+      "kind": "feature",
+      "requirement": "ordered-idempotent-reversals",
+      "stdin": "18 R f g A c 46 R h f A g -33 A f -12 A e 31 A b 31 A c 32 A f 17 R c a A g -4 R h b A d 30 A a 0 R c b R b f R a e R h h",
+      "stdout": "105"
+    },
+    {
+      "id": "feature-035",
+      "kind": "feature",
+      "requirement": "ordered-idempotent-reversals",
+      "stdin": "9 A h -48 R c g A d -22 R b d R b d A a 13 A e -5 A b -30 R e h",
+      "stdout": "-40"
+    },
+    {
+      "id": "feature-036",
+      "kind": "feature",
+      "requirement": "ordered-idempotent-reversals",
+      "stdin": "30 A g 9 A h 18 A e -46 A b 31 A g -32 R c e R e e A b -5 R c h R g g A c 28 A a -30 A g 31 A d -22 A e 32 A h -18 R g d A b 20 R e d R g f A e -50 A b 48 A c -14 A a 8 A f -2 A e 8 A c -26 R h e R g b R h h",
+      "stdout": "4"
+    },
+    {
+      "id": "feature-037",
+      "kind": "feature",
+      "requirement": "ordered-idempotent-reversals",
+      "stdin": "18 A d 38 R h b R a e R d b A f 50 A g 46 A a -6 A b -44 R g f A c -22 A h -24 A g 9 A e 28 A e 5 A e -36 R c c A a 29 A f -43",
+      "stdout": "96"
+    },
+    {
+      "id": "feature-038",
+      "kind": "feature",
+      "requirement": "ordered-idempotent-reversals",
+      "stdin": "24 A f -1 A e -29 A b 37 A a 41 R h d R g a A f 18 A c -48 R d h A b 42 A a -25 R d g R c h A d -26 A e 5 A h -4 R h d R c c R f e A a 33 R d b R b c A f 13 R d e",
+      "stdout": "-41"
+    },
+    {
+      "id": "feature-039",
+      "kind": "feature",
+      "requirement": "ordered-idempotent-reversals",
+      "stdin": "28 R e b A d 1 R h d A d 9 A h 49 R d h A f -27 R a e A e -29 A b 26 R g f A g 26 R f a R b g R b f R a c R e f A a -16 R c d R d a R d d A f 22 A e 11 A c -18 A b 8 A e -12 A d -31 A c -28",
+      "stdout": "26"
+    },
+    {
+      "id": "feature-040",
+      "kind": "feature",
+      "requirement": "ordered-idempotent-reversals",
+      "stdin": "6 R b e R d a A h 42 R c c A c 50 A c 2",
+      "stdout": "42"
+    },
+    {
+      "id": "feature-041",
+      "kind": "feature",
+      "requirement": "ordered-idempotent-reversals",
+      "stdin": "13 A b 15 A a 8 R a h A h -17 R d b A d -2 R b e R f e R h d R a c A h -10 A c -50 R d g",
+      "stdout": "-59"
+    },
+    {
+      "id": "feature-042",
+      "kind": "feature",
+      "requirement": "ordered-idempotent-reversals",
+      "stdin": "21 R b c A d -20 R e d A d 11 R g a R e h A h -32 A g -32 R c e R g e A a 2 A c -42 A c -17 A a 2 R c b A f 28 R c g A h -40 R c d R f c A d -17",
+      "stdout": "-2"
+    },
+    {
+      "id": "feature-043",
+      "kind": "feature",
+      "requirement": "ordered-idempotent-reversals",
+      "stdin": "4 A a -41 A g -32 A h 14 A b -3",
+      "stdout": "-62"
+    },
+    {
+      "id": "feature-044",
+      "kind": "feature",
+      "requirement": "ordered-idempotent-reversals",
+      "stdin": "26 R d h R f a A c -23 R g c A d 15 R g d R b e R g g A e -29 A a 0 A c 12 A c -21 A d 2 A h 21 A g 0 R a e A f 8 A d 13 A c 46 A c -39 A f -15 A f -43 A h -37 R c a R f d A c 26",
+      "stdout": "-8"
+    },
+    {
+      "id": "feature-045",
+      "kind": "feature",
+      "requirement": "ordered-idempotent-reversals",
+      "stdin": "20 A c 36 A a -2 R h c R a c A h 16 A h 30 A e -38 R d c A e 45 A c -25 R e f R h b A e 14 R b b A h 7 A g 35 A e 33 A a -11 A f -29 R f e",
+      "stdout": "-34"
+    },
+    {
+      "id": "feature-046",
+      "kind": "feature",
+      "requirement": "ordered-idempotent-reversals",
+      "stdin": "2 A d 16 A d -21",
+      "stdout": "16"
+    },
+    {
+      "id": "feature-047",
+      "kind": "feature",
+      "requirement": "ordered-idempotent-reversals",
+      "stdin": "8 A f 29 A g -39 R h d A g 48 R c h R g b R c a A d 48",
+      "stdout": "38"
+    },
+    {
+      "id": "feature-048",
+      "kind": "feature",
+      "requirement": "ordered-idempotent-reversals",
+      "stdin": "4 A d -24 R g g A e -1 A h 21",
+      "stdout": "-4"
+    },
+    {
+      "id": "feature-049",
+      "kind": "feature",
+      "requirement": "ordered-idempotent-reversals",
+      "stdin": "30 A b -28 A g -26 A f 12 R h d A e -40 A a -36 R d h R b f R a g A a 8 A g 37 A c -15 A e 0 A e -49 R e b A a 39 R f f A b 13 A d -38 A c 37 A a 26 R b h A b -7 R a e A h -40 R c g A b -14 A c -13 A g -25 A c -8",
+      "stdout": "-133"
+    },
+    {
+      "id": "feature-050",
+      "kind": "feature",
+      "requirement": "ordered-idempotent-reversals",
+      "stdin": "25 A a -42 R b f A f 23 A g 22 R c h A a 39 R d c A c 39 A g 37 A g -15 A e 46 A b -37 A b -34 A d 33 A h -38 A d 45 A e -21 R e g A c -21 A g -8 A a -3 A a -16 R f g R g d A g 31",
+      "stdout": "11"
+    },
+    {
+      "id": "feature-051",
+      "kind": "feature",
+      "requirement": "ordered-idempotent-reversals",
+      "stdin": "21 A b 32 A a 9 A a 13 R g d R a g A c -37 A g -7 R c f A h -5 A d 0 A c 33 A f 11 A a -13 R a b A e -34 A h -25 A f -46 A d 32 R b a A h 24 A a 33",
+      "stdout": "-24"
+    },
+    {
+      "id": "feature-052",
+      "kind": "feature",
+      "requirement": "ordered-idempotent-reversals",
+      "stdin": "26 A a -44 R d c A b -30 A b 22 A d -39 R a g A e -50 A e -34 A h -32 A b -48 A a -49 A b 10 A h 22 A b 38 A b 14 R a g A d -49 A g -34 A c 32 A h -50 R f h A a -47 R a f A g 47 A b 17 R b e",
+      "stdout": "-126"
+    },
+    {
+      "id": "feature-053",
+      "kind": "feature",
+      "requirement": "ordered-idempotent-reversals",
+      "stdin": "30 A e 50 A e 47 A b 7 A f 43 R h c A a 6 R h c R a a A c 47 R e d A e -12 A f 33 A a 22 A f 11 A c 4 A e -30 R d f A e -19 A c 2 A f -16 A f 20 R g c A b -43 A f -36 A d 6 A e 32 A f 50 A a 19 A f -32 A e -39",
+      "stdout": "63"
+    },
+    {
+      "id": "feature-054",
+      "kind": "feature",
+      "requirement": "ordered-idempotent-reversals",
+      "stdin": "14 R d f A d -9 A a -18 R a f R g f A h -19 R b d A h -26 A e -6 A a 14 A d 9 A d 12 A d -13 R c h",
+      "stdout": "-24"
+    },
+    {
+      "id": "feature-055",
+      "kind": "feature",
+      "requirement": "ordered-idempotent-reversals",
+      "stdin": "30 R d c A h 39 R e f A c -40 A d -41 R e a A b -42 R d d A d 3 A f 26 A g 6 A h -33 A b -6 A a -11 A a -30 R b g A a -43 A a -32 A h 0 R d f R b e R c g A e -4 R c d A a -11 A c 30 A h -48 A b 5 A f 1 A g -19",
+      "stdout": "-22"
+    },
+    {
+      "id": "feature-056",
+      "kind": "feature",
+      "requirement": "ordered-idempotent-reversals",
+      "stdin": "17 A g -14 A f 1 R c a R h d A g 32 A d 35 R h f A h -5 R h f R h e R b b A f 47 A b 37 A a 44 R f g A g -2 R e b",
+      "stdout": "66"
+    },
+    {
+      "id": "feature-057",
+      "kind": "feature",
+      "requirement": "ordered-idempotent-reversals",
+      "stdin": "26 A b -12 A c 2 A c -40 R c d A h -42 A e -41 R b f A c -38 A h -28 R b f A h 30 A a 21 A a 37 R d g R e g R c f R h a A a -17 A c -26 A a -6 A e -4 R d c A e -46 A e 39 A d 48 A g -23",
+      "stdout": "-95"
+    },
+    {
+      "id": "feature-058",
+      "kind": "feature",
+      "requirement": "ordered-idempotent-reversals",
+      "stdin": "6 R f b A g 36 R a c R e a R h a A g -35",
+      "stdout": "36"
+    },
+    {
+      "id": "feature-059",
+      "kind": "feature",
+      "requirement": "ordered-idempotent-reversals",
+      "stdin": "29 A a -7 A c -48 R c f A g -43 A a 7 A g -5 A h 19 A b -39 A c -43 A b 24 R e f R h e R f e R g f A e 27 A e -1 A e 2 A c -3 A g 33 A e -23 R c a A d 23 A b -10 A d 13 A d 43 A e 19 R f c R g h A d 41",
+      "stdout": "-95"
+    },
+    {
+      "id": "feature-060",
+      "kind": "feature",
+      "requirement": "ordered-idempotent-reversals",
+      "stdin": "9 A a 32 R a h A f -21 R g a R a b A e 28 R a h A d 11 A h 49",
+      "stdout": "67"
+    },
+    {
+      "id": "feature-061",
+      "kind": "feature",
+      "requirement": "ordered-idempotent-reversals",
+      "stdin": "3 A f -35 A a 0 A f 6",
+      "stdout": "-35"
+    },
+    {
+      "id": "feature-062",
+      "kind": "feature",
+      "requirement": "ordered-idempotent-reversals",
+      "stdin": "21 A c 25 R e h A f 11 R g d A h 24 A c -45 A f 25 R c g A e 49 A h 6 A g -44 A d -2 R e b R h h A b -5 A d -9 A g 44 A f 50 A b 4 R e c R b c",
+      "stdout": "53"
+    },
+    {
+      "id": "feature-063",
+      "kind": "feature",
+      "requirement": "ordered-idempotent-reversals",
+      "stdin": "25 A g -1 R f g A h -40 R c f R c h A g 26 A g 33 A f 20 A b 27 A b -24 A c 40 R h c A g 31 A h -13 A b -3 R d g A f -27 R c e A b -3 A a -44 R f g A c -24 R h f R c g A b 15",
+      "stdout": "-57"
+    },
+    {
+      "id": "feature-064",
+      "kind": "feature",
+      "requirement": "ordered-idempotent-reversals",
+      "stdin": "25 A e 12 A b -42 A g 47 A c -17 A f -37 A b -30 R g d A e -20 R e g A d -35 R e h A d -12 A c -11 A h 24 R e f A c 1 A f -13 A e 39 A a -39 A h 21 R a b A c 40 R c a A a -19 A c 5",
+      "stdout": "-87"
+    }
+  ]
+}

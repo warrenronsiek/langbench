@@ -1,0 +1,2 @@
+#![allow(dead_code, unused_variables, unused_mut, unused_parens)]
+pub fn solve(s:&str)->String{let x:Vec<i64>=s.split_whitespace().map(|v|v.parse().unwrap()).collect();let(mut k,mut a,mut d)=(0i64,0i64,0i64);for i in (6..x.len()).step_by(4){k+=(x[i].max((x[i+1]*x[i+2]*x[i+3]+4)/5)+999)/1000;}let b=x[2].max(k*x[1]);let f=(2*b*x[3]+10000)/20000;let t=b+f+x[4];[k,b,f,t,0.max(t-x[5]),0.max(x[5]-t)].iter().map(|v|v.to_string()).collect::<Vec<_>>().join(" ")}

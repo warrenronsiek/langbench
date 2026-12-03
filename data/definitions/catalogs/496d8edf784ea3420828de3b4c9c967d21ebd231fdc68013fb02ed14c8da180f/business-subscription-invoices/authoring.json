@@ -1,0 +1,25 @@
+{
+  "origin": "model-generated synthetic business maintenance excerpt",
+  "generator": "author_business_a.py",
+  "seed": 2026110701,
+  "oracle": "evaluator-only Fraction/unit-ledger calculations, distinct from emitted native integer arithmetic",
+  "hand_checked_example": {
+    "input": [
+      0,
+      30,
+      0,
+      20,
+      10,
+      3000,
+      3,
+      1,
+      600,
+      1000,
+      500
+    ],
+    "expected": "20 2000 800 280 500 2580 0"
+  },
+  "baseline_fault": "Support receives cancellation notices before the date the customer actually asked to stop service. The closing invoices are charging for the wrong service period. Make cancellation billing respect the effective service date, preserving invoices where notice and effective dates coincide. Keep the existing line-level rounding, seat allowances and account-credit behavior.",
+  "representation": "plain domain records/helpers versus flattened, compressed expressions/identifiers; not a lexical-only rename",
+  "held_out_claim": false
+}

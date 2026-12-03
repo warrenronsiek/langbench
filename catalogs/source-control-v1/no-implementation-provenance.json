@@ -1,0 +1,859 @@
+{
+  "schema_version": 1,
+  "origin": "Deterministic minimal public entrypoints; constant placeholder outputs",
+  "generator": "scripts/source_control_catalog.py",
+  "private_reference_origin": "Byte-identical to the corresponding plain reference",
+  "public_material_origin": "Byte-identical to plain and golfed apart from the solution file",
+  "variants": [
+    {
+      "variant": "business-freight-billing/python/no-implementation",
+      "source_sha256": "0f0cc6491b20a942abc0446282d77517aa5a86a8b8ac88159823245a4f3f5619",
+      "private_reference_sha256": "5bcc77776b5b39ff8640579b368211b08476675465b7ce6df40cbc1b8458faa9",
+      "public_files": {
+        "runner.py": "e38e71f05cf7d76a9ef3443bfdedd35d1997878eaa323e7bd848b7f456bcd0ad",
+        "README.md": "c13b793a8fe23deaea23b578cfe0f3bcae2ad70856298baa04b9845d2f5e9761"
+      }
+    },
+    {
+      "variant": "business-freight-billing/javascript/no-implementation",
+      "source_sha256": "10b77560ab9cdaee8724b0108ef1b17be76f029bb0633067429b5c79d2e559f5",
+      "private_reference_sha256": "6007b64767e1aae649045a55497a7707aacd5926d12167c2e9e516b344263468",
+      "public_files": {
+        "runner.mjs": "d13e34e802f20d3e990d02e97bb4b49f38dd56f4eff5605e51ce81076c326cc6",
+        "README.md": "c13b793a8fe23deaea23b578cfe0f3bcae2ad70856298baa04b9845d2f5e9761"
+      }
+    },
+    {
+      "variant": "business-freight-billing/rust/no-implementation",
+      "source_sha256": "423216731b2048a8b210ccf657534cc7862aa3d53f320571139536722a9a6d04",
+      "private_reference_sha256": "22ba0856400193d88731041e6781f806b7ba4af8c45b4102e8340754f871672a",
+      "public_files": {
+        "runner.rs": "08e809dca51861c77a686e219bf41293f89ab8a8d7cd9ee264ff2d1bf8ae1381",
+        "README.md": "c13b793a8fe23deaea23b578cfe0f3bcae2ad70856298baa04b9845d2f5e9761"
+      }
+    },
+    {
+      "variant": "business-freight-billing/c/no-implementation",
+      "source_sha256": "bf013603e88c93218e5021cf7a961d29079e87368aeeff140f2e644bf8aaece7",
+      "private_reference_sha256": "40246725dc135702acae39bfc31b97d82ddf8bab8bfa67c119c36efa3660cb30",
+      "public_files": {
+        "runner.c": "dfe42a27851a31e69f06b738f6979ef9a98be87ed90f20b221abdfe21fe5dc56",
+        "README.md": "c13b793a8fe23deaea23b578cfe0f3bcae2ad70856298baa04b9845d2f5e9761"
+      }
+    },
+    {
+      "variant": "business-freight-billing/java/no-implementation",
+      "source_sha256": "1d4a8d709f3c0f55f1aeec6d986f522bd9b77db79839196591ee04d899be3641",
+      "private_reference_sha256": "384c822360a810f0d2b82d45839eb063baac92c08c2357cd7cffa359d74169be",
+      "public_files": {
+        "Runner.java": "dcf69efc291e12d335eebe00b7af75f6ce3829bf98ee9dffe7f3a26144aa1bbd",
+        "README.md": "c13b793a8fe23deaea23b578cfe0f3bcae2ad70856298baa04b9845d2f5e9761"
+      }
+    },
+    {
+      "variant": "business-hotel-stay-charges/python/no-implementation",
+      "source_sha256": "0f0cc6491b20a942abc0446282d77517aa5a86a8b8ac88159823245a4f3f5619",
+      "private_reference_sha256": "31afa737409a1c7ff2124360b677b6f1661383e99a928f363b4b899488347da1",
+      "public_files": {
+        "runner.py": "e38e71f05cf7d76a9ef3443bfdedd35d1997878eaa323e7bd848b7f456bcd0ad",
+        "README.md": "0006cbb1d053aaa6b285754571af57e50b8502c3df978fb45a5ed5c4a51c5087"
+      }
+    },
+    {
+      "variant": "business-hotel-stay-charges/javascript/no-implementation",
+      "source_sha256": "10b77560ab9cdaee8724b0108ef1b17be76f029bb0633067429b5c79d2e559f5",
+      "private_reference_sha256": "215be854f109a4ee00396d76b92ef874a0a8d27ff399ca91515eddf0488163c0",
+      "public_files": {
+        "runner.mjs": "d13e34e802f20d3e990d02e97bb4b49f38dd56f4eff5605e51ce81076c326cc6",
+        "README.md": "0006cbb1d053aaa6b285754571af57e50b8502c3df978fb45a5ed5c4a51c5087"
+      }
+    },
+    {
+      "variant": "business-hotel-stay-charges/rust/no-implementation",
+      "source_sha256": "423216731b2048a8b210ccf657534cc7862aa3d53f320571139536722a9a6d04",
+      "private_reference_sha256": "fb78425e6ef23d7df533db7f820b87a85a623f9e39e0de894081ec9b41aea33f",
+      "public_files": {
+        "runner.rs": "08e809dca51861c77a686e219bf41293f89ab8a8d7cd9ee264ff2d1bf8ae1381",
+        "README.md": "0006cbb1d053aaa6b285754571af57e50b8502c3df978fb45a5ed5c4a51c5087"
+      }
+    },
+    {
+      "variant": "business-hotel-stay-charges/c/no-implementation",
+      "source_sha256": "bf013603e88c93218e5021cf7a961d29079e87368aeeff140f2e644bf8aaece7",
+      "private_reference_sha256": "65b52494e84e25b9d8c7ce368c0d57fbc0ec3f376bbe44a7b943ad06453ec248",
+      "public_files": {
+        "runner.c": "dfe42a27851a31e69f06b738f6979ef9a98be87ed90f20b221abdfe21fe5dc56",
+        "README.md": "0006cbb1d053aaa6b285754571af57e50b8502c3df978fb45a5ed5c4a51c5087"
+      }
+    },
+    {
+      "variant": "business-hotel-stay-charges/java/no-implementation",
+      "source_sha256": "1d4a8d709f3c0f55f1aeec6d986f522bd9b77db79839196591ee04d899be3641",
+      "private_reference_sha256": "421c1e94f2e16903aff510bd534157da08e5c24c69b32ca53e6c795e2ad3b007",
+      "public_files": {
+        "Runner.java": "dcf69efc291e12d335eebe00b7af75f6ce3829bf98ee9dffe7f3a26144aa1bbd",
+        "README.md": "0006cbb1d053aaa6b285754571af57e50b8502c3df978fb45a5ed5c4a51c5087"
+      }
+    },
+    {
+      "variant": "business-inventory-promises/python/no-implementation",
+      "source_sha256": "0f0cc6491b20a942abc0446282d77517aa5a86a8b8ac88159823245a4f3f5619",
+      "private_reference_sha256": "4632cde0e91d6ac467c00835ac0ecd4c80d09e0658c2d6fc9dcf07c7fd2cbef3",
+      "public_files": {
+        "runner.py": "e38e71f05cf7d76a9ef3443bfdedd35d1997878eaa323e7bd848b7f456bcd0ad",
+        "README.md": "ec7386f79e156492a7cff4c57d762afc0bb01baa41649f4ec9dee6c439346170"
+      }
+    },
+    {
+      "variant": "business-inventory-promises/javascript/no-implementation",
+      "source_sha256": "10b77560ab9cdaee8724b0108ef1b17be76f029bb0633067429b5c79d2e559f5",
+      "private_reference_sha256": "d9a719c37f97bcfa43635c5f83c145dbc6bde9c010363196584c9935980519ef",
+      "public_files": {
+        "runner.mjs": "d13e34e802f20d3e990d02e97bb4b49f38dd56f4eff5605e51ce81076c326cc6",
+        "README.md": "ec7386f79e156492a7cff4c57d762afc0bb01baa41649f4ec9dee6c439346170"
+      }
+    },
+    {
+      "variant": "business-inventory-promises/rust/no-implementation",
+      "source_sha256": "423216731b2048a8b210ccf657534cc7862aa3d53f320571139536722a9a6d04",
+      "private_reference_sha256": "5a6ec53cc5bedb0b505db6de805db1e98dab4599e8cce45a22fe4639513abcf3",
+      "public_files": {
+        "runner.rs": "08e809dca51861c77a686e219bf41293f89ab8a8d7cd9ee264ff2d1bf8ae1381",
+        "README.md": "ec7386f79e156492a7cff4c57d762afc0bb01baa41649f4ec9dee6c439346170"
+      }
+    },
+    {
+      "variant": "business-inventory-promises/c/no-implementation",
+      "source_sha256": "bf013603e88c93218e5021cf7a961d29079e87368aeeff140f2e644bf8aaece7",
+      "private_reference_sha256": "8544f0e12f3f93e3d9a73932c539df13ea7a149c223c16fd922a7eab126641ac",
+      "public_files": {
+        "runner.c": "dfe42a27851a31e69f06b738f6979ef9a98be87ed90f20b221abdfe21fe5dc56",
+        "README.md": "ec7386f79e156492a7cff4c57d762afc0bb01baa41649f4ec9dee6c439346170"
+      }
+    },
+    {
+      "variant": "business-inventory-promises/java/no-implementation",
+      "source_sha256": "1d4a8d709f3c0f55f1aeec6d986f522bd9b77db79839196591ee04d899be3641",
+      "private_reference_sha256": "17feb11413f6e0c1fd0c94beac170158eb33a6d34d84f3c3059199f9f684e561",
+      "public_files": {
+        "Runner.java": "dcf69efc291e12d335eebe00b7af75f6ce3829bf98ee9dffe7f3a26144aa1bbd",
+        "README.md": "ec7386f79e156492a7cff4c57d762afc0bb01baa41649f4ec9dee6c439346170"
+      }
+    },
+    {
+      "variant": "business-loyalty-redemptions/python/no-implementation",
+      "source_sha256": "0f0cc6491b20a942abc0446282d77517aa5a86a8b8ac88159823245a4f3f5619",
+      "private_reference_sha256": "a88f50eac8cd1c836fbf09a72d156d691505a158c988b3748490a59651f35ac9",
+      "public_files": {
+        "runner.py": "e38e71f05cf7d76a9ef3443bfdedd35d1997878eaa323e7bd848b7f456bcd0ad",
+        "README.md": "e6996cc442b0a70038909ddfaace2f31a7d2079a85f4af3dedba1f31e094f71d"
+      }
+    },
+    {
+      "variant": "business-loyalty-redemptions/javascript/no-implementation",
+      "source_sha256": "10b77560ab9cdaee8724b0108ef1b17be76f029bb0633067429b5c79d2e559f5",
+      "private_reference_sha256": "bca28019a91f272d606e33a3a3e520bb3113e92ed3cb3790d17d64b504c15ff3",
+      "public_files": {
+        "runner.mjs": "d13e34e802f20d3e990d02e97bb4b49f38dd56f4eff5605e51ce81076c326cc6",
+        "README.md": "e6996cc442b0a70038909ddfaace2f31a7d2079a85f4af3dedba1f31e094f71d"
+      }
+    },
+    {
+      "variant": "business-loyalty-redemptions/rust/no-implementation",
+      "source_sha256": "423216731b2048a8b210ccf657534cc7862aa3d53f320571139536722a9a6d04",
+      "private_reference_sha256": "5de2e6dc82264d1a32f07c21375cf75d5be5ecb5634cc912e124e32c181aba3b",
+      "public_files": {
+        "runner.rs": "08e809dca51861c77a686e219bf41293f89ab8a8d7cd9ee264ff2d1bf8ae1381",
+        "README.md": "e6996cc442b0a70038909ddfaace2f31a7d2079a85f4af3dedba1f31e094f71d"
+      }
+    },
+    {
+      "variant": "business-loyalty-redemptions/c/no-implementation",
+      "source_sha256": "bf013603e88c93218e5021cf7a961d29079e87368aeeff140f2e644bf8aaece7",
+      "private_reference_sha256": "56fcaa1a856ac53dd5c73971174b1375b988ad53f180870e69e2fa0b43e45c1e",
+      "public_files": {
+        "runner.c": "dfe42a27851a31e69f06b738f6979ef9a98be87ed90f20b221abdfe21fe5dc56",
+        "README.md": "e6996cc442b0a70038909ddfaace2f31a7d2079a85f4af3dedba1f31e094f71d"
+      }
+    },
+    {
+      "variant": "business-loyalty-redemptions/java/no-implementation",
+      "source_sha256": "1d4a8d709f3c0f55f1aeec6d986f522bd9b77db79839196591ee04d899be3641",
+      "private_reference_sha256": "fa30497a4babbbb4d81196cc754f0829f7cc13e23c914661a04cc77fb835e55d",
+      "public_files": {
+        "Runner.java": "dcf69efc291e12d335eebe00b7af75f6ce3829bf98ee9dffe7f3a26144aa1bbd",
+        "README.md": "e6996cc442b0a70038909ddfaace2f31a7d2079a85f4af3dedba1f31e094f71d"
+      }
+    },
+    {
+      "variant": "business-order-release/python/no-implementation",
+      "source_sha256": "0f0cc6491b20a942abc0446282d77517aa5a86a8b8ac88159823245a4f3f5619",
+      "private_reference_sha256": "b598d823ca1b69b045aa4b3531d72b278798b2541d05f643083becd95fa9d1c6",
+      "public_files": {
+        "runner.py": "e38e71f05cf7d76a9ef3443bfdedd35d1997878eaa323e7bd848b7f456bcd0ad",
+        "README.md": "3ff649462b70f31fd470caad5925d56b5966e01815b86e3b3b38071cbe21a2db"
+      }
+    },
+    {
+      "variant": "business-order-release/javascript/no-implementation",
+      "source_sha256": "10b77560ab9cdaee8724b0108ef1b17be76f029bb0633067429b5c79d2e559f5",
+      "private_reference_sha256": "a49c4a7054235da3aea3d92ede8640dcee7ef7270e2d03ed4b447d7c288c9d17",
+      "public_files": {
+        "runner.mjs": "d13e34e802f20d3e990d02e97bb4b49f38dd56f4eff5605e51ce81076c326cc6",
+        "README.md": "3ff649462b70f31fd470caad5925d56b5966e01815b86e3b3b38071cbe21a2db"
+      }
+    },
+    {
+      "variant": "business-order-release/rust/no-implementation",
+      "source_sha256": "423216731b2048a8b210ccf657534cc7862aa3d53f320571139536722a9a6d04",
+      "private_reference_sha256": "283060bfcea19a7395aed74fb629b3d5dee9cc35097bcd9170da65842ec9b82f",
+      "public_files": {
+        "runner.rs": "08e809dca51861c77a686e219bf41293f89ab8a8d7cd9ee264ff2d1bf8ae1381",
+        "README.md": "3ff649462b70f31fd470caad5925d56b5966e01815b86e3b3b38071cbe21a2db"
+      }
+    },
+    {
+      "variant": "business-order-release/c/no-implementation",
+      "source_sha256": "bf013603e88c93218e5021cf7a961d29079e87368aeeff140f2e644bf8aaece7",
+      "private_reference_sha256": "369c9b7092f1b56d2858ef1d9f7fa7a05b8ad27780f7f681f3caccea5503187a",
+      "public_files": {
+        "runner.c": "dfe42a27851a31e69f06b738f6979ef9a98be87ed90f20b221abdfe21fe5dc56",
+        "README.md": "3ff649462b70f31fd470caad5925d56b5966e01815b86e3b3b38071cbe21a2db"
+      }
+    },
+    {
+      "variant": "business-order-release/java/no-implementation",
+      "source_sha256": "1d4a8d709f3c0f55f1aeec6d986f522bd9b77db79839196591ee04d899be3641",
+      "private_reference_sha256": "e5c849acbfe8762a732cbb611d15e739a8de7ef5c4cfdd44ea3d62fb89ab9fd4",
+      "public_files": {
+        "Runner.java": "dcf69efc291e12d335eebe00b7af75f6ce3829bf98ee9dffe7f3a26144aa1bbd",
+        "README.md": "3ff649462b70f31fd470caad5925d56b5966e01815b86e3b3b38071cbe21a2db"
+      }
+    },
+    {
+      "variant": "business-purchase-approvals/python/no-implementation",
+      "source_sha256": "0f0cc6491b20a942abc0446282d77517aa5a86a8b8ac88159823245a4f3f5619",
+      "private_reference_sha256": "63f8fa9b6845387b5dcb582864cec8be84c7f3fc6f411a40046639d8c4f42465",
+      "public_files": {
+        "runner.py": "e38e71f05cf7d76a9ef3443bfdedd35d1997878eaa323e7bd848b7f456bcd0ad",
+        "README.md": "ba1b0dedd2a990d36ebc696140dcc5d9b040ba04bce349dd1bb88df9ee1592b8"
+      }
+    },
+    {
+      "variant": "business-purchase-approvals/javascript/no-implementation",
+      "source_sha256": "10b77560ab9cdaee8724b0108ef1b17be76f029bb0633067429b5c79d2e559f5",
+      "private_reference_sha256": "e4f5a06ab0b393c82048f432e5e2348e20e15501b3fdf62b23f7f1df8e9b1f7e",
+      "public_files": {
+        "runner.mjs": "d13e34e802f20d3e990d02e97bb4b49f38dd56f4eff5605e51ce81076c326cc6",
+        "README.md": "ba1b0dedd2a990d36ebc696140dcc5d9b040ba04bce349dd1bb88df9ee1592b8"
+      }
+    },
+    {
+      "variant": "business-purchase-approvals/rust/no-implementation",
+      "source_sha256": "423216731b2048a8b210ccf657534cc7862aa3d53f320571139536722a9a6d04",
+      "private_reference_sha256": "3b911984e0d795b63031f7c2a10cd725753c31eaa52dc172ac4dd15289506190",
+      "public_files": {
+        "runner.rs": "08e809dca51861c77a686e219bf41293f89ab8a8d7cd9ee264ff2d1bf8ae1381",
+        "README.md": "ba1b0dedd2a990d36ebc696140dcc5d9b040ba04bce349dd1bb88df9ee1592b8"
+      }
+    },
+    {
+      "variant": "business-purchase-approvals/c/no-implementation",
+      "source_sha256": "bf013603e88c93218e5021cf7a961d29079e87368aeeff140f2e644bf8aaece7",
+      "private_reference_sha256": "79d243306467c0df0ddf61fb01a3d1933bb8e2d614df110e0afb2948127b8b2f",
+      "public_files": {
+        "runner.c": "dfe42a27851a31e69f06b738f6979ef9a98be87ed90f20b221abdfe21fe5dc56",
+        "README.md": "ba1b0dedd2a990d36ebc696140dcc5d9b040ba04bce349dd1bb88df9ee1592b8"
+      }
+    },
+    {
+      "variant": "business-purchase-approvals/java/no-implementation",
+      "source_sha256": "1d4a8d709f3c0f55f1aeec6d986f522bd9b77db79839196591ee04d899be3641",
+      "private_reference_sha256": "c2bd19cfbc60d0366b0ff9f66a7a82be67f213f86a31e528ef9d572fadf64619",
+      "public_files": {
+        "Runner.java": "dcf69efc291e12d335eebe00b7af75f6ce3829bf98ee9dffe7f3a26144aa1bbd",
+        "README.md": "ba1b0dedd2a990d36ebc696140dcc5d9b040ba04bce349dd1bb88df9ee1592b8"
+      }
+    },
+    {
+      "variant": "business-return-refunds/python/no-implementation",
+      "source_sha256": "0f0cc6491b20a942abc0446282d77517aa5a86a8b8ac88159823245a4f3f5619",
+      "private_reference_sha256": "71304b9c92170b949604b38be10f91352597ab8cff780bc3b5cbc59286f7a810",
+      "public_files": {
+        "runner.py": "e38e71f05cf7d76a9ef3443bfdedd35d1997878eaa323e7bd848b7f456bcd0ad",
+        "README.md": "4d4d06b844ecdabac564a9f8946dc7dce30a0061e5efa684883728244c786230"
+      }
+    },
+    {
+      "variant": "business-return-refunds/javascript/no-implementation",
+      "source_sha256": "10b77560ab9cdaee8724b0108ef1b17be76f029bb0633067429b5c79d2e559f5",
+      "private_reference_sha256": "e6c04b3088c5b6696b72080481b6d1ced12c197ee8cd3ae09b58de75cd7df2dc",
+      "public_files": {
+        "runner.mjs": "d13e34e802f20d3e990d02e97bb4b49f38dd56f4eff5605e51ce81076c326cc6",
+        "README.md": "4d4d06b844ecdabac564a9f8946dc7dce30a0061e5efa684883728244c786230"
+      }
+    },
+    {
+      "variant": "business-return-refunds/rust/no-implementation",
+      "source_sha256": "423216731b2048a8b210ccf657534cc7862aa3d53f320571139536722a9a6d04",
+      "private_reference_sha256": "c1fc98a1512f82093eb2c5e6dd7dc649307a819b8e51cfd4ddd0ca2e4764c0f6",
+      "public_files": {
+        "runner.rs": "08e809dca51861c77a686e219bf41293f89ab8a8d7cd9ee264ff2d1bf8ae1381",
+        "README.md": "4d4d06b844ecdabac564a9f8946dc7dce30a0061e5efa684883728244c786230"
+      }
+    },
+    {
+      "variant": "business-return-refunds/c/no-implementation",
+      "source_sha256": "bf013603e88c93218e5021cf7a961d29079e87368aeeff140f2e644bf8aaece7",
+      "private_reference_sha256": "8beb6f6c391a08f4faca42aefdf56b5720c954eeb5a7307972ec1c8c3e7bc79c",
+      "public_files": {
+        "runner.c": "dfe42a27851a31e69f06b738f6979ef9a98be87ed90f20b221abdfe21fe5dc56",
+        "README.md": "4d4d06b844ecdabac564a9f8946dc7dce30a0061e5efa684883728244c786230"
+      }
+    },
+    {
+      "variant": "business-return-refunds/java/no-implementation",
+      "source_sha256": "1d4a8d709f3c0f55f1aeec6d986f522bd9b77db79839196591ee04d899be3641",
+      "private_reference_sha256": "9fcaa632a9926c95bd87af14f62fa94172c64f164ba619247f82fd5630268634",
+      "public_files": {
+        "Runner.java": "dcf69efc291e12d335eebe00b7af75f6ce3829bf98ee9dffe7f3a26144aa1bbd",
+        "README.md": "4d4d06b844ecdabac564a9f8946dc7dce30a0061e5efa684883728244c786230"
+      }
+    },
+    {
+      "variant": "business-subscription-invoices/python/no-implementation",
+      "source_sha256": "0f0cc6491b20a942abc0446282d77517aa5a86a8b8ac88159823245a4f3f5619",
+      "private_reference_sha256": "418e23ff0a94a97360fadba1e037eacd4cc304a584dcf7a09adea2f03b68ae96",
+      "public_files": {
+        "runner.py": "e38e71f05cf7d76a9ef3443bfdedd35d1997878eaa323e7bd848b7f456bcd0ad",
+        "README.md": "ab6ac6803bbb7c5419afa7d78f3b6d0bcdfdfac57cb99be8c54dd0e79e5a4ddf"
+      }
+    },
+    {
+      "variant": "business-subscription-invoices/javascript/no-implementation",
+      "source_sha256": "10b77560ab9cdaee8724b0108ef1b17be76f029bb0633067429b5c79d2e559f5",
+      "private_reference_sha256": "398e2c606ebf698932009536a8c3e60ce77b72a5a1b70940417e3d2524f2dd98",
+      "public_files": {
+        "runner.mjs": "d13e34e802f20d3e990d02e97bb4b49f38dd56f4eff5605e51ce81076c326cc6",
+        "README.md": "ab6ac6803bbb7c5419afa7d78f3b6d0bcdfdfac57cb99be8c54dd0e79e5a4ddf"
+      }
+    },
+    {
+      "variant": "business-subscription-invoices/rust/no-implementation",
+      "source_sha256": "423216731b2048a8b210ccf657534cc7862aa3d53f320571139536722a9a6d04",
+      "private_reference_sha256": "dbd6b965144e34d88e0ffb99120a38331c09a6a89c677b57a52eab67112ab813",
+      "public_files": {
+        "runner.rs": "08e809dca51861c77a686e219bf41293f89ab8a8d7cd9ee264ff2d1bf8ae1381",
+        "README.md": "ab6ac6803bbb7c5419afa7d78f3b6d0bcdfdfac57cb99be8c54dd0e79e5a4ddf"
+      }
+    },
+    {
+      "variant": "business-subscription-invoices/c/no-implementation",
+      "source_sha256": "bf013603e88c93218e5021cf7a961d29079e87368aeeff140f2e644bf8aaece7",
+      "private_reference_sha256": "d30949af8838212b3b4b44cbc0deb3d0585aefdfa26e0da69f3cdc0a41104011",
+      "public_files": {
+        "runner.c": "dfe42a27851a31e69f06b738f6979ef9a98be87ed90f20b221abdfe21fe5dc56",
+        "README.md": "ab6ac6803bbb7c5419afa7d78f3b6d0bcdfdfac57cb99be8c54dd0e79e5a4ddf"
+      }
+    },
+    {
+      "variant": "business-subscription-invoices/java/no-implementation",
+      "source_sha256": "1d4a8d709f3c0f55f1aeec6d986f522bd9b77db79839196591ee04d899be3641",
+      "private_reference_sha256": "aa1821f70369aca12d66e1c31e78d650dc890a2a5e72660d0172ffde98d38fbd",
+      "public_files": {
+        "Runner.java": "dcf69efc291e12d335eebe00b7af75f6ce3829bf98ee9dffe7f3a26144aa1bbd",
+        "README.md": "ab6ac6803bbb7c5419afa7d78f3b6d0bcdfdfac57cb99be8c54dd0e79e5a4ddf"
+      }
+    },
+    {
+      "variant": "business-vehicle-quotes/python/no-implementation",
+      "source_sha256": "0f0cc6491b20a942abc0446282d77517aa5a86a8b8ac88159823245a4f3f5619",
+      "private_reference_sha256": "32146a363ddeffcd7db3549d713ebbc18c7661c37ef733dd1ec3212180411981",
+      "public_files": {
+        "runner.py": "e38e71f05cf7d76a9ef3443bfdedd35d1997878eaa323e7bd848b7f456bcd0ad",
+        "README.md": "76cc4342fb627377a7ee8df9e4288b1f2cdf0292dfbf7e2ce213f0a58f18af1b"
+      }
+    },
+    {
+      "variant": "business-vehicle-quotes/javascript/no-implementation",
+      "source_sha256": "10b77560ab9cdaee8724b0108ef1b17be76f029bb0633067429b5c79d2e559f5",
+      "private_reference_sha256": "3cda095a7640cc78ee72877e792bebe40a060901fbc3c4d436790cd5945c6020",
+      "public_files": {
+        "runner.mjs": "d13e34e802f20d3e990d02e97bb4b49f38dd56f4eff5605e51ce81076c326cc6",
+        "README.md": "76cc4342fb627377a7ee8df9e4288b1f2cdf0292dfbf7e2ce213f0a58f18af1b"
+      }
+    },
+    {
+      "variant": "business-vehicle-quotes/rust/no-implementation",
+      "source_sha256": "423216731b2048a8b210ccf657534cc7862aa3d53f320571139536722a9a6d04",
+      "private_reference_sha256": "7ff3ee6b9ceb57ca739a7685c5aed98481974c184657c64630e55443f5a23ca0",
+      "public_files": {
+        "runner.rs": "08e809dca51861c77a686e219bf41293f89ab8a8d7cd9ee264ff2d1bf8ae1381",
+        "README.md": "76cc4342fb627377a7ee8df9e4288b1f2cdf0292dfbf7e2ce213f0a58f18af1b"
+      }
+    },
+    {
+      "variant": "business-vehicle-quotes/c/no-implementation",
+      "source_sha256": "bf013603e88c93218e5021cf7a961d29079e87368aeeff140f2e644bf8aaece7",
+      "private_reference_sha256": "bf073bf4d12ba2e56dcc1b55c872cd30b748515a65496c1f8c9f93327877673d",
+      "public_files": {
+        "runner.c": "dfe42a27851a31e69f06b738f6979ef9a98be87ed90f20b221abdfe21fe5dc56",
+        "README.md": "76cc4342fb627377a7ee8df9e4288b1f2cdf0292dfbf7e2ce213f0a58f18af1b"
+      }
+    },
+    {
+      "variant": "business-vehicle-quotes/java/no-implementation",
+      "source_sha256": "1d4a8d709f3c0f55f1aeec6d986f522bd9b77db79839196591ee04d899be3641",
+      "private_reference_sha256": "458123aff5c918814e1c73a6aef35777138e0e6c1862eda153e201aac146f0ed",
+      "public_files": {
+        "Runner.java": "dcf69efc291e12d335eebe00b7af75f6ce3829bf98ee9dffe7f3a26144aa1bbd",
+        "README.md": "76cc4342fb627377a7ee8df9e4288b1f2cdf0292dfbf7e2ce213f0a58f18af1b"
+      }
+    },
+    {
+      "variant": "business-warranty-eligibility/python/no-implementation",
+      "source_sha256": "0f0cc6491b20a942abc0446282d77517aa5a86a8b8ac88159823245a4f3f5619",
+      "private_reference_sha256": "fd96daddfc1653d0aff09e695a99bceeb924caa3c97adc090ff8766613ffe6fc",
+      "public_files": {
+        "runner.py": "e38e71f05cf7d76a9ef3443bfdedd35d1997878eaa323e7bd848b7f456bcd0ad",
+        "README.md": "791b4990df895bf71b12e64d4bf0d2d055089e801ca551e291f49b563a077c5f"
+      }
+    },
+    {
+      "variant": "business-warranty-eligibility/javascript/no-implementation",
+      "source_sha256": "10b77560ab9cdaee8724b0108ef1b17be76f029bb0633067429b5c79d2e559f5",
+      "private_reference_sha256": "51e931924effa345845ffa20dce1d97c611b856b1ee25838395e03f56dab1d31",
+      "public_files": {
+        "runner.mjs": "d13e34e802f20d3e990d02e97bb4b49f38dd56f4eff5605e51ce81076c326cc6",
+        "README.md": "791b4990df895bf71b12e64d4bf0d2d055089e801ca551e291f49b563a077c5f"
+      }
+    },
+    {
+      "variant": "business-warranty-eligibility/rust/no-implementation",
+      "source_sha256": "423216731b2048a8b210ccf657534cc7862aa3d53f320571139536722a9a6d04",
+      "private_reference_sha256": "62345585bfd1e49c0644bfe52f2d2d7189decd97230f4b2b64f07be553879c76",
+      "public_files": {
+        "runner.rs": "08e809dca51861c77a686e219bf41293f89ab8a8d7cd9ee264ff2d1bf8ae1381",
+        "README.md": "791b4990df895bf71b12e64d4bf0d2d055089e801ca551e291f49b563a077c5f"
+      }
+    },
+    {
+      "variant": "business-warranty-eligibility/c/no-implementation",
+      "source_sha256": "bf013603e88c93218e5021cf7a961d29079e87368aeeff140f2e644bf8aaece7",
+      "private_reference_sha256": "fc176bde199c7ff0a8b03dc0503cdd838393aa66cbfcb674211de192000347a9",
+      "public_files": {
+        "runner.c": "dfe42a27851a31e69f06b738f6979ef9a98be87ed90f20b221abdfe21fe5dc56",
+        "README.md": "791b4990df895bf71b12e64d4bf0d2d055089e801ca551e291f49b563a077c5f"
+      }
+    },
+    {
+      "variant": "business-warranty-eligibility/java/no-implementation",
+      "source_sha256": "1d4a8d709f3c0f55f1aeec6d986f522bd9b77db79839196591ee04d899be3641",
+      "private_reference_sha256": "8a024f706be421772d242a75c73b7b029188250a7e11f04067c1fada0e24979e",
+      "public_files": {
+        "Runner.java": "dcf69efc291e12d335eebe00b7af75f6ce3829bf98ee9dffe7f3a26144aa1bbd",
+        "README.md": "791b4990df895bf71b12e64d4bf0d2d055089e801ca551e291f49b563a077c5f"
+      }
+    },
+    {
+      "variant": "cs-cache/python/no-implementation",
+      "source_sha256": "0f0cc6491b20a942abc0446282d77517aa5a86a8b8ac88159823245a4f3f5619",
+      "private_reference_sha256": "441674475ca763b53ca40fabc69b44278bd21d6b4fd6969b27fdbdb0c4474f82",
+      "public_files": {
+        "runner.py": "6bea8cfb5d7bf3345714256d6429276bd17abac205f21a1293f467bba26c708a"
+      }
+    },
+    {
+      "variant": "cs-cache/javascript/no-implementation",
+      "source_sha256": "10b77560ab9cdaee8724b0108ef1b17be76f029bb0633067429b5c79d2e559f5",
+      "private_reference_sha256": "4b07c9ffdff49cad7800dd983c5008f3e816d2e887d9b5c33e494f95c12d2fe4",
+      "public_files": {
+        "runner.mjs": "449df49f006299840618bf753ea4dccf9eb737cdbc19af3f58f2c1b62433cf14"
+      }
+    },
+    {
+      "variant": "cs-cache/rust/no-implementation",
+      "source_sha256": "423216731b2048a8b210ccf657534cc7862aa3d53f320571139536722a9a6d04",
+      "private_reference_sha256": "3a44ec02da6f692f5b3f1c4a9dc3d78e3ddfd094ffb605530ab324f9784b9146",
+      "public_files": {
+        "runner.rs": "d77a419fda957d69faed5cc3910e1ce781e68f56421268daf7a95d9efb89dde0"
+      }
+    },
+    {
+      "variant": "cs-cache/c/no-implementation",
+      "source_sha256": "bf013603e88c93218e5021cf7a961d29079e87368aeeff140f2e644bf8aaece7",
+      "private_reference_sha256": "75bc75366f5b04494e5dd4041bb6416f471e76958279d3ff3a7433acea0b0610",
+      "public_files": {
+        "runner.c": "a412979443256bb6aee519344496b1da046053ace454bf680385ec7b70152dcc"
+      }
+    },
+    {
+      "variant": "cs-cache/java/no-implementation",
+      "source_sha256": "1d4a8d709f3c0f55f1aeec6d986f522bd9b77db79839196591ee04d899be3641",
+      "private_reference_sha256": "e24561daecdf6e0738b97594b52f19a2f1dc8e0dde2fad766a233b53dd00c4b2",
+      "public_files": {
+        "Runner.java": "3524827c19a4a57ebeade7fb9028d9d6fa8ac600935e8aeefa02a2eb702ce4fc"
+      }
+    },
+    {
+      "variant": "cs-configuration/python/no-implementation",
+      "source_sha256": "0f0cc6491b20a942abc0446282d77517aa5a86a8b8ac88159823245a4f3f5619",
+      "private_reference_sha256": "a76ea1546f33384752d005d5fcc4e916fa18dad751877010a433923a5084bb34",
+      "public_files": {
+        "runner.py": "6bea8cfb5d7bf3345714256d6429276bd17abac205f21a1293f467bba26c708a"
+      }
+    },
+    {
+      "variant": "cs-configuration/javascript/no-implementation",
+      "source_sha256": "10b77560ab9cdaee8724b0108ef1b17be76f029bb0633067429b5c79d2e559f5",
+      "private_reference_sha256": "6488c63867c75ff29e3ac5f7392f34a54230747e661a89afa78529fc5a64da75",
+      "public_files": {
+        "runner.mjs": "449df49f006299840618bf753ea4dccf9eb737cdbc19af3f58f2c1b62433cf14"
+      }
+    },
+    {
+      "variant": "cs-configuration/rust/no-implementation",
+      "source_sha256": "423216731b2048a8b210ccf657534cc7862aa3d53f320571139536722a9a6d04",
+      "private_reference_sha256": "7ec947f77d6f2b36258b7d482da5260c7f9545a38e97a300758e26244caef13c",
+      "public_files": {
+        "runner.rs": "d77a419fda957d69faed5cc3910e1ce781e68f56421268daf7a95d9efb89dde0"
+      }
+    },
+    {
+      "variant": "cs-configuration/c/no-implementation",
+      "source_sha256": "bf013603e88c93218e5021cf7a961d29079e87368aeeff140f2e644bf8aaece7",
+      "private_reference_sha256": "38fb510c26f40c1a7d89fdaa0cacaa65d8b8128ae7c2fcd667711f3d799dfa73",
+      "public_files": {
+        "runner.c": "a412979443256bb6aee519344496b1da046053ace454bf680385ec7b70152dcc"
+      }
+    },
+    {
+      "variant": "cs-configuration/java/no-implementation",
+      "source_sha256": "1d4a8d709f3c0f55f1aeec6d986f522bd9b77db79839196591ee04d899be3641",
+      "private_reference_sha256": "9d8070a5faf0c6cd21a5da394b5e10843aac5444feb267f4ab82b7bcef814d46",
+      "public_files": {
+        "Runner.java": "3524827c19a4a57ebeade7fb9028d9d6fa8ac600935e8aeefa02a2eb702ce4fc"
+      }
+    },
+    {
+      "variant": "cs-expressions/python/no-implementation",
+      "source_sha256": "0f0cc6491b20a942abc0446282d77517aa5a86a8b8ac88159823245a4f3f5619",
+      "private_reference_sha256": "191ef459f4d77015acda9c782283c82a6ec41f8713e8d66fdb02eaa7d8d14af0",
+      "public_files": {
+        "runner.py": "6bea8cfb5d7bf3345714256d6429276bd17abac205f21a1293f467bba26c708a"
+      }
+    },
+    {
+      "variant": "cs-expressions/javascript/no-implementation",
+      "source_sha256": "10b77560ab9cdaee8724b0108ef1b17be76f029bb0633067429b5c79d2e559f5",
+      "private_reference_sha256": "153e5d0d16fe88a4a4d31d78587c69f92d5df65acda36faa8b54fe69c85f6b57",
+      "public_files": {
+        "runner.mjs": "449df49f006299840618bf753ea4dccf9eb737cdbc19af3f58f2c1b62433cf14"
+      }
+    },
+    {
+      "variant": "cs-expressions/rust/no-implementation",
+      "source_sha256": "423216731b2048a8b210ccf657534cc7862aa3d53f320571139536722a9a6d04",
+      "private_reference_sha256": "a2a50c1d47879d3c60c8ff561a2419744e4d2563e97a7c548751d649b662ec3a",
+      "public_files": {
+        "runner.rs": "d77a419fda957d69faed5cc3910e1ce781e68f56421268daf7a95d9efb89dde0"
+      }
+    },
+    {
+      "variant": "cs-expressions/c/no-implementation",
+      "source_sha256": "bf013603e88c93218e5021cf7a961d29079e87368aeeff140f2e644bf8aaece7",
+      "private_reference_sha256": "0f305a5f0f59b4a2cfd289360d6b980710439a50c9ffbd7549f76f592283872e",
+      "public_files": {
+        "runner.c": "a412979443256bb6aee519344496b1da046053ace454bf680385ec7b70152dcc"
+      }
+    },
+    {
+      "variant": "cs-expressions/java/no-implementation",
+      "source_sha256": "1d4a8d709f3c0f55f1aeec6d986f522bd9b77db79839196591ee04d899be3641",
+      "private_reference_sha256": "ae0bfddb6073d9614547ec562cfe42c9effd7a7a37c9ccf17deeddfee2399957",
+      "public_files": {
+        "Runner.java": "3524827c19a4a57ebeade7fb9028d9d6fa8ac600935e8aeefa02a2eb702ce4fc"
+      }
+    },
+    {
+      "variant": "cs-intervals/python/no-implementation",
+      "source_sha256": "11453b938f7168ad9ea41f9c21bd214d2b356fb11d7b6e816bf3dac0ba93a7c6",
+      "private_reference_sha256": "4868f1436771e7224622a95abefcdd07c705ce4a4e0c8c183b02e2fb9ee555ea",
+      "public_files": {
+        "runner.py": "6bea8cfb5d7bf3345714256d6429276bd17abac205f21a1293f467bba26c708a"
+      }
+    },
+    {
+      "variant": "cs-intervals/javascript/no-implementation",
+      "source_sha256": "e51363cc7688398e8215d9c1d1d0e47785d19f4b4e0213e368a5dbd60a8f0802",
+      "private_reference_sha256": "636ccbcc6f758569ddabd140c98afbfb9798531d9fb59d3e4481c1d8f72d3bde",
+      "public_files": {
+        "runner.mjs": "449df49f006299840618bf753ea4dccf9eb737cdbc19af3f58f2c1b62433cf14"
+      }
+    },
+    {
+      "variant": "cs-intervals/rust/no-implementation",
+      "source_sha256": "fcd1467e843027312481955788a9eefa0e54e36fc8c57580cbcf4856fb825ab1",
+      "private_reference_sha256": "025d2d8c9450c3090f48743a4ced76ebce9ad12d193a105b330452fb241d5454",
+      "public_files": {
+        "runner.rs": "d77a419fda957d69faed5cc3910e1ce781e68f56421268daf7a95d9efb89dde0"
+      }
+    },
+    {
+      "variant": "cs-intervals/c/no-implementation",
+      "source_sha256": "56bdf54b5aa4aab7d6b4d821222f0e32f09f296f72e84762125b6abecc2d1c1a",
+      "private_reference_sha256": "3b867b7d9669e79fe0cf19b23238eaf9b6da8526bbf10effd2a6180253e9339a",
+      "public_files": {
+        "runner.c": "cd61595e09968380ae155d813cc44afd8e9d9d1227d332c3bb2029c768402769"
+      }
+    },
+    {
+      "variant": "cs-intervals/java/no-implementation",
+      "source_sha256": "1d4a8d709f3c0f55f1aeec6d986f522bd9b77db79839196591ee04d899be3641",
+      "private_reference_sha256": "c2eb622add22278fc72171a7f6de4d1bdd2f11494e0b9fab63f8ace554b25601",
+      "public_files": {
+        "Runner.java": "3524827c19a4a57ebeade7fb9028d9d6fa8ac600935e8aeefa02a2eb702ce4fc"
+      }
+    },
+    {
+      "variant": "cs-inventory/python/no-implementation",
+      "source_sha256": "0f0cc6491b20a942abc0446282d77517aa5a86a8b8ac88159823245a4f3f5619",
+      "private_reference_sha256": "87199456c3dac09ade3ed0cf9550b02b466e730d4bc4d4c0fe6b736cc591e62d",
+      "public_files": {
+        "runner.py": "6bea8cfb5d7bf3345714256d6429276bd17abac205f21a1293f467bba26c708a"
+      }
+    },
+    {
+      "variant": "cs-inventory/javascript/no-implementation",
+      "source_sha256": "10b77560ab9cdaee8724b0108ef1b17be76f029bb0633067429b5c79d2e559f5",
+      "private_reference_sha256": "003bbd37419001a79900f39c3d5867408202e21082d49c58e1eebe37a723931c",
+      "public_files": {
+        "runner.mjs": "449df49f006299840618bf753ea4dccf9eb737cdbc19af3f58f2c1b62433cf14"
+      }
+    },
+    {
+      "variant": "cs-inventory/rust/no-implementation",
+      "source_sha256": "423216731b2048a8b210ccf657534cc7862aa3d53f320571139536722a9a6d04",
+      "private_reference_sha256": "9e59833b376b2aea799fe4ad18672bfff3cb740b2bcc3d625824348d55075a1f",
+      "public_files": {
+        "runner.rs": "d77a419fda957d69faed5cc3910e1ce781e68f56421268daf7a95d9efb89dde0"
+      }
+    },
+    {
+      "variant": "cs-inventory/c/no-implementation",
+      "source_sha256": "bf013603e88c93218e5021cf7a961d29079e87368aeeff140f2e644bf8aaece7",
+      "private_reference_sha256": "fa31ff6ca8b72b0c7cb509c80810578231e22c0c46de6c80685c77bb26ac747d",
+      "public_files": {
+        "runner.c": "a412979443256bb6aee519344496b1da046053ace454bf680385ec7b70152dcc"
+      }
+    },
+    {
+      "variant": "cs-inventory/java/no-implementation",
+      "source_sha256": "1d4a8d709f3c0f55f1aeec6d986f522bd9b77db79839196591ee04d899be3641",
+      "private_reference_sha256": "88f921fa12455852a784083347423041eafa41c7cac18e83efe975f2db52cea4",
+      "public_files": {
+        "Runner.java": "3524827c19a4a57ebeade7fb9028d9d6fa8ac600935e8aeefa02a2eb702ce4fc"
+      }
+    },
+    {
+      "variant": "cs-ledger/python/no-implementation",
+      "source_sha256": "11453b938f7168ad9ea41f9c21bd214d2b356fb11d7b6e816bf3dac0ba93a7c6",
+      "private_reference_sha256": "28c2e9b5b63423e450e585f3deccd9c5d2d9c756be5bbb22fd3ecea5af548563",
+      "public_files": {
+        "runner.py": "6bea8cfb5d7bf3345714256d6429276bd17abac205f21a1293f467bba26c708a"
+      }
+    },
+    {
+      "variant": "cs-ledger/javascript/no-implementation",
+      "source_sha256": "e51363cc7688398e8215d9c1d1d0e47785d19f4b4e0213e368a5dbd60a8f0802",
+      "private_reference_sha256": "9472e40661cc1b6e8e18f834881e8ba466030b3771b4d0b00d811c9d7463ce32",
+      "public_files": {
+        "runner.mjs": "449df49f006299840618bf753ea4dccf9eb737cdbc19af3f58f2c1b62433cf14"
+      }
+    },
+    {
+      "variant": "cs-ledger/rust/no-implementation",
+      "source_sha256": "fcd1467e843027312481955788a9eefa0e54e36fc8c57580cbcf4856fb825ab1",
+      "private_reference_sha256": "e88165ad2d4209c4c1a4a0ded930239955055d0179b767d3debd66eabc4d9f28",
+      "public_files": {
+        "runner.rs": "d77a419fda957d69faed5cc3910e1ce781e68f56421268daf7a95d9efb89dde0"
+      }
+    },
+    {
+      "variant": "cs-ledger/c/no-implementation",
+      "source_sha256": "56bdf54b5aa4aab7d6b4d821222f0e32f09f296f72e84762125b6abecc2d1c1a",
+      "private_reference_sha256": "27dd4c935522c9083512e2e12252fc169537a8df6e93b9135cd7466c4e80478f",
+      "public_files": {
+        "runner.c": "cd61595e09968380ae155d813cc44afd8e9d9d1227d332c3bb2029c768402769"
+      }
+    },
+    {
+      "variant": "cs-ledger/java/no-implementation",
+      "source_sha256": "1d4a8d709f3c0f55f1aeec6d986f522bd9b77db79839196591ee04d899be3641",
+      "private_reference_sha256": "e210e18019bed29baa28d9819ca9865844204eaa11c10146de515490bfefa9ef",
+      "public_files": {
+        "Runner.java": "3524827c19a4a57ebeade7fb9028d9d6fa8ac600935e8aeefa02a2eb702ce4fc"
+      }
+    },
+    {
+      "variant": "cs-planner/python/no-implementation",
+      "source_sha256": "0f0cc6491b20a942abc0446282d77517aa5a86a8b8ac88159823245a4f3f5619",
+      "private_reference_sha256": "6a336a64a1f19773fc0fbf9fbde0a1776a53aee327deda56e917ca6390425c6d",
+      "public_files": {
+        "runner.py": "6bea8cfb5d7bf3345714256d6429276bd17abac205f21a1293f467bba26c708a"
+      }
+    },
+    {
+      "variant": "cs-planner/javascript/no-implementation",
+      "source_sha256": "10b77560ab9cdaee8724b0108ef1b17be76f029bb0633067429b5c79d2e559f5",
+      "private_reference_sha256": "a262221fb28adf41fa2f9fff44d961b50ae6c06719f82b8eafd78a0e2637d7c9",
+      "public_files": {
+        "runner.mjs": "449df49f006299840618bf753ea4dccf9eb737cdbc19af3f58f2c1b62433cf14"
+      }
+    },
+    {
+      "variant": "cs-planner/rust/no-implementation",
+      "source_sha256": "423216731b2048a8b210ccf657534cc7862aa3d53f320571139536722a9a6d04",
+      "private_reference_sha256": "897b8268ad99fed7522fd911f33af9d8fc7218720f7d26cd0b9ca6357aea4e2e",
+      "public_files": {
+        "runner.rs": "d77a419fda957d69faed5cc3910e1ce781e68f56421268daf7a95d9efb89dde0"
+      }
+    },
+    {
+      "variant": "cs-planner/c/no-implementation",
+      "source_sha256": "bf013603e88c93218e5021cf7a961d29079e87368aeeff140f2e644bf8aaece7",
+      "private_reference_sha256": "e780b93fc1398ba8addd82a475b8f079ee129ef1469081da6f75b099f97ff122",
+      "public_files": {
+        "runner.c": "a412979443256bb6aee519344496b1da046053ace454bf680385ec7b70152dcc"
+      }
+    },
+    {
+      "variant": "cs-planner/java/no-implementation",
+      "source_sha256": "1d4a8d709f3c0f55f1aeec6d986f522bd9b77db79839196591ee04d899be3641",
+      "private_reference_sha256": "8da5aca4a8b443ce497af3afd85e39a20157f01fd4cbdb0e45941f87d4457b4d",
+      "public_files": {
+        "Runner.java": "3524827c19a4a57ebeade7fb9028d9d6fa8ac600935e8aeefa02a2eb702ce4fc"
+      }
+    },
+    {
+      "variant": "cs-policy/python/no-implementation",
+      "source_sha256": "11453b938f7168ad9ea41f9c21bd214d2b356fb11d7b6e816bf3dac0ba93a7c6",
+      "private_reference_sha256": "9a1f109811e43fd607f4b707ac52eeeaca49bbffdfe51f8460cbee28c4cfcd44",
+      "public_files": {
+        "runner.py": "6bea8cfb5d7bf3345714256d6429276bd17abac205f21a1293f467bba26c708a"
+      }
+    },
+    {
+      "variant": "cs-policy/javascript/no-implementation",
+      "source_sha256": "e51363cc7688398e8215d9c1d1d0e47785d19f4b4e0213e368a5dbd60a8f0802",
+      "private_reference_sha256": "2bdb8e7ca889f1d17d4e5bfd4904e19ccc960d4b8c9a7099768b96dcd5525e91",
+      "public_files": {
+        "runner.mjs": "449df49f006299840618bf753ea4dccf9eb737cdbc19af3f58f2c1b62433cf14"
+      }
+    },
+    {
+      "variant": "cs-policy/rust/no-implementation",
+      "source_sha256": "fcd1467e843027312481955788a9eefa0e54e36fc8c57580cbcf4856fb825ab1",
+      "private_reference_sha256": "f301813ceaed69f30e147640cccdb90d09f340496aa32cebbabffe91750b16ba",
+      "public_files": {
+        "runner.rs": "d77a419fda957d69faed5cc3910e1ce781e68f56421268daf7a95d9efb89dde0"
+      }
+    },
+    {
+      "variant": "cs-policy/c/no-implementation",
+      "source_sha256": "56bdf54b5aa4aab7d6b4d821222f0e32f09f296f72e84762125b6abecc2d1c1a",
+      "private_reference_sha256": "b8300b21140c71941d677e9207d0dffa980677e305623599a897ba36180d1d6f",
+      "public_files": {
+        "runner.c": "cd61595e09968380ae155d813cc44afd8e9d9d1227d332c3bb2029c768402769"
+      }
+    },
+    {
+      "variant": "cs-policy/java/no-implementation",
+      "source_sha256": "1d4a8d709f3c0f55f1aeec6d986f522bd9b77db79839196591ee04d899be3641",
+      "private_reference_sha256": "461337de9201c10ee3edb23618aa1e3d23837484d1e401b8f91cc1cf1b44f147",
+      "public_files": {
+        "Runner.java": "3524827c19a4a57ebeade7fb9028d9d6fa8ac600935e8aeefa02a2eb702ce4fc"
+      }
+    },
+    {
+      "variant": "cs-streaming/python/no-implementation",
+      "source_sha256": "0f0cc6491b20a942abc0446282d77517aa5a86a8b8ac88159823245a4f3f5619",
+      "private_reference_sha256": "4a84c81ac4c505dbd3d60af02253191c189a1fb2543a70388ce73d8fbe34f609",
+      "public_files": {
+        "runner.py": "6bea8cfb5d7bf3345714256d6429276bd17abac205f21a1293f467bba26c708a"
+      }
+    },
+    {
+      "variant": "cs-streaming/javascript/no-implementation",
+      "source_sha256": "10b77560ab9cdaee8724b0108ef1b17be76f029bb0633067429b5c79d2e559f5",
+      "private_reference_sha256": "382e93df5268904a1e976df86756485c0a2f1865ef38653a3e9fdd68b788583e",
+      "public_files": {
+        "runner.mjs": "449df49f006299840618bf753ea4dccf9eb737cdbc19af3f58f2c1b62433cf14"
+      }
+    },
+    {
+      "variant": "cs-streaming/rust/no-implementation",
+      "source_sha256": "423216731b2048a8b210ccf657534cc7862aa3d53f320571139536722a9a6d04",
+      "private_reference_sha256": "e1f59da5871aaf98cd031b5665ebe2fbecddd351daa843407e31174401571a84",
+      "public_files": {
+        "runner.rs": "d77a419fda957d69faed5cc3910e1ce781e68f56421268daf7a95d9efb89dde0"
+      }
+    },
+    {
+      "variant": "cs-streaming/c/no-implementation",
+      "source_sha256": "bf013603e88c93218e5021cf7a961d29079e87368aeeff140f2e644bf8aaece7",
+      "private_reference_sha256": "e1fffb5e55504f4484cf83909f02b6338ec9faf060800b3281946e5f3e4a4b16",
+      "public_files": {
+        "runner.c": "a412979443256bb6aee519344496b1da046053ace454bf680385ec7b70152dcc"
+      }
+    },
+    {
+      "variant": "cs-streaming/java/no-implementation",
+      "source_sha256": "1d4a8d709f3c0f55f1aeec6d986f522bd9b77db79839196591ee04d899be3641",
+      "private_reference_sha256": "cacc06d2f23fa0a061939c4615b372dcf1a6fec03e151836197d9114b7bbee4b",
+      "public_files": {
+        "Runner.java": "3524827c19a4a57ebeade7fb9028d9d6fa8ac600935e8aeefa02a2eb702ce4fc"
+      }
+    },
+    {
+      "variant": "cs-workflow/python/no-implementation",
+      "source_sha256": "0f0cc6491b20a942abc0446282d77517aa5a86a8b8ac88159823245a4f3f5619",
+      "private_reference_sha256": "65ee2f1ea67aca7980fbf98dd4638706e432d9b23a4a02c2c70fae40a1ef8b44",
+      "public_files": {
+        "runner.py": "6bea8cfb5d7bf3345714256d6429276bd17abac205f21a1293f467bba26c708a"
+      }
+    },
+    {
+      "variant": "cs-workflow/javascript/no-implementation",
+      "source_sha256": "10b77560ab9cdaee8724b0108ef1b17be76f029bb0633067429b5c79d2e559f5",
+      "private_reference_sha256": "4e8cca8c229425bc50eb09d42adfaf89e843742e734231e8a0c843f3443a1518",
+      "public_files": {
+        "runner.mjs": "449df49f006299840618bf753ea4dccf9eb737cdbc19af3f58f2c1b62433cf14"
+      }
+    },
+    {
+      "variant": "cs-workflow/rust/no-implementation",
+      "source_sha256": "423216731b2048a8b210ccf657534cc7862aa3d53f320571139536722a9a6d04",
+      "private_reference_sha256": "b3ae0477aa9df6ddf78058a47dce0731258305fa475390a98b6112cc2efebd91",
+      "public_files": {
+        "runner.rs": "d77a419fda957d69faed5cc3910e1ce781e68f56421268daf7a95d9efb89dde0"
+      }
+    },
+    {
+      "variant": "cs-workflow/c/no-implementation",
+      "source_sha256": "bf013603e88c93218e5021cf7a961d29079e87368aeeff140f2e644bf8aaece7",
+      "private_reference_sha256": "7ba633888b828d0ca80b2400d5eb500750cf83f7862696b64087ce304fab203b",
+      "public_files": {
+        "runner.c": "a412979443256bb6aee519344496b1da046053ace454bf680385ec7b70152dcc"
+      }
+    },
+    {
+      "variant": "cs-workflow/java/no-implementation",
+      "source_sha256": "1d4a8d709f3c0f55f1aeec6d986f522bd9b77db79839196591ee04d899be3641",
+      "private_reference_sha256": "b1e6a37a296ea95c431cf18e4c80428c4ce683fc211faeafd50daedf64940d97",
+      "public_files": {
+        "Runner.java": "3524827c19a4a57ebeade7fb9028d9d6fa8ac600935e8aeefa02a2eb702ce4fc"
+      }
+    }
+  ]
+}

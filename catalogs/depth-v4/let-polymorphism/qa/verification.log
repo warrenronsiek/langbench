@@ -1,0 +1,14 @@
+PASS let-polymorphism/c/descriptive
+PASS let-polymorphism/c/short
+PASS let-polymorphism/javascript/descriptive
+PASS let-polymorphism/javascript/short
+PASS let-polymorphism/python/descriptive
+PASS let-polymorphism/python/short
+PASS let-polymorphism/rust/descriptive
+PASS let-polymorphism/rust/short
+KILLED missing-value-restriction
+KILLED generalizes-environment-variables
+KILLED does-not-freshen-scheme-variables
+KILLED recursive-placeholders-never-generalize
+KILLED rejects-finite-constructed-unification
+ALL CHECKS PASSED

@@ -1,0 +1,9 @@
+{
+  "task": "cs-policy",
+  "language": "rust",
+  "source": "solution.rs",
+  "build": "rustc --edition=2021 --error-format=short runner.rs -o program",
+  "run": "./program",
+  "representation": "golfed",
+  "structure": "mechanically-golfed-control-flow"
+}

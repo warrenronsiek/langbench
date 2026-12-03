@@ -1,0 +1,78 @@
+FFF                                                                      [100%]
+=================================== FAILURES ===================================
+_ test_six_matched_numeric_faults_preserve_frozen_reference_and_exact_native_context _
+
+    def test_six_matched_numeric_faults_preserve_frozen_reference_and_exact_native_context():
+>       module = author()
+                 ^^^^^^^^
+
+catalogs/runtime-v7/faults/qa/test_fault_author.py:18: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+catalogs/runtime-v7/faults/qa/test_fault_author.py:13: in author
+    spec.loader.exec_module(module)
+<frozen importlib._bootstrap_external>:1022: in exec_module
+    ???
+<frozen importlib._bootstrap_external>:1159: in get_code
+    ???
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <_frozen_importlib_external.SourceFileLoader object at 0x10614deb0>
+path = '/Users/warrenronsiek/Projects/langbench/catalogs/runtime-v7/fault_author.py'
+
+>   ???
+E   FileNotFoundError: [Errno 2] No such file or directory: '/Users/warrenronsiek/Projects/langbench/catalogs/runtime-v7/fault_author.py'
+
+<frozen importlib._bootstrap_external>:1217: FileNotFoundError
+_ test_exact_edits_fail_closed_and_never_replace_ambiguous_or_missing_context __
+
+    def test_exact_edits_fail_closed_and_never_replace_ambiguous_or_missing_context():
+>       module = author()
+                 ^^^^^^^^
+
+catalogs/runtime-v7/faults/qa/test_fault_author.py:34: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+catalogs/runtime-v7/faults/qa/test_fault_author.py:13: in author
+    spec.loader.exec_module(module)
+<frozen importlib._bootstrap_external>:1022: in exec_module
+    ???
+<frozen importlib._bootstrap_external>:1159: in get_code
+    ???
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <_frozen_importlib_external.SourceFileLoader object at 0x10614ef30>
+path = '/Users/warrenronsiek/Projects/langbench/catalogs/runtime-v7/fault_author.py'
+
+>   ???
+E   FileNotFoundError: [Errno 2] No such file or directory: '/Users/warrenronsiek/Projects/langbench/catalogs/runtime-v7/fault_author.py'
+
+<frozen importlib._bootstrap_external>:1217: FileNotFoundError
+__ test_existing_candidate_bytes_cannot_be_overwritten_by_a_changed_candidate __
+
+tmp_path = PosixPath('/private/var/folders/gv/2xc397ys5ld0p18pqszsksn40000gn/T/pytest-of-warrenronsiek/pytest-231/test_existing_candidate_bytes_0')
+
+    def test_existing_candidate_bytes_cannot_be_overwritten_by_a_changed_candidate(tmp_path):
+>       module = author()
+                 ^^^^^^^^
+
+catalogs/runtime-v7/faults/qa/test_fault_author.py:42: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+catalogs/runtime-v7/faults/qa/test_fault_author.py:13: in author
+    spec.loader.exec_module(module)
+<frozen importlib._bootstrap_external>:1022: in exec_module
+    ???
+<frozen importlib._bootstrap_external>:1159: in get_code
+    ???
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <_frozen_importlib_external.SourceFileLoader object at 0x106195550>
+path = '/Users/warrenronsiek/Projects/langbench/catalogs/runtime-v7/fault_author.py'
+
+>   ???
+E   FileNotFoundError: [Errno 2] No such file or directory: '/Users/warrenronsiek/Projects/langbench/catalogs/runtime-v7/fault_author.py'
+
+<frozen importlib._bootstrap_external>:1217: FileNotFoundError
+=========================== short test summary info ============================
+FAILED catalogs/runtime-v7/faults/qa/test_fault_author.py::test_six_matched_numeric_faults_preserve_frozen_reference_and_exact_native_context
+FAILED catalogs/runtime-v7/faults/qa/test_fault_author.py::test_exact_edits_fail_closed_and_never_replace_ambiguous_or_missing_context
+FAILED catalogs/runtime-v7/faults/qa/test_fault_author.py::test_existing_candidate_bytes_cannot_be_overwritten_by_a_changed_candidate
+3 failed in 0.02s

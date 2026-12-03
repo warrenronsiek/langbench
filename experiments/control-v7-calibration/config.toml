@@ -1,0 +1,53 @@
+# Prospective V7 calibration; fixed before primary calls.
+name = "control-v7-calibration"
+interaction = "agentic-shell"
+repetitions = 2
+parallelism = 4
+seed = 20261101
+variants = [
+  "snapshot-cell-alias/c/descriptive",
+  "snapshot-cell-alias/javascript/descriptive",
+  "snapshot-cell-alias/python/descriptive",
+  "snapshot-cell-alias/rust/descriptive",
+  "snapshot-arena-lifetime/c/descriptive",
+  "snapshot-arena-lifetime/javascript/descriptive",
+  "snapshot-arena-lifetime/python/descriptive",
+  "snapshot-arena-lifetime/rust/descriptive",
+  "wind-activation-identity/c/descriptive",
+  "wind-activation-identity/javascript/descriptive",
+  "wind-activation-identity/python/descriptive",
+  "wind-activation-identity/rust/descriptive",
+  "restored-transfer-payload/c/descriptive",
+  "restored-transfer-payload/javascript/descriptive",
+  "restored-transfer-payload/python/descriptive",
+  "restored-transfer-payload/rust/descriptive",
+  "callback-extent-lifetime/c/descriptive",
+  "callback-extent-lifetime/javascript/descriptive",
+  "callback-extent-lifetime/python/descriptive",
+  "callback-extent-lifetime/rust/descriptive",
+  "captured-transfer-administration/c/descriptive",
+  "captured-transfer-administration/javascript/descriptive",
+  "captured-transfer-administration/python/descriptive",
+  "captured-transfer-administration/rust/descriptive",
+]
+
+[models.terra]
+provider = "codex"
+model = "gpt-6.1-terra"
+reasoning_effort = "medium"
+codex = {version = "codex-cli 0.162.1", sha256 = "74c6a6d263f40d65f99c27a815275f5b4ed0bcc2baecc396b4cf3255498bdfc0"}
+
+[models.luna]
+provider = "codex"
+model = "gpt-6-luna"
+reasoning_effort = "medium"
+codex = {version = "codex-cli 0.162.1", sha256 = "74c6a6d263f40d65f99c27a815275f5b4ed0bcc2baecc396b4cf3255498bdfc0"}
+
+[budget]
+max_turns = 60
+max_output_tokens = "provider-default"
+max_reported_tokens = 720000
+max_seconds = 1200
+tool_seconds = 90
+runtime_output_bytes = 1048576
+program_seconds = 30

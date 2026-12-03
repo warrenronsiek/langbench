@@ -1,0 +1,2 @@
+import java.util.Arrays;import static java.lang.Math.*;
+class Solution{static String solve(String s){long[]x=Arrays.stream(s.strip().split("\\s+")).mapToLong(Long::parseLong).toArray();long v0=x[0],v1=x[5],v2=((v0+x[3])+x[4]),v3=((v1+x[8])+x[9]),v4=(((x[1]==0)||(x[10]==1))?1:0),v5=(((x[2]>=x[0])&&(x[2]<=v2)&&(x[7]>=x[5])&&(x[7]<=v3)&&(v4!=0))?1:0),v6=max(0,(v2-x[2])),v7=max(0,(v3-x[7])),v8=((v5!=0)?max(0,(x[11]-x[12])):0);return (v5)+" "+(v6)+" "+(v7)+" "+(v8);}}

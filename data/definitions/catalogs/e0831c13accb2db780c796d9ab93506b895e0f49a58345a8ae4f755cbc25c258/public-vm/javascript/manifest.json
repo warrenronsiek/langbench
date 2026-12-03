@@ -1,0 +1,8 @@
+{
+  "task": "fixed-compiler-vm",
+  "language": "javascript",
+  "naming": "descriptive",
+  "source": "vm.mjs",
+  "build": "",
+  "run": "node runner.mjs"
+}

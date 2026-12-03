@@ -1,0 +1,94 @@
+{
+  "origin": "deterministic synthetic authoring before challenge-v2 implementer observations",
+  "generator": "catalogs/challenge-v2/author_group_a.py",
+  "seed": 20262446,
+  "native_algorithm_shared_across_languages": true,
+  "short_naming": "whole-identifier lexical replacement; quoted text and public solve preserved",
+  "expected_result_source": "temporal_oracle",
+  "oracle_independence": "prefix history reconstruction versus mutable indexed active events",
+  "hidden_cases": 109,
+  "public_examples": 3,
+  "public_hidden_inputs_disjoint": true,
+  "known_wrong_mutations": [
+    {
+      "mutation": "strict-lateness",
+      "killed_cases": 6,
+      "case_ids": [
+        "feature-000",
+        "feature-017",
+        "feature-018",
+        "feature-082",
+        "feature-088",
+        "feature-089"
+      ],
+      "witnesses": [
+        {
+          "case_id": "feature-000",
+          "stdin": "4 2 5 0 0 0 0 10 4 0 0 1 0 8 5 0 0 2 0 7 9 0 1 0 0 10 3 2 0 0 0 10 0",
+          "expected": "Q 2 0 0 7 1 0 8",
+          "mutated": "Q 1 0 0 7"
+        },
+        {
+          "case_id": "feature-017",
+          "stdin": "28 37 32 2 0 3 1 21 -15 1 0 4 1 9 13 2 0 6 1 1 -22 0 0 5 2 30 17 0 0 7 1 40 -34 0 1 13 0 40 49 0 0 6 2 24 48 1 0 15 2 39 20 0 0 4 2 16 17 0 0 11 0 12 -36 0 1 4 3 1 -6 2 0 11 3 11 39 2 1 8 0 39 -50 1 0 14 0 36 40 0 1 5 2 1 34 1 1 13 3 27 -7 1 1 8 1 20 -38 1 0 11 3 35 40 1 1 11 2 9 9 1 0 8 2 3 45 0 0 4 3 5 7 0 0 1 1 36 4 0 1 9 1 15 -23 1 1 3 0 27 27 0 1 15 0 2 -17 0 0 0 1 3 -37 0 0 14 0 28 -18 0 1 5 1 28 18 2 0 3 0 28 -19 1 1 7 3 7 48 2 1 14 0 2 -13 2 0 0 0 2 0",
+          "expected": "Q 0 Q 0 Q 0 Q 0 Q 2 0 5 -19 0 9 -60 Q 0 Q 0",
+          "mutated": "Q 0 Q 0 Q 0 Q 0 Q 0 Q 0 Q 0"
+        }
+      ]
+    },
+    {
+      "mutation": "ignore-retractions",
+      "killed_cases": 32,
+      "case_ids": [
+        "feature-001",
+        "feature-004",
+        "feature-008",
+        "feature-012",
+        "feature-014",
+        "feature-015",
+        "feature-018",
+        "feature-023",
+        "feature-026",
+        "feature-028",
+        "feature-029",
+        "feature-031",
+        "feature-033",
+        "feature-037",
+        "feature-038",
+        "feature-041",
+        "feature-048",
+        "feature-049",
+        "feature-050",
+        "feature-051",
+        "feature-054",
+        "feature-060",
+        "feature-063",
+        "feature-069",
+        "feature-076",
+        "feature-077",
+        "feature-080",
+        "feature-081",
+        "feature-082",
+        "feature-084",
+        "feature-087",
+        "feature-089"
+      ],
+      "witnesses": [
+        {
+          "case_id": "feature-001",
+          "stdin": "4 2 4 0 0 0 0 10 4 0 1 0 0 10 3 1 0 0 0 0 0 2 0 0 0 10 0",
+          "expected": "Q 0",
+          "mutated": "Q 1 0 0 7"
+        },
+        {
+          "case_id": "feature-004",
+          "stdin": "40 40 5 0 0 1 0 1 1 0 1 1 0 1 2 1 0 1 0 0 0 0 0 1 0 2 9 2 0 0 0 2 0",
+          "expected": "Q 1 1 1 11",
+          "mutated": "Q 1 1 1 3"
+        }
+      ]
+    }
+  ],
+  "executable_native_mutations": "mutations.json; independently Docker-graded against hidden cases by test_challenge_group_a.py",
+  "limits": "Bounded synthetic excerpts, not production-derived or a representative sample of all programs. Oracle agreement and known-wrong checks do not prove correctness for all valid inputs."
+}

@@ -1,0 +1,29 @@
+[
+  {
+    "id": "missing-value-restriction",
+    "old": "allow_generalization = node_values[node_left[current_node]]",
+    "new": "allow_generalization = 1"
+  },
+  {
+    "id": "generalizes-environment-variables",
+    "old": "type_level[inspected] > current_level:",
+    "new": "type_level[inspected] >= current_level:",
+    "occurrences": 3,
+    "rationale": "Apply one incorrect generalization criterion consistently at all three expanded sites: the POLY binding and each of the two REC2 scheme roots."
+  },
+  {
+    "id": "does-not-freshen-scheme-variables",
+    "old": "copied_kind == 0 and type_level[copied] == -1:",
+    "new": "copied_kind == 0 and type_level[copied] == -2:"
+  },
+  {
+    "id": "recursive-placeholders-never-generalize",
+    "old": "type_level[first_placeholder] = child_level",
+    "new": "type_level[first_placeholder] = current_level"
+  },
+  {
+    "id": "rejects-finite-constructed-unification",
+    "old": "if inspected == first_type:",
+    "new": "if type_kind[inspected] >= 4 or inspected == first_type:"
+  }
+]

@@ -1,0 +1,17 @@
+[
+  {
+    "id": "first-stage-only",
+    "old": "for stage_index in range(stage_count):\n        next_count",
+    "new": "for stage_index in range(min(stage_count, 1)):\n        next_count"
+  },
+  {
+    "id": "forget-composed-offset",
+    "old": "old_shift + rule_shift[slot]",
+    "new": "rule_shift[slot]"
+  },
+  {
+    "id": "image-instead-of-source-preimage",
+    "old": "range_low[slot] = original_low",
+    "new": "range_low[slot] = original_low + shift"
+  }
+]

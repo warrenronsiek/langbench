@@ -1,0 +1,82 @@
+{
+  "task_id": "planar-overlay",
+  "construction_family": "geometry",
+  "stage": "READY / HOLD for root integration and final independent semantic audit",
+  "public_contracts": [
+    "CONTRACT.md",
+    "API.md",
+    "LEGACY.md"
+  ],
+  "languages": {
+    "python": {
+      "source": "solution.py",
+      "reference": "python/reference/solution.py",
+      "starter": "python/starter/solution.py",
+      "runner": "python/runner.py",
+      "build": "python3 -m py_compile solution.py runner.py",
+      "run": "python3 runner.py",
+      "legacy_prefix_sha256": "a7443894888f4d5cd5716d3035f6ae08db6d2ce2cfaa00340b97693b02d61285",
+      "reference_sha256": "020f51ce5c2ec49fee0134e8a1cebf1107fc7dc2bda48a4693af0feaa088d5aa",
+      "starter_sha256": "ca68072dcb5721a6079d7c1c6283c90f91168422f6c3dd952a0e309d2fb33b89",
+      "runner_sha256": "d87d68b9cc092e92dd0caba18b8771e7ccf39b65295578c7628881cee2b4776c",
+      "reference_bytes": 16755,
+      "starter_bytes": 5324,
+      "runner_bytes": 4472
+    },
+    "javascript": {
+      "source": "solution.mjs",
+      "reference": "javascript/reference/solution.mjs",
+      "starter": "javascript/starter/solution.mjs",
+      "runner": "javascript/runner.mjs",
+      "build": "node --check solution.mjs && node --check runner.mjs",
+      "run": "node runner.mjs",
+      "legacy_prefix_sha256": "3e707bd9d2162e60cec88207652352273290067af8f0f0659a7d294283d9b645",
+      "reference_sha256": "a0dd7f632b7df5d9e446eed7512f78840b9f12446dd92d4fa700965a3db2bd39",
+      "starter_sha256": "a8b859cc79070939bb7a835b77385ea20663c197fdacbcb70782dd297a3227b4",
+      "runner_sha256": "b3a5a379e1de3a9e87df3243a3ae8ce57a57a256f70948ea5b1f3da65e0b8b7b",
+      "reference_bytes": 15727,
+      "starter_bytes": 5268,
+      "runner_bytes": 3959
+    },
+    "rust": {
+      "source": "solution.rs",
+      "reference": "rust/reference/solution.rs",
+      "starter": "rust/starter/solution.rs",
+      "runner": "rust/runner.rs",
+      "build": "rustc --edition=2021 -O -C overflow-checks=yes runner.rs -o run",
+      "run": "./run",
+      "legacy_prefix_sha256": "817d512f10139bb005943d4ac53585718ddfcfccad4931910b77a6c708df51cd",
+      "reference_sha256": "ebfc421cf73daa89efc64bed7064a26db48380477b1139c24fbb157ac496f777",
+      "starter_sha256": "3cf31e05934f94eab60011c9035a29ffef434982192463c83abd5ab62fe05012",
+      "runner_sha256": "11e318970184c5eb66d7d998eaf1b22470ae5c1af09c80e84cdff0977229bb94",
+      "reference_bytes": 19134,
+      "starter_bytes": 6024,
+      "runner_bytes": 4986
+    },
+    "c": {
+      "source": "solution.h",
+      "reference": "c/reference/solution.h",
+      "starter": "c/starter/solution.h",
+      "runner": "c/runner.c",
+      "build": "gcc -std=c11 -O2 -Wall -Wextra -Werror runner.c -o run",
+      "run": "./run",
+      "legacy_prefix_sha256": "cc8c0a3f48f55ae01acd7eb457a02973e3b6cb4db255d5d7c219eb6db57dd504",
+      "reference_sha256": "78796c5b8398f8e9fa7f4ad259507b04840525feef30937b8b044d91ca519da9",
+      "starter_sha256": "44d49c340abcc90543a43c3abb65c88a9406077050538755cc23ab8bfb2cc69b",
+      "runner_sha256": "199c2c440e4c8f6575171d5d4cd0a5b6807167af2feaff41517014b40d2c9b44",
+      "reference_bytes": 26732,
+      "starter_bytes": 7946,
+      "runner_bytes": 6994
+    }
+  },
+  "image": "sha256:e9e1bf7231cb9a6d7f38b1b5b34841ab3affb05abfad1c262675ec02f533b754",
+  "resources": {
+    "network": "none",
+    "cpus": 1,
+    "memory_mib": 768,
+    "build_seconds": 40,
+    "stream_seconds": 30,
+    "capture_bytes": 1048576
+  },
+  "starter_new_mode_output": "-999 (explicit unsupported; not valid B1/T1 and not a hardness witness)"
+}

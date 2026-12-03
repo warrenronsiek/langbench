@@ -1,0 +1,471 @@
+{
+  "id": "business-order-release",
+  "title": "Warehouse order credit clearance",
+  "domain": "business",
+  "cases": [
+    {
+      "id": "regression-000",
+      "kind": "regression",
+      "requirement": "order-release-legacy-policy",
+      "stdin": "41781 37114 17772 25486 0 24254 6984 534 7846 40632 0 1 1",
+      "stdout": "0 24254 0 0 0"
+    },
+    {
+      "id": "regression-001",
+      "kind": "regression",
+      "requirement": "order-release-legacy-policy",
+      "stdin": "54848 32043 36683 32264 0 45231 42728 8437 3582 5951 1 1 1",
+      "stdout": "0 45231 48796 0 3565"
+    },
+    {
+      "id": "regression-002",
+      "kind": "regression",
+      "requirement": "order-release-legacy-policy",
+      "stdin": "78749 3270 29249 15752 0 104265 79009 3621 1203 53669 1 1 0",
+      "stdout": "30478 73787 30164 0 0"
+    },
+    {
+      "id": "regression-003",
+      "kind": "regression",
+      "requirement": "order-release-legacy-policy",
+      "stdin": "14992 10441 2033 10933 0 117877 50928 197 3862 18982 1 0 1",
+      "stdout": "0 117877 36005 0 0"
+    },
+    {
+      "id": "regression-004",
+      "kind": "regression",
+      "requirement": "order-release-legacy-policy",
+      "stdin": "45807 21008 29654 26027 0 2580 6091 7454 2144 29656 1 1 0",
+      "stdout": "0 2580 0 0 0"
+    },
+    {
+      "id": "regression-005",
+      "kind": "regression",
+      "requirement": "order-release-legacy-policy",
+      "stdin": "54070 43663 26786 14250 0 90361 16625 6807 4282 13832 1 1 1",
+      "stdout": "0 90361 13882 0 0"
+    },
+    {
+      "id": "regression-006",
+      "kind": "regression",
+      "requirement": "order-release-legacy-policy",
+      "stdin": "4403 118 14547 1694 0 113594 5166 8040 5694 44778 1 0 1",
+      "stdout": "0 113594 0 0 0"
+    },
+    {
+      "id": "regression-007",
+      "kind": "regression",
+      "requirement": "order-release-legacy-policy",
+      "stdin": "12427 12061 39651 26813 0 4988 53919 421 7477 76095 1 0 0",
+      "stdout": "0 4988 0 0 0"
+    },
+    {
+      "id": "regression-008",
+      "kind": "regression",
+      "requirement": "order-release-legacy-policy",
+      "stdin": "5018 2504 2073 2954 0 106046 28929 6466 2187 12155 1 1 0",
+      "stdout": "0 106046 25427 0 0"
+    },
+    {
+      "id": "regression-009",
+      "kind": "regression",
+      "requirement": "order-release-legacy-policy",
+      "stdin": "34044 15260 36288 21999 0 119817 54051 3904 5113 27445 1 1 0",
+      "stdout": "0 119817 35623 0 0"
+    },
+    {
+      "id": "regression-010",
+      "kind": "regression",
+      "requirement": "order-release-legacy-policy",
+      "stdin": "90639 68043 33513 30789 0 25110 77739 9505 3597 20164 1 0 1",
+      "stdout": "0 25110 70677 0 45567"
+    },
+    {
+      "id": "regression-011",
+      "kind": "regression",
+      "requirement": "order-release-legacy-policy",
+      "stdin": "33882 17309 29225 29143 0 49327 76943 4632 4090 65813 1 1 1",
+      "stdout": "0 49327 19852 0 0"
+    },
+    {
+      "id": "regression-012",
+      "kind": "regression",
+      "requirement": "order-release-legacy-policy",
+      "stdin": "21293 4451 36692 258 0 46117 25829 5422 9869 51892 1 1 0",
+      "stdout": "0 46117 0 0 0"
+    },
+    {
+      "id": "regression-013",
+      "kind": "regression",
+      "requirement": "order-release-legacy-policy",
+      "stdin": "16998 7302 39374 34769 0 92049 79148 5357 7870 39094 0 1 0",
+      "stdout": "0 92049 53281 0 0"
+    },
+    {
+      "id": "regression-014",
+      "kind": "regression",
+      "requirement": "order-release-legacy-policy",
+      "stdin": "18849 14730 38655 38418 0 68300 35076 4882 9375 557 0 1 1",
+      "stdout": "0 68300 48776 0 0"
+    },
+    {
+      "id": "regression-015",
+      "kind": "regression",
+      "requirement": "order-release-legacy-policy",
+      "stdin": "51075 16439 34809 3344 0 12335 74791 1081 9067 4965 1 1 0",
+      "stdout": "0 12335 79974 0 67639"
+    },
+    {
+      "id": "regression-016",
+      "kind": "regression",
+      "requirement": "order-release-legacy-policy",
+      "stdin": "71604 18513 25360 27816 0 66111 25972 6324 7986 62763 0 1 1",
+      "stdout": "0 66111 0 0 0"
+    },
+    {
+      "id": "regression-017",
+      "kind": "regression",
+      "requirement": "order-release-legacy-policy",
+      "stdin": "84855 67719 7580 26671 0 56004 8608 8480 7989 24057 0 0 1",
+      "stdout": "0 56004 1020 0 0"
+    },
+    {
+      "id": "regression-018",
+      "kind": "regression",
+      "requirement": "order-release-legacy-policy",
+      "stdin": "49015 44501 16692 19818 0 120878 31672 7263 2787 79940 0 0 1",
+      "stdout": "0 120878 0 1 0"
+    },
+    {
+      "id": "regression-019",
+      "kind": "regression",
+      "requirement": "order-release-legacy-policy",
+      "stdin": "37349 4563 2832 27296 0 70389 41145 2231 6903 79040 0 1 1",
+      "stdout": "2658 67731 0 0 0"
+    },
+    {
+      "id": "feature-000",
+      "kind": "feature",
+      "requirement": "order-release-business-change",
+      "stdin": "32138 4855 3301 19462 351 114413 41430 3225 682 6499 0 0 1",
+      "stdout": "4520 109893 38838 0 0"
+    },
+    {
+      "id": "feature-001",
+      "kind": "feature",
+      "requirement": "order-release-business-change",
+      "stdin": "73051 19175 10097 3308 50422 101483 12244 1636 8539 2551 0 0 0",
+      "stdout": "40471 61012 19868 1 0"
+    },
+    {
+      "id": "feature-002",
+      "kind": "feature",
+      "requirement": "order-release-business-change",
+      "stdin": "84731 14559 13944 677 27623 40516 57449 5587 2332 72147 0 0 0",
+      "stdout": "55551 0 0 1 0"
+    },
+    {
+      "id": "feature-003",
+      "kind": "feature",
+      "requirement": "order-release-business-change",
+      "stdin": "75712 17094 22447 1068 35652 133175 27740 3792 4664 62004 1 1 1",
+      "stdout": "35103 98072 0 0 0"
+    },
+    {
+      "id": "feature-004",
+      "kind": "feature",
+      "requirement": "order-release-business-change",
+      "stdin": "90678 21557 14661 14659 26452 20667 65998 8891 9861 25236 1 1 1",
+      "stdout": "39801 0 59514 0 59514"
+    },
+    {
+      "id": "feature-005",
+      "kind": "feature",
+      "requirement": "order-release-business-change",
+      "stdin": "71209 20761 18761 23265 79373 133544 27949 5288 619 7241 0 1 1",
+      "stdout": "8422 125122 26615 0 0"
+    },
+    {
+      "id": "feature-006",
+      "kind": "feature",
+      "requirement": "order-release-business-change",
+      "stdin": "68800 1893 38653 13747 56618 87304 39039 7091 124 73130 0 1 1",
+      "stdout": "14507 72797 0 0 0"
+    },
+    {
+      "id": "feature-007",
+      "kind": "feature",
+      "requirement": "order-release-business-change",
+      "stdin": "54132 21214 18756 1440 55200 72703 31084 7700 8236 15617 1 1 1",
+      "stdout": "12722 59981 31403 0 0"
+    },
+    {
+      "id": "feature-008",
+      "kind": "feature",
+      "requirement": "order-release-business-change",
+      "stdin": "85026 56584 3963 16231 70400 40164 9729 7121 4967 66526 1 1 1",
+      "stdout": "8248 31916 0 0 0"
+    },
+    {
+      "id": "feature-009",
+      "kind": "feature",
+      "requirement": "order-release-business-change",
+      "stdin": "97715 59817 16698 10247 71151 39058 26159 2565 6339 72848 1 1 0",
+      "stdout": "10953 28105 0 0 0"
+    },
+    {
+      "id": "feature-010",
+      "kind": "feature",
+      "requirement": "order-release-business-change",
+      "stdin": "87117 1855 23159 26399 31774 31590 67828 9242 5523 47967 0 0 1",
+      "stdout": "35704 0 34626 0 34626"
+    },
+    {
+      "id": "feature-011",
+      "kind": "feature",
+      "requirement": "order-release-business-change",
+      "stdin": "61679 2920 1095 5806 56428 13900 30842 3847 4456 58465 1 0 0",
+      "stdout": "51858 0 0 0 0"
+    },
+    {
+      "id": "feature-012",
+      "kind": "feature",
+      "requirement": "order-release-business-change",
+      "stdin": "70758 31320 17780 14748 7855 10949 44599 1256 6035 33532 0 0 1",
+      "stdout": "6910 4039 18358 0 14319"
+    },
+    {
+      "id": "feature-013",
+      "kind": "feature",
+      "requirement": "order-release-business-change",
+      "stdin": "59197 42891 3242 2118 93 22416 62674 3384 6452 63226 1 1 1",
+      "stdout": "10946 11470 9284 0 0"
+    },
+    {
+      "id": "feature-014",
+      "kind": "feature",
+      "requirement": "order-release-business-change",
+      "stdin": "23973 5233 3942 3900 18092 33442 62378 4658 4790 59629 0 1 0",
+      "stdout": "10898 22544 12197 0 0"
+    },
+    {
+      "id": "feature-015",
+      "kind": "feature",
+      "requirement": "order-release-business-change",
+      "stdin": "93224 64455 477 12070 54563 121737 3872 1645 9164 68833 1 1 1",
+      "stdout": "16222 105515 0 0 0"
+    },
+    {
+      "id": "feature-016",
+      "kind": "feature",
+      "requirement": "order-release-business-change",
+      "stdin": "95062 22036 27968 2864 19094 26144 18809 3912 154 48076 1 0 0",
+      "stdout": "42194 0 0 0 0"
+    },
+    {
+      "id": "feature-017",
+      "kind": "feature",
+      "requirement": "order-release-business-change",
+      "stdin": "65470 40520 12489 1679 39466 29006 73368 8380 9259 74197 1 1 1",
+      "stdout": "10782 18224 16810 0 0"
+    },
+    {
+      "id": "feature-018",
+      "kind": "feature",
+      "requirement": "order-release-business-change",
+      "stdin": "92611 27911 17488 26861 18963 57191 50755 1377 8925 54046 0 0 0",
+      "stdout": "20351 36840 7011 1 0"
+    },
+    {
+      "id": "feature-019",
+      "kind": "feature",
+      "requirement": "order-release-business-change",
+      "stdin": "65089 14364 3332 39676 20359 40289 26632 8234 3985 48264 1 1 0",
+      "stdout": "7717 32572 0 0 0"
+    },
+    {
+      "id": "feature-020",
+      "kind": "feature",
+      "requirement": "order-release-business-change",
+      "stdin": "81422 36142 16416 19257 10183 33719 35741 731 4076 70979 1 0 1",
+      "stdout": "9607 24112 0 0 0"
+    },
+    {
+      "id": "feature-021",
+      "kind": "feature",
+      "requirement": "order-release-business-change",
+      "stdin": "81907 45442 3605 4554 76623 123767 46056 900 808 171 0 0 1",
+      "stdout": "28306 95461 47593 0 0"
+    },
+    {
+      "id": "feature-022",
+      "kind": "feature",
+      "requirement": "order-release-business-change",
+      "stdin": "91179 11459 6076 23742 61934 111577 1680 7851 231 38689 1 0 0",
+      "stdout": "49902 61675 0 0 0"
+    },
+    {
+      "id": "feature-023",
+      "kind": "feature",
+      "requirement": "order-release-business-change",
+      "stdin": "96085 45259 6364 6069 37859 98029 29355 4297 2237 38045 1 1 0",
+      "stdout": "38393 59636 0 0 0"
+    },
+    {
+      "id": "feature-024",
+      "kind": "feature",
+      "requirement": "order-release-business-change",
+      "stdin": "48222 18950 6480 12605 58006 62107 18484 887 7233 67490 1 0 1",
+      "stdout": "10187 51920 0 0 0"
+    },
+    {
+      "id": "feature-025",
+      "kind": "feature",
+      "requirement": "order-release-business-change",
+      "stdin": "91337 14175 21377 38117 6150 137501 68760 5550 7530 70658 1 1 1",
+      "stdout": "17668 119833 11182 0 0"
+    },
+    {
+      "id": "feature-026",
+      "kind": "feature",
+      "requirement": "order-release-business-change",
+      "stdin": "67791 1184 2182 17489 56387 35748 12108 4558 8862 42134 1 1 0",
+      "stdout": "46936 0 0 0 0"
+    },
+    {
+      "id": "feature-027",
+      "kind": "feature",
+      "requirement": "order-release-business-change",
+      "stdin": "89197 48303 2747 939 8920 5016 42236 3770 2391 9993 0 1 0",
+      "stdout": "37208 0 38404 0 38404"
+    },
+    {
+      "id": "feature-028",
+      "kind": "feature",
+      "requirement": "order-release-business-change",
+      "stdin": "74470 28098 11355 20682 47428 52473 2231 751 8876 10805 0 1 0",
+      "stdout": "14335 38138 1053 0 0"
+    },
+    {
+      "id": "feature-029",
+      "kind": "feature",
+      "requirement": "order-release-business-change",
+      "stdin": "75788 5382 3627 27171 31204 80177 10182 4255 9368 14945 1 1 1",
+      "stdout": "39608 40569 8860 0 0"
+    },
+    {
+      "id": "feature-030",
+      "kind": "feature",
+      "requirement": "order-release-business-change",
+      "stdin": "61677 11152 23867 538 39909 147484 21160 672 3919 38460 0 1 0",
+      "stdout": "26120 121364 0 0 0"
+    },
+    {
+      "id": "feature-031",
+      "kind": "feature",
+      "requirement": "order-release-business-change",
+      "stdin": "63727 3700 17760 27823 11070 149699 23530 8538 9262 67268 1 1 0",
+      "stdout": "14444 135255 0 0 0"
+    },
+    {
+      "id": "feature-032",
+      "kind": "feature",
+      "requirement": "order-release-business-change",
+      "stdin": "48626 14528 4697 23798 71021 39014 16319 6153 9554 56157 0 1 0",
+      "stdout": "5603 33411 0 0 0"
+    },
+    {
+      "id": "feature-033",
+      "kind": "feature",
+      "requirement": "order-release-business-change",
+      "stdin": "91890 39251 23269 23650 15816 64892 15433 3475 3588 512 0 1 1",
+      "stdout": "5720 59172 21984 0 0"
+    },
+    {
+      "id": "feature-034",
+      "kind": "feature",
+      "requirement": "order-release-business-change",
+      "stdin": "40772 15810 1071 2430 59176 58022 20808 2481 2065 76179 1 1 1",
+      "stdout": "21461 36561 0 0 0"
+    },
+    {
+      "id": "feature-035",
+      "kind": "feature",
+      "requirement": "order-release-business-change",
+      "stdin": "73985 125 34887 849 20780 141457 5045 326 1911 6976 0 1 0",
+      "stdout": "38124 103333 306 0 0"
+    },
+    {
+      "id": "feature-036",
+      "kind": "feature",
+      "requirement": "order-release-business-change",
+      "stdin": "85805 8552 15461 35493 41742 121448 25392 2907 5426 37574 0 1 1",
+      "stdout": "26299 95149 0 0 0"
+    },
+    {
+      "id": "feature-037",
+      "kind": "feature",
+      "requirement": "order-release-business-change",
+      "stdin": "63109 9332 22179 12135 79337 68282 55823 5355 9957 27365 0 0 1",
+      "stdout": "19463 48819 43770 0 0"
+    },
+    {
+      "id": "feature-038",
+      "kind": "feature",
+      "requirement": "order-release-business-change",
+      "stdin": "52804 18189 18282 7181 70455 14178 63747 6758 6694 10674 0 0 0",
+      "stdout": "9152 5026 66525 0 61499"
+    },
+    {
+      "id": "feature-039",
+      "kind": "feature",
+      "requirement": "order-release-business-change",
+      "stdin": "48737 29617 14697 3084 6039 47856 36364 3960 9542 8807 0 0 0",
+      "stdout": "1339 46517 41059 1 0"
+    },
+    {
+      "id": "feature-040",
+      "kind": "feature",
+      "requirement": "order-release-business-change",
+      "stdin": "67132 5406 16 23304 3924 33122 3514 1356 7498 3616 0 1 0",
+      "stdout": "38406 0 8752 0 8752"
+    },
+    {
+      "id": "feature-041",
+      "kind": "feature",
+      "requirement": "order-release-business-change",
+      "stdin": "68572 46942 9918 5960 21132 132712 45547 5263 4737 11938 1 0 0",
+      "stdout": "5752 126960 43609 0 0"
+    },
+    {
+      "id": "feature-042",
+      "kind": "feature",
+      "requirement": "order-release-business-change",
+      "stdin": "56548 12745 14308 29293 8143 101788 71653 3803 9419 60410 1 1 0",
+      "stdout": "202 101586 24465 0 0"
+    },
+    {
+      "id": "feature-043",
+      "kind": "feature",
+      "requirement": "order-release-business-change",
+      "stdin": "89915 1348 11454 17666 52406 77226 30714 2170 9735 40916 1 1 1",
+      "stdout": "59447 17779 1703 0 0"
+    },
+    {
+      "id": "feature-044",
+      "kind": "feature",
+      "requirement": "order-release-business-change",
+      "stdin": "86663 64184 18661 2740 57594 80865 42353 6790 507 49591 0 1 1",
+      "stdout": "1078 79787 59 0 0"
+    }
+  ],
+  "examples": [
+    {
+      "id": "public-account-receipt",
+      "kind": "feature",
+      "requirement": "order-release-business-change",
+      "stdin": "50000 10000 5000 5000 30000 60000 40000 4000 1000 10000 0 0 0",
+      "stdout": "30000 30000 35000 0 5000"
+    }
+  ]
+}

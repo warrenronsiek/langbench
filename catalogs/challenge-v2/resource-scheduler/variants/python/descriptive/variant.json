@@ -1,0 +1,8 @@
+{
+  "task": "resource-scheduler",
+  "language": "python",
+  "naming": "descriptive",
+  "source": "solution.py",
+  "build": "",
+  "run": "python3 runner.py"
+}

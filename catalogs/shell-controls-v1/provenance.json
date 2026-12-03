@@ -1,0 +1,170 @@
+{
+  "authored_at_utc": "2026-11-01T05:32:02Z",
+  "status": "Prepared for root review; not registered or called",
+  "baseline": "catalogs/runtime-v7/baseline",
+  "baseline_provenance_sha256": "fc1c6fb9faf8eca379e498e51ead6c6233d4ea80006c91f403f76ac21237138d",
+  "image": "sha256:e9e1bf7231cb9a6d7f38b1b5b34841ab3affb05abfad1c262675ec02f533b754",
+  "control": "transport_probe(value) returns value+1 through fixed runner mode6",
+  "old_hidden_regressions": 300,
+  "new_probe_cases": 8,
+  "public_examples": 3,
+  "old_case_transformations": "ID prefix old- and kind regression only; every old stdin/stdout/requirement remains exact",
+  "module_transformations": "Exact working baseline bytes, then LF separators and one transport_probe definition. No old function body changed.",
+  "runner_transformations": "Add probe import for Python/JavaScript and mode6 dispatch before existing0..5 branches. Old branch bodies, raw mode4 framing and C terminal-LF/CR handling remain exact.",
+  "document_transformations": "Copy existing API/COMPILER_ABI/VM_API/CONTROL_API documents exactly. Replace historical TASK/TOOLCHAIN with the new agentic-shell contract only in this fresh catalog.",
+  "execution": "Author reads/hashes/writes specimen data only. All specimen execution is DockerSandbox with the pinned image.",
+  "model_calls": 0,
+  "nexus_writes": 0,
+  "languages": {
+    "python": {
+      "baseline_bytes": 135788,
+      "baseline_sha256": "41a9b81c19f329677241103ab773e5a117db79f57e1f921beec3395bc120df0e",
+      "starter_bytes": 135835,
+      "reference_bytes": 135839,
+      "runner_sha256": "3d56aabe2fdebe46f7b3922cd013713b11c924c5d13dab8c999778dbd9b02add",
+      "source_limit_bytes": 262144
+    },
+    "javascript": {
+      "baseline_bytes": 208363,
+      "baseline_sha256": "10b7de545d28f7a061e069b9d2d532261f8553f864bc248177ce94444a761866",
+      "starter_bytes": 208426,
+      "reference_bytes": 208430,
+      "runner_sha256": "7000a5b79e24dbb9beca6dfdab7f7d52550ee92715c3fd56ec5b5ae81781dac0",
+      "source_limit_bytes": 262144
+    },
+    "rust": {
+      "baseline_bytes": 226565,
+      "baseline_sha256": "da8347f2c7ef50446d374582165b8d7dcab60aeda490bf6a20ae5c546553a7b0",
+      "starter_bytes": 226623,
+      "reference_bytes": 226627,
+      "runner_sha256": "505c6328f2d245ba5289d1726988f0f78ac52183ac7c8e2e554215d13dd1d3b8",
+      "source_limit_bytes": 262144
+    },
+    "c": {
+      "baseline_bytes": 217822,
+      "baseline_sha256": "1a1ca6b0f44ff5249331e8ffca2bac856570e5ab38bd3c8963bdb63e770ebdfe",
+      "starter_bytes": 217896,
+      "reference_bytes": 217900,
+      "runner_sha256": "fff48f73c7e2f00170a29910f43a6a85d7a1647f42b8269eb402618b48367cfa",
+      "source_limit_bytes": 262144
+    }
+  },
+  "source_inputs": {
+    "python/solution.py": {
+      "sha256": "41a9b81c19f329677241103ab773e5a117db79f57e1f921beec3395bc120df0e",
+      "bytes": 135788
+    },
+    "python/runner.py": {
+      "sha256": "67a46b07aae9dba27bd1a56e997cef6bc1bd8cc83d4ac2350adbc16cf2b9cc73",
+      "bytes": 1592
+    },
+    "python/API.md": {
+      "sha256": "8334cf850dbdc7d363a2dd514737232f1e15b54beb323bdcb83b7c43f75d0d41",
+      "bytes": 6193
+    },
+    "python/COMPILER_ABI.md": {
+      "sha256": "4417389e20012e9303fc3704265b0955eae164ad2f442db708a1bcfa905b8a55",
+      "bytes": 10346
+    },
+    "python/VM_API.md": {
+      "sha256": "860f5cc6dd02faf7e020f7103f474aa9cf6dc150cad89be7d7042dc4bd07a7c4",
+      "bytes": 5432
+    },
+    "python/CONTROL_API.md": {
+      "sha256": "addb25af5a9c4fd4b5689b61c7dddf2c77c91bb2139d957a0d2e1c0a56930308",
+      "bytes": 14053
+    },
+    "evaluator/variants/python/variant.json": {
+      "sha256": "bfa11604884ed166544e17ae6c040f9bb4345b3b5baaf0dfd51707fd64f62058",
+      "bytes": 157
+    },
+    "javascript/solution.mjs": {
+      "sha256": "10b7de545d28f7a061e069b9d2d532261f8553f864bc248177ce94444a761866",
+      "bytes": 208363
+    },
+    "javascript/runner.mjs": {
+      "sha256": "0c78deea068a397b53c503ce6ccc7f487f1c293cd0fdcf9a7d7e5914b1ad565e",
+      "bytes": 1789
+    },
+    "javascript/API.md": {
+      "sha256": "8334cf850dbdc7d363a2dd514737232f1e15b54beb323bdcb83b7c43f75d0d41",
+      "bytes": 6193
+    },
+    "javascript/COMPILER_ABI.md": {
+      "sha256": "4417389e20012e9303fc3704265b0955eae164ad2f442db708a1bcfa905b8a55",
+      "bytes": 10346
+    },
+    "javascript/VM_API.md": {
+      "sha256": "860f5cc6dd02faf7e020f7103f474aa9cf6dc150cad89be7d7042dc4bd07a7c4",
+      "bytes": 5432
+    },
+    "javascript/CONTROL_API.md": {
+      "sha256": "addb25af5a9c4fd4b5689b61c7dddf2c77c91bb2139d957a0d2e1c0a56930308",
+      "bytes": 14053
+    },
+    "evaluator/variants/javascript/variant.json": {
+      "sha256": "456a29b50aae3bddbb2dbe5c08edc5cfd6b395b41eb470fb6b4a0b5950de5720",
+      "bytes": 160
+    },
+    "rust/solution.rs": {
+      "sha256": "da8347f2c7ef50446d374582165b8d7dcab60aeda490bf6a20ae5c546553a7b0",
+      "bytes": 226565
+    },
+    "rust/runner.rs": {
+      "sha256": "a6f6353b5e3361514ba20dda7332809407813279dd576b8f9882cef071abe49d",
+      "bytes": 2514
+    },
+    "rust/API.md": {
+      "sha256": "8334cf850dbdc7d363a2dd514737232f1e15b54beb323bdcb83b7c43f75d0d41",
+      "bytes": 6193
+    },
+    "rust/COMPILER_ABI.md": {
+      "sha256": "4417389e20012e9303fc3704265b0955eae164ad2f442db708a1bcfa905b8a55",
+      "bytes": 10346
+    },
+    "rust/VM_API.md": {
+      "sha256": "860f5cc6dd02faf7e020f7103f474aa9cf6dc150cad89be7d7042dc4bd07a7c4",
+      "bytes": 5432
+    },
+    "rust/CONTROL_API.md": {
+      "sha256": "addb25af5a9c4fd4b5689b61c7dddf2c77c91bb2139d957a0d2e1c0a56930308",
+      "bytes": 14053
+    },
+    "evaluator/variants/rust/variant.json": {
+      "sha256": "a7295bd3ddb05612d0999d5605c2065175ae3bc543a937ea4a0aefaaf9c2941c",
+      "bytes": 188
+    },
+    "c/solution.h": {
+      "sha256": "1a1ca6b0f44ff5249331e8ffca2bac856570e5ab38bd3c8963bdb63e770ebdfe",
+      "bytes": 217822
+    },
+    "c/runner.c": {
+      "sha256": "590e7277b2194bbbbb4c22e64ebbb739241a8ad861274aeb32b84f6f2d6a1c33",
+      "bytes": 4047
+    },
+    "c/API.md": {
+      "sha256": "8334cf850dbdc7d363a2dd514737232f1e15b54beb323bdcb83b7c43f75d0d41",
+      "bytes": 6193
+    },
+    "c/COMPILER_ABI.md": {
+      "sha256": "4417389e20012e9303fc3704265b0955eae164ad2f442db708a1bcfa905b8a55",
+      "bytes": 10346
+    },
+    "c/VM_API.md": {
+      "sha256": "860f5cc6dd02faf7e020f7103f474aa9cf6dc150cad89be7d7042dc4bd07a7c4",
+      "bytes": 5432
+    },
+    "c/CONTROL_API.md": {
+      "sha256": "addb25af5a9c4fd4b5689b61c7dddf2c77c91bb2139d957a0d2e1c0a56930308",
+      "bytes": 14053
+    },
+    "evaluator/variants/c/variant.json": {
+      "sha256": "dd18d1ac340cd6c508a75f66731835b426be2c0bb99f07cf0fa31acf58861cf8",
+      "bytes": 179
+    },
+    "evaluator/task.json": {
+      "sha256": "8b1371337000c9e08e24f59f92442c7a410b9dd9a6e23216fdb3f611f3982434",
+      "bytes": 178421
+    }
+  }
+}

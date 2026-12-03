@@ -1,0 +1,726 @@
+{
+  "format_version": 1,
+  "revision": 3,
+  "scope": "Final prospective witness eligibility only; no accuracy/input/answer change.",
+  "policy": "V2 conditions plus a necessary support restriction or effective flex-flex intersection/permutation. Binder/function-type/direct assignment complexity alone is insufficient.",
+  "previous_map_sha256": "973b0656a1e67cd9940f3344c28fc08375791c011c57514b8abad5c93fba9ba8",
+  "classifier_sha256": "aa3d9ae07da310cec1e22de8c08a6fb62f151f8055c75e164a8cbaabb233b213",
+  "answers_sha256": "85cb1df4bfbfb2097f0d3723d1b1f1272220864a314062a121928b429961a23a",
+  "removed_before_calls": [
+    "h-flex-rigid-pruning-04",
+    "h-aliases-occurs-scope-06",
+    "h-functional-parameters-03",
+    "h-mixed-interactions-02",
+    "h-mixed-interactions-08",
+    "h-mixed-interactions-09",
+    "p-shape-07"
+  ],
+  "cases": {
+    "78ca3a2135c333672d8b40498ddae57457022dfe82a465f419c1d62a478d180d": {
+      "id": "h-binder-rigid-00",
+      "split": "hidden",
+      "eligible": false,
+      "reasons": [
+        "direct/simple assignment outside the positive-feature policy"
+      ]
+    },
+    "5aef6026b89db15d0a6bd3ec15f8a68219d0d1d3c89e5103ddfc542de726fde5": {
+      "id": "h-binder-rigid-01",
+      "split": "hidden",
+      "eligible": false,
+      "reasons": [
+        "direct/simple assignment outside the positive-feature policy"
+      ]
+    },
+    "a2c80f7d12747c8817731f872639335ad9dbe04945b8819c1ea2a02115b79127": {
+      "id": "h-binder-rigid-02",
+      "split": "hidden",
+      "eligible": false,
+      "reasons": [
+        "no equation involves two distinct original unknowns"
+      ]
+    },
+    "20f23a8e6e7dc8b77b9855ba06eb44ed99450e6ee781db9d558536ec18fc4ca5": {
+      "id": "h-binder-rigid-03",
+      "split": "hidden",
+      "eligible": false,
+      "reasons": [
+        "direct/simple assignment outside the positive-feature policy"
+      ]
+    },
+    "79e273b4bdfabf5344165f5945d360c329c31ae85a978497dc0ce611b531ae22": {
+      "id": "h-binder-rigid-04",
+      "split": "hidden",
+      "eligible": false,
+      "reasons": [
+        "FAIL verdicts never supply a positive witness"
+      ]
+    },
+    "fd5b92d18d65f645bc7195f8a2bbac84cc9ea7a517c6dd22b9965c3111d16b55": {
+      "id": "h-binder-rigid-05",
+      "split": "hidden",
+      "eligible": false,
+      "reasons": [
+        "rigid-only, unconstrained or identity-solved problem"
+      ]
+    },
+    "12b5180b45a146d7bce17bdc0bdff999722338bd96d2bec568f11587f201b2f5": {
+      "id": "h-binder-rigid-06",
+      "split": "hidden",
+      "eligible": false,
+      "reasons": [
+        "FAIL verdicts never supply a positive witness"
+      ]
+    },
+    "94b68915f4967e6135f4fcec96cd34a140d355e96ccc8a5da2d67f3bf057ad31": {
+      "id": "h-binder-rigid-07",
+      "split": "hidden",
+      "eligible": false,
+      "reasons": [
+        "only closed atomic constants or zero-arity residuals"
+      ]
+    },
+    "e666d977d4738aad9d4cb3a0c4021ad4719527ba8ccbf428b7434f9ccc24b24e": {
+      "id": "h-binder-rigid-08",
+      "split": "hidden",
+      "eligible": false,
+      "reasons": [
+        "no equation involves two distinct original unknowns"
+      ]
+    },
+    "aae483cbb6035c3719d29aed281b633e19dad3b47dabf5011586292507c95aa7": {
+      "id": "h-binder-rigid-09",
+      "split": "hidden",
+      "eligible": false,
+      "reasons": [
+        "no equation involves two distinct original unknowns"
+      ]
+    },
+    "c6d934a51087b1385adc3b6b0b57db600236fbca434c4bdb3de872502e423065": {
+      "id": "h-flex-rigid-pruning-00",
+      "split": "hidden",
+      "eligible": true,
+      "reasons": [
+        "coupled flex-flex unknowns require proper support intersection or parameter permutation"
+      ]
+    },
+    "8ad58d52edd1b96e3dfe3024777327cfb85c6d60b7eec67b3818c7fa50ed5eae": {
+      "id": "h-flex-rigid-pruning-01",
+      "split": "hidden",
+      "eligible": true,
+      "reasons": [
+        "coupled problem requires a scoped or pointwise support restriction"
+      ]
+    },
+    "4de21f699eca8ef0744f875f6f12b80a5e925c68f39ef61c58551cf291c3d71e": {
+      "id": "h-flex-rigid-pruning-02",
+      "split": "hidden",
+      "eligible": false,
+      "reasons": [
+        "FAIL verdicts never supply a positive witness"
+      ]
+    },
+    "530f586a4c813f7bb4520c390816f6d7d772143efeb026a3cdca6756d835e1b9": {
+      "id": "h-flex-rigid-pruning-03",
+      "split": "hidden",
+      "eligible": true,
+      "reasons": [
+        "coupled problem requires a scoped or pointwise support restriction"
+      ]
+    },
+    "ac658e66ebc7aea7b76e634d878fbbcdcf93e29546601fd2e604445fbca86631": {
+      "id": "h-flex-rigid-pruning-04",
+      "split": "hidden",
+      "eligible": false,
+      "reasons": [
+        "ordinary direct bindings, binders or functional parameters alone do not qualify"
+      ]
+    },
+    "1b1a318640f1a5fa6d96b7530ff0dcca8f296e442d0d8e2052bb8aa907e6f5e4": {
+      "id": "h-flex-rigid-pruning-05",
+      "split": "hidden",
+      "eligible": true,
+      "reasons": [
+        "coupled problem requires a scoped or pointwise support restriction"
+      ]
+    },
+    "3667c5cb1f7da67209761ece33c850dc1f846e849e7c1cf183b1bcc728188240": {
+      "id": "h-flex-rigid-pruning-06",
+      "split": "hidden",
+      "eligible": true,
+      "reasons": [
+        "coupled problem requires a scoped or pointwise support restriction"
+      ]
+    },
+    "c2bbcf66ec43be79b1e4a99690e0581e8aa619873911fc8d024ae4ac1617c15a": {
+      "id": "h-flex-rigid-pruning-07",
+      "split": "hidden",
+      "eligible": true,
+      "reasons": [
+        "coupled flex-flex unknowns require proper support intersection or parameter permutation"
+      ]
+    },
+    "c1eecb4575c254e718255e425e9daea2f5257dcea8441b1155ea229c77027e53": {
+      "id": "h-flex-rigid-pruning-08",
+      "split": "hidden",
+      "eligible": true,
+      "reasons": [
+        "coupled problem requires a scoped or pointwise support restriction"
+      ]
+    },
+    "2d53e3d8d3ed447cf43f9b1055c25ed783a6d249778875dd1bced3709827e60c": {
+      "id": "h-flex-rigid-pruning-09",
+      "split": "hidden",
+      "eligible": false,
+      "reasons": [
+        "direct/simple assignment outside the positive-feature policy"
+      ]
+    },
+    "0a22214fb9402ed3dc8d518e55864f9c98370a41d1de2b2483414e20d7c42ac3": {
+      "id": "h-different-flex-intersection-00",
+      "split": "hidden",
+      "eligible": true,
+      "reasons": [
+        "coupled flex-flex unknowns require proper support intersection or parameter permutation"
+      ]
+    },
+    "c0ccb287125fe2d89cf5b76f619f76af0ba527f9a8153e93196792d93f667a12": {
+      "id": "h-different-flex-intersection-01",
+      "split": "hidden",
+      "eligible": true,
+      "reasons": [
+        "coupled flex-flex unknowns require proper support intersection or parameter permutation"
+      ]
+    },
+    "547a9c9006795782f7244b6ea2eb1f60d909971fcca884166c4dd94d2b78f58a": {
+      "id": "h-different-flex-intersection-02",
+      "split": "hidden",
+      "eligible": false,
+      "reasons": [
+        "only closed atomic constants or zero-arity residuals"
+      ]
+    },
+    "7159218889a5c2f0792cf69ff9142b4abbabc288c38f28cb87b38e7effe0536b": {
+      "id": "h-different-flex-intersection-03",
+      "split": "hidden",
+      "eligible": true,
+      "reasons": [
+        "coupled flex-flex unknowns require proper support intersection or parameter permutation"
+      ]
+    },
+    "a42db595c8e8d6ddb8392758e1dac852fe23486066e8f6a86df0aeb988a51cc3": {
+      "id": "h-different-flex-intersection-04",
+      "split": "hidden",
+      "eligible": true,
+      "reasons": [
+        "coupled flex-flex unknowns require proper support intersection or parameter permutation"
+      ]
+    },
+    "b2db30daa2d4a87301c4eeca5e0b60335435eea6190566388920e85a50beeb8f": {
+      "id": "h-different-flex-intersection-05",
+      "split": "hidden",
+      "eligible": false,
+      "reasons": [
+        "only closed atomic constants or zero-arity residuals"
+      ]
+    },
+    "330c22270f0120814d9d082de79dac4220b73da98dc9a9e9416a87f213a33fe7": {
+      "id": "h-different-flex-intersection-06",
+      "split": "hidden",
+      "eligible": false,
+      "reasons": [
+        "only closed atomic constants or zero-arity residuals"
+      ]
+    },
+    "b27d77b73ff1d2c23189a6930fdd374a60476fc61b7bac50e1ee17c1d4fbee82": {
+      "id": "h-different-flex-intersection-07",
+      "split": "hidden",
+      "eligible": true,
+      "reasons": [
+        "coupled flex-flex unknowns require proper support intersection or parameter permutation"
+      ]
+    },
+    "b5d1e35a972a5214146b10fa6d4812309aaccbfb348a077c65121a0cf018d371": {
+      "id": "h-different-flex-intersection-08",
+      "split": "hidden",
+      "eligible": true,
+      "reasons": [
+        "coupled flex-flex unknowns require proper support intersection or parameter permutation"
+      ]
+    },
+    "5e4c54fef27a6f87746a97028dd0dadd683b87d8bcdea92a17a57600f185014b": {
+      "id": "h-different-flex-intersection-09",
+      "split": "hidden",
+      "eligible": false,
+      "reasons": [
+        "FAIL verdicts never supply a positive witness"
+      ]
+    },
+    "01e20a148b27f30a4a015abc92d6e028481fec2d12d5a70c47877a05d5b9962a": {
+      "id": "h-same-meta-support-00",
+      "split": "hidden",
+      "eligible": false,
+      "reasons": [
+        "only closed atomic constants or zero-arity residuals"
+      ]
+    },
+    "6b063cf31a36bd4849f6e195a1637319996dadae05b0178faf2ca47604dfb556": {
+      "id": "h-same-meta-support-01",
+      "split": "hidden",
+      "eligible": false,
+      "reasons": [
+        "no equation involves two distinct original unknowns"
+      ]
+    },
+    "e6ee11665c041b3b178f15b2ed10e0bbc2753295c1a576dc563cc0f8aa84d2d1": {
+      "id": "h-same-meta-support-02",
+      "split": "hidden",
+      "eligible": false,
+      "reasons": [
+        "FAIL verdicts never supply a positive witness"
+      ]
+    },
+    "99bae13b6dc2722ee9344608ee29b28aaf3e4c3a2d4d8dccc9a138811a30d924": {
+      "id": "h-same-meta-support-03",
+      "split": "hidden",
+      "eligible": false,
+      "reasons": [
+        "no equation involves two distinct original unknowns"
+      ]
+    },
+    "99cf48947b13276a3b9ba3a0df67a490ec997f699077598deed0361456af7a66": {
+      "id": "h-same-meta-support-04",
+      "split": "hidden",
+      "eligible": false,
+      "reasons": [
+        "no equation involves two distinct original unknowns"
+      ]
+    },
+    "d76111c29156407d4fa062579ffd80b4bb5813fe9c88c3ced8a991761a6bafec": {
+      "id": "h-same-meta-support-05",
+      "split": "hidden",
+      "eligible": false,
+      "reasons": [
+        "no equation involves two distinct original unknowns"
+      ]
+    },
+    "5dccbc257eeafd90b0d6e534e69a9bf281951e5231f1bda5b92669c937ca70d7": {
+      "id": "h-same-meta-support-06",
+      "split": "hidden",
+      "eligible": false,
+      "reasons": [
+        "no equation involves two distinct original unknowns"
+      ]
+    },
+    "ba4b3c9b3ce0a623332fa444c9d900dfed9c0b72af29d34f2c9b4c806c00ee84": {
+      "id": "h-same-meta-support-07",
+      "split": "hidden",
+      "eligible": false,
+      "reasons": [
+        "only closed atomic constants or zero-arity residuals"
+      ]
+    },
+    "0ff4a55c213a097fd7683aa82fdac705e7e3ab643965e598127f48f714ec241c": {
+      "id": "h-same-meta-support-08",
+      "split": "hidden",
+      "eligible": false,
+      "reasons": [
+        "no equation involves two distinct original unknowns"
+      ]
+    },
+    "998fa6a3f4604ef5f558545cdc7a1b4bd1565a5c66d5c7938336db9518db491b": {
+      "id": "h-same-meta-support-09",
+      "split": "hidden",
+      "eligible": false,
+      "reasons": [
+        "no equation involves two distinct original unknowns"
+      ]
+    },
+    "c79f514dafff32c431419d8dabebd33e5a58edfc7c920446be3d50b7dbd7322b": {
+      "id": "h-aliases-occurs-scope-00",
+      "split": "hidden",
+      "eligible": false,
+      "reasons": [
+        "FAIL verdicts never supply a positive witness"
+      ]
+    },
+    "684c2f6a38117f0deef805a064365bb8c9fcb8f2b2ee4534651d9533f3c1f9bb": {
+      "id": "h-aliases-occurs-scope-01",
+      "split": "hidden",
+      "eligible": false,
+      "reasons": [
+        "FAIL verdicts never supply a positive witness"
+      ]
+    },
+    "7d7ec68052e9d2be035865b4c7d79f890982d21d2f481e694f40830d302ecb6d": {
+      "id": "h-aliases-occurs-scope-02",
+      "split": "hidden",
+      "eligible": false,
+      "reasons": [
+        "FAIL verdicts never supply a positive witness"
+      ]
+    },
+    "5f714a26bf9050bad9e410e9d556a7bba473657907df767aa47fe4e6635f9f62": {
+      "id": "h-aliases-occurs-scope-03",
+      "split": "hidden",
+      "eligible": false,
+      "reasons": [
+        "only closed atomic constants or zero-arity residuals"
+      ]
+    },
+    "d6ffda52aee54ae25809a081f3e3d22cdf2bd56e9f9953d695bdc72b22211bcd": {
+      "id": "h-aliases-occurs-scope-04",
+      "split": "hidden",
+      "eligible": false,
+      "reasons": [
+        "FAIL verdicts never supply a positive witness"
+      ]
+    },
+    "18566874623b0a8f217c546bc52729473bc463ddd3a39afd342492519a85998c": {
+      "id": "h-aliases-occurs-scope-05",
+      "split": "hidden",
+      "eligible": false,
+      "reasons": [
+        "FAIL verdicts never supply a positive witness"
+      ]
+    },
+    "63f0cb2640d1dd6f5b7c29f417bb1a092a0f5cf6b8031585daf45dd3ff42a351": {
+      "id": "h-aliases-occurs-scope-06",
+      "split": "hidden",
+      "eligible": false,
+      "reasons": [
+        "ordinary direct bindings, binders or functional parameters alone do not qualify"
+      ]
+    },
+    "ab31d4434a625a3d7e566a4a80fff0b80a0142809a7215fd1ac1e89d103f1152": {
+      "id": "h-aliases-occurs-scope-07",
+      "split": "hidden",
+      "eligible": false,
+      "reasons": [
+        "direct/simple assignment outside the positive-feature policy"
+      ]
+    },
+    "37de19132dcead09eefce2f31559a5d779b0b309b3d4d4f9f5a368a07ce4d58a": {
+      "id": "h-aliases-occurs-scope-08",
+      "split": "hidden",
+      "eligible": false,
+      "reasons": [
+        "FAIL verdicts never supply a positive witness"
+      ]
+    },
+    "82f3603c853e90cfc49d082cf35d193c574ca0a90471de7b980d0047d3e9bf2e": {
+      "id": "h-aliases-occurs-scope-09",
+      "split": "hidden",
+      "eligible": false,
+      "reasons": [
+        "FAIL verdicts never supply a positive witness"
+      ]
+    },
+    "ae8a5dbb71436f6c69f71d82981e678135e7bc3d20759f81aeb93559d82adac4": {
+      "id": "h-functional-parameters-00",
+      "split": "hidden",
+      "eligible": false,
+      "reasons": [
+        "direct/simple assignment outside the positive-feature policy"
+      ]
+    },
+    "de2a6b9cb1b3cc80aeef545244a3581ef3b64f7e9f97fbc521f050413c3265c3": {
+      "id": "h-functional-parameters-01",
+      "split": "hidden",
+      "eligible": false,
+      "reasons": [
+        "no equation involves two distinct original unknowns"
+      ]
+    },
+    "a9aab45e82ca3aeb182f77410f55bba901e7687fec98774c7840ed1269f4f179": {
+      "id": "h-functional-parameters-02",
+      "split": "hidden",
+      "eligible": false,
+      "reasons": [
+        "no equation involves two distinct original unknowns"
+      ]
+    },
+    "26b213ec05b0af1d4682afac0737e2a10c27e4482c49ef0d6c3e3c029d1c0d46": {
+      "id": "h-functional-parameters-03",
+      "split": "hidden",
+      "eligible": false,
+      "reasons": [
+        "ordinary direct bindings, binders or functional parameters alone do not qualify"
+      ]
+    },
+    "42ec807b5779540e57c90d9e09ffbec7c9d9ee9a5204c0df64b46c00a7553f38": {
+      "id": "h-functional-parameters-04",
+      "split": "hidden",
+      "eligible": false,
+      "reasons": [
+        "no equation involves two distinct original unknowns"
+      ]
+    },
+    "3ba8f9edaa3921a39d1b7434d49a963237dcd00d3da546d642e1d6621157288f": {
+      "id": "h-functional-parameters-05",
+      "split": "hidden",
+      "eligible": true,
+      "reasons": [
+        "coupled problem requires a scoped or pointwise support restriction"
+      ]
+    },
+    "e965a472e38134af1be63d63809ecb344ce5f0abf54f2aa237c830c0414fb833": {
+      "id": "h-functional-parameters-06",
+      "split": "hidden",
+      "eligible": true,
+      "reasons": [
+        "coupled flex-flex unknowns require proper support intersection or parameter permutation"
+      ]
+    },
+    "f04f21137a70dacfa094aa870522c17f15c8ee9f94aedd01c1c0dbfa50a1981d": {
+      "id": "h-functional-parameters-07",
+      "split": "hidden",
+      "eligible": false,
+      "reasons": [
+        "no equation involves two distinct original unknowns"
+      ]
+    },
+    "70160478b08b505992f86cc31ed85ab37e607db97c749983977927932ae1e61d": {
+      "id": "h-functional-parameters-08",
+      "split": "hidden",
+      "eligible": false,
+      "reasons": [
+        "FAIL verdicts never supply a positive witness"
+      ]
+    },
+    "da9846d599a00979c0d1a6b04ff5abf39c93a24193dba15e4304ad9a41394669": {
+      "id": "h-functional-parameters-09",
+      "split": "hidden",
+      "eligible": false,
+      "reasons": [
+        "direct/simple assignment outside the positive-feature policy"
+      ]
+    },
+    "e943857761e9fe3ba57a797aed8d5b21bb12b2abf5eeebc8846dd5afefaf9ca0": {
+      "id": "h-mixed-interactions-00",
+      "split": "hidden",
+      "eligible": true,
+      "reasons": [
+        "coupled problem requires a scoped or pointwise support restriction",
+        "coupled flex-flex unknowns require proper support intersection or parameter permutation"
+      ]
+    },
+    "a4eabb500982f6eac6e532f88c925a3f395aa794a194ad807256b8f132772888": {
+      "id": "h-mixed-interactions-01",
+      "split": "hidden",
+      "eligible": true,
+      "reasons": [
+        "coupled problem requires a scoped or pointwise support restriction"
+      ]
+    },
+    "d18d0db2017f721e35d5497e02a322d7b37801c7afaf867481e99c0017059306": {
+      "id": "h-mixed-interactions-02",
+      "split": "hidden",
+      "eligible": false,
+      "reasons": [
+        "ordinary direct bindings, binders or functional parameters alone do not qualify"
+      ]
+    },
+    "b3d6d720b1f526b1cfb965cf89547a40fb652ce4fc0e52f433b3ee92a794c002": {
+      "id": "h-mixed-interactions-03",
+      "split": "hidden",
+      "eligible": true,
+      "reasons": [
+        "coupled flex-flex unknowns require proper support intersection or parameter permutation"
+      ]
+    },
+    "dd2c51ff55c46e86bd2a17429ce7266736637c15f838d6cb9500cb8f43adca2b": {
+      "id": "h-mixed-interactions-04",
+      "split": "hidden",
+      "eligible": false,
+      "reasons": [
+        "FAIL verdicts never supply a positive witness"
+      ]
+    },
+    "fcf8427267c8fd2055b650c522ae2ee0d41d77a85f913765fa7a25b809cb7ee1": {
+      "id": "h-mixed-interactions-05",
+      "split": "hidden",
+      "eligible": true,
+      "reasons": [
+        "coupled flex-flex unknowns require proper support intersection or parameter permutation"
+      ]
+    },
+    "1dd4b92c7513e48cde05e46ef5ba7c32defb611fec54e9b6c96c3ba7e924a4aa": {
+      "id": "h-mixed-interactions-06",
+      "split": "hidden",
+      "eligible": true,
+      "reasons": [
+        "coupled problem requires a scoped or pointwise support restriction",
+        "coupled flex-flex unknowns require proper support intersection or parameter permutation"
+      ]
+    },
+    "9096f3de993c72f809d94374d55c9620acd0fd4d4a56ed80f5ef8ee0e8cd57c1": {
+      "id": "h-mixed-interactions-07",
+      "split": "hidden",
+      "eligible": false,
+      "reasons": [
+        "FAIL verdicts never supply a positive witness"
+      ]
+    },
+    "9af9917cbc46a536408f458e7a335e5dcbb5df317251dd628f293973b1603af7": {
+      "id": "h-mixed-interactions-08",
+      "split": "hidden",
+      "eligible": false,
+      "reasons": [
+        "ordinary direct bindings, binders or functional parameters alone do not qualify"
+      ]
+    },
+    "9218ae9484496ad52bc51fb1ef0498ea07d1992536234f6a9ab913f3e97efd8f": {
+      "id": "h-mixed-interactions-09",
+      "split": "hidden",
+      "eligible": false,
+      "reasons": [
+        "ordinary direct bindings, binders or functional parameters alone do not qualify"
+      ]
+    },
+    "02e5143eef5c0031863414b14c10db815ef716a823e0d091d4fc6626dc4f7850": {
+      "id": "h-freedom-degenerate-00",
+      "split": "hidden",
+      "eligible": false,
+      "reasons": [
+        "rigid-only, unconstrained or identity-solved problem"
+      ]
+    },
+    "3340e3d9bdba5039c6fdb97b7206045b0839ef86e49b14c2c10acb7bc71679b5": {
+      "id": "h-freedom-degenerate-01",
+      "split": "hidden",
+      "eligible": false,
+      "reasons": [
+        "rigid-only, unconstrained or identity-solved problem"
+      ]
+    },
+    "73c10bc84d12014766a8965dfdcd16303b869be85f0ab62dd6b8d9088037799d": {
+      "id": "h-freedom-degenerate-02",
+      "split": "hidden",
+      "eligible": false,
+      "reasons": [
+        "rigid-only, unconstrained or identity-solved problem"
+      ]
+    },
+    "a4c32d967a6f7e20fcac658ab7331525c5d1c1d3af6ded365906e939d5aeeaa4": {
+      "id": "h-freedom-degenerate-03",
+      "split": "hidden",
+      "eligible": false,
+      "reasons": [
+        "rigid-only, unconstrained or identity-solved problem"
+      ]
+    },
+    "26b72fb0046cb917d8c8aeb7b99edcb1ea084cff43366ab0f22168ea25bde7fd": {
+      "id": "h-freedom-degenerate-04",
+      "split": "hidden",
+      "eligible": false,
+      "reasons": [
+        "FAIL verdicts never supply a positive witness"
+      ]
+    },
+    "6af64e74d157bd4f205a441611ed27be5353b8f390a566a133da6b79e4bccc03": {
+      "id": "h-freedom-degenerate-05",
+      "split": "hidden",
+      "eligible": false,
+      "reasons": [
+        "rigid-only, unconstrained or identity-solved problem"
+      ]
+    },
+    "6942eb811bc0e9483244c51500010d89953bef657f68d1c0378bdb96543ca898": {
+      "id": "h-freedom-degenerate-06",
+      "split": "hidden",
+      "eligible": false,
+      "reasons": [
+        "rigid-only, unconstrained or identity-solved problem"
+      ]
+    },
+    "d5e97418834facbf9a6aee6d0798c55c6dde3d4c6bdc9227e9ee2668a3861bb3": {
+      "id": "h-freedom-degenerate-07",
+      "split": "hidden",
+      "eligible": false,
+      "reasons": [
+        "only closed atomic constants or zero-arity residuals"
+      ]
+    },
+    "296dd0f2a6891aa3a530e92515f9455093a398e9ae4ed0187b73427f29d0dcd2": {
+      "id": "h-freedom-degenerate-08",
+      "split": "hidden",
+      "eligible": false,
+      "reasons": [
+        "rigid-only, unconstrained or identity-solved problem"
+      ]
+    },
+    "a2005809639969ed65598ba809bdd313f2aeda84c5451e55b1106f362dc863ef": {
+      "id": "h-freedom-degenerate-09",
+      "split": "hidden",
+      "eligible": true,
+      "reasons": [
+        "coupled flex-flex unknowns require proper support intersection or parameter permutation"
+      ]
+    },
+    "6331eb16649270a551dd0e062b5da03bb3981110036f9772ed4d4668c642dae4": {
+      "id": "p-shape-00",
+      "split": "public",
+      "eligible": false,
+      "reasons": [
+        "rigid-only, unconstrained or identity-solved problem"
+      ]
+    },
+    "2f885c316504587cdd57a62b5565a8971ecb91f6bc6ee7aad60e1d5859162188": {
+      "id": "p-shape-01",
+      "split": "public",
+      "eligible": false,
+      "reasons": [
+        "FAIL verdicts never supply a positive witness"
+      ]
+    },
+    "52e84f894b837e7df4a430e91f45123e9a94f7054dd0efe4f956807b5c321361": {
+      "id": "p-shape-02",
+      "split": "public",
+      "eligible": false,
+      "reasons": [
+        "rigid-only, unconstrained or identity-solved problem"
+      ]
+    },
+    "2e42cf42e1cbfe850eba964fea8225ac7d5a5dc6ec1dc71dace283896e915e39": {
+      "id": "p-shape-03",
+      "split": "public",
+      "eligible": true,
+      "reasons": [
+        "coupled flex-flex unknowns require proper support intersection or parameter permutation"
+      ]
+    },
+    "c30ea94374aa94068c16b9752cba0ce8fa2eae7f60eeed1f5776461ab486b52f": {
+      "id": "p-shape-04",
+      "split": "public",
+      "eligible": false,
+      "reasons": [
+        "direct/simple assignment outside the positive-feature policy"
+      ]
+    },
+    "06d0d4994ae281ae1c975ddad3de55911d9f91cab2b96553a28bb1895225ed4d": {
+      "id": "p-shape-05",
+      "split": "public",
+      "eligible": false,
+      "reasons": [
+        "no equation involves two distinct original unknowns"
+      ]
+    },
+    "9dd29c11eec5fa98e8beb7f2ca9eec6944e0b0e3a384a4aabb51a3b5582e9697": {
+      "id": "p-shape-06",
+      "split": "public",
+      "eligible": false,
+      "reasons": [
+        "no equation involves two distinct original unknowns"
+      ]
+    },
+    "67bf7714032711bb96668113c189138505957bbab498efcd80c873e832b6717a": {
+      "id": "p-shape-07",
+      "split": "public",
+      "eligible": false,
+      "reasons": [
+        "ordinary direct bindings, binders or functional parameters alone do not qualify"
+      ]
+    }
+  }
+}

@@ -1,0 +1,1 @@
+class Solution{static String solve(String e){String[]g=e.split("\\s+");int b=Integer.parseInt(g[0]);int a=0;for(int f=1;f<1+b*3;f+=3){String d=g[f];String c=g[f+1];String h=g[f+2];if(d.equals("A")){a+=Integer.parseInt(h);}}return Integer.toString(a);}}

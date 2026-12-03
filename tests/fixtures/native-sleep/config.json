@@ -1,0 +1,15 @@
+{
+  "provider": "claude-cli",
+  "model": "claude-haiku-5-5",
+  "api_key_env": null,
+  "endpoint": null,
+  "reasoning_effort": "medium",
+  "pricing": null,
+  "codex": null,
+  "claude_cli": {
+    "version": "2.1.319",
+    "sha256": "1f53587e92dee8e089fa349188a4cda64fa34ace6e7b0ca2ee278ddaa3cc2ebd"
+  },
+  "openrouter": null,
+  "recovery": null
+}

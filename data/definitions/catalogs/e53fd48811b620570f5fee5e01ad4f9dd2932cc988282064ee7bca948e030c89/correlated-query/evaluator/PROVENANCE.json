@@ -1,0 +1,15 @@
+{
+  "method": "Trusted source JSON translated to SQLite independently of closed target compiler. Inputs held before derivation;504 expected database bags held before native output comparison.19root and19separate author hand controls. Native firstblind104/104. Shared-workspace procedural separation; no formal proof or attested isolation.",
+  "oracle_source_sha256": "3f938d99af3aa1ced222a63566aab6add36819bf047edfad6f1fd6194a520661",
+  "first_expected_sha256": "396eccc4b6bcedee200f5f6d4ccd965f53c37da473bee756e43b64696508b76d",
+  "input_hold_sha256": "8b41c6c14a4b7c5c39185e498332dbbaf6ad6aab3581d4a0293b4d1606973a29",
+  "manual_hold_sha256": "ad114536cb117fadbd84fc038ee2d4434868be3d1d2042b386863a97c5037fc8",
+  "oracle_audit_hold_sha256": "a7b7559711c4e579454f78fd23f2b1873b1d738967025fbb2fae9fafa7ccc0a8",
+  "checker_audit_hold_sha256": "087af67616c04c37017a3148f7804e2cb2d1ea4d973924a65d137d1769dba427",
+  "checker_sha256": "d4a53f3119cc49708287eb659d69cd7d260e10e43fb6f19be9ca8584cf4478a3",
+  "eligibility_sha256": "ee6db18355acadb22e73967d6fa423928e60a3b310c428d46281c00bc7aa5c9e",
+  "native_first_source_sha256": "b2ca1888a6dcb60012d9947f996b5f9e5984cd2b02ad5c987d9276b00a55a560",
+  "native_hold_sha256": "4e72eaa98bb5cda71412dc0ea9436177077845fa5228c0ea4cec4b572a65e116",
+  "runtime_hold_sha256": "73e6347abcafdac39fb936e460e4e14931ab2c522e12a1e55810a024c4cdf96f",
+  "model_calls": 0
+}

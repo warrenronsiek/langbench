@@ -1,0 +1,7 @@
+{
+  "status": "exited",
+  "exit_code": 0,
+  "stdout": "PASS valid internal ASCII CR oracle\n",
+  "stderr": "",
+  "seconds": 0.1600196249783039
+}

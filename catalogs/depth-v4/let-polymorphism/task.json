@@ -1,0 +1,1009 @@
+{
+  "id": "let-polymorphism",
+  "title": "Sound polymorphism in the existing ML type checker",
+  "cases": [
+    {
+      "id": "regression-000",
+      "kind": "regression",
+      "requirement": "legacy-monomorphic-checker",
+      "stdin": "1 0 0 -1 -1 -1",
+      "stdout": "T 1 0 1 -1 -1"
+    },
+    {
+      "id": "regression-001",
+      "kind": "regression",
+      "requirement": "legacy-monomorphic-checker",
+      "stdin": "1 1 0 -1 -1 -1",
+      "stdout": "T 1 0 2 -1 -1"
+    },
+    {
+      "id": "regression-002",
+      "kind": "regression",
+      "requirement": "legacy-monomorphic-checker",
+      "stdin": "3 2 0 -1 -1 -1 2 0 -1 -1 -1 6 0 0 1 -1",
+      "stdout": "T 2 1 3 -1 -1 5 0 0"
+    },
+    {
+      "id": "regression-003",
+      "kind": "regression",
+      "requirement": "legacy-monomorphic-checker",
+      "stdin": "2 3 3 -1 -1 -1 4 3 0 -1 -1",
+      "stdout": "T 2 1 0 0 -1 4 0 0"
+    },
+    {
+      "id": "regression-004",
+      "kind": "regression",
+      "requirement": "legacy-monomorphic-checker",
+      "stdin": "1 3 0 -1 -1 -1",
+      "stdout": "E"
+    },
+    {
+      "id": "regression-005",
+      "kind": "regression",
+      "requirement": "legacy-monomorphic-checker",
+      "stdin": "6 3 6 -1 -1 -1 4 6 0 -1 -1 0 0 -1 -1 -1 5 0 1 2 -1 2 0 -1 -1 -1 6 0 3 4 -1",
+      "stdout": "T 3 2 1 -1 -1 3 -1 -1 5 0 1"
+    },
+    {
+      "id": "regression-006",
+      "kind": "regression",
+      "requirement": "legacy-monomorphic-checker",
+      "stdin": "3 0 0 -1 -1 -1 1 0 -1 -1 -1 5 0 0 1 -1",
+      "stdout": "E"
+    },
+    {
+      "id": "regression-007",
+      "kind": "regression",
+      "requirement": "legacy-monomorphic-checker",
+      "stdin": "7 3 3 -1 -1 -1 3 3 -1 -1 -1 5 0 0 1 -1 4 3 2 -1 -1 3 0 -1 -1 -1 4 0 4 -1 -1 5 0 3 5 -1",
+      "stdout": "E"
+    },
+    {
+      "id": "regression-008",
+      "kind": "regression",
+      "requirement": "legacy-monomorphic-checker",
+      "stdin": "7 3 2 -1 -1 -1 4 2 0 -1 -1 3 2 -1 -1 -1 4 2 2 -1 -1 6 0 1 3 -1 2 0 -1 -1 -1 6 0 4 5 -1",
+      "stdout": "T 7 6 0 0 -1 4 0 0 0 1 -1 4 2 2 5 1 3 3 -1 -1 5 4 5"
+    },
+    {
+      "id": "regression-009",
+      "kind": "regression",
+      "requirement": "legacy-monomorphic-checker",
+      "stdin": "4 0 0 -1 -1 -1 1 0 -1 -1 -1 6 0 0 1 -1 7 0 2 -1 -1",
+      "stdout": "T 1 0 1 -1 -1"
+    },
+    {
+      "id": "regression-010",
+      "kind": "regression",
+      "requirement": "legacy-monomorphic-checker",
+      "stdin": "4 0 0 -1 -1 -1 1 0 -1 -1 -1 6 0 0 1 -1 8 0 2 -1 -1",
+      "stdout": "T 1 0 2 -1 -1"
+    },
+    {
+      "id": "regression-011",
+      "kind": "regression",
+      "requirement": "legacy-monomorphic-checker",
+      "stdin": "6 1 0 -1 -1 -1 0 0 -1 -1 -1 0 0 -1 -1 -1 9 0 0 1 2 2 0 -1 -1 -1 6 0 3 4 -1",
+      "stdout": "T 3 2 1 -1 -1 3 -1 -1 5 0 1"
+    },
+    {
+      "id": "regression-012",
+      "kind": "regression",
+      "requirement": "legacy-monomorphic-checker",
+      "stdin": "4 0 0 -1 -1 -1 0 0 -1 -1 -1 0 0 -1 -1 -1 9 0 0 1 2",
+      "stdout": "E"
+    },
+    {
+      "id": "regression-013",
+      "kind": "regression",
+      "requirement": "legacy-monomorphic-checker",
+      "stdin": "4 1 0 -1 -1 -1 0 0 -1 -1 -1 1 0 -1 -1 -1 9 0 0 1 2",
+      "stdout": "E"
+    },
+    {
+      "id": "regression-014",
+      "kind": "regression",
+      "requirement": "legacy-monomorphic-checker",
+      "stdin": "5 0 0 -1 -1 -1 10 0 0 -1 -1 11 0 1 -1 -1 2 0 -1 -1 -1 6 0 2 3 -1",
+      "stdout": "T 3 2 1 -1 -1 3 -1 -1 5 0 1"
+    },
+    {
+      "id": "regression-015",
+      "kind": "regression",
+      "requirement": "legacy-monomorphic-checker",
+      "stdin": "2 0 0 -1 -1 -1 11 0 0 -1 -1",
+      "stdout": "E"
+    },
+    {
+      "id": "regression-016",
+      "kind": "regression",
+      "requirement": "legacy-monomorphic-checker",
+      "stdin": "4 0 0 -1 -1 -1 10 0 0 -1 -1 0 0 -1 -1 -1 12 0 1 2 -1",
+      "stdout": "T 1 0 3 -1 -1"
+    },
+    {
+      "id": "regression-017",
+      "kind": "regression",
+      "requirement": "legacy-monomorphic-checker",
+      "stdin": "6 0 0 -1 -1 -1 10 0 0 -1 -1 1 0 -1 -1 -1 12 0 1 2 -1 2 0 -1 -1 -1 6 0 3 4 -1",
+      "stdout": "E"
+    },
+    {
+      "id": "regression-018",
+      "kind": "regression",
+      "requirement": "legacy-monomorphic-checker",
+      "stdin": "10 3 3 -1 -1 -1 4 3 0 -1 -1 3 5 -1 -1 -1 0 0 -1 -1 -1 5 0 2 3 -1 3 5 -1 -1 -1 0 0 -1 -1 -1 5 0 5 6 -1 6 0 4 7 -1 13 5 1 8 -1",
+      "stdout": "T 2 1 1 -1 -1 5 0 0"
+    },
+    {
+      "id": "regression-019",
+      "kind": "regression",
+      "requirement": "legacy-monomorphic-checker",
+      "stdin": "10 3 5 -1 -1 -1 4 5 0 -1 -1 3 0 -1 -1 -1 0 0 -1 -1 -1 5 0 2 3 -1 3 0 -1 -1 -1 1 0 -1 -1 -1 5 0 5 6 -1 6 0 4 7 -1 13 0 1 8 -1",
+      "stdout": "E"
+    },
+    {
+      "id": "regression-020",
+      "kind": "regression",
+      "requirement": "legacy-monomorphic-checker",
+      "stdin": "12 3 0 -1 -1 -1 3 1 -1 -1 -1 0 0 -1 -1 -1 5 0 1 2 -1 3 0 -1 -1 -1 1 0 -1 -1 -1 5 0 4 5 -1 6 0 3 6 -1 13 1 0 7 -1 4 0 8 -1 -1 2 0 -1 -1 -1 6 0 9 10 -1",
+      "stdout": "E"
+    },
+    {
+      "id": "regression-021",
+      "kind": "regression",
+      "requirement": "legacy-monomorphic-checker",
+      "stdin": "3 0 0 -1 -1 -1 18 0 -1 -1 -1 19 0 0 1 -1",
+      "stdout": "T 2 1 1 -1 -1 7 0 -1"
+    },
+    {
+      "id": "regression-022",
+      "kind": "regression",
+      "requirement": "legacy-monomorphic-checker",
+      "stdin": "5 1 0 -1 -1 -1 0 0 -1 -1 -1 18 0 -1 -1 -1 19 0 1 2 -1 19 0 0 3 -1",
+      "stdout": "E"
+    },
+    {
+      "id": "regression-023",
+      "kind": "regression",
+      "requirement": "legacy-monomorphic-checker",
+      "stdin": "4 18 0 -1 -1 -1 20 0 0 -1 -1 2 0 -1 -1 -1 6 0 1 2 -1",
+      "stdout": "T 3 2 0 0 -1 3 -1 -1 5 0 1"
+    },
+    {
+      "id": "regression-024",
+      "kind": "regression",
+      "requirement": "legacy-monomorphic-checker",
+      "stdin": "5 3 4 -1 -1 -1 4 4 0 -1 -1 18 0 -1 -1 -1 19 0 1 2 -1 20 0 3 -1 -1",
+      "stdout": "T 2 1 0 0 -1 4 0 0"
+    },
+    {
+      "id": "regression-025",
+      "kind": "regression",
+      "requirement": "legacy-monomorphic-checker",
+      "stdin": "3 0 0 -1 -1 -1 0 0 -1 -1 -1 16 0 0 1 -1",
+      "stdout": "T 1 0 1 -1 -1"
+    },
+    {
+      "id": "regression-026",
+      "kind": "regression",
+      "requirement": "legacy-monomorphic-checker",
+      "stdin": "5 0 0 -1 -1 -1 1 0 -1 -1 -1 16 0 0 1 -1 2 0 -1 -1 -1 6 0 2 3 -1",
+      "stdout": "E"
+    },
+    {
+      "id": "regression-027",
+      "kind": "regression",
+      "requirement": "legacy-monomorphic-checker",
+      "stdin": "3 0 0 -1 -1 -1 0 0 -1 -1 -1 17 0 0 1 -1",
+      "stdout": "T 1 0 2 -1 -1"
+    },
+    {
+      "id": "regression-028",
+      "kind": "regression",
+      "requirement": "legacy-monomorphic-checker",
+      "stdin": "7 0 0 -1 -1 -1 1 0 -1 -1 -1 3 7 -1 -1 -1 13 7 1 2 -1 3 7 -1 -1 -1 6 0 3 4 -1 13 7 0 5 -1",
+      "stdout": "T 3 2 2 -1 -1 1 -1 -1 5 0 1"
+    },
+    {
+      "id": "regression-029",
+      "kind": "regression",
+      "requirement": "legacy-monomorphic-checker",
+      "stdin": "7 3 2 -1 -1 -1 4 2 0 -1 -1 3 2 -1 -1 -1 6 0 1 2 -1 4 2 3 -1 -1 2 0 -1 -1 -1 6 0 4 5 -1",
+      "stdout": "T 7 6 0 0 -1 0 1 -1 4 1 1 5 2 0 4 0 3 3 -1 -1 5 4 5"
+    },
+    {
+      "id": "regression-030",
+      "kind": "regression",
+      "requirement": "legacy-monomorphic-checker",
+      "stdin": "5 0 0 -1 -1 -1 4 0 0 -1 -1 4 6 1 -1 -1 4 3 2 -1 -1 4 1 3 -1 -1",
+      "stdout": "T 9 8 0 0 -1 0 1 -1 0 2 -1 0 3 -1 1 -1 -1 4 3 4 4 2 5 4 1 6 4 0 7"
+    },
+    {
+      "id": "regression-031",
+      "kind": "regression",
+      "requirement": "legacy-monomorphic-checker",
+      "stdin": "5 1 0 -1 -1 -1 4 0 0 -1 -1 4 3 1 -1 -1 4 2 2 -1 -1 4 7 3 -1 -1",
+      "stdout": "T 9 8 0 0 -1 0 1 -1 0 2 -1 0 3 -1 2 -1 -1 4 3 4 4 2 5 4 1 6 4 0 7"
+    },
+    {
+      "id": "regression-032",
+      "kind": "regression",
+      "requirement": "legacy-monomorphic-checker",
+      "stdin": "48 3 0 -1 -1 -1 10 0 0 -1 -1 10 0 1 -1 -1 10 0 2 -1 -1 10 0 3 -1 -1 10 0 4 -1 -1 10 0 5 -1 -1 10 0 6 -1 -1 10 0 7 -1 -1 10 0 8 -1 -1 10 0 9 -1 -1 10 0 10 -1 -1 10 0 11 -1 -1 10 0 12 -1 -1 10 0 13 -1 -1 10 0 14 -1 -1 10 0 15 -1 -1 10 0 16 -1 -1 10 0 17 -1 -1 10 0 18 -1 -1 10 0 19 -1 -1 10 0 20 -1 -1 10 0 21 -1 -1 10 0 22 -1 -1 10 0 23 -1 -1 10 0 24 -1 -1 10 0 25 -1 -1 10 0 26 -1 -1 10 0 27 -1 -1 10 0 28 -1 -1 10 0 29 -1 -1 10 0 30 -1 -1 10 0 31 -1 -1 10 0 32 -1 -1 10 0 33 -1 -1 10 0 34 -1 -1 10 0 35 -1 -1 10 0 36 -1 -1 10 0 37 -1 -1 10 0 38 -1 -1 10 0 39 -1 -1 10 0 40 -1 -1 10 0 41 -1 -1 10 0 42 -1 -1 10 0 43 -1 -1 10 0 44 -1 -1 10 0 45 -1 -1 4 0 46 -1 -1",
+      "stdout": "T 48 47 0 0 -1 6 0 -1 6 1 -1 6 2 -1 6 3 -1 6 4 -1 6 5 -1 6 6 -1 6 7 -1 6 8 -1 6 9 -1 6 10 -1 6 11 -1 6 12 -1 6 13 -1 6 14 -1 6 15 -1 6 16 -1 6 17 -1 6 18 -1 6 19 -1 6 20 -1 6 21 -1 6 22 -1 6 23 -1 6 24 -1 6 25 -1 6 26 -1 6 27 -1 6 28 -1 6 29 -1 6 30 -1 6 31 -1 6 32 -1 6 33 -1 6 34 -1 6 35 -1 6 36 -1 6 37 -1 6 38 -1 6 39 -1 6 40 -1 6 41 -1 6 42 -1 6 43 -1 6 44 -1 6 45 -1 4 0 46"
+    },
+    {
+      "id": "regression-033",
+      "kind": "regression",
+      "requirement": "legacy-monomorphic-checker",
+      "stdin": "48 3 7 -1 -1 -1 3 7 -1 -1 -1 10 0 1 -1 -1 10 0 2 -1 -1 10 0 3 -1 -1 10 0 4 -1 -1 10 0 5 -1 -1 10 0 6 -1 -1 10 0 7 -1 -1 10 0 8 -1 -1 10 0 9 -1 -1 10 0 10 -1 -1 10 0 11 -1 -1 10 0 12 -1 -1 10 0 13 -1 -1 10 0 14 -1 -1 10 0 15 -1 -1 10 0 16 -1 -1 10 0 17 -1 -1 10 0 18 -1 -1 10 0 19 -1 -1 10 0 20 -1 -1 10 0 21 -1 -1 10 0 22 -1 -1 10 0 23 -1 -1 10 0 24 -1 -1 10 0 25 -1 -1 10 0 26 -1 -1 10 0 27 -1 -1 10 0 28 -1 -1 10 0 29 -1 -1 10 0 30 -1 -1 10 0 31 -1 -1 10 0 32 -1 -1 10 0 33 -1 -1 10 0 34 -1 -1 10 0 35 -1 -1 10 0 36 -1 -1 10 0 37 -1 -1 10 0 38 -1 -1 10 0 39 -1 -1 10 0 40 -1 -1 10 0 41 -1 -1 10 0 42 -1 -1 10 0 43 -1 -1 10 0 44 -1 -1 5 0 0 45 -1 4 7 46 -1 -1",
+      "stdout": "E"
+    },
+    {
+      "id": "regression-034",
+      "kind": "regression",
+      "requirement": "legacy-monomorphic-checker",
+      "stdin": "3 1 0 -1 -1 -1 2 0 -1 -1 -1 6 0 0 1 -1",
+      "stdout": "T 3 2 2 -1 -1 3 -1 -1 5 0 1"
+    },
+    {
+      "id": "regression-035",
+      "kind": "regression",
+      "requirement": "legacy-monomorphic-checker",
+      "stdin": "1 2 0 -1 -1 -1",
+      "stdout": "T 1 0 3 -1 -1"
+    },
+    {
+      "id": "regression-036",
+      "kind": "regression",
+      "requirement": "legacy-monomorphic-checker",
+      "stdin": "2 3 5 -1 -1 -1 4 5 0 -1 -1",
+      "stdout": "T 2 1 0 0 -1 4 0 0"
+    },
+    {
+      "id": "regression-037",
+      "kind": "regression",
+      "requirement": "legacy-monomorphic-checker",
+      "stdin": "3 3 2 -1 -1 -1 2 0 -1 -1 -1 6 0 0 1 -1",
+      "stdout": "E"
+    },
+    {
+      "id": "regression-038",
+      "kind": "regression",
+      "requirement": "legacy-monomorphic-checker",
+      "stdin": "4 3 1 -1 -1 -1 4 1 0 -1 -1 0 0 -1 -1 -1 5 0 1 2 -1",
+      "stdout": "T 1 0 1 -1 -1"
+    },
+    {
+      "id": "regression-039",
+      "kind": "regression",
+      "requirement": "legacy-monomorphic-checker",
+      "stdin": "9 3 1 -1 -1 -1 3 1 -1 -1 -1 5 0 0 1 -1 4 1 2 -1 -1 3 2 -1 -1 -1 4 2 4 -1 -1 5 0 3 5 -1 2 0 -1 -1 -1 6 0 6 7 -1",
+      "stdout": "E"
+    },
+    {
+      "id": "feature-000",
+      "kind": "feature",
+      "requirement": "polymorphism-recursion-value-restriction",
+      "stdin": "10 3 1 -1 -1 -1 4 1 0 -1 -1 3 7 -1 -1 -1 0 0 -1 -1 -1 5 0 2 3 -1 3 7 -1 -1 -1 1 0 -1 -1 -1 5 0 5 6 -1 6 0 4 7 -1 14 7 1 8 -1",
+      "stdout": "T 3 2 1 -1 -1 2 -1 -1 5 0 1"
+    },
+    {
+      "id": "feature-001",
+      "kind": "feature",
+      "requirement": "polymorphism-recursion-value-restriction",
+      "stdin": "13 3 1 -1 -1 -1 4 1 0 -1 -1 10 0 1 -1 -1 3 3 -1 -1 -1 0 0 -1 -1 -1 4 0 4 -1 -1 12 0 3 5 -1 3 3 -1 -1 -1 11 0 7 -1 -1 1 0 -1 -1 -1 5 0 8 9 -1 13 4 6 10 -1 14 3 2 11 -1",
+      "stdout": "E"
+    },
+    {
+      "id": "feature-002",
+      "kind": "feature",
+      "requirement": "polymorphism-recursion-value-restriction",
+      "stdin": "16 3 4 -1 -1 -1 4 4 0 -1 -1 3 7 -1 -1 -1 3 0 -1 -1 -1 5 0 2 3 -1 4 0 4 -1 -1 3 5 -1 -1 -1 1 0 -1 -1 -1 5 0 6 7 -1 3 7 -1 -1 -1 0 0 -1 -1 -1 5 0 9 10 -1 6 0 8 11 -1 15 47 1 5 12 2 0 -1 -1 -1 6 0 13 14 -1",
+      "stdout": "T 5 4 2 -1 -1 1 -1 -1 5 0 1 3 -1 -1 5 2 3"
+    },
+    {
+      "id": "feature-003",
+      "kind": "feature",
+      "requirement": "polymorphism-recursion-value-restriction",
+      "stdin": "19 3 6 -1 -1 -1 4 6 0 -1 -1 3 1 -1 -1 -1 3 5 -1 -1 -1 5 0 2 3 -1 2 0 -1 -1 -1 6 0 4 5 -1 4 5 6 -1 -1 3 2 -1 -1 -1 3 3 -1 -1 -1 0 0 -1 -1 -1 5 0 9 10 -1 3 3 -1 -1 -1 1 0 -1 -1 -1 5 0 12 13 -1 6 0 11 14 -1 14 3 8 15 -1 14 2 7 16 -1 14 1 1 17 -1",
+      "stdout": "T 6 5 1 -1 -1 3 -1 -1 5 0 1 2 -1 -1 5 3 1 5 2 4"
+    },
+    {
+      "id": "feature-004",
+      "kind": "feature",
+      "requirement": "polymorphism-recursion-value-restriction",
+      "stdin": "4 3 5 -1 -1 -1 4 5 0 -1 -1 3 4 -1 -1 -1 14 4 1 2 -1",
+      "stdout": "T 2 1 0 0 -1 4 0 0"
+    },
+    {
+      "id": "feature-005",
+      "kind": "feature",
+      "requirement": "polymorphism-recursion-value-restriction",
+      "stdin": "8 3 5 -1 -1 -1 4 5 0 -1 -1 3 1 -1 -1 -1 3 1 -1 -1 -1 6 0 2 3 -1 14 1 1 4 -1 2 0 -1 -1 -1 6 0 5 6 -1",
+      "stdout": "T 7 6 0 0 -1 4 0 0 0 1 -1 4 2 2 5 1 3 3 -1 -1 5 4 5"
+    },
+    {
+      "id": "feature-006",
+      "kind": "feature",
+      "requirement": "polymorphism-recursion-value-restriction",
+      "stdin": "10 0 0 -1 -1 -1 4 1 0 -1 -1 3 2 -1 -1 -1 1 0 -1 -1 -1 5 0 2 3 -1 3 2 -1 -1 -1 2 0 -1 -1 -1 5 0 5 6 -1 6 0 4 7 -1 14 2 1 8 -1",
+      "stdout": "T 2 1 1 -1 -1 5 0 0"
+    },
+    {
+      "id": "feature-007",
+      "kind": "feature",
+      "requirement": "polymorphism-recursion-value-restriction",
+      "stdin": "15 3 2 -1 -1 -1 4 2 0 -1 -1 3 4 -1 -1 -1 4 4 2 -1 -1 6 0 1 3 -1 3 7 -1 -1 -1 7 0 5 -1 -1 0 0 -1 -1 -1 5 0 6 7 -1 3 7 -1 -1 -1 8 0 9 -1 -1 1 0 -1 -1 -1 5 0 10 11 -1 6 0 8 12 -1 14 7 4 13 -1",
+      "stdout": "T 3 2 1 -1 -1 2 -1 -1 5 0 1"
+    },
+    {
+      "id": "feature-008",
+      "kind": "feature",
+      "requirement": "polymorphism-recursion-value-restriction",
+      "stdin": "16 3 6 -1 -1 -1 4 6 0 -1 -1 18 0 -1 -1 -1 19 0 1 2 -1 3 5 -1 -1 -1 20 0 4 -1 -1 0 0 -1 -1 -1 5 0 5 6 -1 3 5 -1 -1 -1 20 0 8 -1 -1 1 0 -1 -1 -1 5 0 9 10 -1 6 0 7 11 -1 14 5 3 12 -1 2 0 -1 -1 -1 6 0 13 14 -1",
+      "stdout": "T 5 4 1 -1 -1 2 -1 -1 5 0 1 3 -1 -1 5 2 3"
+    },
+    {
+      "id": "feature-009",
+      "kind": "feature",
+      "requirement": "polymorphism-recursion-value-restriction",
+      "stdin": "9 18 0 -1 -1 -1 0 0 -1 -1 -1 3 2 -1 -1 -1 19 0 1 2 -1 1 0 -1 -1 -1 3 2 -1 -1 -1 19 0 4 5 -1 6 0 3 6 -1 14 2 0 7 -1",
+      "stdout": "T 5 4 1 -1 -1 7 0 -1 2 -1 -1 7 2 -1 5 1 3"
+    },
+    {
+      "id": "feature-010",
+      "kind": "feature",
+      "requirement": "polymorphism-recursion-value-restriction",
+      "stdin": "13 3 5 -1 -1 -1 4 5 0 -1 -1 3 5 -1 -1 -1 4 5 2 -1 -1 5 0 1 3 -1 3 1 -1 -1 -1 0 0 -1 -1 -1 5 0 5 6 -1 3 1 -1 -1 -1 1 0 -1 -1 -1 5 0 8 9 -1 6 0 7 10 -1 14 1 4 11 -1",
+      "stdout": "E"
+    },
+    {
+      "id": "feature-011",
+      "kind": "feature",
+      "requirement": "polymorphism-recursion-value-restriction",
+      "stdin": "16 1 0 -1 -1 -1 3 1 -1 -1 -1 4 1 1 -1 -1 3 6 -1 -1 -1 4 6 3 -1 -1 9 0 0 2 4 3 7 -1 -1 -1 0 0 -1 -1 -1 5 0 6 7 -1 3 7 -1 -1 -1 1 0 -1 -1 -1 5 0 9 10 -1 6 0 8 11 -1 14 7 5 12 -1 2 0 -1 -1 -1 6 0 13 14 -1",
+      "stdout": "E"
+    },
+    {
+      "id": "feature-012",
+      "kind": "feature",
+      "requirement": "polymorphism-recursion-value-restriction",
+      "stdin": "13 3 3 -1 -1 -1 4 3 0 -1 -1 0 0 -1 -1 -1 6 0 1 2 -1 7 0 3 -1 -1 3 0 -1 -1 -1 0 0 -1 -1 -1 5 0 5 6 -1 3 0 -1 -1 -1 1 0 -1 -1 -1 5 0 8 9 -1 6 0 7 10 -1 14 0 4 11 -1",
+      "stdout": "E"
+    },
+    {
+      "id": "feature-013",
+      "kind": "feature",
+      "requirement": "polymorphism-recursion-value-restriction",
+      "stdin": "12 3 2 -1 -1 -1 4 2 0 -1 -1 10 0 1 -1 -1 11 0 2 -1 -1 3 1 -1 -1 -1 0 0 -1 -1 -1 5 0 4 5 -1 3 1 -1 -1 -1 1 0 -1 -1 -1 5 0 7 8 -1 6 0 6 9 -1 14 1 3 10 -1",
+      "stdout": "E"
+    },
+    {
+      "id": "feature-014",
+      "kind": "feature",
+      "requirement": "polymorphism-recursion-value-restriction",
+      "stdin": "12 3 2 -1 -1 -1 3 3 -1 -1 -1 0 0 -1 -1 -1 5 0 1 2 -1 3 2 -1 -1 -1 1 0 -1 -1 -1 5 0 4 5 -1 6 0 3 6 -1 14 3 0 7 -1 4 2 8 -1 -1 2 0 -1 -1 -1 6 0 9 10 -1",
+      "stdout": "E"
+    },
+    {
+      "id": "feature-015",
+      "kind": "feature",
+      "requirement": "polymorphism-recursion-value-restriction",
+      "stdin": "15 3 5 -1 -1 -1 4 3 0 -1 -1 3 0 -1 -1 -1 0 0 -1 -1 -1 5 0 2 3 -1 0 0 -1 -1 -1 5 0 4 5 -1 3 0 -1 -1 -1 1 0 -1 -1 -1 5 0 7 8 -1 1 0 -1 -1 -1 5 0 9 10 -1 6 0 6 11 -1 14 0 1 12 -1 4 5 13 -1 -1",
+      "stdout": "E"
+    },
+    {
+      "id": "feature-016",
+      "kind": "feature",
+      "requirement": "polymorphism-recursion-value-restriction",
+      "stdin": "11 3 5 -1 -1 -1 4 2 0 -1 -1 3 0 -1 -1 -1 0 0 -1 -1 -1 5 0 2 3 -1 3 0 -1 -1 -1 1 0 -1 -1 -1 5 0 5 6 -1 6 0 4 7 -1 14 0 1 8 -1 4 5 9 -1 -1",
+      "stdout": "T 3 2 0 0 -1 5 0 0 4 0 1"
+    },
+    {
+      "id": "feature-017",
+      "kind": "feature",
+      "requirement": "polymorphism-recursion-value-restriction",
+      "stdin": "14 3 3 -1 -1 -1 4 3 0 -1 -1 3 4 -1 -1 -1 3 3 -1 -1 -1 0 0 -1 -1 -1 5 0 3 4 -1 3 4 -1 -1 -1 1 0 -1 -1 -1 5 0 6 7 -1 6 0 5 8 -1 14 3 2 9 -1 14 4 1 10 -1 2 0 -1 -1 -1 6 0 11 12 -1",
+      "stdout": "T 5 4 1 -1 -1 2 -1 -1 5 0 1 3 -1 -1 5 2 3"
+    },
+    {
+      "id": "feature-018",
+      "kind": "feature",
+      "requirement": "polymorphism-recursion-value-restriction",
+      "stdin": "12 3 3 -1 -1 -1 4 3 0 -1 -1 3 0 -1 -1 -1 3 3 -1 -1 -1 0 0 -1 -1 -1 5 0 3 4 -1 3 3 -1 -1 -1 1 0 -1 -1 -1 5 0 6 7 -1 6 0 5 8 -1 13 3 2 9 -1 14 0 1 10 -1",
+      "stdout": "E"
+    },
+    {
+      "id": "feature-019",
+      "kind": "feature",
+      "requirement": "polymorphism-recursion-value-restriction",
+      "stdin": "12 3 1 -1 -1 -1 4 1 0 -1 -1 3 4 -1 -1 -1 3 1 -1 -1 -1 0 0 -1 -1 -1 5 0 3 4 -1 3 1 -1 -1 -1 1 0 -1 -1 -1 5 0 6 7 -1 6 0 5 8 -1 14 1 2 9 -1 13 4 1 10 -1",
+      "stdout": "E"
+    },
+    {
+      "id": "feature-020",
+      "kind": "feature",
+      "requirement": "polymorphism-recursion-value-restriction",
+      "stdin": "16 18 0 -1 -1 -1 10 0 0 -1 -1 3 2 -1 -1 -1 0 0 -1 -1 -1 18 0 -1 -1 -1 19 0 3 4 -1 12 0 2 5 -1 3 2 -1 -1 -1 1 0 -1 -1 -1 18 0 -1 -1 -1 19 0 8 9 -1 12 0 7 10 -1 13 5 6 11 -1 14 2 1 12 -1 2 0 -1 -1 -1 6 0 13 14 -1",
+      "stdout": "E"
+    },
+    {
+      "id": "feature-021",
+      "kind": "feature",
+      "requirement": "polymorphism-recursion-value-restriction",
+      "stdin": "6 18 0 -1 -1 -1 10 0 0 -1 -1 3 6 -1 -1 -1 3 6 -1 -1 -1 6 0 2 3 -1 14 6 1 4 -1",
+      "stdout": "T 4 3 0 0 -1 7 0 -1 6 1 -1 5 2 2"
+    },
+    {
+      "id": "feature-022",
+      "kind": "feature",
+      "requirement": "polymorphism-recursion-value-restriction",
+      "stdin": "11 3 3 -1 -1 -1 10 0 0 -1 -1 4 3 1 -1 -1 3 1 -1 -1 -1 0 0 -1 -1 -1 5 0 3 4 -1 3 1 -1 -1 -1 1 0 -1 -1 -1 5 0 6 7 -1 6 0 5 8 -1 14 1 2 9 -1",
+      "stdout": "T 5 4 1 -1 -1 6 0 -1 2 -1 -1 6 2 -1 5 1 3"
+    },
+    {
+      "id": "feature-023",
+      "kind": "feature",
+      "requirement": "polymorphism-recursion-value-restriction",
+      "stdin": "15 3 4 -1 -1 -1 4 4 0 -1 -1 0 0 -1 -1 -1 4 4 2 -1 -1 3 2 -1 -1 -1 1 0 -1 -1 -1 5 0 4 5 -1 14 2 3 6 -1 3 2 -1 -1 -1 1 0 -1 -1 -1 5 0 8 9 -1 6 0 7 10 -1 14 2 1 11 -1 2 0 -1 -1 -1 6 0 12 13 -1",
+      "stdout": "T 5 4 1 -1 -1 2 -1 -1 5 0 1 3 -1 -1 5 2 3"
+    },
+    {
+      "id": "feature-024",
+      "kind": "feature",
+      "requirement": "polymorphism-recursion-value-restriction",
+      "stdin": "13 3 4 -1 -1 -1 3 3 -1 -1 -1 5 0 0 1 -1 4 3 2 -1 -1 3 2 -1 -1 -1 0 0 -1 -1 -1 5 0 4 5 -1 3 2 -1 -1 -1 1 0 -1 -1 -1 5 0 7 8 -1 6 0 6 9 -1 14 2 3 10 -1 4 4 11 -1 -1",
+      "stdout": "E"
+    },
+    {
+      "id": "feature-025",
+      "kind": "feature",
+      "requirement": "polymorphism-recursion-value-restriction",
+      "stdin": "9 3 2 -1 -1 -1 0 0 -1 -1 -1 5 0 0 1 -1 4 7 2 -1 -1 3 2 -1 -1 -1 1 0 -1 -1 -1 5 0 4 5 -1 14 5 3 6 -1 4 2 7 -1 -1",
+      "stdout": "E"
+    },
+    {
+      "id": "feature-026",
+      "kind": "feature",
+      "requirement": "polymorphism-recursion-value-restriction",
+      "stdin": "8 3 3 -1 -1 -1 3 3 -1 -1 -1 5 0 0 1 -1 4 3 2 -1 -1 0 0 -1 -1 -1 14 4 3 4 -1 2 0 -1 -1 -1 6 0 5 6 -1",
+      "stdout": "E"
+    },
+    {
+      "id": "feature-027",
+      "kind": "feature",
+      "requirement": "polymorphism-recursion-value-restriction",
+      "stdin": "6 3 0 -1 -1 -1 4 0 0 -1 -1 3 7 -1 -1 -1 3 7 -1 -1 -1 5 0 2 3 -1 14 7 1 4 -1",
+      "stdout": "T 2 1 0 0 -1 4 0 0"
+    },
+    {
+      "id": "feature-028",
+      "kind": "feature",
+      "requirement": "polymorphism-recursion-value-restriction",
+      "stdin": "15 3 1 -1 -1 -1 4 1 0 -1 -1 3 4 -1 -1 -1 3 3 -1 -1 -1 5 0 2 3 -1 4 3 4 -1 -1 3 1 -1 -1 -1 0 0 -1 -1 -1 5 0 6 7 -1 3 1 -1 -1 -1 1 0 -1 -1 -1 5 0 9 10 -1 6 0 8 11 -1 14 1 5 12 -1 14 4 1 13 -1",
+      "stdout": "T 3 2 1 -1 -1 2 -1 -1 5 0 1"
+    },
+    {
+      "id": "feature-029",
+      "kind": "feature",
+      "requirement": "polymorphism-recursion-value-restriction",
+      "stdin": "16 3 3 -1 -1 -1 3 7 -1 -1 -1 5 0 0 1 -1 4 7 2 -1 -1 3 0 -1 -1 -1 4 0 4 -1 -1 3 4 -1 -1 -1 0 0 -1 -1 -1 5 0 6 7 -1 3 4 -1 -1 -1 1 0 -1 -1 -1 5 0 9 10 -1 6 0 8 11 -1 15 28 3 5 12 2 0 -1 -1 -1 6 0 13 14 -1",
+      "stdout": "T 5 4 1 -1 -1 2 -1 -1 5 0 1 3 -1 -1 5 2 3"
+    },
+    {
+      "id": "feature-030",
+      "kind": "feature",
+      "requirement": "polymorphism-recursion-value-restriction",
+      "stdin": "16 3 4 -1 -1 -1 3 2 -1 -1 -1 5 0 0 1 -1 4 2 2 -1 -1 3 1 -1 -1 -1 3 5 -1 -1 -1 5 0 4 5 -1 4 5 6 -1 -1 3 1 -1 -1 -1 0 0 -1 -1 -1 5 0 8 9 -1 3 4 -1 -1 -1 1 0 -1 -1 -1 5 0 11 12 -1 6 0 10 13 -1 15 33 3 7 14",
+      "stdout": "T 3 2 0 0 -1 0 1 -1 5 0 1"
+    },
+    {
+      "id": "feature-031",
+      "kind": "feature",
+      "requirement": "polymorphism-recursion-value-restriction",
+      "stdin": "10 3 3 -1 -1 -1 3 1 -1 -1 -1 3 1 -1 -1 -1 6 0 1 2 -1 5 0 0 3 -1 4 1 4 -1 -1 3 5 -1 -1 -1 4 5 6 -1 -1 0 0 -1 -1 -1 15 19 5 7 8",
+      "stdout": "E"
+    },
+    {
+      "id": "feature-032",
+      "kind": "feature",
+      "requirement": "polymorphism-recursion-value-restriction",
+      "stdin": "14 3 4 -1 -1 -1 0 0 -1 -1 -1 5 0 0 1 -1 3 4 -1 -1 -1 1 0 -1 -1 -1 5 0 3 4 -1 6 0 2 5 -1 4 5 6 -1 -1 3 0 -1 -1 -1 4 0 8 -1 -1 0 0 -1 -1 -1 15 33 7 9 10 2 0 -1 -1 -1 6 0 11 12 -1",
+      "stdout": "E"
+    },
+    {
+      "id": "feature-033",
+      "kind": "feature",
+      "requirement": "polymorphism-recursion-value-restriction",
+      "stdin": "12 3 1 -1 -1 -1 0 0 -1 -1 -1 16 0 0 1 -1 4 1 2 -1 -1 3 6 -1 -1 -1 3 3 -1 -1 -1 5 0 4 5 -1 4 3 6 -1 -1 3 0 -1 -1 -1 1 0 -1 -1 -1 5 0 8 9 -1 15 6 3 7 10",
+      "stdout": "E"
+    },
+    {
+      "id": "feature-034",
+      "kind": "feature",
+      "requirement": "polymorphism-recursion-value-restriction",
+      "stdin": "17 3 6 -1 -1 -1 18 0 -1 -1 -1 19 0 0 1 -1 4 6 2 -1 -1 3 2 -1 -1 -1 3 3 -1 -1 -1 5 0 4 5 -1 20 0 6 -1 -1 4 3 7 -1 -1 3 0 -1 -1 -1 0 0 -1 -1 -1 5 0 9 10 -1 3 0 -1 -1 -1 1 0 -1 -1 -1 5 0 12 13 -1 6 0 11 14 -1 15 2 3 8 15",
+      "stdout": "T 3 2 1 -1 -1 2 -1 -1 5 0 1"
+    },
+    {
+      "id": "feature-035",
+      "kind": "feature",
+      "requirement": "polymorphism-recursion-value-restriction",
+      "stdin": "14 0 0 -1 -1 -1 3 6 -1 -1 -1 4 6 1 -1 -1 3 7 -1 -1 -1 3 3 -1 -1 -1 5 0 3 4 -1 4 3 5 -1 -1 3 5 -1 -1 -1 1 0 -1 -1 -1 5 0 7 8 -1 15 47 2 6 9 13 7 0 10 -1 2 0 -1 -1 -1 6 0 11 12 -1",
+      "stdout": "T 3 2 2 -1 -1 3 -1 -1 5 0 1"
+    },
+    {
+      "id": "feature-036",
+      "kind": "feature",
+      "requirement": "polymorphism-recursion-value-restriction",
+      "stdin": "17 3 6 -1 -1 -1 4 3 0 -1 -1 3 6 -1 -1 -1 4 4 2 -1 -1 3 1 -1 -1 -1 0 0 -1 -1 -1 5 0 4 5 -1 0 0 -1 -1 -1 5 0 6 7 -1 3 7 -1 -1 -1 1 0 -1 -1 -1 5 0 9 10 -1 1 0 -1 -1 -1 5 0 11 12 -1 6 0 8 13 -1 15 57 1 3 14 4 6 15 -1 -1",
+      "stdout": "E"
+    },
+    {
+      "id": "feature-037",
+      "kind": "feature",
+      "requirement": "polymorphism-recursion-value-restriction",
+      "stdin": "13 3 2 -1 -1 -1 4 2 0 -1 -1 3 4 -1 -1 -1 3 0 -1 -1 -1 5 0 2 3 -1 4 0 4 -1 -1 3 1 -1 -1 -1 3 5 -1 -1 -1 5 0 6 7 -1 4 5 8 -1 -1 3 6 -1 -1 -1 15 49 5 9 10 14 4 1 11 -1",
+      "stdout": "T 2 1 0 0 -1 4 0 0"
+    },
+    {
+      "id": "feature-038",
+      "kind": "feature",
+      "requirement": "polymorphism-recursion-value-restriction",
+      "stdin": "18 3 0 -1 -1 -1 4 0 0 -1 -1 3 1 -1 -1 -1 3 2 -1 -1 -1 5 0 2 3 -1 4 2 4 -1 -1 3 7 -1 -1 -1 3 4 -1 -1 -1 0 0 -1 -1 -1 5 0 7 8 -1 3 4 -1 -1 -1 1 0 -1 -1 -1 5 0 10 11 -1 6 0 9 12 -1 14 4 6 13 -1 15 57 1 5 14 2 0 -1 -1 -1 6 0 15 16 -1",
+      "stdout": "T 5 4 1 -1 -1 2 -1 -1 5 0 1 3 -1 -1 5 2 3"
+    },
+    {
+      "id": "feature-039",
+      "kind": "feature",
+      "requirement": "polymorphism-recursion-value-restriction",
+      "stdin": "18 3 2 -1 -1 -1 4 2 0 -1 -1 10 0 1 -1 -1 3 1 -1 -1 -1 11 0 3 -1 -1 3 3 -1 -1 -1 5 0 4 5 -1 4 3 6 -1 -1 3 0 -1 -1 -1 0 0 -1 -1 -1 5 0 8 9 -1 3 0 -1 -1 -1 1 0 -1 -1 -1 5 0 11 12 -1 6 0 10 13 -1 14 0 7 14 -1 4 2 15 -1 -1 14 1 2 16 -1",
+      "stdout": "E"
+    },
+    {
+      "id": "feature-040",
+      "kind": "feature",
+      "requirement": "polymorphism-recursion-value-restriction",
+      "stdin": "16 3 7 -1 -1 -1 4 7 0 -1 -1 10 0 1 -1 -1 3 6 -1 -1 -1 4 6 3 -1 -1 6 0 2 4 -1 3 5 -1 -1 -1 8 0 6 -1 -1 0 0 -1 -1 -1 5 0 7 8 -1 3 5 -1 -1 -1 8 0 10 -1 -1 1 0 -1 -1 -1 5 0 11 12 -1 6 0 9 13 -1 14 5 5 14 -1",
+      "stdout": "E"
+    },
+    {
+      "id": "feature-041",
+      "kind": "feature",
+      "requirement": "polymorphism-recursion-value-restriction",
+      "stdin": "12 3 2 -1 -1 -1 4 2 0 -1 -1 3 5 -1 -1 -1 0 0 -1 -1 -1 5 0 2 3 -1 3 5 -1 -1 -1 1 0 -1 -1 -1 5 0 5 6 -1 6 0 4 7 -1 14 5 1 8 -1 2 0 -1 -1 -1 6 0 9 10 -1",
+      "stdout": "T 5 4 1 -1 -1 2 -1 -1 5 0 1 3 -1 -1 5 2 3"
+    },
+    {
+      "id": "feature-042",
+      "kind": "feature",
+      "requirement": "polymorphism-recursion-value-restriction",
+      "stdin": "13 3 3 -1 -1 -1 4 3 0 -1 -1 10 0 1 -1 -1 3 1 -1 -1 -1 0 0 -1 -1 -1 4 5 4 -1 -1 12 0 3 5 -1 3 1 -1 -1 -1 11 0 7 -1 -1 1 0 -1 -1 -1 5 0 8 9 -1 13 0 6 10 -1 14 1 2 11 -1",
+      "stdout": "E"
+    },
+    {
+      "id": "feature-043",
+      "kind": "feature",
+      "requirement": "polymorphism-recursion-value-restriction",
+      "stdin": "14 3 5 -1 -1 -1 4 5 0 -1 -1 3 1 -1 -1 -1 3 3 -1 -1 -1 5 0 2 3 -1 4 3 4 -1 -1 3 7 -1 -1 -1 1 0 -1 -1 -1 5 0 6 7 -1 3 1 -1 -1 -1 0 0 -1 -1 -1 5 0 9 10 -1 6 0 8 11 -1 15 57 1 5 12",
+      "stdout": "T 3 2 2 -1 -1 1 -1 -1 5 0 1"
+    },
+    {
+      "id": "feature-044",
+      "kind": "feature",
+      "requirement": "polymorphism-recursion-value-restriction",
+      "stdin": "21 3 1 -1 -1 -1 4 1 0 -1 -1 3 7 -1 -1 -1 3 4 -1 -1 -1 5 0 2 3 -1 2 0 -1 -1 -1 6 0 4 5 -1 4 4 6 -1 -1 3 6 -1 -1 -1 3 3 -1 -1 -1 0 0 -1 -1 -1 5 0 9 10 -1 3 3 -1 -1 -1 1 0 -1 -1 -1 5 0 12 13 -1 6 0 11 14 -1 14 3 8 15 -1 14 6 7 16 -1 14 7 1 17 -1 2 0 -1 -1 -1 6 0 18 19 -1",
+      "stdout": "T 7 6 1 -1 -1 3 -1 -1 5 0 1 2 -1 -1 5 3 1 5 2 4 5 5 1"
+    },
+    {
+      "id": "feature-045",
+      "kind": "feature",
+      "requirement": "polymorphism-recursion-value-restriction",
+      "stdin": "4 3 3 -1 -1 -1 4 3 0 -1 -1 3 4 -1 -1 -1 14 4 1 2 -1",
+      "stdout": "T 2 1 0 0 -1 4 0 0"
+    },
+    {
+      "id": "feature-046",
+      "kind": "feature",
+      "requirement": "polymorphism-recursion-value-restriction",
+      "stdin": "6 3 5 -1 -1 -1 4 5 0 -1 -1 3 3 -1 -1 -1 3 3 -1 -1 -1 6 0 2 3 -1 14 3 1 4 -1",
+      "stdout": "T 5 4 0 0 -1 4 0 0 0 1 -1 4 2 2 5 1 3"
+    },
+    {
+      "id": "feature-047",
+      "kind": "feature",
+      "requirement": "polymorphism-recursion-value-restriction",
+      "stdin": "12 0 0 -1 -1 -1 4 6 0 -1 -1 3 0 -1 -1 -1 1 0 -1 -1 -1 5 0 2 3 -1 3 0 -1 -1 -1 2 0 -1 -1 -1 5 0 5 6 -1 6 0 4 7 -1 14 0 1 8 -1 2 0 -1 -1 -1 6 0 9 10 -1",
+      "stdout": "T 4 3 1 -1 -1 5 0 0 3 -1 -1 5 1 2"
+    },
+    {
+      "id": "feature-048",
+      "kind": "feature",
+      "requirement": "polymorphism-recursion-value-restriction",
+      "stdin": "15 3 1 -1 -1 -1 4 1 0 -1 -1 3 0 -1 -1 -1 4 0 2 -1 -1 6 0 1 3 -1 3 2 -1 -1 -1 7 0 5 -1 -1 0 0 -1 -1 -1 5 0 6 7 -1 3 2 -1 -1 -1 8 0 9 -1 -1 1 0 -1 -1 -1 5 0 10 11 -1 6 0 8 12 -1 14 2 4 13 -1",
+      "stdout": "T 3 2 1 -1 -1 2 -1 -1 5 0 1"
+    },
+    {
+      "id": "feature-049",
+      "kind": "feature",
+      "requirement": "polymorphism-recursion-value-restriction",
+      "stdin": "14 3 6 -1 -1 -1 4 6 0 -1 -1 18 0 -1 -1 -1 19 0 1 2 -1 3 0 -1 -1 -1 20 0 4 -1 -1 0 0 -1 -1 -1 5 0 5 6 -1 3 0 -1 -1 -1 20 0 8 -1 -1 1 0 -1 -1 -1 5 0 9 10 -1 6 0 7 11 -1 14 0 3 12 -1",
+      "stdout": "T 3 2 1 -1 -1 2 -1 -1 5 0 1"
+    },
+    {
+      "id": "feature-050",
+      "kind": "feature",
+      "requirement": "polymorphism-recursion-value-restriction",
+      "stdin": "11 18 0 -1 -1 -1 0 0 -1 -1 -1 3 1 -1 -1 -1 19 0 1 2 -1 1 0 -1 -1 -1 3 1 -1 -1 -1 19 0 4 5 -1 6 0 3 6 -1 14 1 0 7 -1 2 0 -1 -1 -1 6 0 8 9 -1",
+      "stdout": "T 7 6 1 -1 -1 7 0 -1 2 -1 -1 7 2 -1 5 1 3 3 -1 -1 5 4 5"
+    },
+    {
+      "id": "feature-051",
+      "kind": "feature",
+      "requirement": "polymorphism-recursion-value-restriction",
+      "stdin": "13 3 5 -1 -1 -1 4 5 0 -1 -1 3 5 -1 -1 -1 4 5 2 -1 -1 5 0 1 3 -1 3 6 -1 -1 -1 0 0 -1 -1 -1 5 0 5 6 -1 3 6 -1 -1 -1 1 0 -1 -1 -1 5 0 8 9 -1 6 0 7 10 -1 14 6 4 11 -1",
+      "stdout": "E"
+    },
+    {
+      "id": "feature-052",
+      "kind": "feature",
+      "requirement": "polymorphism-recursion-value-restriction",
+      "stdin": "14 1 0 -1 -1 -1 3 6 -1 -1 -1 4 6 1 -1 -1 3 4 -1 -1 -1 4 4 3 -1 -1 9 0 0 2 4 3 7 -1 -1 -1 0 0 -1 -1 -1 5 0 6 7 -1 3 7 -1 -1 -1 1 0 -1 -1 -1 5 0 9 10 -1 6 0 8 11 -1 14 7 5 12 -1",
+      "stdout": "E"
+    },
+    {
+      "id": "feature-053",
+      "kind": "feature",
+      "requirement": "polymorphism-recursion-value-restriction",
+      "stdin": "15 3 7 -1 -1 -1 4 7 0 -1 -1 0 0 -1 -1 -1 6 0 1 2 -1 7 0 3 -1 -1 3 6 -1 -1 -1 0 0 -1 -1 -1 5 0 5 6 -1 3 6 -1 -1 -1 1 0 -1 -1 -1 5 0 8 9 -1 6 0 7 10 -1 14 6 4 11 -1 2 0 -1 -1 -1 6 0 12 13 -1",
+      "stdout": "E"
+    },
+    {
+      "id": "feature-054",
+      "kind": "feature",
+      "requirement": "polymorphism-recursion-value-restriction",
+      "stdin": "12 3 5 -1 -1 -1 4 5 0 -1 -1 10 0 1 -1 -1 11 0 2 -1 -1 3 2 -1 -1 -1 0 0 -1 -1 -1 5 0 4 5 -1 3 2 -1 -1 -1 1 0 -1 -1 -1 5 0 7 8 -1 6 0 6 9 -1 14 2 3 10 -1",
+      "stdout": "E"
+    },
+    {
+      "id": "feature-055",
+      "kind": "feature",
+      "requirement": "polymorphism-recursion-value-restriction",
+      "stdin": "10 3 7 -1 -1 -1 3 4 -1 -1 -1 0 0 -1 -1 -1 5 0 1 2 -1 3 7 -1 -1 -1 1 0 -1 -1 -1 5 0 4 5 -1 6 0 3 6 -1 14 4 0 7 -1 4 7 8 -1 -1",
+      "stdout": "E"
+    },
+    {
+      "id": "feature-056",
+      "kind": "feature",
+      "requirement": "polymorphism-recursion-value-restriction",
+      "stdin": "17 3 4 -1 -1 -1 4 7 0 -1 -1 3 0 -1 -1 -1 0 0 -1 -1 -1 5 0 2 3 -1 0 0 -1 -1 -1 5 0 4 5 -1 3 0 -1 -1 -1 1 0 -1 -1 -1 5 0 7 8 -1 1 0 -1 -1 -1 5 0 9 10 -1 6 0 6 11 -1 14 0 1 12 -1 4 4 13 -1 -1 2 0 -1 -1 -1 6 0 14 15 -1",
+      "stdout": "E"
+    },
+    {
+      "id": "feature-057",
+      "kind": "feature",
+      "requirement": "polymorphism-recursion-value-restriction",
+      "stdin": "11 3 4 -1 -1 -1 4 7 0 -1 -1 3 0 -1 -1 -1 0 0 -1 -1 -1 5 0 2 3 -1 3 0 -1 -1 -1 1 0 -1 -1 -1 5 0 5 6 -1 6 0 4 7 -1 14 0 1 8 -1 4 4 9 -1 -1",
+      "stdout": "T 3 2 0 0 -1 5 0 0 4 0 1"
+    },
+    {
+      "id": "feature-058",
+      "kind": "feature",
+      "requirement": "polymorphism-recursion-value-restriction",
+      "stdin": "12 3 3 -1 -1 -1 4 3 0 -1 -1 3 6 -1 -1 -1 3 3 -1 -1 -1 0 0 -1 -1 -1 5 0 3 4 -1 3 6 -1 -1 -1 1 0 -1 -1 -1 5 0 6 7 -1 6 0 5 8 -1 14 3 2 9 -1 14 6 1 10 -1",
+      "stdout": "T 3 2 1 -1 -1 2 -1 -1 5 0 1"
+    },
+    {
+      "id": "feature-059",
+      "kind": "feature",
+      "requirement": "polymorphism-recursion-value-restriction",
+      "stdin": "14 3 7 -1 -1 -1 4 7 0 -1 -1 3 2 -1 -1 -1 3 7 -1 -1 -1 0 0 -1 -1 -1 5 0 3 4 -1 3 7 -1 -1 -1 1 0 -1 -1 -1 5 0 6 7 -1 6 0 5 8 -1 13 7 2 9 -1 14 2 1 10 -1 2 0 -1 -1 -1 6 0 11 12 -1",
+      "stdout": "E"
+    },
+    {
+      "id": "feature-060",
+      "kind": "feature",
+      "requirement": "polymorphism-recursion-value-restriction",
+      "stdin": "12 3 7 -1 -1 -1 4 7 0 -1 -1 3 1 -1 -1 -1 3 7 -1 -1 -1 0 0 -1 -1 -1 5 0 3 4 -1 3 7 -1 -1 -1 1 0 -1 -1 -1 5 0 6 7 -1 6 0 5 8 -1 14 7 2 9 -1 13 1 1 10 -1",
+      "stdout": "E"
+    },
+    {
+      "id": "feature-061",
+      "kind": "feature",
+      "requirement": "polymorphism-recursion-value-restriction",
+      "stdin": "14 18 0 -1 -1 -1 10 0 0 -1 -1 3 0 -1 -1 -1 0 0 -1 -1 -1 18 0 -1 -1 -1 19 0 3 4 -1 12 0 2 5 -1 3 0 -1 -1 -1 1 0 -1 -1 -1 18 0 -1 -1 -1 19 0 8 9 -1 12 0 7 10 -1 13 1 6 11 -1 14 0 1 12 -1",
+      "stdout": "E"
+    },
+    {
+      "id": "feature-062",
+      "kind": "feature",
+      "requirement": "polymorphism-recursion-value-restriction",
+      "stdin": "8 18 0 -1 -1 -1 10 0 0 -1 -1 3 4 -1 -1 -1 3 4 -1 -1 -1 6 0 2 3 -1 14 4 1 4 -1 2 0 -1 -1 -1 6 0 5 6 -1",
+      "stdout": "T 6 5 0 0 -1 7 0 -1 6 1 -1 5 2 2 3 -1 -1 5 3 4"
+    },
+    {
+      "id": "feature-063",
+      "kind": "feature",
+      "requirement": "polymorphism-recursion-value-restriction",
+      "stdin": "11 3 7 -1 -1 -1 10 0 0 -1 -1 4 7 1 -1 -1 3 2 -1 -1 -1 0 0 -1 -1 -1 5 0 3 4 -1 3 2 -1 -1 -1 1 0 -1 -1 -1 5 0 6 7 -1 6 0 5 8 -1 14 2 2 9 -1",
+      "stdout": "T 5 4 1 -1 -1 6 0 -1 2 -1 -1 6 2 -1 5 1 3"
+    },
+    {
+      "id": "feature-064",
+      "kind": "feature",
+      "requirement": "polymorphism-recursion-value-restriction",
+      "stdin": "13 3 6 -1 -1 -1 4 6 0 -1 -1 0 0 -1 -1 -1 4 6 2 -1 -1 3 2 -1 -1 -1 1 0 -1 -1 -1 5 0 4 5 -1 14 2 3 6 -1 3 2 -1 -1 -1 1 0 -1 -1 -1 5 0 8 9 -1 6 0 7 10 -1 14 2 1 11 -1",
+      "stdout": "T 3 2 1 -1 -1 2 -1 -1 5 0 1"
+    },
+    {
+      "id": "feature-065",
+      "kind": "feature",
+      "requirement": "polymorphism-recursion-value-restriction",
+      "stdin": "15 3 0 -1 -1 -1 3 3 -1 -1 -1 5 0 0 1 -1 4 3 2 -1 -1 3 1 -1 -1 -1 0 0 -1 -1 -1 5 0 4 5 -1 3 1 -1 -1 -1 1 0 -1 -1 -1 5 0 7 8 -1 6 0 6 9 -1 14 1 3 10 -1 4 0 11 -1 -1 2 0 -1 -1 -1 6 0 12 13 -1",
+      "stdout": "E"
+    },
+    {
+      "id": "feature-066",
+      "kind": "feature",
+      "requirement": "polymorphism-recursion-value-restriction",
+      "stdin": "9 3 4 -1 -1 -1 0 0 -1 -1 -1 5 0 0 1 -1 4 6 2 -1 -1 3 4 -1 -1 -1 1 0 -1 -1 -1 5 0 4 5 -1 14 2 3 6 -1 4 4 7 -1 -1",
+      "stdout": "E"
+    },
+    {
+      "id": "feature-067",
+      "kind": "feature",
+      "requirement": "polymorphism-recursion-value-restriction",
+      "stdin": "6 3 6 -1 -1 -1 3 6 -1 -1 -1 5 0 0 1 -1 4 6 2 -1 -1 0 0 -1 -1 -1 14 4 3 4 -1",
+      "stdout": "E"
+    },
+    {
+      "id": "feature-068",
+      "kind": "feature",
+      "requirement": "polymorphism-recursion-value-restriction",
+      "stdin": "8 3 6 -1 -1 -1 4 6 0 -1 -1 3 2 -1 -1 -1 3 2 -1 -1 -1 5 0 2 3 -1 14 2 1 4 -1 2 0 -1 -1 -1 6 0 5 6 -1",
+      "stdout": "T 4 3 0 0 -1 4 0 0 3 -1 -1 5 1 2"
+    },
+    {
+      "id": "feature-069",
+      "kind": "feature",
+      "requirement": "polymorphism-recursion-value-restriction",
+      "stdin": "15 3 6 -1 -1 -1 4 6 0 -1 -1 3 7 -1 -1 -1 3 4 -1 -1 -1 5 0 2 3 -1 4 4 4 -1 -1 3 6 -1 -1 -1 0 0 -1 -1 -1 5 0 6 7 -1 3 6 -1 -1 -1 1 0 -1 -1 -1 5 0 9 10 -1 6 0 8 11 -1 14 6 5 12 -1 14 7 1 13 -1",
+      "stdout": "T 3 2 1 -1 -1 2 -1 -1 5 0 1"
+    },
+    {
+      "id": "feature-070",
+      "kind": "feature",
+      "requirement": "polymorphism-recursion-value-restriction",
+      "stdin": "14 3 3 -1 -1 -1 3 6 -1 -1 -1 5 0 0 1 -1 4 6 2 -1 -1 3 2 -1 -1 -1 4 2 4 -1 -1 3 7 -1 -1 -1 0 0 -1 -1 -1 5 0 6 7 -1 3 7 -1 -1 -1 1 0 -1 -1 -1 5 0 9 10 -1 6 0 8 11 -1 15 31 3 5 12",
+      "stdout": "T 3 2 1 -1 -1 2 -1 -1 5 0 1"
+    },
+    {
+      "id": "feature-071",
+      "kind": "feature",
+      "requirement": "polymorphism-recursion-value-restriction",
+      "stdin": "18 3 4 -1 -1 -1 3 5 -1 -1 -1 5 0 0 1 -1 4 5 2 -1 -1 3 6 -1 -1 -1 3 1 -1 -1 -1 5 0 4 5 -1 4 1 6 -1 -1 3 6 -1 -1 -1 0 0 -1 -1 -1 5 0 8 9 -1 3 4 -1 -1 -1 1 0 -1 -1 -1 5 0 11 12 -1 6 0 10 13 -1 15 38 3 7 14 2 0 -1 -1 -1 6 0 15 16 -1",
+      "stdout": "T 5 4 0 0 -1 0 1 -1 5 0 1 3 -1 -1 5 2 3"
+    },
+    {
+      "id": "feature-072",
+      "kind": "feature",
+      "requirement": "polymorphism-recursion-value-restriction",
+      "stdin": "10 3 4 -1 -1 -1 3 7 -1 -1 -1 3 7 -1 -1 -1 6 0 1 2 -1 5 0 0 3 -1 4 7 4 -1 -1 3 6 -1 -1 -1 4 6 6 -1 -1 0 0 -1 -1 -1 15 4 5 7 8",
+      "stdout": "E"
+    },
+    {
+      "id": "feature-073",
+      "kind": "feature",
+      "requirement": "polymorphism-recursion-value-restriction",
+      "stdin": "12 3 5 -1 -1 -1 0 0 -1 -1 -1 5 0 0 1 -1 3 5 -1 -1 -1 1 0 -1 -1 -1 5 0 3 4 -1 6 0 2 5 -1 4 2 6 -1 -1 3 3 -1 -1 -1 4 3 8 -1 -1 0 0 -1 -1 -1 15 47 7 9 10",
+      "stdout": "E"
+    },
+    {
+      "id": "feature-074",
+      "kind": "feature",
+      "requirement": "polymorphism-recursion-value-restriction",
+      "stdin": "14 3 4 -1 -1 -1 0 0 -1 -1 -1 16 0 0 1 -1 4 4 2 -1 -1 3 7 -1 -1 -1 3 0 -1 -1 -1 5 0 4 5 -1 4 0 6 -1 -1 3 1 -1 -1 -1 1 0 -1 -1 -1 5 0 8 9 -1 15 15 3 7 10 2 0 -1 -1 -1 6 0 11 12 -1",
+      "stdout": "E"
+    },
+    {
+      "id": "feature-075",
+      "kind": "feature",
+      "requirement": "polymorphism-recursion-value-restriction",
+      "stdin": "17 3 4 -1 -1 -1 18 0 -1 -1 -1 19 0 0 1 -1 4 4 2 -1 -1 3 2 -1 -1 -1 3 7 -1 -1 -1 5 0 4 5 -1 20 0 6 -1 -1 4 7 7 -1 -1 3 5 -1 -1 -1 0 0 -1 -1 -1 5 0 9 10 -1 3 5 -1 -1 -1 1 0 -1 -1 -1 5 0 12 13 -1 6 0 11 14 -1 15 42 3 8 15",
+      "stdout": "T 3 2 1 -1 -1 2 -1 -1 5 0 1"
+    },
+    {
+      "id": "feature-076",
+      "kind": "feature",
+      "requirement": "polymorphism-recursion-value-restriction",
+      "stdin": "12 0 0 -1 -1 -1 3 4 -1 -1 -1 4 4 1 -1 -1 3 6 -1 -1 -1 3 5 -1 -1 -1 5 0 3 4 -1 4 5 5 -1 -1 3 1 -1 -1 -1 1 0 -1 -1 -1 5 0 7 8 -1 15 14 2 6 9 13 6 0 10 -1",
+      "stdout": "T 1 0 2 -1 -1"
+    },
+    {
+      "id": "feature-077",
+      "kind": "feature",
+      "requirement": "polymorphism-recursion-value-restriction",
+      "stdin": "19 3 7 -1 -1 -1 4 2 0 -1 -1 3 7 -1 -1 -1 4 6 2 -1 -1 3 5 -1 -1 -1 0 0 -1 -1 -1 5 0 4 5 -1 0 0 -1 -1 -1 5 0 6 7 -1 3 3 -1 -1 -1 1 0 -1 -1 -1 5 0 9 10 -1 1 0 -1 -1 -1 5 0 11 12 -1 6 0 8 13 -1 15 29 1 3 14 4 7 15 -1 -1 2 0 -1 -1 -1 6 0 16 17 -1",
+      "stdout": "E"
+    },
+    {
+      "id": "feature-078",
+      "kind": "feature",
+      "requirement": "polymorphism-recursion-value-restriction",
+      "stdin": "13 3 7 -1 -1 -1 4 7 0 -1 -1 3 3 -1 -1 -1 3 1 -1 -1 -1 5 0 2 3 -1 4 1 4 -1 -1 3 6 -1 -1 -1 3 4 -1 -1 -1 5 0 6 7 -1 4 4 8 -1 -1 3 5 -1 -1 -1 15 46 5 9 10 14 3 1 11 -1",
+      "stdout": "T 2 1 0 0 -1 4 0 0"
+    },
+    {
+      "id": "feature-079",
+      "kind": "feature",
+      "requirement": "polymorphism-recursion-value-restriction",
+      "stdin": "16 3 3 -1 -1 -1 4 3 0 -1 -1 3 7 -1 -1 -1 3 2 -1 -1 -1 5 0 2 3 -1 4 2 4 -1 -1 3 6 -1 -1 -1 3 4 -1 -1 -1 0 0 -1 -1 -1 5 0 7 8 -1 3 4 -1 -1 -1 1 0 -1 -1 -1 5 0 10 11 -1 6 0 9 12 -1 14 4 6 13 -1 15 55 1 5 14",
+      "stdout": "T 3 2 1 -1 -1 2 -1 -1 5 0 1"
+    },
+    {
+      "id": "feature-080",
+      "kind": "feature",
+      "requirement": "polymorphism-recursion-value-restriction",
+      "stdin": "20 3 5 -1 -1 -1 4 5 0 -1 -1 10 0 1 -1 -1 3 2 -1 -1 -1 11 0 3 -1 -1 3 6 -1 -1 -1 5 0 4 5 -1 4 6 6 -1 -1 3 1 -1 -1 -1 0 0 -1 -1 -1 5 0 8 9 -1 3 1 -1 -1 -1 1 0 -1 -1 -1 5 0 11 12 -1 6 0 10 13 -1 14 1 7 14 -1 4 5 15 -1 -1 14 2 2 16 -1 2 0 -1 -1 -1 6 0 17 18 -1",
+      "stdout": "E"
+    },
+    {
+      "id": "feature-081",
+      "kind": "feature",
+      "requirement": "polymorphism-recursion-value-restriction",
+      "stdin": "16 3 1 -1 -1 -1 4 1 0 -1 -1 10 0 1 -1 -1 3 4 -1 -1 -1 4 4 3 -1 -1 6 0 2 4 -1 3 0 -1 -1 -1 8 0 6 -1 -1 0 0 -1 -1 -1 5 0 7 8 -1 3 0 -1 -1 -1 8 0 10 -1 -1 1 0 -1 -1 -1 5 0 11 12 -1 6 0 9 13 -1 14 0 5 14 -1",
+      "stdout": "E"
+    },
+    {
+      "id": "feature-082",
+      "kind": "feature",
+      "requirement": "polymorphism-recursion-value-restriction",
+      "stdin": "10 3 7 -1 -1 -1 4 7 0 -1 -1 3 4 -1 -1 -1 0 0 -1 -1 -1 5 0 2 3 -1 3 4 -1 -1 -1 1 0 -1 -1 -1 5 0 5 6 -1 6 0 4 7 -1 14 4 1 8 -1",
+      "stdout": "T 3 2 1 -1 -1 2 -1 -1 5 0 1"
+    },
+    {
+      "id": "feature-083",
+      "kind": "feature",
+      "requirement": "polymorphism-recursion-value-restriction",
+      "stdin": "15 3 1 -1 -1 -1 4 1 0 -1 -1 10 0 1 -1 -1 3 0 -1 -1 -1 0 0 -1 -1 -1 4 6 4 -1 -1 12 0 3 5 -1 3 0 -1 -1 -1 11 0 7 -1 -1 1 0 -1 -1 -1 5 0 8 9 -1 13 3 6 10 -1 14 0 2 11 -1 2 0 -1 -1 -1 6 0 12 13 -1",
+      "stdout": "E"
+    },
+    {
+      "id": "feature-084",
+      "kind": "feature",
+      "requirement": "polymorphism-recursion-value-restriction",
+      "stdin": "14 3 5 -1 -1 -1 4 5 0 -1 -1 3 1 -1 -1 -1 3 4 -1 -1 -1 5 0 2 3 -1 4 4 4 -1 -1 3 7 -1 -1 -1 1 0 -1 -1 -1 5 0 6 7 -1 3 1 -1 -1 -1 0 0 -1 -1 -1 5 0 9 10 -1 6 0 8 11 -1 15 57 1 5 12",
+      "stdout": "T 3 2 2 -1 -1 1 -1 -1 5 0 1"
+    },
+    {
+      "id": "feature-085",
+      "kind": "feature",
+      "requirement": "polymorphism-recursion-value-restriction",
+      "stdin": "19 3 0 -1 -1 -1 4 0 0 -1 -1 3 3 -1 -1 -1 3 1 -1 -1 -1 5 0 2 3 -1 2 0 -1 -1 -1 6 0 4 5 -1 4 1 6 -1 -1 3 5 -1 -1 -1 3 2 -1 -1 -1 0 0 -1 -1 -1 5 0 9 10 -1 3 2 -1 -1 -1 1 0 -1 -1 -1 5 0 12 13 -1 6 0 11 14 -1 14 2 8 15 -1 14 5 7 16 -1 14 3 1 17 -1",
+      "stdout": "T 6 5 1 -1 -1 3 -1 -1 5 0 1 2 -1 -1 5 3 1 5 2 4"
+    },
+    {
+      "id": "feature-086",
+      "kind": "feature",
+      "requirement": "polymorphism-recursion-value-restriction",
+      "stdin": "6 3 6 -1 -1 -1 4 6 0 -1 -1 3 7 -1 -1 -1 14 7 1 2 -1 2 0 -1 -1 -1 6 0 3 4 -1",
+      "stdout": "T 4 3 0 0 -1 4 0 0 3 -1 -1 5 1 2"
+    },
+    {
+      "id": "feature-087",
+      "kind": "feature",
+      "requirement": "polymorphism-recursion-value-restriction",
+      "stdin": "6 3 0 -1 -1 -1 4 0 0 -1 -1 3 1 -1 -1 -1 3 1 -1 -1 -1 6 0 2 3 -1 14 1 1 4 -1",
+      "stdout": "T 5 4 0 0 -1 4 0 0 0 1 -1 4 2 2 5 1 3"
+    },
+    {
+      "id": "feature-088",
+      "kind": "feature",
+      "requirement": "polymorphism-recursion-value-restriction",
+      "stdin": "10 0 0 -1 -1 -1 4 0 0 -1 -1 3 2 -1 -1 -1 1 0 -1 -1 -1 5 0 2 3 -1 3 2 -1 -1 -1 2 0 -1 -1 -1 5 0 5 6 -1 6 0 4 7 -1 14 2 1 8 -1",
+      "stdout": "T 2 1 1 -1 -1 5 0 0"
+    },
+    {
+      "id": "feature-089",
+      "kind": "feature",
+      "requirement": "polymorphism-recursion-value-restriction",
+      "stdin": "17 3 4 -1 -1 -1 4 4 0 -1 -1 3 5 -1 -1 -1 4 5 2 -1 -1 6 0 1 3 -1 3 1 -1 -1 -1 7 0 5 -1 -1 0 0 -1 -1 -1 5 0 6 7 -1 3 1 -1 -1 -1 8 0 9 -1 -1 1 0 -1 -1 -1 5 0 10 11 -1 6 0 8 12 -1 14 1 4 13 -1 2 0 -1 -1 -1 6 0 14 15 -1",
+      "stdout": "T 5 4 1 -1 -1 2 -1 -1 5 0 1 3 -1 -1 5 2 3"
+    },
+    {
+      "id": "feature-090",
+      "kind": "feature",
+      "requirement": "polymorphism-recursion-value-restriction",
+      "stdin": "14 3 1 -1 -1 -1 4 1 0 -1 -1 18 0 -1 -1 -1 19 0 1 2 -1 3 2 -1 -1 -1 20 0 4 -1 -1 0 0 -1 -1 -1 5 0 5 6 -1 3 2 -1 -1 -1 20 0 8 -1 -1 1 0 -1 -1 -1 5 0 9 10 -1 6 0 7 11 -1 14 2 3 12 -1",
+      "stdout": "T 3 2 1 -1 -1 2 -1 -1 5 0 1"
+    },
+    {
+      "id": "feature-091",
+      "kind": "feature",
+      "requirement": "polymorphism-recursion-value-restriction",
+      "stdin": "9 18 0 -1 -1 -1 0 0 -1 -1 -1 3 0 -1 -1 -1 19 0 1 2 -1 1 0 -1 -1 -1 3 0 -1 -1 -1 19 0 4 5 -1 6 0 3 6 -1 14 0 0 7 -1",
+      "stdout": "T 5 4 1 -1 -1 7 0 -1 2 -1 -1 7 2 -1 5 1 3"
+    },
+    {
+      "id": "feature-092",
+      "kind": "feature",
+      "requirement": "polymorphism-recursion-value-restriction",
+      "stdin": "15 3 0 -1 -1 -1 4 0 0 -1 -1 3 0 -1 -1 -1 4 0 2 -1 -1 5 0 1 3 -1 3 6 -1 -1 -1 0 0 -1 -1 -1 5 0 5 6 -1 3 6 -1 -1 -1 1 0 -1 -1 -1 5 0 8 9 -1 6 0 7 10 -1 14 6 4 11 -1 2 0 -1 -1 -1 6 0 12 13 -1",
+      "stdout": "E"
+    },
+    {
+      "id": "feature-093",
+      "kind": "feature",
+      "requirement": "polymorphism-recursion-value-restriction",
+      "stdin": "14 1 0 -1 -1 -1 3 1 -1 -1 -1 4 1 1 -1 -1 3 7 -1 -1 -1 4 7 3 -1 -1 9 0 0 2 4 3 3 -1 -1 -1 0 0 -1 -1 -1 5 0 6 7 -1 3 3 -1 -1 -1 1 0 -1 -1 -1 5 0 9 10 -1 6 0 8 11 -1 14 3 5 12 -1",
+      "stdout": "E"
+    },
+    {
+      "id": "feature-094",
+      "kind": "feature",
+      "requirement": "polymorphism-recursion-value-restriction",
+      "stdin": "13 3 0 -1 -1 -1 4 0 0 -1 -1 0 0 -1 -1 -1 6 0 1 2 -1 7 0 3 -1 -1 3 1 -1 -1 -1 0 0 -1 -1 -1 5 0 5 6 -1 3 1 -1 -1 -1 1 0 -1 -1 -1 5 0 8 9 -1 6 0 7 10 -1 14 1 4 11 -1",
+      "stdout": "E"
+    },
+    {
+      "id": "feature-095",
+      "kind": "feature",
+      "requirement": "polymorphism-recursion-value-restriction",
+      "stdin": "14 3 6 -1 -1 -1 4 6 0 -1 -1 10 0 1 -1 -1 11 0 2 -1 -1 3 5 -1 -1 -1 0 0 -1 -1 -1 5 0 4 5 -1 3 5 -1 -1 -1 1 0 -1 -1 -1 5 0 7 8 -1 6 0 6 9 -1 14 5 3 10 -1 2 0 -1 -1 -1 6 0 11 12 -1",
+      "stdout": "E"
+    },
+    {
+      "id": "feature-096",
+      "kind": "feature",
+      "requirement": "polymorphism-recursion-value-restriction",
+      "stdin": "10 3 0 -1 -1 -1 3 5 -1 -1 -1 0 0 -1 -1 -1 5 0 1 2 -1 3 0 -1 -1 -1 1 0 -1 -1 -1 5 0 4 5 -1 6 0 3 6 -1 14 5 0 7 -1 4 0 8 -1 -1",
+      "stdout": "E"
+    },
+    {
+      "id": "feature-097",
+      "kind": "feature",
+      "requirement": "polymorphism-recursion-value-restriction",
+      "stdin": "15 3 4 -1 -1 -1 4 0 0 -1 -1 3 7 -1 -1 -1 0 0 -1 -1 -1 5 0 2 3 -1 0 0 -1 -1 -1 5 0 4 5 -1 3 7 -1 -1 -1 1 0 -1 -1 -1 5 0 7 8 -1 1 0 -1 -1 -1 5 0 9 10 -1 6 0 6 11 -1 14 7 1 12 -1 4 4 13 -1 -1",
+      "stdout": "E"
+    },
+    {
+      "id": "feature-098",
+      "kind": "feature",
+      "requirement": "polymorphism-recursion-value-restriction",
+      "stdin": "13 3 0 -1 -1 -1 4 2 0 -1 -1 3 5 -1 -1 -1 0 0 -1 -1 -1 5 0 2 3 -1 3 5 -1 -1 -1 1 0 -1 -1 -1 5 0 5 6 -1 6 0 4 7 -1 14 5 1 8 -1 4 0 9 -1 -1 2 0 -1 -1 -1 6 0 10 11 -1",
+      "stdout": "T 5 4 0 0 -1 5 0 0 4 0 1 3 -1 -1 5 2 3"
+    },
+    {
+      "id": "feature-099",
+      "kind": "feature",
+      "requirement": "polymorphism-recursion-value-restriction",
+      "stdin": "12 3 1 -1 -1 -1 4 1 0 -1 -1 3 6 -1 -1 -1 3 1 -1 -1 -1 0 0 -1 -1 -1 5 0 3 4 -1 3 6 -1 -1 -1 1 0 -1 -1 -1 5 0 6 7 -1 6 0 5 8 -1 14 1 2 9 -1 14 6 1 10 -1",
+      "stdout": "T 3 2 1 -1 -1 2 -1 -1 5 0 1"
+    }
+  ],
+  "examples": [
+    {
+      "id": "public-0",
+      "kind": "feature",
+      "requirement": "visible-polymorphic-interaction",
+      "stdin": "10 3 1 -1 -1 -1 4 1 0 -1 -1 3 0 -1 -1 -1 0 0 -1 -1 -1 5 0 2 3 -1 3 0 -1 -1 -1 1 0 -1 -1 -1 5 0 5 6 -1 6 0 4 7 -1 14 0 1 8 -1",
+      "stdout": "T 3 2 1 -1 -1 2 -1 -1 5 0 1"
+    },
+    {
+      "id": "public-1",
+      "kind": "feature",
+      "requirement": "visible-polymorphic-interaction",
+      "stdin": "13 3 1 -1 -1 -1 4 1 0 -1 -1 10 0 1 -1 -1 3 0 -1 -1 -1 0 0 -1 -1 -1 4 3 4 -1 -1 12 0 3 5 -1 3 0 -1 -1 -1 11 0 7 -1 -1 1 0 -1 -1 -1 5 0 8 9 -1 13 2 6 10 -1 14 0 2 11 -1",
+      "stdout": "E"
+    },
+    {
+      "id": "public-2",
+      "kind": "feature",
+      "requirement": "visible-polymorphic-interaction",
+      "stdin": "14 3 2 -1 -1 -1 4 2 0 -1 -1 3 0 -1 -1 -1 3 3 -1 -1 -1 5 0 2 3 -1 4 3 4 -1 -1 3 1 -1 -1 -1 1 0 -1 -1 -1 5 0 6 7 -1 3 0 -1 -1 -1 0 0 -1 -1 -1 5 0 9 10 -1 6 0 8 11 -1 15 8 1 5 12",
+      "stdout": "T 3 2 2 -1 -1 1 -1 -1 5 0 1"
+    }
+  ]
+}

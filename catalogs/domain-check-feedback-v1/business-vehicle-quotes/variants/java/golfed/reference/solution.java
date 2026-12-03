@@ -1,0 +1,2 @@
+import java.util.Arrays;import static java.lang.Math.*;
+class Solution{static long h(long a,long b){return(2*a+b)/(2*b);}static String solve(String s){long[]x=Arrays.stream(s.strip().split("\\s+")).mapToLong(Long::parseLong).toArray();long v0=(x[0]-x[1]),v1=(x[3]-x[4]),v2=((x[8]!=0)?x[3]:0),v3=max(0,(v0-v2)),v4=h((v3*x[6]),10000),v5=(((((v0+v4)+x[7])-x[2])-v1)-x[5]),v6=max(0,v5),v7=max(0,(-v5));return ((-v1))+" "+(v3)+" "+(v4)+" "+(v6)+" "+(v7);}}

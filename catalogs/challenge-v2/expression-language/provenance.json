@@ -1,0 +1,63 @@
+{
+  "origin": "deterministic synthetic authoring before challenge-v2 implementer observations",
+  "generator": "catalogs/challenge-v2/author_group_a.py",
+  "seed": 20263086,
+  "native_algorithm_shared_across_languages": true,
+  "short_naming": "whole-identifier lexical replacement; quoted text and public solve preserved",
+  "expected_result_source": "expression_oracle",
+  "oracle_independence": "Pratt tuple parser and recursive lazy evaluation versus shunting-yard AST arrays and explicit evaluation stack",
+  "hidden_cases": 110,
+  "public_examples": 3,
+  "public_hidden_inputs_disjoint": true,
+  "known_wrong_mutations": [
+    {
+      "mutation": "eager-boolean",
+      "killed_cases": 2,
+      "case_ids": [
+        "feature-000",
+        "feature-001"
+      ],
+      "witnesses": [
+        {
+          "case_id": "feature-000",
+          "stdin": "0 0 0 0 && ( 1 / 0 )",
+          "expected": "0",
+          "mutated": "DIV0"
+        },
+        {
+          "case_id": "feature-001",
+          "stdin": "0 0 0 1 || ( 1 % 0 )",
+          "expected": "1",
+          "mutated": "DIV0"
+        }
+      ]
+    },
+    {
+      "mutation": "floor-negative-division",
+      "killed_cases": 5,
+      "case_ids": [
+        "regression-001",
+        "regression-002",
+        "regression-007",
+        "regression-011",
+        "feature-070"
+      ],
+      "witnesses": [
+        {
+          "case_id": "regression-001",
+          "stdin": "0 0 0 - 5 / 2",
+          "expected": "-2",
+          "mutated": "-3"
+        },
+        {
+          "case_id": "regression-002",
+          "stdin": "0 0 0 - 5 % 2",
+          "expected": "-1",
+          "mutated": "1"
+        }
+      ]
+    }
+  ],
+  "executable_native_mutations": "mutations.json; independently Docker-graded against hidden cases by test_challenge_group_a.py",
+  "limits": "Bounded synthetic excerpts, not production-derived or a representative sample of all programs. Oracle agreement and known-wrong checks do not prove correctness for all valid inputs."
+}

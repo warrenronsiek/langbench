@@ -1,0 +1,1 @@
+class Solution{static String solve(String d){String[]k=d.split("\\s+");String a=k[0];String f=k[1];int h=Integer.parseInt(k[2]);boolean b=false;for(int e=3;e<3+h*3;e+=3){String c=k[e];String g=k[e+1];String i=k[e+2];boolean j=i.equals("*")||i.equals(f);if((g.equals("*")||g.equals(a))&&j){if(c.equals("deny"))return"0";b=true;}}if(b)return"1";return"0";}}

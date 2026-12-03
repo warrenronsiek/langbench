@@ -1,0 +1,9 @@
+{
+  "task": "cs-intervals",
+  "language": "c",
+  "source": "solution.h",
+  "build": "gcc -std=c11 -O0 runner.c -o program",
+  "run": "./program",
+  "representation": "golfed",
+  "structure": "mechanically-golfed-control-flow"
+}

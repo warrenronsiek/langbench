@@ -1,0 +1,17 @@
+[
+  {
+    "id": "discard-unseen-tombstones",
+    "old": "tombstones[replica * 24 + dot] = 1",
+    "new": "tombstones[replica * 24 + dot] = 1 if additions[replica * 24 + dot] else 0"
+  },
+  {
+    "id": "merge-additions-only",
+    "old": "if tombstones[source_replica * 24 + dot_index]:",
+    "new": "if 0:"
+  },
+  {
+    "id": "remove-unrelated-items",
+    "old": "if additions[replica * 24 + dot_index] == item + 1:",
+    "new": "if additions[replica * 24 + dot_index]:"
+  }
+]

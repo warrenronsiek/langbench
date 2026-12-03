@@ -1,0 +1,22 @@
+[
+  {
+    "id": "conjunction-intersects-evidence",
+    "old": "candidate_mask = proof_values[first_atom * 3432 + first_index] | proof_values[second_atom * 3432 + second_index]",
+    "new": "candidate_mask = proof_values[first_atom * 3432 + first_index] & proof_values[second_atom * 3432 + second_index]"
+  },
+  {
+    "id": "empty-body-requires-fact-zero",
+    "old": "candidate_mask = 0\n                                found_subset = 0",
+    "new": "candidate_mask = 1\n                                found_subset = 0"
+  },
+  {
+    "id": "blockers-only-consider-slot-zero",
+    "old": "if support_mask & 1 << slot != 0:",
+    "new": "if support_mask & 1 << slot != 0 and slot == 0:"
+  },
+  {
+    "id": "single-provenance-pass",
+    "old": "while changed != 0:\n                        changed = 0\n                        for rule in range(ground_count):",
+    "new": "for incomplete_pass in range(1):\n                        changed = 0\n                        for rule in range(ground_count):"
+  }
+]

@@ -1,0 +1,8 @@
+{
+  "task": "pruned-ssa",
+  "language": "javascript",
+  "naming": "descriptive",
+  "source": "solution.mjs",
+  "build": "",
+  "run": "node runner.mjs"
+}

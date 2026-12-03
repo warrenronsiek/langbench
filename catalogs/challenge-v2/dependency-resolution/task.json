@@ -1,0 +1,729 @@
+{
+  "id": "dependency-resolution",
+  "title": "Versioned dependencies with exclusions and canonical build witness",
+  "cases": [
+    {
+      "id": "regression-000",
+      "kind": "regression",
+      "requirement": "dependency-resolution/prior-behavior",
+      "stdin": "2 6 6 1 0 1 1 3 1 1 3 1 1 3 1 1 3 0 1 3 1 1 3 1 1 0 0 1 1 0 1 0 0 1 1 0 1 1 0 1 1 1 1 0 1 1 1 0 1 1 1 1 1 1 1 0 0 1 1",
+      "stdout": "0"
+    },
+    {
+      "id": "regression-001",
+      "kind": "regression",
+      "requirement": "dependency-resolution/prior-behavior",
+      "stdin": "6 4 6 1 1 1 1 1 1 0 1 3 3 1 3 0 1 3 2 1 3 0 1 0 3 1 1 0 1 0 4 1 1 1 1 0 3 1 1 1 1 0 4 1 1 2 1 0 3 1 1 4 1 0 5 1 1",
+      "stdout": "1 1 0 1 1 1 1 5 3 2 5 4 0"
+    },
+    {
+      "id": "regression-002",
+      "kind": "regression",
+      "requirement": "dependency-resolution/prior-behavior",
+      "stdin": "2 4 6 1 0 0 1 3 1 1 3 0 1 3 0 1 3 0 1 0 1 1 1 1 1 1 1 1 1 0 1 0 0 1 1 1 1 0 1 1 1 0 1 0 1 1 1 0 1 1 0 1 1",
+      "stdout": "0"
+    },
+    {
+      "id": "regression-003",
+      "kind": "regression",
+      "requirement": "dependency-resolution/prior-behavior",
+      "stdin": "5 8 20 0 0 1 0 0 0 1 3 1 1 3 1 1 3 3 1 3 2 1 3 2 1 3 3 1 3 2 1 3 1 1 0 1 1 1 3 1 1 4 1 1 3 1 0 0 1 1 1 1 0 0 1 1 0 1 1 4 1 1 1 1 1 4 1 1 2 1 1 0 1 1 3 1 1 0 1 1 2 1 0 4 1 1 1 1 1 3 1 1 0 1 0 1 1 1 3 1 1 2 1 1 0 1 0 1 1 1 3 1 0 1 1 1 2 1 0 1 1 1 4 1 1 2 1 1 3 1 0 3 1 1 2 1 0 4 1 1 0 1 1 4 1 1 0 1 1 0 1 1",
+      "stdout": "0"
+    },
+    {
+      "id": "regression-004",
+      "kind": "regression",
+      "requirement": "dependency-resolution/prior-behavior",
+      "stdin": "2 5 10 1 0 0 1 3 1 1 3 1 1 3 0 1 3 1 1 3 0 1 1 1 1 1 0 1 1 0 1 1 1 1 0 1 1 1 1 1 0 0 1 1 0 1 1 0 1 1 1 1 1 0 1 1 0 1 1 0 1 1 1 1 1 0 1 1 0 1 0 0 1 1 0 1 1 0 1 1",
+      "stdout": "0"
+    },
+    {
+      "id": "regression-005",
+      "kind": "regression",
+      "requirement": "dependency-resolution/prior-behavior",
+      "stdin": "4 3 7 1 1 0 0 2 1 3 3 1 3 0 1 3 3 1 0 2 1 1 1 1 1 1 1 1 2 1 1 2 1 1 1 1 1 2 1 1 0 1 1 1 1 1 1 1 0 1 1 1 3 1 1 3 1 1",
+      "stdout": "0"
+    },
+    {
+      "id": "regression-006",
+      "kind": "regression",
+      "requirement": "dependency-resolution/prior-behavior",
+      "stdin": "5 5 4 1 0 1 1 0 3 1 3 3 1 3 3 1 3 3 1 3 4 1 3 2 1 1 1 1 1 2 1 0 2 1 1 0 1 1 1 1 1 2 1 1 0 1 1",
+      "stdout": "0"
+    },
+    {
+      "id": "regression-007",
+      "kind": "regression",
+      "requirement": "dependency-resolution/prior-behavior",
+      "stdin": "3 4 1 1 1 1 0 1 3 2 1 3 0 1 3 1 1 3 0 1 0 2 1 1",
+      "stdout": "1 1 1 1 3 1 2 0"
+    },
+    {
+      "id": "regression-008",
+      "kind": "regression",
+      "requirement": "dependency-resolution/prior-behavior",
+      "stdin": "3 2 0 1 1 1 0 1 3 1 1 3",
+      "stdout": "1 1 1 0 2 0 1"
+    },
+    {
+      "id": "regression-009",
+      "kind": "regression",
+      "requirement": "dependency-resolution/prior-behavior",
+      "stdin": "2 2 13 0 1 1 1 3 1 1 3 0 1 1 1 1 1 1 1 0 0 1 1 0 1 1 1 1 1 0 1 0 0 1 1 1 1 0 0 1 1 1 1 0 0 1 1 1 1 0 0 1 1 0 1 1 0 1 1 0 1 1 0 1 1 0 1 1 0 1 1 1 1 0 1 1 1 1 1 1 0 1 1 0 1 1 0 1 1",
+      "stdout": "0"
+    },
+    {
+      "id": "regression-010",
+      "kind": "regression",
+      "requirement": "dependency-resolution/prior-behavior",
+      "stdin": "4 8 29 0 1 1 1 0 1 3 0 1 3 0 1 3 0 1 3 3 1 3 2 1 3 0 1 3 1 1 3 1 1 0 1 1 1 1 1 0 1 1 1 3 1 1 0 1 1 0 1 0 3 1 1 1 1 0 3 1 1 1 1 1 3 1 1 0 1 0 1 1 1 1 1 1 2 1 1 0 1 1 3 1 1 3 1 1 0 1 1 3 1 1 0 1 1 1 1 0 2 1 1 0 1 1 3 1 1 1 1 1 3 1 1 2 1 0 1 1 1 1 1 0 0 1 1 2 1 1 2 1 1 2 1 0 2 1 1 0 1 1 1 1 1 3 1 0 1 1 1 2 1 1 1 1 1 2 1 1 2 1 1 0 1 0 2 1 1 3 1 0 1 1 1 3 1 1 0 1 1 2 1 0 2 1 1 0 1 0 0 1 1 1 1 0 2 1 1 3 1 1 1 1 1",
+      "stdout": "0"
+    },
+    {
+      "id": "regression-011",
+      "kind": "regression",
+      "requirement": "dependency-resolution/prior-behavior",
+      "stdin": "6 2 5 1 1 1 1 1 1 0 1 3 3 1 3 0 1 0 4 1 1 2 1 0 5 1 1 3 1 0 4 1 1 3 1 0 5 1 1 4 1 0 5 1 1",
+      "stdout": "1 1 0 0 1 1 1 4 5 4 0 3"
+    },
+    {
+      "id": "regression-012",
+      "kind": "regression",
+      "requirement": "dependency-resolution/prior-behavior",
+      "stdin": "5 1 7 1 1 1 1 1 0 1 3 0 1 0 1 1 1 0 1 0 2 1 1 0 1 0 3 1 1 0 1 0 4 1 1 1 1 0 2 1 1 2 1 0 3 1 1 2 1 0 4 1 1",
+      "stdout": "1 1 1 1 1 1 5 3 4 2 1 0"
+    },
+    {
+      "id": "regression-013",
+      "kind": "regression",
+      "requirement": "dependency-resolution/prior-behavior",
+      "stdin": "5 3 5 1 1 1 1 1 0 1 3 1 1 3 3 1 3 0 1 0 2 1 1 0 1 0 4 1 1 1 1 0 4 1 1 2 1 0 4 1 1 3 1 0 4 1 1",
+      "stdout": "1 1 1 1 1 1 5 4 1 2 0 3"
+    },
+    {
+      "id": "regression-014",
+      "kind": "regression",
+      "requirement": "dependency-resolution/prior-behavior",
+      "stdin": "6 1 10 1 1 1 1 1 1 0 1 3 0 1 0 1 1 1 0 1 0 3 1 1 1 1 0 3 1 1 1 1 0 5 1 1 2 1 0 3 1 1 2 1 0 4 1 1 2 1 0 5 1 1 3 1 0 4 1 1 3 1 0 5 1 1 4 1 0 5 1 1",
+      "stdout": "1 1 1 0 1 1 1 5 5 4 3 1 0"
+    },
+    {
+      "id": "regression-015",
+      "kind": "regression",
+      "requirement": "dependency-resolution/prior-behavior",
+      "stdin": "3 2 1 1 1 1 0 1 3 2 1 3 1 1 0 2 1 1",
+      "stdout": "1 1 0 1 2 0 2"
+    },
+    {
+      "id": "regression-016",
+      "kind": "regression",
+      "requirement": "dependency-resolution/prior-behavior",
+      "stdin": "3 0 21 0 1 0 2 1 0 0 1 1 2 1 1 0 1 1 1 1 0 1 1 1 0 1 1 0 1 1 1 1 0 0 1 1 0 1 0 2 1 1 2 1 1 1 1 1 1 1 1 2 1 1 2 1 1 2 1 1 0 1 1 1 1 1 0 1 1 0 1 1 1 1 1 2 1 1 0 1 1 1 1 1 2 1 0 1 1 1 1 1 1 1 1 1 2 1 1 0 1 1 0 1 0 1 1 1 0 1 0 1 1 1 1 1 0 2 1 1 0 1 0 0 1 1 1 1 1 0 1 1",
+      "stdout": "1 0 0 0 0"
+    },
+    {
+      "id": "regression-017",
+      "kind": "regression",
+      "requirement": "dependency-resolution/prior-behavior",
+      "stdin": "2 3 7 0 1 1 1 3 0 1 3 1 1 3 0 1 1 0 1 1 0 1 0 0 1 1 0 1 1 1 1 1 0 1 1 1 1 1 0 1 0 1 1 1 0 1 1 0 1 1 0 1 0 0 1 1",
+      "stdout": "0"
+    },
+    {
+      "id": "regression-018",
+      "kind": "regression",
+      "requirement": "dependency-resolution/prior-behavior",
+      "stdin": "5 7 30 1 1 0 0 1 3 1 3 0 1 3 3 1 3 3 1 3 0 1 3 3 1 3 0 1 3 0 1 0 2 1 1 0 1 0 3 1 1 1 1 0 2 1 1 0 1 0 0 1 1 2 1 1 3 1 1 4 1 1 0 1 1 4 1 1 0 1 1 3 1 0 2 1 1 2 1 1 4 1 1 1 1 1 0 1 1 0 1 1 1 1 1 3 1 0 2 1 1 1 1 0 4 1 1 3 1 0 3 1 1 2 1 1 0 1 1 2 1 1 1 1 1 2 1 1 0 1 1 0 1 0 1 1 1 2 1 1 4 1 1 4 1 0 2 1 1 4 1 1 3 1 1 3 1 1 4 1 1 3 1 0 4 1 1 2 1 1 3 1 1 1 1 0 1 1 1 3 1 1 4 1 1 1 1 1 2 1 1 0 1 0 3 1 1 4 1 1 3 1 1 4 1 1 4 1 1",
+      "stdout": "0"
+    },
+    {
+      "id": "regression-019",
+      "kind": "regression",
+      "requirement": "dependency-resolution/prior-behavior",
+      "stdin": "5 4 5 1 1 1 1 1 0 1 3 3 1 3 3 1 3 4 1 3 0 1 0 4 1 1 1 1 0 2 1 1 1 1 0 4 1 1 2 1 0 4 1 1 3 1 0 4 1 1",
+      "stdout": "1 1 0 0 1 1 3 4 0 3"
+    },
+    {
+      "id": "feature-000",
+      "kind": "feature",
+      "requirement": "dependency-resolution/state-boundary-and-composition",
+      "stdin": "2 2 1 3 1 0 1 2 1 1 1 0 1 1 1 1 1",
+      "stdout": "1 2 1 2 0 1"
+    },
+    {
+      "id": "feature-001",
+      "kind": "feature",
+      "requirement": "dependency-resolution/state-boundary-and-composition",
+      "stdin": "2 1 2 1 1 0 1 1 0 1 0 1 1 1 1 1 0 0 1 1",
+      "stdout": "0"
+    },
+    {
+      "id": "feature-002",
+      "kind": "feature",
+      "requirement": "dependency-resolution/state-boundary-and-composition",
+      "stdin": "2 0 0 7 7",
+      "stdout": "1 0 0 0"
+    },
+    {
+      "id": "feature-003",
+      "kind": "feature",
+      "requirement": "dependency-resolution/state-boundary-and-composition",
+      "stdin": "6 2 4 3 3 4 7 1 1 0 1 2 4 1 1 0 1 0 5 2 2 0 2 0 1 1 2 1 1 1 4 1 1 1 2 0 2 3 3",
+      "stdout": "1 2 2 3 0 1 0 4 2 1 0 4"
+    },
+    {
+      "id": "feature-004",
+      "kind": "feature",
+      "requirement": "dependency-resolution/state-boundary-and-composition",
+      "stdin": "3 1 2 3 1 1 2 1 1 2 1 0 0 1 2 0 1 0 1 1 1",
+      "stdout": "1 1 1 1 3 1 0 2"
+    },
+    {
+      "id": "feature-005",
+      "kind": "feature",
+      "requirement": "dependency-resolution/state-boundary-and-composition",
+      "stdin": "4 2 2 1 1 1 7 0 1 1 1 1 1 0 1 0 2 1 1 1 1 0 2 1 1",
+      "stdout": "1 1 1 1 0 3 2 0 1"
+    },
+    {
+      "id": "feature-006",
+      "kind": "feature",
+      "requirement": "dependency-resolution/state-boundary-and-composition",
+      "stdin": "6 2 15 2 3 6 6 5 7 0 1 3 5 3 3 0 2 0 1 1 3 1 1 0 2 1 3 1 2 0 2 3 3 2 2 0 3 2 3 2 3 0 3 2 2 3 2 0 4 1 2 3 3 0 4 1 1 4 1 0 5 1 3 4 3 0 5 2 2 4 1 1 1 2 2 2 2 1 2 3 3 5 3 1 2 1 1 2 2 1 4 2 2 3 3 1 0 1 1 0 2 1 0 1 1",
+      "stdout": "1 2 1 2 2 1 3 6 5 4 3 2 1 0"
+    },
+    {
+      "id": "feature-007",
+      "kind": "feature",
+      "requirement": "dependency-resolution/state-boundary-and-composition",
+      "stdin": "4 2 11 5 3 7 7 0 1 3 3 3 3 0 1 0 1 2 3 0 3 0 1 1 3 1 1 0 2 2 2 1 2 0 2 1 1 2 1 0 3 2 3 2 2 0 3 3 3 2 3 0 3 2 2 1 2 1 0 1 1 2 1 1 0 1 1 2 1 1 2 2 2 1 2 1 3 2 2",
+      "stdout": "1 3 1 2 3 4 3 2 1 0"
+    },
+    {
+      "id": "feature-008",
+      "kind": "feature",
+      "requirement": "dependency-resolution/state-boundary-and-composition",
+      "stdin": "5 2 9 7 7 4 0 6 3 1 3 1 2 3 3 2 1 1 3 3 4 1 1 4 2 2 0 3 1 0 2 3 1 1 0 2 1 1 2 3 0 0 3 3 2 2 0 0 3 3 3 3 0 0 1 3 1 2 0 1 3 3 1 1 1 3 2 3",
+      "stdout": "0"
+    },
+    {
+      "id": "feature-009",
+      "kind": "feature",
+      "requirement": "dependency-resolution/state-boundary-and-composition",
+      "stdin": "4 1 10 1 1 6 5 0 3 3 0 1 1 2 2 2 1 2 0 1 2 2 1 2 1 3 2 3 0 2 1 2 1 2 0 2 1 3 3 3 2 1 0 1 2 2 3 2 1 2 3 3 2 1 1 2 1 1 2 3 1 0 1 3 3 2 1 0 1 1",
+      "stdout": "0"
+    },
+    {
+      "id": "feature-010",
+      "kind": "feature",
+      "requirement": "dependency-resolution/state-boundary-and-composition",
+      "stdin": "5 2 15 3 1 6 7 3 0 1 3 4 2 2 0 1 0 1 2 3 0 2 0 1 1 3 1 1 0 2 2 3 2 2 0 3 1 2 2 3 0 3 3 3 3 1 0 4 2 2 3 2 0 4 1 2 3 3 0 4 2 2 2 2 1 1 2 2 2 2 1 0 3 3 2 2 1 2 1 1 0 2 1 4 1 1 0 2 1 2 1 1 0 2 1 4 3 3 0 2 1 3 1 1",
+      "stdout": "1 2 1 2 2 2 5 4 3 2 1 0"
+    },
+    {
+      "id": "feature-011",
+      "kind": "feature",
+      "requirement": "dependency-resolution/state-boundary-and-composition",
+      "stdin": "4 2 6 6 5 3 4 0 1 3 3 3 3 0 2 0 1 3 3 0 3 0 1 2 3 1 1 0 2 2 2 1 3 0 2 2 3 2 1 0 3 1 3 2 2 0 3 3 3",
+      "stdout": "1 2 3 2 3 4 3 2 1 0"
+    },
+    {
+      "id": "feature-012",
+      "kind": "feature",
+      "requirement": "dependency-resolution/state-boundary-and-composition",
+      "stdin": "2 0 11 6 3 0 2 0 1 2 3 0 2 1 0 3 3 0 2 1 1 1 2 0 3 1 1 2 3 0 2 1 1 2 3 0 3 0 1 2 2 1 2 1 1 2 2 0 3 0 0 3 3 0 3 1 0 2 2 1 2 1 0 3 3 0 1 0 0 1 3",
+      "stdout": "1 0 0 0"
+    },
+    {
+      "id": "feature-013",
+      "kind": "feature",
+      "requirement": "dependency-resolution/state-boundary-and-composition",
+      "stdin": "3 2 14 3 7 4 0 1 3 2 3 3 0 1 0 1 2 2 0 2 0 1 2 3 1 1 0 2 2 2 1 2 0 2 3 3 1 3 0 2 3 3 1 3 1 2 2 2 2 3 1 1 1 1 2 3 1 2 1 1 0 2 1 2 2 2 0 2 1 1 2 2 2 3 1 0 3 3 0 2 1 2 2 2 0 2 1 2 2 2 0 2 1 1 1 1",
+      "stdout": "1 1 2 3 3 2 1 0"
+    },
+    {
+      "id": "feature-014",
+      "kind": "feature",
+      "requirement": "dependency-resolution/state-boundary-and-composition",
+      "stdin": "4 4 16 2 3 3 2 0 3 3 0 1 3 2 2 3 2 3 3 0 3 1 0 1 2 1 3 1 1 2 2 0 2 1 3 2 2 2 2 0 1 2 2 2 3 1 3 2 3 1 3 1 1 2 3 1 3 1 0 2 2 0 1 0 1 2 2 1 3 1 2 3 3 0 3 1 0 1 1 3 3 1 1 2 3 1 1 0 0 3 3 3 2 0 3 2 2 3 3 1 0 2 2 3 2 1 3 1 2 0 2 0 1 1 3",
+      "stdout": "0"
+    },
+    {
+      "id": "feature-015",
+      "kind": "feature",
+      "requirement": "dependency-resolution/state-boundary-and-composition",
+      "stdin": "6 2 18 7 7 7 5 5 3 0 1 3 5 2 2 0 1 0 1 2 2 0 2 0 1 2 2 0 3 0 1 2 2 1 1 0 2 3 3 1 2 0 2 1 3 1 3 0 2 3 3 2 1 0 3 1 1 2 2 0 3 3 3 2 3 0 3 3 3 3 1 0 4 1 3 3 3 0 4 1 2 4 1 0 5 3 3 4 3 0 5 1 3 0 2 1 0 1 1 2 1 1 4 2 2 2 1 1 2 3 3 3 1 1 0 3 3 4 3 1 2 3 3",
+      "stdout": "1 1 2 1 1 3 2 6 5 4 3 2 1 0"
+    },
+    {
+      "id": "feature-016",
+      "kind": "feature",
+      "requirement": "dependency-resolution/state-boundary-and-composition",
+      "stdin": "6 2 11 6 3 7 6 4 5 0 1 3 5 3 3 0 2 0 1 1 2 0 3 0 1 1 2 1 1 0 2 2 3 1 2 0 2 2 2 2 1 0 3 3 3 2 2 0 3 1 3 2 3 0 3 2 3 3 2 0 4 2 3 3 3 0 4 1 3 4 3 0 5 3 3 3 3 1 5 1 1",
+      "stdout": "1 2 1 2 2 3 3 6 5 4 3 2 1 0"
+    },
+    {
+      "id": "feature-017",
+      "kind": "feature",
+      "requirement": "dependency-resolution/state-boundary-and-composition",
+      "stdin": "6 2 12 6 7 4 1 6 2 0 1 3 5 2 2 0 2 0 1 3 3 0 3 0 1 1 2 1 1 0 2 3 3 1 2 0 2 2 3 1 3 0 2 2 2 2 3 0 3 1 2 3 1 0 4 1 3 4 2 0 5 3 3 4 3 0 5 1 2 4 3 1 1 1 1 1 2 1 1 1 1 3 1 1 0 2 2",
+      "stdout": "1 3 2 3 1 3 2 6 5 4 3 2 1 0"
+    },
+    {
+      "id": "feature-018",
+      "kind": "feature",
+      "requirement": "dependency-resolution/state-boundary-and-composition",
+      "stdin": "4 5 21 2 2 4 3 0 2 3 0 3 3 1 3 3 1 3 3 3 3 3 2 1 1 1 1 1 0 2 0 2 3 3 1 1 0 3 3 3 1 1 0 1 2 2 1 1 1 2 3 3 1 3 1 0 3 3 3 2 1 3 1 3 3 2 0 2 3 3 2 1 0 1 2 2 2 3 0 3 3 3 3 2 1 3 3 3 1 3 0 3 1 2 2 1 1 2 3 3 2 3 0 2 1 3 3 2 1 1 1 1 1 3 0 1 2 2 3 3 0 2 3 3 1 3 1 0 1 1 0 3 1 2 1 1 0 1 0 1 1 1 1 3 0 1 1 1",
+      "stdout": "0"
+    },
+    {
+      "id": "feature-019",
+      "kind": "feature",
+      "requirement": "dependency-resolution/state-boundary-and-composition",
+      "stdin": "5 1 23 1 7 5 7 5 0 1 3 4 3 1 0 1 2 3 1 1 2 2 3 2 1 1 3 2 2 0 1 0 0 1 3 0 2 1 3 1 3 1 1 1 3 3 3 0 1 1 0 2 2 2 2 1 2 2 3 0 2 0 1 3 3 4 1 0 2 2 3 4 1 0 3 3 3 0 1 0 4 1 1 0 1 1 2 3 3 3 2 1 2 1 3 3 3 0 3 3 3 3 1 1 2 3 3 0 1 0 4 2 2 1 2 0 2 1 1 3 3 1 3 3 3 2 3 1 1 2 3 4 1 0 2 1 3 1 1 1 0 3 3 4 3 0 3 1 1",
+      "stdout": "0"
+    },
+    {
+      "id": "feature-020",
+      "kind": "feature",
+      "requirement": "dependency-resolution/state-boundary-and-composition",
+      "stdin": "5 2 19 3 0 0 4 3 1 2 3 2 3 3 3 3 1 3 1 3 1 3 0 1 1 1 2 2 1 4 2 3 1 3 0 3 3 3 2 3 1 1 1 1 1 1 1 1 1 1 2 1 1 4 3 3 0 2 1 2 3 3 4 1 0 2 3 3 0 3 1 3 1 3 3 2 1 3 3 3 4 3 0 0 3 3 4 3 1 2 2 3 3 1 0 2 1 2 0 1 0 2 3 3 1 2 0 3 2 2 1 3 0 1 1 2 1 2 1 4 3 3 2 2 0 3 3 3",
+      "stdout": "0"
+    },
+    {
+      "id": "feature-021",
+      "kind": "feature",
+      "requirement": "dependency-resolution/state-boundary-and-composition",
+      "stdin": "4 2 6 4 3 4 7 0 1 3 3 3 3 0 3 0 1 1 3 1 1 0 2 2 2 1 2 0 2 1 3 2 3 0 3 2 3 1 2 1 3 1 1 0 3 1 0 2 2",
+      "stdout": "1 3 2 3 3 4 3 2 1 0"
+    },
+    {
+      "id": "feature-022",
+      "kind": "feature",
+      "requirement": "dependency-resolution/state-boundary-and-composition",
+      "stdin": "4 2 7 2 3 2 3 2 1 3 3 3 3 0 3 0 3 3 3 0 1 0 3 2 2 2 1 0 3 2 2 3 1 1 1 3 3 0 2 1 0 2 2 3 1 1 2 1 2 3 3 0 3 1 3",
+      "stdout": "0"
+    },
+    {
+      "id": "feature-023",
+      "kind": "feature",
+      "requirement": "dependency-resolution/state-boundary-and-composition",
+      "stdin": "4 2 26 1 1 2 1 3 2 3 0 1 3 0 1 0 2 1 3 1 3 1 1 1 1 2 2 1 1 1 3 1 2 1 3 1 2 1 1 1 2 1 3 2 1 0 0 1 2 0 1 0 1 2 3 2 1 0 0 3 3 3 2 1 1 2 3 3 2 1 0 2 2 1 3 0 1 3 3 0 2 0 2 1 2 0 1 1 3 1 2 0 2 1 3 1 1 0 2 0 2 2 3 3 1 1 2 3 3 3 1 0 2 3 3 2 2 1 0 3 3 2 3 1 2 1 2 1 1 0 0 2 2 3 1 1 2 3 3 0 1 1 3 1 1 3 3 1 3 2 3 1 3 1 3 3 3 2 1 0 3 2 3 2 2 1 2 2 3",
+      "stdout": "0"
+    },
+    {
+      "id": "feature-024",
+      "kind": "feature",
+      "requirement": "dependency-resolution/state-boundary-and-composition",
+      "stdin": "4 2 7 6 7 6 3 0 1 3 3 2 2 0 2 0 1 1 3 0 3 0 1 1 1 1 1 0 2 1 2 1 2 0 2 3 3 1 3 0 2 1 2 2 2 0 3 1 2 2 3 0 3 2 2",
+      "stdout": "1 2 1 2 2 4 3 2 1 0"
+    },
+    {
+      "id": "feature-025",
+      "kind": "feature",
+      "requirement": "dependency-resolution/state-boundary-and-composition",
+      "stdin": "4 2 8 1 7 7 5 0 1 3 3 3 3 0 1 0 1 1 2 1 1 0 2 3 3 1 2 0 2 1 2 1 3 0 2 2 2 2 1 0 3 1 1 2 2 0 3 1 3 2 3 0 3 3 3 1 1 1 3 2 2",
+      "stdout": "1 1 1 3 3 4 3 2 1 0"
+    },
+    {
+      "id": "feature-026",
+      "kind": "feature",
+      "requirement": "dependency-resolution/state-boundary-and-composition",
+      "stdin": "6 3 20 5 7 7 6 2 0 1 2 3 0 1 3 5 3 3 1 3 0 5 1 2 1 2 1 0 3 3 2 3 1 4 2 3 2 3 0 3 1 3 4 1 1 3 2 2 0 2 0 0 1 1 5 1 0 1 3 3 4 1 0 1 3 3 1 2 1 4 2 3 4 3 0 2 2 3 1 3 0 3 3 3 0 2 0 2 2 2 0 2 0 1 3 3 1 1 1 4 3 3 5 2 1 5 1 2 4 2 0 3 2 2 4 3 1 4 2 3 2 2 0 2 3 3 0 2 1 5 2 3 4 1 1 2 1 3",
+      "stdout": "0"
+    },
+    {
+      "id": "feature-027",
+      "kind": "feature",
+      "requirement": "dependency-resolution/state-boundary-and-composition",
+      "stdin": "3 8 7 5 7 1 0 1 3 0 3 3 1 2 3 1 2 3 2 2 3 2 2 3 2 2 3 1 3 3 1 2 0 1 3 3 0 2 1 1 1 2 0 1 0 1 1 1 0 1 0 1 3 3 2 2 1 1 3 3 1 2 1 0 1 3 1 2 1 1 3 3",
+      "stdout": "0"
+    },
+    {
+      "id": "feature-028",
+      "kind": "feature",
+      "requirement": "dependency-resolution/state-boundary-and-composition",
+      "stdin": "4 2 8 6 6 7 6 0 1 3 3 2 2 0 2 0 1 2 2 0 3 0 1 3 3 1 2 0 2 3 3 1 3 0 2 1 1 2 1 0 3 2 2 2 2 0 3 1 1 2 3 0 3 2 3 3 2 1 2 1 1",
+      "stdout": "1 2 2 3 2 4 3 2 1 0"
+    },
+    {
+      "id": "feature-029",
+      "kind": "feature",
+      "requirement": "dependency-resolution/state-boundary-and-composition",
+      "stdin": "5 2 12 5 3 1 7 3 0 1 3 4 2 2 0 1 0 1 1 3 0 3 0 1 2 2 1 1 0 2 1 1 1 2 0 2 1 1 2 1 0 3 1 3 3 1 0 4 3 3 3 2 0 4 1 3 3 3 0 4 3 3 1 1 1 1 2 2 4 2 1 1 2 2 1 1 1 2 3 3 3 2 1 2 2 2",
+      "stdout": "1 1 1 1 2 2 5 4 3 2 1 0"
+    },
+    {
+      "id": "feature-030",
+      "kind": "feature",
+      "requirement": "dependency-resolution/state-boundary-and-composition",
+      "stdin": "3 1 27 3 7 2 1 3 3 0 3 0 2 1 1 2 2 0 0 3 3 1 3 1 1 1 3 2 2 1 0 3 3 2 1 0 2 3 3 0 2 1 0 3 3 1 3 1 1 3 3 2 2 0 1 1 3 0 3 0 2 1 1 1 2 1 0 1 2 2 2 0 0 2 3 1 3 1 0 3 3 2 2 0 0 1 2 0 3 1 0 1 2 2 3 0 1 2 2 2 3 0 2 2 2 0 1 0 1 2 3 0 3 1 2 2 2 2 2 1 0 3 3 2 2 0 1 2 3 0 1 0 2 2 2 0 3 0 0 1 2 0 3 1 0 1 3 1 1 0 1 1 2 0 1 1 2 3 3 0 3 0 1 2 2 1 3 1 1 2 3",
+      "stdout": "0"
+    },
+    {
+      "id": "feature-031",
+      "kind": "feature",
+      "requirement": "dependency-resolution/state-boundary-and-composition",
+      "stdin": "6 2 17 5 1 2 5 6 6 0 1 3 5 3 3 0 1 0 1 1 3 0 3 0 1 3 3 1 1 0 2 1 2 2 2 0 3 1 1 3 1 0 4 1 2 3 3 0 4 3 3 4 2 0 5 2 3 4 3 0 5 2 3 0 1 1 2 3 3 2 2 1 3 3 3 0 1 1 5 1 1 0 1 1 5 2 2 2 2 1 0 2 2 0 1 1 1 3 3 1 1 1 3 3 3 5 3 1 5 2 2 3 1 1 2 1 1",
+      "stdout": "1 1 1 2 1 2 3 6 5 4 3 2 1 0"
+    },
+    {
+      "id": "feature-032",
+      "kind": "feature",
+      "requirement": "dependency-resolution/state-boundary-and-composition",
+      "stdin": "5 2 13 6 5 4 3 7 0 1 3 4 3 3 0 2 0 1 1 3 0 3 0 1 2 2 1 1 0 2 1 1 1 3 0 2 1 3 2 3 0 3 1 1 3 1 0 4 2 3 3 2 0 4 2 2 2 3 1 1 1 1 3 1 1 0 1 1 3 1 1 3 2 2 1 3 1 1 1 1 4 3 1 1 2 2 3 1 1 2 2 2",
+      "stdout": "1 2 3 3 1 3 5 4 3 2 1 0"
+    },
+    {
+      "id": "feature-033",
+      "kind": "feature",
+      "requirement": "dependency-resolution/state-boundary-and-composition",
+      "stdin": "6 2 15 1 4 5 5 6 3 0 1 3 5 2 2 0 1 0 1 2 3 1 3 0 2 3 3 2 1 0 3 3 3 2 3 0 3 1 3 3 1 0 4 2 2 3 3 0 4 2 2 4 2 0 5 1 2 4 3 0 5 3 3 2 3 1 5 3 3 2 3 1 4 3 3 2 3 1 3 1 1 0 1 1 3 1 1 5 2 1 0 2 2 2 3 1 3 1 1 4 2 1 3 1 1",
+      "stdout": "1 1 3 3 3 2 2 6 5 4 3 2 1 0"
+    },
+    {
+      "id": "feature-034",
+      "kind": "feature",
+      "requirement": "dependency-resolution/state-boundary-and-composition",
+      "stdin": "2 1 28 5 5 1 1 3 1 3 1 0 3 3 1 2 1 1 1 2 0 2 0 0 1 1 1 3 0 1 2 2 0 3 0 1 3 3 1 3 0 0 3 3 1 3 1 0 1 2 0 3 1 1 2 2 1 2 0 1 2 2 0 3 1 1 1 1 0 1 0 0 1 1 0 2 0 0 3 3 1 2 0 0 2 2 0 3 1 0 1 1 0 1 1 1 3 3 1 2 1 1 2 2 1 3 1 1 2 2 1 1 1 0 3 3 0 3 1 0 3 3 0 2 0 0 1 3 0 3 0 0 2 3 0 1 0 0 3 3 1 2 1 1 1 2 0 1 0 1 3 3 0 1 1 1 1 2 0 3 0 0 3 3 0 3 1 1 1 1 0 3 1 0 1 3",
+      "stdout": "1 0 1 1 1"
+    },
+    {
+      "id": "feature-035",
+      "kind": "feature",
+      "requirement": "dependency-resolution/state-boundary-and-composition",
+      "stdin": "3 2 9 1 3 2 0 1 3 2 2 2 0 1 0 1 1 2 1 1 0 2 1 3 1 2 0 2 1 1 1 1 1 2 3 3 2 2 1 0 3 3 0 1 1 1 3 3 2 2 1 1 3 3 0 1 1 2 3 3 1 1 1 0 3 3",
+      "stdout": "1 1 1 2 3 2 1 0"
+    },
+    {
+      "id": "feature-036",
+      "kind": "feature",
+      "requirement": "dependency-resolution/state-boundary-and-composition",
+      "stdin": "4 2 12 7 1 2 2 0 1 3 3 2 2 0 1 0 1 2 2 0 2 0 1 2 2 0 3 0 1 1 2 1 1 0 2 1 2 2 2 0 3 1 2 2 2 1 1 2 2 3 2 1 3 3 3 2 2 1 0 2 2 2 2 1 2 1 1 2 2 1 3 3 3 0 3 1 3 1 1 3 2 1 2 3 3",
+      "stdout": "1 3 1 2 2 4 3 2 1 0"
+    },
+    {
+      "id": "feature-037",
+      "kind": "feature",
+      "requirement": "dependency-resolution/state-boundary-and-composition",
+      "stdin": "6 2 10 6 1 6 7 3 7 0 1 3 5 2 2 0 2 0 1 1 2 0 3 0 1 3 3 1 1 0 2 2 3 2 2 0 3 2 2 2 3 0 3 1 3 3 1 0 4 1 3 3 2 0 4 3 3 3 3 0 4 1 2 4 1 0 5 1 3 4 2 0 5 3 3",
+      "stdout": "1 2 1 3 1 1 2 6 5 4 3 2 1 0"
+    },
+    {
+      "id": "feature-038",
+      "kind": "feature",
+      "requirement": "dependency-resolution/state-boundary-and-composition",
+      "stdin": "6 3 9 4 5 3 5 0 2 5 3 3 4 1 3 2 1 3 3 2 0 3 3 3 2 3 1 5 3 3 3 3 1 5 1 3 5 3 1 0 3 3 2 1 1 0 2 3 5 2 0 4 3 3 5 2 1 1 3 3 5 2 0 5 1 2 3 3 0 2 3 3",
+      "stdout": "0"
+    },
+    {
+      "id": "feature-039",
+      "kind": "feature",
+      "requirement": "dependency-resolution/state-boundary-and-composition",
+      "stdin": "3 6 8 6 6 6 1 3 3 2 3 3 0 2 3 1 1 3 1 2 3 2 3 3 0 2 0 2 2 2 1 3 0 2 2 3 0 1 0 0 3 3 1 2 0 2 3 3 0 1 1 0 1 2 2 3 1 0 3 3 0 2 0 2 3 3 1 3 1 0 2 2",
+      "stdout": "0"
+    },
+    {
+      "id": "feature-040",
+      "kind": "feature",
+      "requirement": "dependency-resolution/state-boundary-and-composition",
+      "stdin": "2 1 24 2 6 0 2 3 0 2 1 1 2 2 1 1 0 1 3 3 0 1 0 1 2 3 1 1 1 0 3 3 1 2 1 0 2 2 1 1 0 0 1 3 1 1 0 0 3 3 0 1 1 1 3 3 0 2 1 0 2 3 0 3 1 1 2 2 1 1 0 0 3 3 0 2 1 0 2 3 1 2 1 1 3 3 0 2 1 0 2 3 0 3 1 0 1 1 1 1 1 0 1 1 1 1 0 0 1 1 0 1 0 1 1 1 0 1 1 1 3 3 0 2 1 1 1 1 1 1 1 1 1 3 0 3 0 1 1 2 1 1 1 0 2 2 1 1 1 1 3 3",
+      "stdout": "0"
+    },
+    {
+      "id": "feature-041",
+      "kind": "feature",
+      "requirement": "dependency-resolution/state-boundary-and-composition",
+      "stdin": "4 2 8 3 4 4 7 0 1 3 3 2 2 0 1 0 1 2 3 0 2 0 1 3 3 1 3 0 2 1 3 2 3 0 3 2 2 0 2 1 2 1 1 2 3 1 3 1 1 0 2 1 2 1 1 3 2 1 1 1 1",
+      "stdout": "1 1 3 3 2 4 3 2 1 0"
+    },
+    {
+      "id": "feature-042",
+      "kind": "feature",
+      "requirement": "dependency-resolution/state-boundary-and-composition",
+      "stdin": "3 3 11 4 3 0 2 1 3 2 1 3 1 1 3 0 2 1 1 3 3 1 1 1 2 1 3 0 3 1 2 3 3 0 3 1 0 1 3 2 2 1 2 3 3 0 1 0 1 2 3 0 1 0 2 1 3 2 3 0 1 3 3 0 3 0 1 2 3 0 1 1 0 2 3 1 1 0 1 2 3",
+      "stdout": "0"
+    },
+    {
+      "id": "feature-043",
+      "kind": "feature",
+      "requirement": "dependency-resolution/state-boundary-and-composition",
+      "stdin": "3 0 13 3 3 2 1 3 1 0 2 2 1 1 0 0 1 3 2 3 1 0 1 2 0 1 1 1 3 3 0 1 0 0 3 3 2 3 0 0 3 3 0 2 0 0 2 3 2 3 0 0 3 3 0 2 1 2 3 3 1 1 1 1 3 3 2 1 0 2 3 3 0 2 1 0 2 3 0 3 0 2 2 3",
+      "stdout": "1 0 0 0 0"
+    },
+    {
+      "id": "feature-044",
+      "kind": "feature",
+      "requirement": "dependency-resolution/state-boundary-and-composition",
+      "stdin": "5 3 14 2 4 6 2 0 3 1 3 3 2 3 0 3 3 2 3 1 1 3 3 3 2 0 4 2 3 0 1 0 3 2 3 4 3 1 2 1 2 2 3 1 3 1 2 2 3 0 0 3 3 3 3 0 2 2 2 3 2 1 2 2 2 4 2 0 4 1 1 3 2 0 3 3 3 0 1 0 3 1 1 0 1 1 1 2 2 2 2 0 3 2 3 2 1 1 4 1 1",
+      "stdout": "0"
+    },
+    {
+      "id": "feature-045",
+      "kind": "feature",
+      "requirement": "dependency-resolution/state-boundary-and-composition",
+      "stdin": "3 6 15 6 0 6 2 2 3 0 2 3 2 3 3 2 1 3 1 3 3 2 3 3 0 3 1 0 3 3 1 2 1 0 1 2 2 2 0 0 1 3 2 1 1 0 2 3 2 3 1 2 3 3 1 2 0 0 1 1 1 3 0 0 3 3 1 1 0 0 1 1 2 2 1 0 3 3 1 2 0 0 2 2 2 2 0 0 2 2 1 3 1 1 2 2 0 1 0 2 3 3 2 2 0 1 2 3 1 3 0 2 3 3",
+      "stdout": "0"
+    },
+    {
+      "id": "feature-046",
+      "kind": "feature",
+      "requirement": "dependency-resolution/state-boundary-and-composition",
+      "stdin": "3 7 29 3 3 6 2 1 3 1 3 3 1 3 3 0 1 3 0 1 3 1 3 3 0 3 3 1 1 0 1 1 3 2 1 1 1 1 3 2 1 1 1 2 3 1 1 0 0 2 3 2 3 1 2 2 3 2 3 1 2 3 3 2 1 0 1 3 3 0 2 1 0 2 2 1 1 1 0 1 2 0 3 0 2 1 2 1 1 0 1 2 2 0 2 0 1 2 3 0 3 0 1 3 3 2 2 0 2 3 3 0 2 1 1 1 3 1 3 0 0 3 3 2 1 1 1 2 2 0 2 0 2 3 3 1 3 0 0 1 3 0 1 1 1 3 3 1 1 1 1 2 2 1 3 0 2 3 3 2 1 0 1 3 3 0 1 0 0 3 3 0 3 1 0 2 2 0 2 1 1 3 3 0 2 0 2 3 3 2 1 0 2 1 3 1 2 0 0 1 3",
+      "stdout": "0"
+    },
+    {
+      "id": "feature-047",
+      "kind": "feature",
+      "requirement": "dependency-resolution/state-boundary-and-composition",
+      "stdin": "4 2 11 6 6 2 2 0 1 3 3 2 2 0 2 0 1 1 3 0 3 0 1 3 3 1 2 0 2 2 2 1 3 0 2 1 2 2 2 0 3 2 3 0 3 1 2 1 1 0 3 1 3 1 1 1 3 1 1 2 2 3 2 1 0 1 1 3 2 1 3 3 3 0 3 1 0 1 1",
+      "stdout": "1 2 2 2 2 4 3 2 1 0"
+    },
+    {
+      "id": "feature-048",
+      "kind": "feature",
+      "requirement": "dependency-resolution/state-boundary-and-composition",
+      "stdin": "3 4 30 7 4 0 1 3 3 1 2 3 0 2 3 2 3 3 0 1 0 1 3 3 2 3 1 1 3 3 2 1 1 1 2 2 0 1 1 1 1 1 1 3 0 0 1 3 0 3 1 1 3 3 0 1 1 2 2 2 0 2 1 0 2 3 0 2 0 0 1 3 2 2 1 2 1 1 0 3 0 0 2 3 2 1 1 0 2 2 1 3 1 1 3 3 1 3 1 0 1 1 2 1 1 1 1 1 1 1 0 1 3 3 2 3 1 0 3 3 0 2 1 1 3 3 1 1 1 0 3 3 0 2 1 2 3 3 1 1 1 2 2 2 1 2 1 2 1 1 0 3 1 2 3 3 2 2 0 1 3 3 2 3 1 2 3 3 1 3 0 1 3 3 1 2 1 2 1 2 1 3 1 0 3 3 0 1 1 0 3 3 1 2 1 1 3 3",
+      "stdout": "0"
+    },
+    {
+      "id": "feature-049",
+      "kind": "feature",
+      "requirement": "dependency-resolution/state-boundary-and-composition",
+      "stdin": "4 2 14 6 6 5 3 0 1 3 3 2 2 0 2 0 1 3 3 0 3 0 1 2 2 1 2 0 2 3 3 1 3 0 2 1 1 2 1 0 3 1 2 2 3 0 3 1 1 1 3 1 3 3 3 0 2 1 0 1 1 3 2 1 3 3 3 2 1 1 3 3 3 3 2 1 2 3 3 0 2 1 2 3 3 0 2 1 1 1 1 2 1 1 0 1 1",
+      "stdout": "1 2 3 1 2 4 3 2 1 0"
+    },
+    {
+      "id": "feature-050",
+      "kind": "feature",
+      "requirement": "dependency-resolution/state-boundary-and-composition",
+      "stdin": "6 7 12 4 2 0 1 7 1 2 2 3 4 1 3 2 1 3 3 1 3 4 1 3 2 3 3 0 3 3 5 3 0 5 1 1 2 2 0 5 1 1 5 1 1 5 1 1 3 2 1 5 2 3 1 1 0 0 3 3 2 1 0 1 1 3 4 1 0 3 1 1 2 2 0 3 3 3 3 3 1 0 3 3 3 2 0 3 3 3 4 2 1 4 2 3 4 2 1 4 2 3",
+      "stdout": "0"
+    },
+    {
+      "id": "feature-051",
+      "kind": "feature",
+      "requirement": "dependency-resolution/state-boundary-and-composition",
+      "stdin": "5 4 15 1 2 0 1 2 2 2 3 1 2 3 1 1 3 3 1 3 1 3 1 1 3 3 4 3 1 1 3 3 3 1 1 1 2 3 0 2 1 4 2 3 0 2 1 3 2 3 4 1 1 2 3 3 3 1 1 0 2 2 4 3 0 1 2 2 4 3 1 4 2 3 2 3 1 2 1 2 3 1 0 1 3 3 1 1 0 1 1 1 1 1 0 2 2 3 1 1 0 3 2 3 2 2 1 3 2 3",
+      "stdout": "0"
+    },
+    {
+      "id": "feature-052",
+      "kind": "feature",
+      "requirement": "dependency-resolution/state-boundary-and-composition",
+      "stdin": "5 2 11 7 6 7 7 6 0 1 3 4 2 2 0 1 0 1 2 3 0 2 0 1 2 3 0 3 0 1 1 3 1 2 0 2 2 3 1 3 0 2 3 3 2 1 0 3 1 3 2 2 0 3 1 1 2 3 0 3 3 3 3 1 0 4 2 3 3 2 0 4 1 3 3 3 0 4 2 3",
+      "stdout": "1 1 2 2 1 2 5 4 3 2 1 0"
+    },
+    {
+      "id": "feature-053",
+      "kind": "feature",
+      "requirement": "dependency-resolution/state-boundary-and-composition",
+      "stdin": "6 5 7 3 3 7 3 4 6 0 2 3 4 2 3 4 3 3 4 2 3 0 3 3 1 1 1 5 1 2 5 3 1 1 2 3 2 1 1 0 1 3 3 1 0 2 2 2 0 1 0 4 3 3 4 2 1 5 1 1 1 1 1 2 3 3",
+      "stdout": "0"
+    },
+    {
+      "id": "feature-054",
+      "kind": "feature",
+      "requirement": "dependency-resolution/state-boundary-and-composition",
+      "stdin": "4 2 16 7 3 7 6 0 1 3 3 2 2 0 1 0 1 2 2 0 2 0 1 1 3 0 3 0 1 1 1 1 1 0 2 1 1 1 2 0 2 1 1 2 1 0 3 1 3 2 2 0 3 2 3 2 3 0 3 1 1 2 1 1 0 1 1 1 1 1 3 1 1 1 1 1 2 2 2 2 1 1 1 2 2 2 1 1 0 2 2 1 1 1 1 3 3 1 1 1 2 2 2 2 1 1 0 2 2",
+      "stdout": "1 3 1 1 2 4 3 2 1 0"
+    },
+    {
+      "id": "feature-055",
+      "kind": "feature",
+      "requirement": "dependency-resolution/state-boundary-and-composition",
+      "stdin": "3 2 5 3 7 6 0 1 3 2 2 2 0 1 0 1 1 2 0 2 0 1 2 3 1 1 0 2 1 3 1 2 0 2 2 2 1 3 0 2 1 2",
+      "stdout": "1 1 1 2 3 2 1 0"
+    },
+    {
+      "id": "feature-056",
+      "kind": "feature",
+      "requirement": "dependency-resolution/state-boundary-and-composition",
+      "stdin": "3 2 13 7 7 4 0 1 3 2 3 3 0 1 0 1 3 3 0 2 0 1 2 3 0 3 0 1 1 3 1 1 0 2 3 3 1 2 0 2 3 3 1 3 0 2 3 3 2 3 1 2 2 2 1 1 1 1 3 3 0 3 1 0 2 2 0 3 1 1 2 2 0 3 1 1 2 2 0 3 1 0 1 1 0 3 1 1 2 2",
+      "stdout": "1 1 3 3 3 2 1 0"
+    },
+    {
+      "id": "feature-057",
+      "kind": "feature",
+      "requirement": "dependency-resolution/state-boundary-and-composition",
+      "stdin": "4 2 15 4 7 6 4 0 1 3 3 3 3 0 3 0 1 1 2 1 1 0 2 1 3 1 2 0 2 1 2 1 3 0 2 2 3 2 2 0 3 3 3 2 3 0 3 1 3 1 1 1 0 1 1 2 3 1 2 1 1 2 3 1 1 2 2 3 3 1 0 1 1 0 3 1 2 1 1 1 1 1 1 2 2 0 3 1 3 1 1 1 1 1 3 1 1 1 1 1 2 2 2",
+      "stdout": "1 3 1 3 3 4 3 2 1 0"
+    },
+    {
+      "id": "feature-058",
+      "kind": "feature",
+      "requirement": "dependency-resolution/state-boundary-and-composition",
+      "stdin": "4 4 24 3 2 7 5 3 3 3 2 3 3 2 3 3 1 2 3 0 2 1 0 1 2 3 3 0 3 2 2 3 2 1 3 1 1 3 2 1 1 1 1 3 3 1 3 3 3 1 3 0 2 2 2 2 1 1 1 3 3 1 1 0 1 1 2 0 1 1 2 1 3 1 3 0 0 2 2 1 2 1 1 1 3 2 3 0 2 3 3 1 3 1 3 3 3 3 1 1 0 1 3 1 3 0 0 2 2 2 2 0 3 2 2 0 2 0 2 1 3 1 1 1 3 2 3 3 2 0 2 1 2 1 1 1 3 2 2 1 3 0 3 1 3 2 2 0 1 3 3 3 1 0 1 3 3 3 3 0 0 3 3",
+      "stdout": "0"
+    },
+    {
+      "id": "feature-059",
+      "kind": "feature",
+      "requirement": "dependency-resolution/state-boundary-and-composition",
+      "stdin": "5 2 13 5 7 2 3 4 0 1 3 4 3 3 0 1 0 1 2 2 0 3 0 1 1 3 1 1 0 2 3 3 1 2 0 2 3 3 1 3 0 2 2 2 2 2 0 3 1 2 3 1 0 4 1 2 3 2 0 4 2 3 3 2 1 3 3 3 1 3 1 0 2 2 4 3 1 2 1 1 4 3 1 4 1 1 2 2 1 4 1 1",
+      "stdout": "1 3 3 2 2 3 5 4 3 2 1 0"
+    },
+    {
+      "id": "feature-060",
+      "kind": "feature",
+      "requirement": "dependency-resolution/state-boundary-and-composition",
+      "stdin": "6 0 10 3 1 6 4 3 4 1 2 1 5 1 3 3 1 1 0 1 3 5 1 0 2 3 3 2 1 1 2 2 3 2 2 0 3 2 3 2 3 1 1 2 3 5 3 0 3 3 3 0 3 0 1 3 3 4 1 1 4 2 3 0 3 1 1 1 1",
+      "stdout": "1 0 0 0 0 0 0 0"
+    },
+    {
+      "id": "feature-061",
+      "kind": "feature",
+      "requirement": "dependency-resolution/state-boundary-and-composition",
+      "stdin": "4 6 21 4 7 6 1 2 2 3 2 2 3 1 1 3 3 3 3 2 2 3 0 2 3 1 2 0 2 3 3 1 3 1 2 1 3 2 3 0 0 1 2 0 3 1 2 3 3 1 2 0 2 1 3 0 3 1 3 2 3 3 3 1 1 3 3 1 2 0 1 3 3 3 2 0 0 2 2 2 1 1 3 2 2 1 3 0 0 3 3 2 3 1 1 2 3 2 3 0 1 3 3 1 2 1 3 1 3 2 3 0 3 1 2 2 2 0 2 3 3 0 1 0 3 1 3 0 3 0 1 3 3 0 3 1 1 1 3 2 2 0 1 3 3 2 3 0 3 3 3",
+      "stdout": "0"
+    },
+    {
+      "id": "feature-062",
+      "kind": "feature",
+      "requirement": "dependency-resolution/state-boundary-and-composition",
+      "stdin": "6 3 9 4 0 2 1 5 3 3 1 3 0 1 3 2 1 3 3 1 0 2 2 3 3 1 0 1 2 2 3 1 1 3 2 2 5 3 1 1 2 2 2 1 1 1 3 3 5 1 1 5 3 3 2 3 1 4 2 2 0 1 1 0 3 3 4 2 1 0 3 3",
+      "stdout": "0"
+    },
+    {
+      "id": "feature-063",
+      "kind": "feature",
+      "requirement": "dependency-resolution/state-boundary-and-composition",
+      "stdin": "5 2 6 6 2 2 6 4 0 1 3 4 3 3 0 2 0 1 2 2 0 3 0 1 3 3 1 2 0 2 2 2 2 2 0 3 1 3 3 2 0 4 3 3 3 3 0 4 2 3",
+      "stdout": "1 2 2 2 2 3 5 4 3 2 1 0"
+    },
+    {
+      "id": "feature-064",
+      "kind": "feature",
+      "requirement": "dependency-resolution/state-boundary-and-composition",
+      "stdin": "5 2 11 3 5 1 5 2 0 1 3 4 2 2 0 1 0 1 1 3 0 2 0 1 2 2 1 1 0 2 2 3 1 3 0 2 1 3 2 1 0 3 2 3 3 1 0 4 3 3 3 3 0 4 1 2 2 1 1 3 1 1 1 3 1 3 1 1 1 3 1 4 3 3 3 3 1 3 1 1",
+      "stdout": "1 1 3 1 3 2 5 4 3 2 1 0"
+    },
+    {
+      "id": "feature-065",
+      "kind": "feature",
+      "requirement": "dependency-resolution/state-boundary-and-composition",
+      "stdin": "4 6 19 1 4 7 5 0 3 3 2 2 3 1 3 3 0 2 3 0 1 3 3 2 3 3 3 1 3 1 3 1 1 0 0 2 2 1 2 0 0 1 3 3 1 0 0 2 3 1 3 1 0 1 3 1 2 0 1 2 3 3 1 0 2 3 3 2 3 0 3 3 3 3 1 1 0 1 1 0 2 1 3 3 3 2 3 1 3 1 2 1 1 1 1 1 2 1 3 0 1 2 3 3 1 1 3 2 2 0 1 0 2 2 2 1 1 1 3 1 3 1 1 0 2 2 2 1 2 0 0 1 3 1 3 0 1 2 2",
+      "stdout": "0"
+    },
+    {
+      "id": "feature-066",
+      "kind": "feature",
+      "requirement": "dependency-resolution/state-boundary-and-composition",
+      "stdin": "3 6 1 1 6 0 1 1 3 0 1 3 2 2 3 0 2 3 2 3 3 1 3 3 1 2 1 1 1 1",
+      "stdout": "0"
+    },
+    {
+      "id": "feature-067",
+      "kind": "feature",
+      "requirement": "dependency-resolution/state-boundary-and-composition",
+      "stdin": "4 2 17 0 6 0 5 1 2 3 0 3 3 1 1 0 3 3 3 0 1 0 1 3 3 2 2 0 3 1 1 3 2 1 2 1 3 0 3 0 2 1 3 0 3 0 0 3 3 0 2 0 3 3 3 2 2 0 2 1 1 0 3 0 0 3 3 2 2 1 0 1 1 1 3 0 2 2 3 1 3 1 3 2 2 0 3 1 1 3 3 0 3 1 1 3 3 2 1 1 2 3 3 0 1 1 1 3 3 1 3 0 3 3 3",
+      "stdout": "0"
+    },
+    {
+      "id": "feature-068",
+      "kind": "feature",
+      "requirement": "dependency-resolution/state-boundary-and-composition",
+      "stdin": "5 2 13 2 4 6 3 6 0 1 3 4 2 2 0 2 0 1 2 3 1 3 0 2 2 2 2 2 0 3 2 2 2 3 0 3 2 3 3 1 0 4 3 3 3 2 0 4 1 3 0 2 1 1 1 1 1 3 1 0 1 1 3 2 1 3 3 3 0 2 1 4 1 1 3 2 1 4 1 1 2 2 1 4 3 3 0 2 1 3 3 3",
+      "stdout": "1 2 3 2 2 2 5 4 3 2 1 0"
+    },
+    {
+      "id": "feature-069",
+      "kind": "feature",
+      "requirement": "dependency-resolution/state-boundary-and-composition",
+      "stdin": "3 4 6 3 3 7 1 3 3 0 1 3 2 3 3 2 3 3 1 3 0 0 2 3 1 3 1 1 1 1 2 3 0 1 1 3 0 2 1 1 3 3 1 3 1 1 2 3 2 1 0 2 3 3",
+      "stdout": "0"
+    },
+    {
+      "id": "feature-070",
+      "kind": "feature",
+      "requirement": "dependency-resolution/state-boundary-and-composition",
+      "stdin": "3 3 0 5 0 3 0 1 3 2 1 3 1 3 3",
+      "stdout": "0"
+    },
+    {
+      "id": "feature-071",
+      "kind": "feature",
+      "requirement": "dependency-resolution/state-boundary-and-composition",
+      "stdin": "3 2 8 6 6 4 0 1 3 2 3 3 0 2 0 1 2 3 0 3 0 1 3 3 1 2 0 2 3 3 1 3 0 2 2 2 2 3 1 0 3 3 1 2 1 0 1 1 0 2 1 1 3 3 1 2 1 0 1 1",
+      "stdout": "1 2 2 3 3 2 1 0"
+    },
+    {
+      "id": "feature-072",
+      "kind": "feature",
+      "requirement": "dependency-resolution/state-boundary-and-composition",
+      "stdin": "4 7 1 4 6 7 3 0 1 3 0 3 3 1 1 3 0 3 3 0 2 3 1 1 3 0 2 3 1 2 1 1 2 3",
+      "stdout": "1 3 3 0 0 2 0 1"
+    },
+    {
+      "id": "feature-073",
+      "kind": "feature",
+      "requirement": "dependency-resolution/state-boundary-and-composition",
+      "stdin": "3 7 0 0 2 2 1 2 3 0 2 3 2 3 3 2 3 3 2 2 3 0 1 3 1 3 3",
+      "stdout": "0"
+    },
+    {
+      "id": "feature-074",
+      "kind": "feature",
+      "requirement": "dependency-resolution/state-boundary-and-composition",
+      "stdin": "5 2 6 3 6 2 4 6 0 1 3 4 2 2 0 1 0 1 2 3 0 2 0 1 1 2 1 2 0 2 1 2 1 3 0 2 3 3 2 2 0 3 2 3 3 3 0 4 1 2",
+      "stdout": "1 1 2 2 3 2 5 4 3 2 1 0"
+    },
+    {
+      "id": "feature-075",
+      "kind": "feature",
+      "requirement": "dependency-resolution/state-boundary-and-composition",
+      "stdin": "6 2 14 1 3 1 6 3 6 0 1 3 5 3 3 0 1 0 1 2 2 1 1 0 2 2 2 1 2 0 2 1 2 2 1 0 3 3 3 3 2 0 4 1 2 3 3 0 4 1 1 4 1 0 5 1 3 4 2 0 5 1 1 4 1 1 5 1 1 0 1 1 2 2 2 2 1 1 0 2 2 0 1 1 2 2 2 3 3 1 4 3 3 4 1 1 0 2 2",
+      "stdout": "1 1 2 1 3 1 3 6 5 4 3 2 1 0"
+    },
+    {
+      "id": "feature-076",
+      "kind": "feature",
+      "requirement": "dependency-resolution/state-boundary-and-composition",
+      "stdin": "5 7 10 2 5 0 2 2 4 2 3 4 2 3 1 2 3 3 2 3 3 2 3 4 1 3 2 3 3 0 2 1 4 1 1 0 3 1 3 1 2 3 2 0 3 2 2 4 2 0 3 2 2 1 3 0 4 1 2 0 1 1 1 2 2 4 3 1 0 2 2 0 3 1 0 2 2 1 3 1 0 3 3 2 1 0 3 2 3",
+      "stdout": "0"
+    },
+    {
+      "id": "feature-077",
+      "kind": "feature",
+      "requirement": "dependency-resolution/state-boundary-and-composition",
+      "stdin": "3 2 10 4 3 2 0 1 3 2 2 2 0 3 0 1 1 3 1 1 0 2 1 2 1 2 0 2 1 2 2 2 1 0 1 1 2 2 1 2 3 3 2 2 1 1 3 3 0 3 1 2 1 1 1 1 1 2 3 3 2 2 1 0 2 2 0 3 1 1 3 3",
+      "stdout": "1 3 1 2 3 2 1 0"
+    },
+    {
+      "id": "feature-078",
+      "kind": "feature",
+      "requirement": "dependency-resolution/state-boundary-and-composition",
+      "stdin": "2 1 24 1 7 1 2 3 0 3 0 0 1 2 0 1 1 1 2 3 1 2 1 0 1 3 0 3 0 0 2 3 0 2 1 0 2 3 0 3 1 1 3 3 1 2 0 1 1 3 0 3 0 1 1 1 1 2 0 0 2 2 0 1 1 1 2 3 1 3 0 1 3 3 1 1 1 0 1 3 1 3 1 1 3 3 0 1 0 0 2 3 0 1 0 1 3 3 1 3 1 1 3 3 0 2 1 1 3 3 0 1 0 1 2 3 1 1 0 1 2 2 0 1 1 1 2 3 0 1 0 1 3 3 0 3 1 1 3 3 0 1 1 0 2 2 1 2 1 1 1 1",
+      "stdout": "0"
+    },
+    {
+      "id": "feature-079",
+      "kind": "feature",
+      "requirement": "dependency-resolution/state-boundary-and-composition",
+      "stdin": "4 2 6 6 2 6 6 0 1 3 3 3 3 0 2 0 1 2 2 0 3 0 1 1 3 1 2 0 2 1 3 2 2 0 3 2 3 2 3 0 3 2 2 0 2 1 3 1 1",
+      "stdout": "1 2 2 2 3 4 3 2 1 0"
+    }
+  ],
+  "examples": [
+    {
+      "id": "public-0",
+      "kind": "feature",
+      "requirement": "dependency-resolution/public-example",
+      "stdin": "2 1 1 3 1 0 1 2 0 1 0 1 2 2",
+      "stdout": "1 2 0 1 0"
+    },
+    {
+      "id": "public-1",
+      "kind": "feature",
+      "requirement": "dependency-resolution/public-example",
+      "stdin": "2 1 2 3 3 0 1 2 0 1 0 1 1 1 1 1 0 0 1 1",
+      "stdout": "1 2 0 1 0"
+    },
+    {
+      "id": "public-2",
+      "kind": "feature",
+      "requirement": "dependency-resolution/public-example",
+      "stdin": "3 2 2 7 7 1 0 1 3 2 1 1 0 1 1 2 1 1 0 2 0 1 2 3",
+      "stdout": "1 2 2 1 3 1 0 2"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "origin": "model-generated synthetic business maintenance excerpt",
+  "generator": "author_business_a.py",
+  "seed": 2026110704,
+  "oracle": "evaluator-only Fraction/unit-ledger calculations, distinct from emitted native integer arithmetic",
+  "hand_checked_example": {
+    "input": [
+      20,
+      5,
+      8,
+      10,
+      99,
+      15,
+      1,
+      6,
+      5
+    ],
+    "expected": "7 7 8 0"
+  },
+  "baseline_fault": "The promise service is offering units that warehouse staff cannot ship. Update it to distinguish quarantined stock, existing customer commitments and confirmed receipts that will arrive in time for the promised ship date. Preserve previously valid promises when all stock is usable and incoming stock is confirmed and timely.",
+  "representation": "plain domain records/helpers versus flattened, compressed expressions/identifiers; not a lexical-only rename",
+  "held_out_claim": false
+}

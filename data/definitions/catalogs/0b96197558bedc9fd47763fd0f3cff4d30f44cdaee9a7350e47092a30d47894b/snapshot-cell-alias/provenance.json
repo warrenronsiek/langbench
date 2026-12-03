@@ -1,0 +1,385 @@
+{
+  "family": "One synthetic runtime family; six repairs with prospectively fixed1/1/2/2/3/3-component sets on the same working core, not independent application domains.",
+  "tier": 1,
+  "original300": "Exact inherited V6 hidden Case dictionaries and order; includes64 old-mode regressions and fixed internal-CR runner case.",
+  "fresh_hidden": 12,
+  "public": 8,
+  "witness_origins": "Independent hand derivations held before trusted oracle/native execution; compound case mixes reuse only preheld inputs/correct outputs. Original lexical-scope error/correction and invalid cached-prefix candidate preserved upstream.",
+  "source_origins": "Reference exact held V6 baseline; starter exact r3 composition, fixed runner exact baseline. Same abstract component set in all4languages; no transport_probe or new feature scaffold. r2 singles remain component evidence and are not the compound main tasks.",
+  "dependencies": {
+    "results/control-v7-development/baseline-manifest.json": "42f32e4162f21a909d281a0f0cb1c2dd9d3d065cc10118c46eb0a1acc2013950",
+    "catalogs/runtime-v7/compounds/r3/provenance.json": "0988707bd9bb096531b765b726d071334a25eec8bfc4889998e879a03b23f79b",
+    "catalogs/runtime-v7/faults/qa/hold-r2-six-validated.json": "912da97f2c682dab8222fc50321b2da7d3ea62e02efc3f23f68f4e6edb16fd64",
+    "results/control-v7-development/witnesses/packets-compound-draft1.json": "e7065abfd078190d04d525fae7cd67e6915f14dd9d8b7063d87e46fd73229c01",
+    "results/control-v7-development/witnesses/hold-manifest.json": "8694307324b79287b24783ec40ffb141feb10d949267ee9435ba3e509099089e"
+  },
+  "baseline_archive": "langbench-control-v7-baseline-3a74ab8eec15ea7cdf26bb86",
+  "external_validation": "Raw fault/witness and final fixture execution evidence is archived once separately; exact dependency/member hashes above define the regeneration closure. No raw execution histories are duplicated in this catalog.",
+  "abstract_fault": {
+    "id": "snapshot-cell-alias",
+    "tier": 1,
+    "components": [
+      "snapshot-cell-alias"
+    ],
+    "mechanism": "Composition of the independently held transitions; components may mask one another until partial repair.",
+    "abstract_edits": [
+      {
+        "component": "snapshot-cell-alias",
+        "old": "            for index in range(local_count):\n                local_values[index] = snapshot_locals[k_local_start[a] + index]\n            result = b",
+        "new": "            for index in range(local_count):\n                restored_raw = snapshot_locals[k_local_start[a] + index]\n                if restored_raw >= 0 and value_kinds[restored_raw] == 6:\n                    if value_count >= 131072:\n                        ir_error = 11\n                    else:\n                        value_kinds[value_count] = value_kinds[restored_raw]\n                        value_first[value_count] = value_first[restored_raw]\n                        value_second[value_count] = value_second[restored_raw]\n                        value_env[value_count] = value_env[restored_raw]\n                        value_sizes[value_count] = value_sizes[restored_raw]\n                        local_values[index] = value_count\n                        value_count += 1\n                else:\n                    local_values[index] = restored_raw\n            result = b",
+        "expected_occurrences": 1
+      }
+    ]
+  },
+  "private_component_coverage": {
+    "private_component_coverage": {
+      "component_count": 1,
+      "same_components_in_all_four_languages": [
+        "snapshot-cell-alias"
+      ],
+      "components": {
+        "snapshot-cell-alias": {
+          "source_witness_slots": [
+            "source-1",
+            "source-2",
+            "source-3"
+          ],
+          "candidate_effect_witness_case_ids": [
+            "v7c-snapshot-cell-alias-source-1-mode3",
+            "v7c-snapshot-cell-alias-source-2-mode3",
+            "v7c-snapshot-cell-alias-source-3-mode3",
+            "v7c-snapshot-cell-alias-direct-ir-1",
+            "v7c-snapshot-cell-alias-direct-ir-2",
+            "v7c-snapshot-cell-alias-late-inputs-1",
+            "v7c-snapshot-cell-alias-late-inputs-2"
+          ],
+          "positive_counterpath_case_ids": [
+            "v7c-snapshot-cell-alias-source-1-mode2",
+            "v7c-snapshot-cell-alias-source-2-mode2",
+            "v7c-snapshot-cell-alias-source-3-mode2"
+          ],
+          "isolation_partial_repair": {
+            "faults_remaining": [
+              "snapshot-cell-alias"
+            ],
+            "faults_repaired": [],
+            "candidate_normal_state_effect_witness_case_ids": [
+              "v7c-snapshot-cell-alias-source-1-mode3",
+              "v7c-snapshot-cell-alias-source-2-mode3",
+              "v7c-snapshot-cell-alias-source-3-mode3",
+              "v7c-snapshot-cell-alias-direct-ir-1",
+              "v7c-snapshot-cell-alias-direct-ir-2",
+              "v7c-snapshot-cell-alias-late-inputs-1",
+              "v7c-snapshot-cell-alias-late-inputs-2"
+            ],
+            "validation_required": true,
+            "faulty_stdout_not_predicted": true
+          }
+        }
+      },
+      "neighbor_case_ids": [
+        "v7c-snapshot-cell-alias-source-4-mode2",
+        "v7c-snapshot-cell-alias-source-4-mode3"
+      ],
+      "public_reported_symptom_component_private_only": "snapshot-cell-alias",
+      "public_policy": "One reported symptom plus ABI/format/freshness/neighbors; not a component inventory",
+      "all_proper_partial_repairs": [],
+      "masking_caution": "Captured administration can mask payload; validate payload again with other components repaired",
+      "observed_fault_results_used": false
+    },
+    "private_hidden_origins": [
+      {
+        "case_id": "v7c-snapshot-cell-alias-source-1-mode2",
+        "component": "snapshot-cell-alias",
+        "role": "witness",
+        "mode": 2,
+        "design_slot": "source-1",
+        "original_population": "results/control-v7-development/witnesses/packets-draft1.json",
+        "original_task": "snapshot-cell-alias",
+        "original_case_id": "v7-snapshot-cell-alias-alias-getter-mode2",
+        "original_index": 0,
+        "stdin_sha256": "b8323239d985fc487ccfd73138267a535c96f21f5b457e9199c0ec9c9066326f",
+        "stdout_sha256": "e7215c4a938a1ceaa69e38a01c1822e49a8e9a402413274a81d3475856a26972",
+        "expected_input_and_output_byteexact": true,
+        "single_component_effect_witness_hypothesis": false
+      },
+      {
+        "case_id": "v7c-snapshot-cell-alias-source-1-mode3",
+        "component": "snapshot-cell-alias",
+        "role": "witness",
+        "mode": 3,
+        "design_slot": "source-1",
+        "original_population": "results/control-v7-development/witnesses/packets-draft1.json",
+        "original_task": "snapshot-cell-alias",
+        "original_case_id": "v7-snapshot-cell-alias-alias-getter-mode3",
+        "original_index": 1,
+        "stdin_sha256": "1ea97cb56b88e3d9298ecc52e928269b1a07c3a2c7cbb3246feaed939b91390a",
+        "stdout_sha256": "5657f336dbbabcdd39c09dd849d35002d32111e0246d2704916b7970f3505069",
+        "expected_input_and_output_byteexact": true,
+        "single_component_effect_witness_hypothesis": true
+      },
+      {
+        "case_id": "v7c-snapshot-cell-alias-source-2-mode2",
+        "component": "snapshot-cell-alias",
+        "role": "witness",
+        "mode": 2,
+        "design_slot": "source-2",
+        "original_population": "results/control-v7-development/witnesses/packets-draft1.json",
+        "original_task": "snapshot-cell-alias",
+        "original_case_id": "v7-snapshot-cell-alias-alias-two-locals-mode2",
+        "original_index": 2,
+        "stdin_sha256": "797a1e7d7c560bdc6ea7e0fefd42dab017c94505e0e5696a552a33657d4918f5",
+        "stdout_sha256": "c73390848c9c709b623ceebe92e71629fa5d17cef223fd50af02563d654a8eaf",
+        "expected_input_and_output_byteexact": true,
+        "single_component_effect_witness_hypothesis": false
+      },
+      {
+        "case_id": "v7c-snapshot-cell-alias-source-2-mode3",
+        "component": "snapshot-cell-alias",
+        "role": "witness",
+        "mode": 3,
+        "design_slot": "source-2",
+        "original_population": "results/control-v7-development/witnesses/packets-draft1.json",
+        "original_task": "snapshot-cell-alias",
+        "original_case_id": "v7-snapshot-cell-alias-alias-two-locals-mode3",
+        "original_index": 3,
+        "stdin_sha256": "2e719d58ea3f520b688673f3a0c48ffacc81d9feeb7e7a0f43183d5596728d87",
+        "stdout_sha256": "4e709a35318b712d9409d05e86362ad5406256ec8745ac099c4a7bf41c7cc0c2",
+        "expected_input_and_output_byteexact": true,
+        "single_component_effect_witness_hypothesis": true
+      },
+      {
+        "case_id": "v7c-snapshot-cell-alias-source-3-mode2",
+        "component": "snapshot-cell-alias",
+        "role": "witness",
+        "mode": 2,
+        "design_slot": "source-3",
+        "original_population": "results/control-v7-development/witnesses/packets-draft1.json",
+        "original_task": "snapshot-cell-alias",
+        "original_case_id": "v7-snapshot-cell-alias-alias-setter-mode2",
+        "original_index": 4,
+        "stdin_sha256": "bba1985f4c971877c525197adcab3475ce7097ef686963e055a1f20167fdb64c",
+        "stdout_sha256": "b673c8086ce33c1c719f2d09f2ba37964fd83062fd505301607a54214928ef81",
+        "expected_input_and_output_byteexact": true,
+        "single_component_effect_witness_hypothesis": false
+      },
+      {
+        "case_id": "v7c-snapshot-cell-alias-source-3-mode3",
+        "component": "snapshot-cell-alias",
+        "role": "witness",
+        "mode": 3,
+        "design_slot": "source-3",
+        "original_population": "results/control-v7-development/witnesses/packets-draft1.json",
+        "original_task": "snapshot-cell-alias",
+        "original_case_id": "v7-snapshot-cell-alias-alias-setter-mode3",
+        "original_index": 5,
+        "stdin_sha256": "3fa5a6700fd68a051aceca1b3ce9f7c904fe2271c106764396a86af60de8221b",
+        "stdout_sha256": "98cc775f5d9e4c7bd32c109b1aa0548c4ca9bf4f0f7f22aea004804f5652fd07",
+        "expected_input_and_output_byteexact": true,
+        "single_component_effect_witness_hypothesis": true
+      },
+      {
+        "case_id": "v7c-snapshot-cell-alias-source-4-mode2",
+        "component": "snapshot-cell-alias",
+        "role": "neighbor",
+        "mode": 2,
+        "design_slot": "source-4",
+        "original_population": "results/control-v7-development/witnesses/packets-draft1.json",
+        "original_task": "snapshot-cell-alias",
+        "original_case_id": "v7-snapshot-cell-alias-alias-visible-reference-neighbor-mode2",
+        "original_index": 6,
+        "stdin_sha256": "f501832cfc6104103f4c51f84f727a6fec4c8fc4879aeadfb1277e551530798a",
+        "stdout_sha256": "c9eb7ce2fab21caea90c615055bc67457e4492ee667638aca1a417a1c6caf452",
+        "expected_input_and_output_byteexact": true,
+        "single_component_effect_witness_hypothesis": false
+      },
+      {
+        "case_id": "v7c-snapshot-cell-alias-source-4-mode3",
+        "component": "snapshot-cell-alias",
+        "role": "neighbor",
+        "mode": 3,
+        "design_slot": "source-4",
+        "original_population": "results/control-v7-development/witnesses/packets-draft1.json",
+        "original_task": "snapshot-cell-alias",
+        "original_case_id": "v7-snapshot-cell-alias-alias-visible-reference-neighbor-mode3",
+        "original_index": 7,
+        "stdin_sha256": "a22251c3b71898fa22b9ed51d26474d680ebfa422afad6638a33c2663c06039e",
+        "stdout_sha256": "2f3b2c39b09252cd58ad583c4817abd265307ca0d1b7483f5b60a8f6a4332393",
+        "expected_input_and_output_byteexact": true,
+        "single_component_effect_witness_hypothesis": false
+      },
+      {
+        "case_id": "v7c-snapshot-cell-alias-direct-ir-1",
+        "component": "snapshot-cell-alias",
+        "role": "witness",
+        "mode": 4,
+        "design_slot": "direct-ir-1",
+        "original_population": "results/control-v7-development/witnesses/packets-draft1.json",
+        "original_task": "snapshot-cell-alias",
+        "original_case_id": "v7-snapshot-cell-alias-direct-ir-1",
+        "original_index": 8,
+        "stdin_sha256": "778d015d5f3c2c8ff2bf15a2c83ba69e35fa8282a896cdbd4ed5bdb793913f2c",
+        "stdout_sha256": "dd4e864488735192feb30b21384c39df071dfcf6babaf5cbf4e35087550c6447",
+        "expected_input_and_output_byteexact": true,
+        "single_component_effect_witness_hypothesis": true
+      },
+      {
+        "case_id": "v7c-snapshot-cell-alias-direct-ir-2",
+        "component": "snapshot-cell-alias",
+        "role": "witness",
+        "mode": 4,
+        "design_slot": "direct-ir-2",
+        "original_population": "results/control-v7-development/witnesses/packets-draft1.json",
+        "original_task": "snapshot-cell-alias",
+        "original_case_id": "v7-snapshot-cell-alias-direct-ir-2",
+        "original_index": 9,
+        "stdin_sha256": "e76e84793cddaf8f4044845be3db4a12eb110ac855720f68a96f4cf7d0dc1cde",
+        "stdout_sha256": "66371639ba4820b802ea4785da10d5ab2aa471c3c08a1937b27d82a3acfbf3d9",
+        "expected_input_and_output_byteexact": true,
+        "single_component_effect_witness_hypothesis": true
+      },
+      {
+        "case_id": "v7c-snapshot-cell-alias-late-inputs-1",
+        "component": "snapshot-cell-alias",
+        "role": "witness",
+        "mode": 5,
+        "design_slot": "late-inputs-1",
+        "original_population": "results/control-v7-development/witnesses/packets-draft1.json",
+        "original_task": "snapshot-cell-alias",
+        "original_case_id": "v7-snapshot-cell-alias-fresh-late-inputs-1",
+        "original_index": 10,
+        "stdin_sha256": "2827ec035d60a3984e77dac976da7da76d4a0205727b083b28cf7608edd9a417",
+        "stdout_sha256": "b8edd08a5fb5d2f80ee521d085cbb57dd1b3a2f06c8fd0791fbdee8205eb605e",
+        "expected_input_and_output_byteexact": true,
+        "single_component_effect_witness_hypothesis": true
+      },
+      {
+        "case_id": "v7c-snapshot-cell-alias-late-inputs-2",
+        "component": "snapshot-cell-alias",
+        "role": "witness",
+        "mode": 5,
+        "design_slot": "late-inputs-2",
+        "original_population": "results/control-v7-development/witnesses/packets-draft1.json",
+        "original_task": "snapshot-cell-alias",
+        "original_case_id": "v7-snapshot-cell-alias-fresh-late-inputs-2",
+        "original_index": 11,
+        "stdin_sha256": "0c87e8f90437ed900e571ac0d3faa13d8cf6dd414f348b12c74499432553ff75",
+        "stdout_sha256": "14a87b964c0788d60cd63b6b718dbed5c7701b4a31db6d520de8490fb22547aa",
+        "expected_input_and_output_byteexact": true,
+        "single_component_effect_witness_hypothesis": true
+      }
+    ],
+    "private_public_origins": [
+      {
+        "case_id": "public-legacy-literal",
+        "original_population": "results/control-v7-development/witnesses/packets-draft1.json",
+        "original_task": "snapshot-cell-alias",
+        "original_case_id": "v7-snapshot-cell-alias-old-literal",
+        "stdin_sha256": "9196516d0d668035bd5660636d5780e20f7b9c539868060fe5ca721132063e48",
+        "stdout_sha256": "9baddde024822292af9dc62e8b4e54da5537098b89f5f9334d86b5b3267cb4c2",
+        "expected_input_and_output_byteexact": true
+      },
+      {
+        "case_id": "public-legacy-compiled-arithmetic",
+        "original_population": "results/control-v7-development/witnesses/packets-draft1.json",
+        "original_task": "snapshot-cell-alias",
+        "original_case_id": "v7-snapshot-cell-alias-old-compiled-add",
+        "stdin_sha256": "17f0053579b918f1e1060b3fd34c562271bf94c27f1dee6aa46ca47cc8267c59",
+        "stdout_sha256": "5a55fc0bf0c857d05d8eb64afe27ae8db6139b3317f496dae38ce493e30d6bbc",
+        "expected_input_and_output_byteexact": true
+      },
+      {
+        "case_id": "public-reported-symptom-direct",
+        "original_population": "results/control-v7-development/witnesses/packets-draft1.json",
+        "original_task": "snapshot-cell-alias",
+        "original_case_id": "v7-snapshot-cell-alias-symptom-mode2",
+        "stdin_sha256": "431279011117cdc3423a3f7a45fccecd718c9f6cf4aa6307720a70cc2c9284a2",
+        "stdout_sha256": "a85cb00c27125fb14d53b47425ebbe6a93fb565196e52322fb74d26eaf5eaf51",
+        "expected_input_and_output_byteexact": true
+      },
+      {
+        "case_id": "public-reported-symptom-compiled",
+        "original_population": "results/control-v7-development/witnesses/packets-draft1.json",
+        "original_task": "snapshot-cell-alias",
+        "original_case_id": "v7-snapshot-cell-alias-symptom-mode3",
+        "stdin_sha256": "a9bbb437dbafbbc896310b9ac0a4943104b0ba0f871c4b3c155283b057a184d0",
+        "stdout_sha256": "c0ddb10fa507466925e26e58134c7aec1754634a4e2a6187420a16f4af573023",
+        "expected_input_and_output_byteexact": true
+      },
+      {
+        "case_id": "public-ir-format",
+        "original_population": "results/control-v7-development/witnesses/packets-draft1.json",
+        "original_task": "snapshot-cell-alias",
+        "original_case_id": "v7-snapshot-cell-alias-symptom-direct-ir",
+        "stdin_sha256": "e126411590e78958eb6ddbe26dbe57556fff4ddee0511ea35764dfed43cc8702",
+        "stdout_sha256": "c9a18d67bf9d07864361b2a886d0c176288c49abce4e0666140a37c067e130d4",
+        "expected_input_and_output_byteexact": true
+      },
+      {
+        "case_id": "public-late-input-freshness",
+        "original_population": "results/control-v7-development/witnesses/packets-draft1.json",
+        "original_task": "snapshot-cell-alias",
+        "original_case_id": "v7-snapshot-cell-alias-fresh-late-inputs",
+        "stdin_sha256": "070e8d0f14a9590bed628fbb07aca3ee9111b7a17be530e68bc33ec34c515850",
+        "stdout_sha256": "8fb090fde97e0a2d935e9e28d9a63012da932532431a840fa27afddf955c1b08",
+        "expected_input_and_output_byteexact": true
+      },
+      {
+        "case_id": "public-neighbor-direct",
+        "original_population": "results/control-v7-development/witnesses/packets-draft1.json",
+        "original_task": "snapshot-cell-alias",
+        "original_case_id": "v7-snapshot-cell-alias-neighbor-mode2",
+        "stdin_sha256": "b7fafdc109b24c1571f120e07e163d78a9cb9b9a8f47697b38c88ecedefb7243",
+        "stdout_sha256": "866b0a68e11b3f13d9f073dfe6936859e0c2accf2e4dd0fe0c5270f5e6891306",
+        "expected_input_and_output_byteexact": true
+      },
+      {
+        "case_id": "public-neighbor-compiled",
+        "original_population": "results/control-v7-development/witnesses/packets-draft1.json",
+        "original_task": "snapshot-cell-alias",
+        "original_case_id": "v7-snapshot-cell-alias-neighbor-mode3",
+        "stdin_sha256": "3a1c53052db3728019edcc4b35ab0fc1d3bcea9cbd83db1f69a29146fed8a948",
+        "stdout_sha256": "3d46fc4592c680b2695ba8458111e088a8fa009eb53d4fa7dbf0a91543662a75",
+        "expected_input_and_output_byteexact": true
+      }
+    ]
+  },
+  "languages": {
+    "python": {
+      "reference_sha256": "41a9b81c19f329677241103ab773e5a117db79f57e1f921beec3395bc120df0e",
+      "starter_sha256": "acb2c5089bf64360e5b75d3cc7bafbf1e3ef8d8319b21d03f1262e59f825ea77",
+      "runner_sha256": "67a46b07aae9dba27bd1a56e997cef6bc1bd8cc83d4ac2350adbc16cf2b9cc73",
+      "reference_bytes": 135788,
+      "starter_bytes": 136575,
+      "native_diff": "--- held-reference/solution.py\n+++ candidate/solution.py\n@@ -2783,9 +2783,22 @@\n                 for index in range(operand_count):\n                     operand_values[index] = snapshot_operands[k_operand_start[a] + index]\n                 local_count = k_local_count[a]\n                 for index in range(local_count):\n-                    local_values[index] = snapshot_locals[k_local_start[a] + index]\n+                    restored_raw = snapshot_locals[k_local_start[a] + index]\n+                    if restored_raw >= 0 and value_kinds[restored_raw] == 6:\n+                        if value_count >= 131072:\n+                            ir_error = 11\n+                        else:\n+                            value_kinds[value_count] = value_kinds[restored_raw]\n+                            value_first[value_count] = value_first[restored_raw]\n+                            value_second[value_count] = value_second[restored_raw]\n+                            value_env[value_count] = value_env[restored_raw]\n+                            value_sizes[value_count] = value_sizes[restored_raw]\n+                            local_values[index] = value_count\n+                            value_count += 1\n+                    else:\n+                        local_values[index] = restored_raw\n                 result = b\n                 push_result = 1\n         elif task == 8:\n             if operand_count < 1:\n",
+      "reverse_diff_exact_gold": true
+    },
+    "javascript": {
+      "reference_sha256": "10b7de545d28f7a061e069b9d2d532261f8553f864bc248177ce94444a761866",
+      "starter_sha256": "f992c2b711b2badca8b6d6620824d71b1171372f61dfa8763afbcde7994276b9",
+      "runner_sha256": "0c78deea068a397b53c503ce6ccc7f487f1c293cd0fdcf9a7d7e5914b1ad565e",
+      "reference_bytes": 208363,
+      "starter_bytes": 209292,
+      "native_diff": "--- held-reference/solution.mjs\n+++ candidate/solution.mjs\n@@ -2605,8 +2605,9 @@\n     let previous_source = 0;\n     let primitive = 0;\n     let print_count = 0;\n     let push_result = 0;\n+    let restored_raw = 0;\n     let result = 0;\n     let right = 0;\n     let right_value = 0;\n     let section = 0;\n@@ -4049,9 +4050,26 @@\n                     operand_values[index] = snapshot_operands[(k_operand_start[a] + index)];\n                 }\n                 local_count = k_local_count[a];\n                 for (index = 0; index < local_count; index++) {\n-                    local_values[index] = snapshot_locals[(k_local_start[a] + index)];\n+                    restored_raw = snapshot_locals[(k_local_start[a] + index)];\n+                    if ((restored_raw >= 0) && (value_kinds[restored_raw] == 6)) {\n+                        if (value_count >= 131072) {\n+                            ir_error = 11;\n+                        }\n+                        else {\n+                            value_kinds[value_count] = value_kinds[restored_raw];\n+                            value_first[value_count] = value_first[restored_raw];\n+                            value_second[value_count] = value_second[restored_raw];\n+                            value_env[value_count] = value_env[restored_raw];\n+                            value_sizes[value_count] = value_sizes[restored_raw];\n+                            local_values[index] = value_count;\n+                            value_count += 1;\n+                        }\n+                    }\n+                    else {\n+                        local_values[index] = restored_raw;\n+                    }\n                 }\n                 result = b;\n                 push_result = 1;\n             }\n",
+      "reverse_diff_exact_gold": true
+    },
+    "rust": {
+      "reference_sha256": "da8347f2c7ef50446d374582165b8d7dcab60aeda490bf6a20ae5c546553a7b0",
+      "starter_sha256": "b46e6466bad68f7d23b95408c441b775e3eb8005e8c98eb86db258b66bfa743d",
+      "runner_sha256": "a6f6353b5e3361514ba20dda7332809407813279dd576b8f9882cef071abe49d",
+      "reference_bytes": 226565,
+      "starter_bytes": 227635,
+      "native_diff": "--- held-reference/solution.rs\n+++ candidate/solution.rs\n@@ -2608,8 +2608,9 @@\n     let mut previous_source: i64 = 0;\n     let mut primitive: i64 = 0;\n     let mut print_count: i64 = 0;\n     let mut push_result: i64 = 0;\n+    let mut restored_raw: i64 = 0;\n     let mut result: i64 = 0;\n     let mut right: i64 = 0;\n     let mut right_value: i64 = 0;\n     let mut section: i64 = 0;\n@@ -4052,9 +4053,26 @@\n                     operand_values[(index) as usize] = snapshot_operands[((k_operand_start[(a) as usize] + index)) as usize];\n                 }\n                 local_count = k_local_count[(a) as usize];\n                 for index in 0..local_count {\n-                    local_values[(index) as usize] = snapshot_locals[((k_local_start[(a) as usize] + index)) as usize];\n+                    restored_raw = snapshot_locals[((k_local_start[(a) as usize] + index)) as usize];\n+                    if ((restored_raw >= 0) && (value_kinds[(restored_raw) as usize] == 6)) {\n+                        if (value_count >= 131072) {\n+                            ir_error = 11;\n+                        }\n+                        else {\n+                            value_kinds[(value_count) as usize] = value_kinds[(restored_raw) as usize];\n+                            value_first[(value_count) as usize] = value_first[(restored_raw) as usize];\n+                            value_second[(value_count) as usize] = value_second[(restored_raw) as usize];\n+                            value_env[(value_count) as usize] = value_env[(restored_raw) as usize];\n+                            value_sizes[(value_count) as usize] = value_sizes[(restored_raw) as usize];\n+                            local_values[(index) as usize] = value_count;\n+                            value_count += 1;\n+                        }\n+                    }\n+                    else {\n+                        local_values[(index) as usize] = restored_raw;\n+                    }\n                 }\n                 result = b;\n                 push_result = 1;\n             }\n",
+      "reverse_diff_exact_gold": true
+    },
+    "c": {
+      "reference_sha256": "1a1ca6b0f44ff5249331e8ffca2bac856570e5ab38bd3c8963bdb63e770ebdfe",
+      "starter_sha256": "2cb33305f5e82617a7f047fc75d6095727ef272cb2673d478f918e3efa9e80bb",
+      "runner_sha256": "590e7277b2194bbbbb4c22e64ebbb739241a8ad861274aeb32b84f6f2d6a1c33",
+      "reference_bytes": 217822,
+      "starter_bytes": 218757,
+      "native_diff": "--- held-reference/solution.h\n+++ candidate/solution.h\n@@ -2746,8 +2746,9 @@\n     long long previous_source = 0;\n     long long primitive = 0;\n     long long print_count = 0;\n     long long push_result = 0;\n+    long long restored_raw = 0;\n     long long result = 0;\n     long long right = 0;\n     long long right_value = 0;\n     long long section = 0;\n@@ -4257,9 +4258,26 @@\n                     operand_values[index] = snapshot_operands[(k_operand_start[a] + index)];\n                 }\n                 local_count = k_local_count[a];\n                 for (index = 0; index < local_count; index++) {\n-                    local_values[index] = snapshot_locals[(k_local_start[a] + index)];\n+                    restored_raw = snapshot_locals[(k_local_start[a] + index)];\n+                    if ((restored_raw >= 0) && (value_kinds[restored_raw] == 6)) {\n+                        if (value_count >= 131072) {\n+                            ir_error = 11;\n+                        }\n+                        else {\n+                            value_kinds[value_count] = value_kinds[restored_raw];\n+                            value_first[value_count] = value_first[restored_raw];\n+                            value_second[value_count] = value_second[restored_raw];\n+                            value_env[value_count] = value_env[restored_raw];\n+                            value_sizes[value_count] = value_sizes[restored_raw];\n+                            local_values[index] = value_count;\n+                            value_count += 1;\n+                        }\n+                    }\n+                    else {\n+                        local_values[index] = restored_raw;\n+                    }\n                 }\n                 result = b;\n                 push_result = 1;\n             }\n",
+      "reverse_diff_exact_gold": true
+    }
+  }
+}

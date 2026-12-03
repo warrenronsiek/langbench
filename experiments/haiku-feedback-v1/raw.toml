@@ -1,0 +1,25 @@
+# Select all 200 variants in the exact expanded catalog. No API-price allocation.
+name = "haiku-feedback-v1-raw"
+interaction = "workspace-edit"
+completion = "model-stop"
+repetitions = 3
+parallelism = 1
+seed = 20261108
+
+[budget]
+max_turns = 12
+max_output_tokens = 8192
+max_reported_tokens = 24000
+max_seconds = 240
+tool_seconds = 20
+runtime_output_bytes = 8192
+program_seconds = 10
+
+[models.haiku55]
+provider = "claude-cli"
+model = "claude-haiku-5-5"
+reasoning_effort = "medium"
+
+[models.haiku55.claude_cli]
+version = "2.1.319"
+sha256 = "1f53587e92dee8e089fa349188a4cda64fa34ace6e7b0ca2ee278ddaa3cc2ebd"

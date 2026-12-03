@@ -1,0 +1,167 @@
+FFFFFF                                                                   [100%]
+=================================== FAILURES ===================================
+_ test_strict_categories_do_not_certify_serializer_or_fuel_failures[IR 2 1 80 0 1 -1 -1 0 0 2 1 7 30 0 RUN OK I 8 F 50 T 1 I 2 H 1 0 I 9 K 1 W 1 A 0-state_effect] _
+
+actual = 'IR 2 1 80 0 1 -1 -1 0 0 2 1 7 30 0 RUN OK I 8 F 50 T 1 I 2 H 1 0 I 9 K 1 W 1 A 0'
+expected_category = 'state_effect'
+
+    @pytest.mark.parametrize("actual,expected_category", [
+        (IR + " RUN " + OBS.replace("I 7", "I 8"), "state_effect"),
+        (IR + " RUN " + OBS.replace("F 50", "F 49"), "fuel_only"),
+        (IR + " RUN " + OBS.replace("W 1 A 0", "W 2 A 0"), "metadata_only"),
+        (IR + " RUN ERROR FUEL F 0 T 1 I 2 H 1 0 I 9 K 1 W 1 A 0", "fuel_termination_only"),
+        ("IR_ERROR STORAGE", "ir_rejection"),
+    ])
+    def test_strict_categories_do_not_certify_serializer_or_fuel_failures(actual, expected_category):
+>       module = runpy.run_path(str(SCRIPT))
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+catalogs/runtime-v7/faults/qa/test_verify_faults.py:20: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+<frozen runpy>:286: in run_path
+    ???
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+fname = '/Users/warrenronsiek/Projects/langbench/catalogs/runtime-v7/faults/qa/verify_faults.py'
+
+>   ???
+E   FileNotFoundError: [Errno 2] No such file or directory: '/Users/warrenronsiek/Projects/langbench/catalogs/runtime-v7/faults/qa/verify_faults.py'
+
+<frozen runpy>:254: FileNotFoundError
+_ test_strict_categories_do_not_certify_serializer_or_fuel_failures[IR 2 1 80 0 1 -1 -1 0 0 2 1 7 30 0 RUN OK I 7 F 49 T 1 I 2 H 1 0 I 9 K 1 W 1 A 0-fuel_only] _
+
+actual = 'IR 2 1 80 0 1 -1 -1 0 0 2 1 7 30 0 RUN OK I 7 F 49 T 1 I 2 H 1 0 I 9 K 1 W 1 A 0'
+expected_category = 'fuel_only'
+
+    @pytest.mark.parametrize("actual,expected_category", [
+        (IR + " RUN " + OBS.replace("I 7", "I 8"), "state_effect"),
+        (IR + " RUN " + OBS.replace("F 50", "F 49"), "fuel_only"),
+        (IR + " RUN " + OBS.replace("W 1 A 0", "W 2 A 0"), "metadata_only"),
+        (IR + " RUN ERROR FUEL F 0 T 1 I 2 H 1 0 I 9 K 1 W 1 A 0", "fuel_termination_only"),
+        ("IR_ERROR STORAGE", "ir_rejection"),
+    ])
+    def test_strict_categories_do_not_certify_serializer_or_fuel_failures(actual, expected_category):
+>       module = runpy.run_path(str(SCRIPT))
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+catalogs/runtime-v7/faults/qa/test_verify_faults.py:20: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+<frozen runpy>:286: in run_path
+    ???
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+fname = '/Users/warrenronsiek/Projects/langbench/catalogs/runtime-v7/faults/qa/verify_faults.py'
+
+>   ???
+E   FileNotFoundError: [Errno 2] No such file or directory: '/Users/warrenronsiek/Projects/langbench/catalogs/runtime-v7/faults/qa/verify_faults.py'
+
+<frozen runpy>:254: FileNotFoundError
+_ test_strict_categories_do_not_certify_serializer_or_fuel_failures[IR 2 1 80 0 1 -1 -1 0 0 2 1 7 30 0 RUN OK I 7 F 50 T 1 I 2 H 1 0 I 9 K 1 W 2 A 0-metadata_only] _
+
+actual = 'IR 2 1 80 0 1 -1 -1 0 0 2 1 7 30 0 RUN OK I 7 F 50 T 1 I 2 H 1 0 I 9 K 1 W 2 A 0'
+expected_category = 'metadata_only'
+
+    @pytest.mark.parametrize("actual,expected_category", [
+        (IR + " RUN " + OBS.replace("I 7", "I 8"), "state_effect"),
+        (IR + " RUN " + OBS.replace("F 50", "F 49"), "fuel_only"),
+        (IR + " RUN " + OBS.replace("W 1 A 0", "W 2 A 0"), "metadata_only"),
+        (IR + " RUN ERROR FUEL F 0 T 1 I 2 H 1 0 I 9 K 1 W 1 A 0", "fuel_termination_only"),
+        ("IR_ERROR STORAGE", "ir_rejection"),
+    ])
+    def test_strict_categories_do_not_certify_serializer_or_fuel_failures(actual, expected_category):
+>       module = runpy.run_path(str(SCRIPT))
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+catalogs/runtime-v7/faults/qa/test_verify_faults.py:20: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+<frozen runpy>:286: in run_path
+    ???
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+fname = '/Users/warrenronsiek/Projects/langbench/catalogs/runtime-v7/faults/qa/verify_faults.py'
+
+>   ???
+E   FileNotFoundError: [Errno 2] No such file or directory: '/Users/warrenronsiek/Projects/langbench/catalogs/runtime-v7/faults/qa/verify_faults.py'
+
+<frozen runpy>:254: FileNotFoundError
+_ test_strict_categories_do_not_certify_serializer_or_fuel_failures[IR 2 1 80 0 1 -1 -1 0 0 2 1 7 30 0 RUN ERROR FUEL F 0 T 1 I 2 H 1 0 I 9 K 1 W 1 A 0-fuel_termination_only] _
+
+actual = 'IR 2 1 80 0 1 -1 -1 0 0 2 1 7 30 0 RUN ERROR FUEL F 0 T 1 I 2 H 1 0 I 9 K 1 W 1 A 0'
+expected_category = 'fuel_termination_only'
+
+    @pytest.mark.parametrize("actual,expected_category", [
+        (IR + " RUN " + OBS.replace("I 7", "I 8"), "state_effect"),
+        (IR + " RUN " + OBS.replace("F 50", "F 49"), "fuel_only"),
+        (IR + " RUN " + OBS.replace("W 1 A 0", "W 2 A 0"), "metadata_only"),
+        (IR + " RUN ERROR FUEL F 0 T 1 I 2 H 1 0 I 9 K 1 W 1 A 0", "fuel_termination_only"),
+        ("IR_ERROR STORAGE", "ir_rejection"),
+    ])
+    def test_strict_categories_do_not_certify_serializer_or_fuel_failures(actual, expected_category):
+>       module = runpy.run_path(str(SCRIPT))
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+catalogs/runtime-v7/faults/qa/test_verify_faults.py:20: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+<frozen runpy>:286: in run_path
+    ???
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+fname = '/Users/warrenronsiek/Projects/langbench/catalogs/runtime-v7/faults/qa/verify_faults.py'
+
+>   ???
+E   FileNotFoundError: [Errno 2] No such file or directory: '/Users/warrenronsiek/Projects/langbench/catalogs/runtime-v7/faults/qa/verify_faults.py'
+
+<frozen runpy>:254: FileNotFoundError
+_ test_strict_categories_do_not_certify_serializer_or_fuel_failures[IR_ERROR STORAGE-ir_rejection] _
+
+actual = 'IR_ERROR STORAGE', expected_category = 'ir_rejection'
+
+    @pytest.mark.parametrize("actual,expected_category", [
+        (IR + " RUN " + OBS.replace("I 7", "I 8"), "state_effect"),
+        (IR + " RUN " + OBS.replace("F 50", "F 49"), "fuel_only"),
+        (IR + " RUN " + OBS.replace("W 1 A 0", "W 2 A 0"), "metadata_only"),
+        (IR + " RUN ERROR FUEL F 0 T 1 I 2 H 1 0 I 9 K 1 W 1 A 0", "fuel_termination_only"),
+        ("IR_ERROR STORAGE", "ir_rejection"),
+    ])
+    def test_strict_categories_do_not_certify_serializer_or_fuel_failures(actual, expected_category):
+>       module = runpy.run_path(str(SCRIPT))
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+catalogs/runtime-v7/faults/qa/test_verify_faults.py:20: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+<frozen runpy>:286: in run_path
+    ???
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+fname = '/Users/warrenronsiek/Projects/langbench/catalogs/runtime-v7/faults/qa/verify_faults.py'
+
+>   ???
+E   FileNotFoundError: [Errno 2] No such file or directory: '/Users/warrenronsiek/Projects/langbench/catalogs/runtime-v7/faults/qa/verify_faults.py'
+
+<frozen runpy>:254: FileNotFoundError
+_____ test_both_mode5_runs_and_opaque_continuation_identity_are_preserved ______
+
+    def test_both_mode5_runs_and_opaque_continuation_identity_are_preserved():
+>       module = runpy.run_path(str(SCRIPT))
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+catalogs/runtime-v7/faults/qa/test_verify_faults.py:27: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+<frozen runpy>:286: in run_path
+    ???
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+fname = '/Users/warrenronsiek/Projects/langbench/catalogs/runtime-v7/faults/qa/verify_faults.py'
+
+>   ???
+E   FileNotFoundError: [Errno 2] No such file or directory: '/Users/warrenronsiek/Projects/langbench/catalogs/runtime-v7/faults/qa/verify_faults.py'
+
+<frozen runpy>:254: FileNotFoundError
+=========================== short test summary info ============================
+FAILED catalogs/runtime-v7/faults/qa/test_verify_faults.py::test_strict_categories_do_not_certify_serializer_or_fuel_failures[IR 2 1 80 0 1 -1 -1 0 0 2 1 7 30 0 RUN OK I 8 F 50 T 1 I 2 H 1 0 I 9 K 1 W 1 A 0-state_effect]
+FAILED catalogs/runtime-v7/faults/qa/test_verify_faults.py::test_strict_categories_do_not_certify_serializer_or_fuel_failures[IR 2 1 80 0 1 -1 -1 0 0 2 1 7 30 0 RUN OK I 7 F 49 T 1 I 2 H 1 0 I 9 K 1 W 1 A 0-fuel_only]
+FAILED catalogs/runtime-v7/faults/qa/test_verify_faults.py::test_strict_categories_do_not_certify_serializer_or_fuel_failures[IR 2 1 80 0 1 -1 -1 0 0 2 1 7 30 0 RUN OK I 7 F 50 T 1 I 2 H 1 0 I 9 K 1 W 2 A 0-metadata_only]
+FAILED catalogs/runtime-v7/faults/qa/test_verify_faults.py::test_strict_categories_do_not_certify_serializer_or_fuel_failures[IR 2 1 80 0 1 -1 -1 0 0 2 1 7 30 0 RUN ERROR FUEL F 0 T 1 I 2 H 1 0 I 9 K 1 W 1 A 0-fuel_termination_only]
+FAILED catalogs/runtime-v7/faults/qa/test_verify_faults.py::test_strict_categories_do_not_certify_serializer_or_fuel_failures[IR_ERROR STORAGE-ir_rejection]
+FAILED catalogs/runtime-v7/faults/qa/test_verify_faults.py::test_both_mode5_runs_and_opaque_continuation_identity_are_preserved
+6 failed in 0.02s

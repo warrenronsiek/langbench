@@ -1,0 +1,1 @@
+pub fn solve(h:&str)->i64{let a:Vec<i64> =h.split_whitespace().map(|j|j.parse().unwrap()).collect();let g=a[0]as usize;let mut b:Vec<(i64,i64)> =(1..g*2+1).step_by(2).map(|i|(a[i],a[i+1])).collect();b.sort();let(mut e,mut f)=(0,-101);for(c,d)in b{e+=0.max(d-c.max(f));f=f.max(d);}e}

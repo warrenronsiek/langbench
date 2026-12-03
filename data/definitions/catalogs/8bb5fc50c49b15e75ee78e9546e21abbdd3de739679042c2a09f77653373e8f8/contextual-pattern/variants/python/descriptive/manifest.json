@@ -1,0 +1,49 @@
+{
+  "status": "NATIVE_WRITERS_CLOSED_FIRST_SOURCE_UNCHANGED",
+  "public_api": "Frozen contextual pattern CONTRACT/SCHEMA/API; dataclasses only, no native solver helpers copied to starter",
+  "reference": {
+    "path": "catalogs/pattern-v11/contextual-pattern/variants/python/descriptive/reference/solution.py",
+    "bytes": 7918,
+    "sha256": "c858a1186c34156d8ef64129cbc763c33679bd5d9cb2546a9262597fd2c53fb3"
+  },
+  "starter": {
+    "path": "catalogs/pattern-v11/contextual-pattern/variants/python/descriptive/starter/solution.py",
+    "bytes": 921,
+    "sha256": "24d3111018873522aa5245fb9edea788db29478247b4ed8f6150bdb29ad3d244"
+  },
+  "runner": {
+    "path": "catalogs/pattern-v11/contextual-pattern/variants/python/descriptive/starter/runner.py",
+    "bytes": 5704,
+    "sha256": "c9430c1faf5009dc1fa8caba3d77adc80f44de47bd8f49e42983cc618950194b"
+  },
+  "first_source_hold": {
+    "path": "results/difficulty-v11-development/pattern-native/FIRST-SOURCE-HOLD.json",
+    "bytes": 2079,
+    "sha256": "166cf135f1a0b469c16f310ea731aa6a38350097f76eb1e063c7ca4516e28282"
+  },
+  "first_blind_execution": {
+    "path": "results/difficulty-v11-development/pattern-native/first-blind-production/summary.json",
+    "bytes": 786,
+    "sha256": "cf82116fad070d868b4a35d1e61efe9213f44ee4d1a2216ca9ce6ec9c85dd4c4"
+  },
+  "independent_semantic_comparison": {
+    "path": "results/difficulty-v11-development/pattern-oracle/first-native-comparison.json",
+    "bytes": 20387,
+    "sha256": "94b0f6c0ab848b9e7a50fcc83a59b23fb46bf3b5f464e61469b819ca757cd67e"
+  },
+  "api_and_framing": {
+    "path": "results/difficulty-v11-development/pattern-native/api-and-framing/summary.json",
+    "bytes": 3286,
+    "sha256": "573eaa478274ecec0f621155b67ec5b910a0c4e22debdf588c5b90f192946c2b"
+  },
+  "oracle_algorithm_source_read": false,
+  "first_native_execution_before_oracle_answer_read": true,
+  "source_corrections_after_first_hold": 0,
+  "native_executes_only_in_docker": true,
+  "raw_exact_is_diagnostic": "First88 exact87; all88 independently verified principal. Alternative residual presentation is allowed.",
+  "production_validation": {
+    "path": "results/difficulty-v11-development/pattern-native/production-validation/summary.json",
+    "bytes": 2285,
+    "sha256": "064bc07f996b3f10367a148ecece62762492ddeccda2f188354200ea90aea04f"
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "kind": "independent_post_repair_counterexample_recheck",
+  "image": "sha256:e9e1bf7231cb9a6d7f38b1b5b34841ab3affb05abfad1c262675ec02f533b754",
+  "stdin": "4 16 2\r1 2 0 1 -1 -1 0 0 3 0 0 3 0 30 0 0\n",
+  "expected": "IR 2 1 2 0 1 -1 -1 0 0 3 0 0 3 0 30 0 RUN OK U F 1 T 0 H 0 K 0 W 0 A 0\n",
+  "red_evidence": "independent-audit-cr-runner-red.json",
+  "model_provider_calls": 0,
+  "optional_fuzz": false,
+  "rows": [
+    {
+      "scope": "final_catalog",
+      "runner_path": "catalogs/control-v6/reentrant-control/variants/c/descriptive/starter/runner.c",
+      "runner_sha256": "590e7277b2194bbbbb4c22e64ebbb739241a8ad861274aeb32b84f6f2d6a1c33",
+      "source_sha256": "1a1ca6b0f44ff5249331e8ffca2bac856570e5ab38bd3c8963bdb63e770ebdfe",
+      "build": {
+        "status": "exited",
+        "exit_code": 0,
+        "stdout": "",
+        "stderr": "",
+        "seconds": 0.2980039999820292
+      },
+      "execution": {
+        "status": "exited",
+        "exit_code": 0,
+        "stdout": "IR 2 1 2 0 1 -1 -1 0 0 3 0 0 3 0 30 0 RUN OK U F 1 T 0 H 0 K 0 W 0 A 0\n",
+        "stderr": "",
+        "seconds": 0.14410783303901553
+      },
+      "passed": true
+    },
+    {
+      "scope": "runtime_v6_r2",
+      "runner_path": "catalogs/runtime-v6/control/c/runner.c",
+      "runner_sha256": "590e7277b2194bbbbb4c22e64ebbb739241a8ad861274aeb32b84f6f2d6a1c33",
+      "source_sha256": "1a1ca6b0f44ff5249331e8ffca2bac856570e5ab38bd3c8963bdb63e770ebdfe",
+      "build": {
+        "status": "exited",
+        "exit_code": 0,
+        "stdout": "",
+        "stderr": "",
+        "seconds": 0.31141099985688925
+      },
+      "execution": {
+        "status": "exited",
+        "exit_code": 0,
+        "stdout": "IR 2 1 2 0 1 -1 -1 0 0 3 0 0 3 0 30 0 RUN OK U F 1 T 0 H 0 K 0 W 0 A 0\n",
+        "stderr": "",
+        "seconds": 0.1931926249526441
+      },
+      "passed": true
+    }
+  ],
+  "status": "passed"
+}

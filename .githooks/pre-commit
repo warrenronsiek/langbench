@@ -1,0 +1,6 @@
+#!/bin/sh
+# @feature architecture-tooling
+# @spec docs/features/architecture-tooling.md
+set -eu
+exec ./scripts/check.sh
+

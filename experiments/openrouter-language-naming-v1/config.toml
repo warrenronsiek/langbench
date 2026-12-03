@@ -1,0 +1,141 @@
+# Existing-case calibration with non-GPT instruments; no held-out confirmation claim.
+name = "openrouter-language-naming-v1"
+interaction = "agentic-shell"
+repetitions = 3
+parallelism = 4
+seed = 20261107
+variants = [
+  "cache/c/descriptive",
+  "cache/c/short",
+  "cache/javascript/descriptive",
+  "cache/javascript/short",
+  "cache/python/descriptive",
+  "cache/python/short",
+  "cache/rust/descriptive",
+  "cache/rust/short",
+  "configuration/c/descriptive",
+  "configuration/c/short",
+  "configuration/javascript/descriptive",
+  "configuration/javascript/short",
+  "configuration/python/descriptive",
+  "configuration/python/short",
+  "configuration/rust/descriptive",
+  "configuration/rust/short",
+  "expressions/c/descriptive",
+  "expressions/c/short",
+  "expressions/javascript/descriptive",
+  "expressions/javascript/short",
+  "expressions/python/descriptive",
+  "expressions/python/short",
+  "expressions/rust/descriptive",
+  "expressions/rust/short",
+  "intervals/c/descriptive",
+  "intervals/c/short",
+  "intervals/javascript/descriptive",
+  "intervals/javascript/short",
+  "intervals/python/descriptive",
+  "intervals/python/short",
+  "intervals/rust/descriptive",
+  "intervals/rust/short",
+  "inventory/c/descriptive",
+  "inventory/c/short",
+  "inventory/javascript/descriptive",
+  "inventory/javascript/short",
+  "inventory/python/descriptive",
+  "inventory/python/short",
+  "inventory/rust/descriptive",
+  "inventory/rust/short",
+  "ledger/c/descriptive",
+  "ledger/c/short",
+  "ledger/javascript/descriptive",
+  "ledger/javascript/short",
+  "ledger/python/descriptive",
+  "ledger/python/short",
+  "ledger/rust/descriptive",
+  "ledger/rust/short",
+  "planner/c/descriptive",
+  "planner/c/short",
+  "planner/javascript/descriptive",
+  "planner/javascript/short",
+  "planner/python/descriptive",
+  "planner/python/short",
+  "planner/rust/descriptive",
+  "planner/rust/short",
+  "policy/c/descriptive",
+  "policy/c/short",
+  "policy/javascript/descriptive",
+  "policy/javascript/short",
+  "policy/python/descriptive",
+  "policy/python/short",
+  "policy/rust/descriptive",
+  "policy/rust/short",
+  "streaming/c/descriptive",
+  "streaming/c/short",
+  "streaming/javascript/descriptive",
+  "streaming/javascript/short",
+  "streaming/python/descriptive",
+  "streaming/python/short",
+  "streaming/rust/descriptive",
+  "streaming/rust/short",
+  "workflow/c/descriptive",
+  "workflow/c/short",
+  "workflow/javascript/descriptive",
+  "workflow/javascript/short",
+  "workflow/python/descriptive",
+  "workflow/python/short",
+  "workflow/rust/descriptive",
+  "workflow/rust/short",
+]
+
+[models.llama8]
+provider = "responses"
+model = "meta-llama/llama-3.1-8b-instruct"
+api_key_env = "OPENROUTER_API_KEY"
+endpoint = "https://openrouter.ai/api/v1/responses"
+[models.llama8.openrouter]
+only = ["groq"]
+quantizations = ["unknown"]
+allow_fallbacks = false
+require_parameters = true
+
+[models.qwen14]
+provider = "responses"
+model = "qwen/qwen3-14b"
+api_key_env = "OPENROUTER_API_KEY"
+endpoint = "https://openrouter.ai/api/v1/responses"
+[models.qwen14.openrouter]
+only = ["deepinfra/fp8"]
+quantizations = ["fp8"]
+allow_fallbacks = false
+require_parameters = true
+
+[models.qwen32]
+provider = "responses"
+model = "qwen/qwen3-32b"
+api_key_env = "OPENROUTER_API_KEY"
+endpoint = "https://openrouter.ai/api/v1/responses"
+[models.qwen32.openrouter]
+only = ["deepinfra/fp8"]
+quantizations = ["fp8"]
+allow_fallbacks = false
+require_parameters = true
+
+[models.mistral24]
+provider = "responses"
+model = "mistralai/mistral-small-3.2-24b-instruct"
+api_key_env = "OPENROUTER_API_KEY"
+endpoint = "https://openrouter.ai/api/v1/responses"
+[models.mistral24.openrouter]
+only = ["deepinfra/fp8"]
+quantizations = ["fp8"]
+allow_fallbacks = false
+require_parameters = true
+
+[budget]
+max_turns = 12
+max_output_tokens = 8192
+max_reported_tokens = 24000
+max_seconds = 240
+tool_seconds = 20
+runtime_output_bytes = 8192
+program_seconds = 10

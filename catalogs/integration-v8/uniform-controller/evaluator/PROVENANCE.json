@@ -1,0 +1,17 @@
+{
+  "provenance": "Root independently authored frompubliccontractbeforeconsultingnativefeature source; exhaustive fulltables+bitsetclosure; nativegoldsourceunread",
+  "source_files": [
+    {
+      "path": "results/difficulty-v8-development/controller-oracle/oracle.py",
+      "sha256": "88c939ff2826e054b766f1c47740565f61ba8891240feae6cf7f26e936f0b829"
+    },
+    {
+      "path": "results/difficulty-v8-development/controller-oracle/behavior.py",
+      "sha256": "7492ace88c8b98e68f817db23e65fe473094700bf71ad7cb41da25f6faf6aef9"
+    }
+  ],
+  "original_oracle_sha256": "88c939ff2826e054b766f1c47740565f61ba8891240feae6cf7f26e936f0b829",
+  "shared_legacy": "Legacy expectationlookup separatelysealedbaseline; behavioracceptsvalidnoncanonical SAT/policy/partition values",
+  "mutant_proof": "results/difficulty-v8-development/controller-oracle/mutant-behavior-proof.json",
+  "complete_semantic_output": "Added explicitcompletenessflag afterv1normalizer; v1source/logs preserved; predictionsunchanged"
+}

@@ -1,0 +1,9 @@
+{
+  "task": "business-subscription-invoices",
+  "language": "java",
+  "representation": "golfed",
+  "source": "solution.java",
+  "build": "javac --release 21 -encoding UTF-8 -d /work/classes Runner.java solution.java",
+  "run": "java -XX:+UseSerialGC -Xms16m -Xmx128m -cp /work/classes Runner",
+  "structure": "flattened-records-compressed-expressions"
+}

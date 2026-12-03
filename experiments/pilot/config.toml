@@ -1,0 +1,21 @@
+name = "pilot"
+repetitions = 3
+seed = 20261031
+
+# Replace these values with exact API model IDs before running. There is no default
+# implementer or assumed mapping from product names to API model availability.
+[models.probe-a]
+provider = "responses"
+model = "SET_EXACT_MODEL_ID"
+
+[models.probe-b]
+provider = "anthropic"
+model = "SET_EXACT_MODEL_ID"
+
+[budget]
+max_turns = 12
+max_output_tokens = 4096
+max_reported_tokens = 60000
+max_seconds = 240
+tool_seconds = 20
+

@@ -1,0 +1,1268 @@
+warning: unnecessary parentheses around assigned value
+  --> solution.rs:77:33
+   |
+77 |     frame_nodes[(0) as usize] = (node_count - 1);
+   |                                 ^              ^
+   |
+   = note: `#[warn(unused_parens)]` on by default
+help: remove these parentheses
+   |
+77 -     frame_nodes[(0) as usize] = (node_count - 1);
+77 +     frame_nodes[(0) as usize] = node_count - 1;
+   |
+
+warning: unnecessary parentheses around assigned value
+  --> solution.rs:78:40
+   |
+78 |     frame_environments[(0) as usize] = (-1);
+   |                                        ^  ^
+   |
+help: remove these parentheses
+   |
+78 -     frame_environments[(0) as usize] = (-1);
+78 +     frame_environments[(0) as usize] = -1;
+   |
+
+warning: unnecessary parentheses around `while` condition
+  --> solution.rs:82:11
+   |
+82 |     while ((frame_count > 0) && (error == 0)) {
+   |           ^                                 ^
+   |
+help: remove these parentheses
+   |
+82 -     while ((frame_count > 0) && (error == 0)) {
+82 +     while (frame_count > 0) && (error == 0) {
+   |
+
+warning: unnecessary parentheses around assigned value
+  --> solution.rs:83:23
+   |
+83 |         frame_index = (frame_count - 1);
+   |                       ^               ^
+   |
+help: remove these parentheses
+   |
+83 -         frame_index = (frame_count - 1);
+83 +         frame_index = frame_count - 1;
+   |
+
+warning: unnecessary parentheses around assigned value
+  --> solution.rs:93:20
+   |
+93 |         new_kind = (-1);
+   |                    ^  ^
+   |
+help: remove these parentheses
+   |
+93 -         new_kind = (-1);
+93 +         new_kind = -1;
+   |
+
+warning: unnecessary parentheses around assigned value
+  --> solution.rs:96:27
+   |
+96 |         new_environment = (-1);
+   |                           ^  ^
+   |
+help: remove these parentheses
+   |
+96 -         new_environment = (-1);
+96 +         new_environment = -1;
+   |
+
+warning: unnecessary parentheses around `if` condition
+  --> solution.rs:98:12
+   |
+98 |         if (phase == 0) {
+   |            ^          ^
+   |
+help: remove these parentheses
+   |
+98 -         if (phase == 0) {
+98 +         if phase == 0 {
+   |
+
+warning: unnecessary parentheses around `if` condition
+  --> solution.rs:99:16
+   |
+99 |             if (fuel == 0) {
+   |                ^         ^
+   |
+help: remove these parentheses
+   |
+99 -             if (fuel == 0) {
+99 +             if fuel == 0 {
+   |
+
+warning: unnecessary parentheses around `if` condition
+   --> solution.rs:104:20
+    |
+104 |                 if ((kind == 0) || (kind == 1)) {
+    |                    ^                          ^
+    |
+help: remove these parentheses
+    |
+104 -                 if ((kind == 0) || (kind == 1)) {
+104 +                 if (kind == 0) || (kind == 1) {
+    |
+
+warning: unnecessary parentheses around `if` condition
+   --> solution.rs:110:24
+    |
+110 |                     if (kind == 2) {
+    |                        ^         ^
+    |
+help: remove these parentheses
+    |
+110 -                     if (kind == 2) {
+110 +                     if kind == 2 {
+    |
+
+warning: unnecessary parentheses around `if` condition
+   --> solution.rs:115:28
+    |
+115 |                         if (kind == 3) {
+    |                            ^         ^
+    |
+help: remove these parentheses
+    |
+115 -                         if (kind == 3) {
+115 +                         if kind == 3 {
+    |
+
+warning: unnecessary parentheses around `while` condition
+   --> solution.rs:117:35
+    |
+117 | ...                   while ((binding >= 0) && (binding_names[(binding) as usize] != payload)) {
+    |                             ^                                                                ^
+    |
+help: remove these parentheses
+    |
+117 -                             while ((binding >= 0) && (binding_names[(binding) as usize] != payload)) {
+117 +                             while (binding >= 0) && (binding_names[(binding) as usize] != payload) {
+    |
+
+warning: unnecessary parentheses around `if` condition
+   --> solution.rs:120:32
+    |
+120 | ...                   if (binding < 0) {
+    |                          ^           ^
+    |
+help: remove these parentheses
+    |
+120 -                             if (binding < 0) {
+120 +                             if binding < 0 {
+    |
+
+warning: unnecessary parentheses around `if` condition
+   --> solution.rs:129:32
+    |
+129 | ...                   if (kind == 4) {
+    |                          ^         ^
+    |
+help: remove these parentheses
+    |
+129 -                             if (kind == 4) {
+129 +                             if kind == 4 {
+    |
+
+warning: unnecessary parentheses around `if` condition
+   --> solution.rs:139:36
+    |
+139 | ...                   if (kind == 8) {
+    |                          ^         ^
+    |
+help: remove these parentheses
+    |
+139 -                                 if (kind == 8) {
+139 +                                 if kind == 8 {
+    |
+
+warning: unnecessary parentheses around assigned value
+   --> solution.rs:140:79
+    |
+140 | ...                   binding_names[(binding_count) as usize] = (payload % 8);
+    |                                                                 ^           ^
+    |
+help: remove these parentheses
+    |
+140 -                                     binding_names[(binding_count) as usize] = (payload % 8);
+140 +                                     binding_names[(binding_count) as usize] = payload % 8;
+    |
+
+warning: unnecessary parentheses around assigned value
+   --> solution.rs:144:79
+    |
+144 | ...                   binding_names[(binding_count) as usize] = (payload / 8);
+    |                                                                 ^           ^
+    |
+help: remove these parentheses
+    |
+144 -                                     binding_names[(binding_count) as usize] = (payload / 8);
+144 +                                     binding_names[(binding_count) as usize] = payload / 8;
+    |
+
+warning: unnecessary parentheses around assigned value
+   --> solution.rs:146:81
+    |
+146 | ...                   binding_parents[(binding_count) as usize] = (binding_count - 1);
+    |                                                                   ^                 ^
+    |
+help: remove these parentheses
+    |
+146 -                                     binding_parents[(binding_count) as usize] = (binding_count - 1);
+146 +                                     binding_parents[(binding_count) as usize] = binding_count - 1;
+    |
+
+warning: unnecessary parentheses around assigned value
+   --> solution.rs:148:56
+    |
+148 | ...                   next_environment = (binding_count - 1);
+    |                                          ^                 ^
+    |
+help: remove these parentheses
+    |
+148 -                                     next_environment = (binding_count - 1);
+148 +                                     next_environment = binding_count - 1;
+    |
+
+warning: unnecessary parentheses around `if` condition
+   --> solution.rs:158:16
+    |
+158 |             if (phase == 1) {
+    |                ^          ^
+    |
+help: remove these parentheses
+    |
+158 -             if (phase == 1) {
+158 +             if phase == 1 {
+    |
+
+warning: unnecessary parentheses around `if` condition
+   --> solution.rs:160:20
+    |
+160 |                 if (kind == 6) {
+    |                    ^         ^
+    |
+help: remove these parentheses
+    |
+160 -                 if (kind == 6) {
+160 +                 if kind == 6 {
+    |
+
+warning: unnecessary parentheses around `if` condition
+   --> solution.rs:170:24
+    |
+170 |                     if (kind == 7) {
+    |                        ^         ^
+    |
+help: remove these parentheses
+    |
+170 -                     if (kind == 7) {
+170 +                     if kind == 7 {
+    |
+
+warning: unnecessary parentheses around `while` condition
+   --> solution.rs:172:31
+    |
+172 |                         while ((binding >= 0) && (binding_names[(binding) as usize] != payload)) {
+    |                               ^                                                                ^
+    |
+help: remove these parentheses
+    |
+172 -                         while ((binding >= 0) && (binding_names[(binding) as usize] != payload)) {
+172 +                         while (binding >= 0) && (binding_names[(binding) as usize] != payload) {
+    |
+
+warning: unnecessary parentheses around `if` condition
+   --> solution.rs:175:28
+    |
+175 |                         if (binding < 0) {
+    |                            ^           ^
+    |
+help: remove these parentheses
+    |
+175 -                         if (binding < 0) {
+175 +                         if binding < 0 {
+    |
+
+warning: unnecessary parentheses around `if` condition
+   --> solution.rs:185:28
+    |
+185 |                         if (kind == 8) {
+    |                            ^         ^
+    |
+help: remove these parentheses
+    |
+185 -                         if (kind == 8) {
+185 +                         if kind == 8 {
+    |
+
+warning: unnecessary parentheses around `if` condition
+   --> solution.rs:193:32
+    |
+193 | ...                   if ((kind == 10) || (kind == 11)) {
+    |                          ^                            ^
+    |
+help: remove these parentheses
+    |
+193 -                             if ((kind == 10) || (kind == 11)) {
+193 +                             if (kind == 10) || (kind == 11) {
+    |
+
+warning: unnecessary parentheses around `if` condition
+   --> solution.rs:194:36
+    |
+194 | ...                   if (value_kinds[(result) as usize] != 5) {
+    |                          ^                                   ^
+    |
+help: remove these parentheses
+    |
+194 -                                 if (value_kinds[(result) as usize] != 5) {
+194 +                                 if value_kinds[(result) as usize] != 5 {
+    |
+
+warning: unnecessary parentheses around `if` condition
+   --> solution.rs:198:40
+    |
+198 | ...                   if (kind == 10) {
+    |                          ^          ^
+    |
+help: remove these parentheses
+    |
+198 -                                     if (kind == 10) {
+198 +                                     if kind == 10 {
+    |
+
+warning: unnecessary parentheses around `if` condition
+   --> solution.rs:208:36
+    |
+208 | ...                   if (kind == 12) {
+    |                          ^          ^
+    |
+help: remove these parentheses
+    |
+208 -                                 if (kind == 12) {
+208 +                                 if kind == 12 {
+    |
+
+warning: unnecessary parentheses around `if` condition
+   --> solution.rs:209:40
+    |
+209 | ...                   if (heap_count == 32) {
+    |                          ^                ^
+    |
+help: remove these parentheses
+    |
+209 -                                     if (heap_count == 32) {
+209 +                                     if heap_count == 32 {
+    |
+
+warning: unnecessary parentheses around `if` condition
+   --> solution.rs:221:40
+    |
+221 | ...                   if (kind == 13) {
+    |                          ^          ^
+    |
+help: remove these parentheses
+    |
+221 -                                     if (kind == 13) {
+221 +                                     if kind == 13 {
+    |
+
+warning: unnecessary parentheses around `if` condition
+   --> solution.rs:222:44
+    |
+222 | ...                   if (value_kinds[(result) as usize] != 4) {
+    |                          ^                                   ^
+    |
+help: remove these parentheses
+    |
+222 -                                         if (value_kinds[(result) as usize] != 4) {
+222 +                                         if value_kinds[(result) as usize] != 4 {
+    |
+
+warning: unnecessary parentheses around `if` condition
+   --> solution.rs:231:44
+    |
+231 | ...                   if (kind == 15) {
+    |                          ^          ^
+    |
+help: remove these parentheses
+    |
+231 -                                         if (kind == 15) {
+231 +                                         if kind == 15 {
+    |
+
+warning: unnecessary parentheses around `if` condition
+   --> solution.rs:232:48
+    |
+232 | ...                   if (value_kinds[(result) as usize] != 1) {
+    |                          ^                                   ^
+    |
+help: remove these parentheses
+    |
+232 -                                             if (value_kinds[(result) as usize] != 1) {
+232 +                                             if value_kinds[(result) as usize] != 1 {
+    |
+
+warning: unnecessary parentheses around `if` condition
+   --> solution.rs:237:52
+    |
+237 | ...                   if (value_first[(result) as usize] == 1) {
+    |                          ^                                   ^
+    |
+help: remove these parentheses
+    |
+237 -                                                 if (value_first[(result) as usize] == 1) {
+237 +                                                 if value_first[(result) as usize] == 1 {
+    |
+
+warning: unnecessary parentheses around `if` condition
+   --> solution.rs:244:48
+    |
+244 | ...                   if (kind == 17) {
+    |                          ^          ^
+    |
+help: remove these parentheses
+    |
+244 -                                             if (kind == 17) {
+244 +                                             if kind == 17 {
+    |
+
+warning: unnecessary parentheses around `if` condition
+   --> solution.rs:250:52
+    |
+250 | ...                   if (kind == 23) {
+    |                          ^          ^
+    |
+help: remove these parentheses
+    |
+250 -                                                 if (kind == 23) {
+250 +                                                 if kind == 23 {
+    |
+
+warning: unnecessary parentheses around `if` condition
+   --> solution.rs:251:56
+    |
+251 | ...                   if (value_kinds[(result) as usize] != 1) {
+    |                          ^                                   ^
+    |
+help: remove these parentheses
+    |
+251 -                                                     if (value_kinds[(result) as usize] != 1) {
+251 +                                                     if value_kinds[(result) as usize] != 1 {
+    |
+
+warning: unnecessary parentheses around assigned value
+   --> solution.rs:256:69
+    |
+256 | ...                   new_first = (1 - value_first[(result) as usize]);
+    |                                   ^                                  ^
+    |
+help: remove these parentheses
+    |
+256 -                                                         new_first = (1 - value_first[(result) as usize]);
+256 +                                                         new_first = 1 - value_first[(result) as usize];
+    |
+
+warning: unnecessary parentheses around `if` condition
+   --> solution.rs:275:20
+    |
+275 |                 if (phase == 2) {
+    |                    ^          ^
+    |
+help: remove these parentheses
+    |
+275 -                 if (phase == 2) {
+275 +                 if phase == 2 {
+    |
+
+warning: unnecessary parentheses around `if` condition
+   --> solution.rs:279:24
+    |
+279 |                     if ((kind == 6) || (kind == 15) || (kind == 16)) {
+    |                        ^                                           ^
+    |
+help: remove these parentheses
+    |
+279 -                     if ((kind == 6) || (kind == 15) || (kind == 16)) {
+279 +                     if (kind == 6) || (kind == 15) || (kind == 16) {
+    |
+
+warning: unnecessary parentheses around `if` condition
+   --> solution.rs:283:28
+    |
+283 |                         if (kind == 8) {
+    |                            ^         ^
+    |
+help: remove these parentheses
+    |
+283 -                         if (kind == 8) {
+283 +                         if kind == 8 {
+    |
+
+warning: unnecessary parentheses around `if` condition
+   --> solution.rs:291:32
+    |
+291 | ...                   if (kind == 5) {
+    |                          ^         ^
+    |
+help: remove these parentheses
+    |
+291 -                             if (kind == 5) {
+291 +                             if kind == 5 {
+    |
+
+warning: unnecessary parentheses around `if` condition
+   --> solution.rs:292:36
+    |
+292 | ...                   if (value_kinds[(left_value) as usize] != 3) {
+    |                          ^                                       ^
+    |
+help: remove these parentheses
+    |
+292 -                                 if (value_kinds[(left_value) as usize] != 3) {
+292 +                                 if value_kinds[(left_value) as usize] != 3 {
+    |
+
+warning: unnecessary parentheses around `if` condition
+   --> solution.rs:307:36
+    |
+307 | ...                   if (kind == 9) {
+    |                          ^         ^
+    |
+help: remove these parentheses
+    |
+307 -                                 if (kind == 9) {
+307 +                                 if kind == 9 {
+    |
+
+warning: unnecessary parentheses around assigned value
+   --> solution.rs:308:48
+    |
+308 | ...                   new_size = ((1 + value_sizes[(left_value) as usize]) + value_sizes[(right_value) as usize]);
+    |                                  ^                                                                              ^
+    |
+help: remove these parentheses
+    |
+308 -                                     new_size = ((1 + value_sizes[(left_value) as usize]) + value_sizes[(right_value) as usize]);
+308 +                                     new_size = (1 + value_sizes[(left_value) as usize]) + value_sizes[(right_value) as usize];
+    |
+
+warning: unnecessary parentheses around `if` condition
+   --> solution.rs:309:40
+    |
+309 | ...                   if (new_size > 63) {
+    |                          ^             ^
+    |
+help: remove these parentheses
+    |
+309 -                                     if (new_size > 63) {
+309 +                                     if new_size > 63 {
+    |
+
+warning: unnecessary parentheses around `if` condition
+   --> solution.rs:320:40
+    |
+320 | ...                   if (kind == 14) {
+    |                          ^          ^
+    |
+help: remove these parentheses
+    |
+320 -                                     if (kind == 14) {
+320 +                                     if kind == 14 {
+    |
+
+warning: unnecessary parentheses around `if` condition
+   --> solution.rs:321:44
+    |
+321 | ...                   if (value_kinds[(left_value) as usize] != 4) {
+    |                          ^                                       ^
+    |
+help: remove these parentheses
+    |
+321 -                                         if (value_kinds[(left_value) as usize] != 4) {
+321 +                                         if value_kinds[(left_value) as usize] != 4 {
+    |
+
+warning: unnecessary parentheses around `if` condition
+   --> solution.rs:331:44
+    |
+331 | ...                   if ((value_kinds[(left_value) as usize] != 0) || (value_kinds[(right_value) as usize] != 0)) {
+    |                          ^                                                                                       ^
+    |
+help: remove these parentheses
+    |
+331 -                                         if ((value_kinds[(left_value) as usize] != 0) || (value_kinds[(right_value) as usize] != 0)) {
+331 +                                         if (value_kinds[(left_value) as usize] != 0) || (value_kinds[(right_value) as usize] != 0) {
+    |
+
+warning: unnecessary parentheses around `if` condition
+   --> solution.rs:338:48
+    |
+338 | ...                   if (kind == 18) {
+    |                          ^          ^
+    |
+help: remove these parentheses
+    |
+338 -                                             if (kind == 18) {
+338 +                                             if kind == 18 {
+    |
+
+warning: unnecessary parentheses around method argument
+   --> solution.rs:339:86
+    |
+339 | ...                   new_first = ((-1000)).max((1000).min((left_number + right_number)));
+    |                                                            ^                          ^
+    |
+help: remove these parentheses
+    |
+339 -                                                 new_first = ((-1000)).max((1000).min((left_number + right_number)));
+339 +                                                 new_first = ((-1000)).max((1000).min(left_number + right_number));
+    |
+
+warning: unnecessary parentheses around `if` condition
+   --> solution.rs:342:52
+    |
+342 | ...                   if (kind == 19) {
+    |                          ^          ^
+    |
+help: remove these parentheses
+    |
+342 -                                                 if (kind == 19) {
+342 +                                                 if kind == 19 {
+    |
+
+warning: unnecessary parentheses around method argument
+   --> solution.rs:343:90
+    |
+343 | ...                   new_first = ((-1000)).max((1000).min((left_number - right_number)));
+    |                                                            ^                          ^
+    |
+help: remove these parentheses
+    |
+343 -                                                     new_first = ((-1000)).max((1000).min((left_number - right_number)));
+343 +                                                     new_first = ((-1000)).max((1000).min(left_number - right_number));
+    |
+
+warning: unnecessary parentheses around `if` condition
+   --> solution.rs:346:56
+    |
+346 | ...                   if (kind == 20) {
+    |                          ^          ^
+    |
+help: remove these parentheses
+    |
+346 -                                                     if (kind == 20) {
+346 +                                                     if kind == 20 {
+    |
+
+warning: unnecessary parentheses around method argument
+   --> solution.rs:347:94
+    |
+347 | ...                   new_first = ((-1000)).max((1000).min((left_number * right_number)));
+    |                                                            ^                          ^
+    |
+help: remove these parentheses
+    |
+347 -                                                         new_first = ((-1000)).max((1000).min((left_number * right_number)));
+347 +                                                         new_first = ((-1000)).max((1000).min(left_number * right_number));
+    |
+
+warning: unnecessary parentheses around `if` condition
+   --> solution.rs:350:60
+    |
+350 | ...                   if (kind == 21) {
+    |                          ^          ^
+    |
+help: remove these parentheses
+    |
+350 -                                                         if (kind == 21) {
+350 +                                                         if kind == 21 {
+    |
+
+warning: unnecessary parentheses around `if` condition
+   --> solution.rs:352:64
+    |
+352 | ...                   if (left_number < right_number) {
+    |                          ^                          ^
+    |
+help: remove these parentheses
+    |
+352 -                                                             if (left_number < right_number) {
+352 +                                                             if left_number < right_number {
+    |
+
+warning: unnecessary parentheses around `if` condition
+   --> solution.rs:357:64
+    |
+357 | ...                   if (kind == 22) {
+    |                          ^          ^
+    |
+help: remove these parentheses
+    |
+357 -                                                             if (kind == 22) {
+357 +                                                             if kind == 22 {
+    |
+
+warning: unnecessary parentheses around `if` condition
+   --> solution.rs:359:68
+    |
+359 | ...                   if (left_number == right_number) {
+    |                          ^                           ^
+    |
+help: remove these parentheses
+    |
+359 -                                                                 if (left_number == right_number) {
+359 +                                                                 if left_number == right_number {
+    |
+
+warning: unnecessary parentheses around `if` condition
+   --> solution.rs:380:12
+    |
+380 |         if (new_kind >= 0) {
+    |            ^             ^
+    |
+help: remove these parentheses
+    |
+380 -         if (new_kind >= 0) {
+380 +         if new_kind >= 0 {
+    |
+
+warning: unnecessary parentheses around `if` condition
+   --> solution.rs:389:12
+    |
+389 |         if (finished == 1) {
+    |            ^             ^
+    |
+help: remove these parentheses
+    |
+389 -         if (finished == 1) {
+389 +         if finished == 1 {
+    |
+
+warning: unnecessary parentheses around `if` condition
+   --> solution.rs:392:12
+    |
+392 |         if ((pending == 1) && (error == 0)) {
+    |            ^                              ^
+    |
+help: remove these parentheses
+    |
+392 -         if ((pending == 1) && (error == 0)) {
+392 +         if (pending == 1) && (error == 0) {
+    |
+
+warning: unnecessary parentheses around `if` condition
+   --> solution.rs:401:8
+    |
+401 |     if (error == 0) {
+    |        ^          ^
+    |
+help: remove these parentheses
+    |
+401 -     if (error == 0) {
+401 +     if error == 0 {
+    |
+
+warning: unnecessary parentheses around `if` condition
+   --> solution.rs:406:12
+    |
+406 |         if (error == 1) {
+    |            ^          ^
+    |
+help: remove these parentheses
+    |
+406 -         if (error == 1) {
+406 +         if error == 1 {
+    |
+
+warning: unnecessary parentheses around `if` condition
+   --> solution.rs:410:16
+    |
+410 |             if (error == 2) {
+    |                ^          ^
+    |
+help: remove these parentheses
+    |
+410 -             if (error == 2) {
+410 +             if error == 2 {
+    |
+
+warning: unnecessary parentheses around `if` condition
+   --> solution.rs:414:20
+    |
+414 |                 if (error == 3) {
+    |                    ^          ^
+    |
+help: remove these parentheses
+    |
+414 -                 if (error == 3) {
+414 +                 if error == 3 {
+    |
+
+warning: unnecessary parentheses around `if` condition
+   --> solution.rs:418:24
+    |
+418 |                     if (error == 4) {
+    |                        ^          ^
+    |
+help: remove these parentheses
+    |
+418 -                     if (error == 4) {
+418 +                     if error == 4 {
+    |
+
+warning: unnecessary parentheses around `if` condition
+   --> solution.rs:429:8
+    |
+429 |     if (error == 0) {
+    |        ^          ^
+    |
+help: remove these parentheses
+    |
+429 -     if (error == 0) {
+429 +     if error == 0 {
+    |
+
+warning: unnecessary parentheses around `while` condition
+   --> solution.rs:436:11
+    |
+436 |     while (section < 3) {
+    |           ^           ^
+    |
+help: remove these parentheses
+    |
+436 -     while (section < 3) {
+436 +     while section < 3 {
+    |
+
+warning: unnecessary parentheses around `while` condition
+   --> solution.rs:437:15
+    |
+437 |         while (print_count > 0) {
+    |               ^               ^
+    |
+help: remove these parentheses
+    |
+437 -         while (print_count > 0) {
+437 +         while print_count > 0 {
+    |
+
+warning: unnecessary parentheses around `if` condition
+   --> solution.rs:441:16
+    |
+441 |             if (print_kind == 0) {
+    |                ^               ^
+    |
+help: remove these parentheses
+    |
+441 -             if (print_kind == 0) {
+441 +             if print_kind == 0 {
+    |
+
+warning: unnecessary parentheses around `if` condition
+   --> solution.rs:446:20
+    |
+446 |                 if (print_kind == 1) {
+    |                    ^               ^
+    |
+help: remove these parentheses
+    |
+446 -                 if (print_kind == 1) {
+446 +                 if print_kind == 1 {
+    |
+
+warning: unnecessary parentheses around `if` condition
+   --> solution.rs:451:24
+    |
+451 |                     if (print_kind == 2) {
+    |                        ^               ^
+    |
+help: remove these parentheses
+    |
+451 -                     if (print_kind == 2) {
+451 +                     if print_kind == 2 {
+    |
+
+warning: unnecessary parentheses around `if` condition
+   --> solution.rs:455:28
+    |
+455 |                         if (print_kind == 3) {
+    |                            ^               ^
+    |
+help: remove these parentheses
+    |
+455 -                         if (print_kind == 3) {
+455 +                         if print_kind == 3 {
+    |
+
+warning: unnecessary parentheses around `if` condition
+   --> solution.rs:460:32
+    |
+460 | ...                   if (print_kind == 4) {
+    |                          ^               ^
+    |
+help: remove these parentheses
+    |
+460 -                             if (print_kind == 4) {
+460 +                             if print_kind == 4 {
+    |
+
+warning: unnecessary parentheses around `if` condition
+   --> solution.rs:476:12
+    |
+476 |         if (section == 0) {
+    |            ^            ^
+    |
+help: remove these parentheses
+    |
+476 -         if (section == 0) {
+476 +         if section == 0 {
+    |
+
+warning: unnecessary parentheses around `if` condition
+   --> solution.rs:484:16
+    |
+484 |             if (section == 1) {
+    |                ^            ^
+    |
+help: remove these parentheses
+    |
+484 -             if (section == 1) {
+484 +             if section == 1 {
+    |
+
+warning: unnecessary parentheses around `if` condition
+   --> solution.rs:485:20
+    |
+485 |                 if (trace_index < trace_count) {
+    |                    ^                         ^
+    |
+help: remove these parentheses
+    |
+485 -                 if (trace_index < trace_count) {
+485 +                 if trace_index < trace_count {
+    |
+
+warning: unnecessary parentheses around `if` condition
+   --> solution.rs:497:20
+    |
+497 |                 if (heap_index < heap_count) {
+    |                    ^                       ^
+    |
+help: remove these parentheses
+    |
+497 -                 if (heap_index < heap_count) {
+497 +                 if heap_index < heap_count {
+    |
+
+warning: value assigned to `binding` is never read
+ --> solution.rs:4:13
+  |
+4 |     let mut binding: i64 = 0;
+  |             ^^^^^^^
+  |
+  = note: `#[warn(unused_assignments)]` on by default
+  = help: maybe it is overwritten before being read?
+
+warning: value assigned to `binding_count` is never read
+ --> solution.rs:5:13
+  |
+5 |     let mut binding_count: i64 = 0;
+  |             ^^^^^^^^^^^^^
+  |
+  = help: maybe it is overwritten before being read?
+
+warning: value assigned to `environment` is never read
+ --> solution.rs:6:13
+  |
+6 |     let mut environment: i64 = 0;
+  |             ^^^^^^^^^^^
+  |
+  = help: maybe it is overwritten before being read?
+
+warning: value assigned to `error` is never read
+ --> solution.rs:7:13
+  |
+7 |     let mut error: i64 = 0;
+  |             ^^^^^
+  |
+  = help: maybe it is overwritten before being read?
+
+warning: value assigned to `finished` is never read
+ --> solution.rs:8:13
+  |
+8 |     let mut finished: i64 = 0;
+  |             ^^^^^^^^
+  |
+  = help: maybe it is overwritten before being read?
+
+warning: value assigned to `frame_count` is never read
+ --> solution.rs:9:13
+  |
+9 |     let mut frame_count: i64 = 0;
+  |             ^^^^^^^^^^^
+  |
+  = help: maybe it is overwritten before being read?
+
+warning: value assigned to `frame_index` is never read
+  --> solution.rs:10:13
+   |
+10 |     let mut frame_index: i64 = 0;
+   |             ^^^^^^^^^^^
+   |
+   = help: maybe it is overwritten before being read?
+
+warning: value assigned to `fuel` is never read
+  --> solution.rs:11:13
+   |
+11 |     let mut fuel: i64 = 0;
+   |             ^^^^
+   |
+   = help: maybe it is overwritten before being read?
+
+warning: value assigned to `heap_count` is never read
+  --> solution.rs:12:13
+   |
+12 |     let mut heap_count: i64 = 0;
+   |             ^^^^^^^^^^
+   |
+   = help: maybe it is overwritten before being read?
+
+warning: value assigned to `heap_index` is never read
+  --> solution.rs:13:13
+   |
+13 |     let mut heap_index: i64 = 0;
+   |             ^^^^^^^^^^
+   |
+   = help: maybe it is overwritten before being read?
+
+warning: value assigned to `kind` is never read
+  --> solution.rs:14:13
+   |
+14 |     let mut kind: i64 = 0;
+   |             ^^^^
+   |
+   = help: maybe it is overwritten before being read?
+
+warning: value assigned to `lambda_node` is never read
+  --> solution.rs:15:13
+   |
+15 |     let mut lambda_node: i64 = 0;
+   |             ^^^^^^^^^^^
+   |
+   = help: maybe it is overwritten before being read?
+
+warning: value assigned to `left_number` is never read
+  --> solution.rs:16:13
+   |
+16 |     let mut left_number: i64 = 0;
+   |             ^^^^^^^^^^^
+   |
+   = help: maybe it is overwritten before being read?
+
+warning: value assigned to `left_value` is never read
+  --> solution.rs:17:13
+   |
+17 |     let mut left_value: i64 = 0;
+   |             ^^^^^^^^^^
+   |
+   = help: maybe it is overwritten before being read?
+
+warning: value assigned to `local_environment` is never read
+  --> solution.rs:18:13
+   |
+18 |     let mut local_environment: i64 = 0;
+   |             ^^^^^^^^^^^^^^^^^
+   |
+   = help: maybe it is overwritten before being read?
+
+warning: value assigned to `new_environment` is never read
+  --> solution.rs:19:13
+   |
+19 |     let mut new_environment: i64 = 0;
+   |             ^^^^^^^^^^^^^^^
+   |
+   = help: maybe it is overwritten before being read?
+
+warning: value assigned to `new_first` is never read
+  --> solution.rs:20:13
+   |
+20 |     let mut new_first: i64 = 0;
+   |             ^^^^^^^^^
+   |
+   = help: maybe it is overwritten before being read?
+
+warning: value assigned to `new_kind` is never read
+  --> solution.rs:21:13
+   |
+21 |     let mut new_kind: i64 = 0;
+   |             ^^^^^^^^
+   |
+   = help: maybe it is overwritten before being read?
+
+warning: value assigned to `new_second` is never read
+  --> solution.rs:22:13
+   |
+22 |     let mut new_second: i64 = 0;
+   |             ^^^^^^^^^^
+   |
+   = help: maybe it is overwritten before being read?
+
+warning: value assigned to `new_size` is never read
+  --> solution.rs:23:13
+   |
+23 |     let mut new_size: i64 = 0;
+   |             ^^^^^^^^
+   |
+   = help: maybe it is overwritten before being read?
+
+warning: value assigned to `next_environment` is never read
+  --> solution.rs:24:13
+   |
+24 |     let mut next_environment: i64 = 0;
+   |             ^^^^^^^^^^^^^^^^
+   |
+   = help: maybe it is overwritten before being read?
+
+warning: value assigned to `next_node` is never read
+  --> solution.rs:25:13
+   |
+25 |     let mut next_node: i64 = 0;
+   |             ^^^^^^^^^
+   |
+   = help: maybe it is overwritten before being read?
+
+warning: value assigned to `node_count` is never read
+  --> solution.rs:26:13
+   |
+26 |     let mut node_count: i64 = 0;
+   |             ^^^^^^^^^^
+   |
+   = help: maybe it is overwritten before being read?
+
+warning: value assigned to `node_index` is never read
+  --> solution.rs:27:13
+   |
+27 |     let mut node_index: i64 = 0;
+   |             ^^^^^^^^^^
+   |
+   = help: maybe it is overwritten before being read?
+
+warning: value assigned to `payload` is never read
+  --> solution.rs:28:13
+   |
+28 |     let mut payload: i64 = 0;
+   |             ^^^^^^^
+   |
+   = help: maybe it is overwritten before being read?
+
+warning: value assigned to `pending` is never read
+  --> solution.rs:29:13
+   |
+29 |     let mut pending: i64 = 0;
+   |             ^^^^^^^
+   |
+   = help: maybe it is overwritten before being read?
+
+warning: value assigned to `phase` is never read
+  --> solution.rs:30:13
+   |
+30 |     let mut phase: i64 = 0;
+   |             ^^^^^
+   |
+   = help: maybe it is overwritten before being read?
+
+warning: value assigned to `print_count` is never read
+  --> solution.rs:31:13
+   |
+31 |     let mut print_count: i64 = 0;
+   |             ^^^^^^^^^^^
+   |
+   = help: maybe it is overwritten before being read?
+
+warning: value assigned to `print_kind` is never read
+  --> solution.rs:32:13
+   |
+32 |     let mut print_kind: i64 = 0;
+   |             ^^^^^^^^^^
+   |
+   = help: maybe it is overwritten before being read?
+
+warning: value assigned to `print_value` is never read
+  --> solution.rs:33:13
+   |
+33 |     let mut print_value: i64 = 0;
+   |             ^^^^^^^^^^^
+   |
+   = help: maybe it is overwritten before being read?
+
+warning: value assigned to `result` is never read
+  --> solution.rs:34:13
+   |
+34 |     let mut result: i64 = 0;
+   |             ^^^^^^
+   |
+   = help: maybe it is overwritten before being read?
+
+warning: value assigned to `right_number` is never read
+  --> solution.rs:35:13
+   |
+35 |     let mut right_number: i64 = 0;
+   |             ^^^^^^^^^^^^
+   |
+   = help: maybe it is overwritten before being read?
+
+warning: value assigned to `right_value` is never read
+  --> solution.rs:36:13
+   |
+36 |     let mut right_value: i64 = 0;
+   |             ^^^^^^^^^^^
+   |
+   = help: maybe it is overwritten before being read?
+
+warning: value assigned to `section` is never read
+  --> solution.rs:37:13
+   |
+37 |     let mut section: i64 = 0;
+   |             ^^^^^^^
+   |
+   = help: maybe it is overwritten before being read?
+
+warning: value assigned to `trace_count` is never read
+  --> solution.rs:38:13
+   |
+38 |     let mut trace_count: i64 = 0;
+   |             ^^^^^^^^^^^
+   |
+   = help: maybe it is overwritten before being read?
+
+warning: value assigned to `trace_index` is never read
+  --> solution.rs:39:13
+   |
+39 |     let mut trace_index: i64 = 0;
+   |             ^^^^^^^^^^^
+   |
+   = help: maybe it is overwritten before being read?
+
+warning: value assigned to `value_count` is never read
+  --> solution.rs:40:13
+   |
+40 |     let mut value_count: i64 = 0;
+   |             ^^^^^^^^^^^
+   |
+   = help: maybe it is overwritten before being read?
+
+warning: function `solve` is never used
+ --> solution.rs:1:8
+  |
+1 | pub fn solve(line: &str) -> String {
+  |        ^^^^^
+  |
+  = note: `#[warn(dead_code)]` on by default
+
+warning: 118 warnings emitted
+

@@ -1,0 +1,1 @@
+pub fn solve(j:&str)->i64{let a:Vec<&str> =j.split_whitespace().collect();let(c,d)=(a[0],a[1]);let mut e=false;let b:usize=a[2].parse().unwrap();for k in(3..3+b*3).step_by(3){let(f,g,h)=(a[k],a[k+1],a[k+2]);let mut i=h=="*"||h==d;if h.ends_with("/*"){i=d.starts_with(&h[..h.len()-1]);}if(g=="*"||g==c)&&i{if f=="deny"{return 0;}e=true;}}if e{1}else{0}}

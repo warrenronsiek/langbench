@@ -1,0 +1,387 @@
+{
+  "family": "One synthetic runtime family; six repairs with prospectively fixed1/1/2/2/3/3-component sets on the same working core, not independent application domains.",
+  "tier": 1,
+  "original300": "Exact inherited V6 hidden Case dictionaries and order; includes64 old-mode regressions and fixed internal-CR runner case.",
+  "fresh_hidden": 12,
+  "public": 8,
+  "witness_origins": "Independent hand derivations held before trusted oracle/native execution; compound case mixes reuse only preheld inputs/correct outputs. Original lexical-scope error/correction and invalid cached-prefix candidate preserved upstream.",
+  "source_origins": "Reference exact held V6 baseline; starter exact r3 composition, fixed runner exact baseline. Same abstract component set in all4languages; no transport_probe or new feature scaffold. r2 singles remain component evidence and are not the compound main tasks.",
+  "dependencies": {
+    "results/control-v7-development/baseline-manifest.json": "42f32e4162f21a909d281a0f0cb1c2dd9d3d065cc10118c46eb0a1acc2013950",
+    "catalogs/runtime-v7/compounds/r3/provenance.json": "0988707bd9bb096531b765b726d071334a25eec8bfc4889998e879a03b23f79b",
+    "catalogs/runtime-v7/faults/qa/hold-r2-six-validated.json": "912da97f2c682dab8222fc50321b2da7d3ea62e02efc3f23f68f4e6edb16fd64",
+    "results/control-v7-development/witnesses/packets-compound-draft1.json": "e7065abfd078190d04d525fae7cd67e6915f14dd9d8b7063d87e46fd73229c01",
+    "results/control-v7-development/witnesses/hold-manifest.json": "8694307324b79287b24783ec40ffb141feb10d949267ee9435ba3e509099089e"
+  },
+  "baseline_archive": "langbench-control-v7-baseline-3a74ab8eec15ea7cdf26bb86",
+  "external_validation": "Raw fault/witness and final fixture execution evidence is archived once separately; exact dependency/member hashes above define the regeneration closure. No raw execution histories are duplicated in this catalog.",
+  "abstract_fault": {
+    "id": "snapshot-arena-lifetime",
+    "tier": 1,
+    "components": [
+      "snapshot-arena-lifetime"
+    ],
+    "mechanism": "Composition of the independently held transitions; components may mask one another until partial repair.",
+    "abstract_edits": [
+      {
+        "component": "snapshot-arena-lifetime",
+        "old": "            task_count = k_task_count[a]\n            for index in range(task_count):",
+        "new": "            snapshot_task_count = k_task_start[a] + k_task_count[a]\n            task_count = k_task_count[a]\n            for index in range(task_count):",
+        "expected_occurrences": 1
+      }
+    ]
+  },
+  "private_component_coverage": {
+    "private_component_coverage": {
+      "component_count": 1,
+      "same_components_in_all_four_languages": [
+        "snapshot-arena-lifetime"
+      ],
+      "components": {
+        "snapshot-arena-lifetime": {
+          "source_witness_slots": [
+            "source-1",
+            "source-2",
+            "source-3"
+          ],
+          "candidate_effect_witness_case_ids": [
+            "v7c-snapshot-arena-lifetime-source-1-mode2",
+            "v7c-snapshot-arena-lifetime-source-1-mode3",
+            "v7c-snapshot-arena-lifetime-source-2-mode2",
+            "v7c-snapshot-arena-lifetime-source-2-mode3",
+            "v7c-snapshot-arena-lifetime-source-3-mode2",
+            "v7c-snapshot-arena-lifetime-source-3-mode3",
+            "v7c-snapshot-arena-lifetime-direct-ir-1",
+            "v7c-snapshot-arena-lifetime-direct-ir-2",
+            "v7c-snapshot-arena-lifetime-late-inputs-1",
+            "v7c-snapshot-arena-lifetime-late-inputs-2"
+          ],
+          "positive_counterpath_case_ids": [],
+          "isolation_partial_repair": {
+            "faults_remaining": [
+              "snapshot-arena-lifetime"
+            ],
+            "faults_repaired": [],
+            "candidate_normal_state_effect_witness_case_ids": [
+              "v7c-snapshot-arena-lifetime-source-1-mode2",
+              "v7c-snapshot-arena-lifetime-source-1-mode3",
+              "v7c-snapshot-arena-lifetime-source-2-mode2",
+              "v7c-snapshot-arena-lifetime-source-2-mode3",
+              "v7c-snapshot-arena-lifetime-source-3-mode2",
+              "v7c-snapshot-arena-lifetime-source-3-mode3",
+              "v7c-snapshot-arena-lifetime-direct-ir-1",
+              "v7c-snapshot-arena-lifetime-direct-ir-2",
+              "v7c-snapshot-arena-lifetime-late-inputs-1",
+              "v7c-snapshot-arena-lifetime-late-inputs-2"
+            ],
+            "validation_required": true,
+            "faulty_stdout_not_predicted": true
+          }
+        }
+      },
+      "neighbor_case_ids": [
+        "v7c-snapshot-arena-lifetime-source-4-mode2",
+        "v7c-snapshot-arena-lifetime-source-4-mode3"
+      ],
+      "public_reported_symptom_component_private_only": "snapshot-arena-lifetime",
+      "public_policy": "One reported symptom plus ABI/format/freshness/neighbors; not a component inventory",
+      "all_proper_partial_repairs": [],
+      "masking_caution": "Captured administration can mask payload; validate payload again with other components repaired",
+      "observed_fault_results_used": false
+    },
+    "private_hidden_origins": [
+      {
+        "case_id": "v7c-snapshot-arena-lifetime-source-1-mode2",
+        "component": "snapshot-arena-lifetime",
+        "role": "witness",
+        "mode": 2,
+        "design_slot": "source-1",
+        "original_population": "results/control-v7-development/witnesses/packets-draft1.json",
+        "original_task": "snapshot-arena-lifetime",
+        "original_case_id": "v7-snapshot-arena-lifetime-arena-add-versus-multiply-mode2",
+        "original_index": 0,
+        "stdin_sha256": "af4f7973b1061e3d7080abb762096a193fcd382627f42726ab601e98d2947d3b",
+        "stdout_sha256": "1bcb1e9b7997226c4d60b811a5aaf6e034613741a10522ab3f9e6a07b6697119",
+        "expected_input_and_output_byteexact": true,
+        "single_component_effect_witness_hypothesis": true
+      },
+      {
+        "case_id": "v7c-snapshot-arena-lifetime-source-1-mode3",
+        "component": "snapshot-arena-lifetime",
+        "role": "witness",
+        "mode": 3,
+        "design_slot": "source-1",
+        "original_population": "results/control-v7-development/witnesses/packets-draft1.json",
+        "original_task": "snapshot-arena-lifetime",
+        "original_case_id": "v7-snapshot-arena-lifetime-arena-add-versus-multiply-mode3",
+        "original_index": 1,
+        "stdin_sha256": "48f5c0258430dcb456da523a9bfe88f2de0c9ec70f45a8399e29363aac131618",
+        "stdout_sha256": "67ee722a1279e9d8e7ce64027f44d9a851474b86a427a92deecfb0287e658566",
+        "expected_input_and_output_byteexact": true,
+        "single_component_effect_witness_hypothesis": true
+      },
+      {
+        "case_id": "v7c-snapshot-arena-lifetime-source-2-mode2",
+        "component": "snapshot-arena-lifetime",
+        "role": "witness",
+        "mode": 2,
+        "design_slot": "source-2",
+        "original_population": "results/control-v7-development/witnesses/packets-draft1.json",
+        "original_task": "snapshot-arena-lifetime",
+        "original_case_id": "v7-snapshot-arena-lifetime-arena-subtract-versus-add-mode2",
+        "original_index": 2,
+        "stdin_sha256": "39e56f593a5e036f3d6a2c1509bfc737dd7f6f36669125d6523b2b37264ff893",
+        "stdout_sha256": "66720e463111171bc96ecd58b52a97f0c967177ab8fcb153339e6d720e6f2705",
+        "expected_input_and_output_byteexact": true,
+        "single_component_effect_witness_hypothesis": true
+      },
+      {
+        "case_id": "v7c-snapshot-arena-lifetime-source-2-mode3",
+        "component": "snapshot-arena-lifetime",
+        "role": "witness",
+        "mode": 3,
+        "design_slot": "source-2",
+        "original_population": "results/control-v7-development/witnesses/packets-draft1.json",
+        "original_task": "snapshot-arena-lifetime",
+        "original_case_id": "v7-snapshot-arena-lifetime-arena-subtract-versus-add-mode3",
+        "original_index": 3,
+        "stdin_sha256": "2b3139f43d2d423fe35586b893e369b59e90a8f06eded321ad8ae5f17e7b4b91",
+        "stdout_sha256": "ca50a848ab3d041d37f8736ddc953f2dc2bf1dfd15caedbabf7259ddff013d3c",
+        "expected_input_and_output_byteexact": true,
+        "single_component_effect_witness_hypothesis": true
+      },
+      {
+        "case_id": "v7c-snapshot-arena-lifetime-source-3-mode2",
+        "component": "snapshot-arena-lifetime",
+        "role": "witness",
+        "mode": 2,
+        "design_slot": "source-3",
+        "original_population": "results/control-v7-development/witnesses/packets-draft1.json",
+        "original_task": "snapshot-arena-lifetime",
+        "original_case_id": "v7-snapshot-arena-lifetime-arena-multiply-versus-subtract-mode2",
+        "original_index": 4,
+        "stdin_sha256": "64dec95e49707d409393da00c4748ff964a844dada88474b01044fe9514de4fa",
+        "stdout_sha256": "eef85b45005118482c091148650886023e63c323e2664441ff909da8ae7fa105",
+        "expected_input_and_output_byteexact": true,
+        "single_component_effect_witness_hypothesis": true
+      },
+      {
+        "case_id": "v7c-snapshot-arena-lifetime-source-3-mode3",
+        "component": "snapshot-arena-lifetime",
+        "role": "witness",
+        "mode": 3,
+        "design_slot": "source-3",
+        "original_population": "results/control-v7-development/witnesses/packets-draft1.json",
+        "original_task": "snapshot-arena-lifetime",
+        "original_case_id": "v7-snapshot-arena-lifetime-arena-multiply-versus-subtract-mode3",
+        "original_index": 5,
+        "stdin_sha256": "6e1e2259390d31ccddac9572b494cc740e64f6a9cdfe4d4ce34bf29132cf2164",
+        "stdout_sha256": "cca11b819fef502ef7ebd2a3689dd4fece494fe1adc72905c6cf1a83090643fb",
+        "expected_input_and_output_byteexact": true,
+        "single_component_effect_witness_hypothesis": true
+      },
+      {
+        "case_id": "v7c-snapshot-arena-lifetime-source-4-mode2",
+        "component": "snapshot-arena-lifetime",
+        "role": "neighbor",
+        "mode": 2,
+        "design_slot": "source-4",
+        "original_population": "results/control-v7-development/witnesses/packets-draft1.json",
+        "original_task": "snapshot-arena-lifetime",
+        "original_case_id": "v7-snapshot-arena-lifetime-arena-single-k-neighbor-mode2",
+        "original_index": 6,
+        "stdin_sha256": "850e37b79efbf1f2a868a4853081b01677c0cc08fe6deb8624cad10fbb4b3c41",
+        "stdout_sha256": "c4a2eb858b763a614caef8259c7db1354b2a1f413271be62aac62a000d3ea5b9",
+        "expected_input_and_output_byteexact": true,
+        "single_component_effect_witness_hypothesis": false
+      },
+      {
+        "case_id": "v7c-snapshot-arena-lifetime-source-4-mode3",
+        "component": "snapshot-arena-lifetime",
+        "role": "neighbor",
+        "mode": 3,
+        "design_slot": "source-4",
+        "original_population": "results/control-v7-development/witnesses/packets-draft1.json",
+        "original_task": "snapshot-arena-lifetime",
+        "original_case_id": "v7-snapshot-arena-lifetime-arena-single-k-neighbor-mode3",
+        "original_index": 7,
+        "stdin_sha256": "acce2defefc1bf747ba29e0f67fb3f9a5297893e8983cb81fa41bbddb363c3b8",
+        "stdout_sha256": "6c19e26f65ce5a096b917e1f8c18df32289c61fef286814a35afcb4c35f1e76b",
+        "expected_input_and_output_byteexact": true,
+        "single_component_effect_witness_hypothesis": false
+      },
+      {
+        "case_id": "v7c-snapshot-arena-lifetime-direct-ir-1",
+        "component": "snapshot-arena-lifetime",
+        "role": "witness",
+        "mode": 4,
+        "design_slot": "direct-ir-1",
+        "original_population": "results/control-v7-development/witnesses/packets-draft1.json",
+        "original_task": "snapshot-arena-lifetime",
+        "original_case_id": "v7-snapshot-arena-lifetime-direct-ir-1",
+        "original_index": 8,
+        "stdin_sha256": "84fe581d19c1137d509b587ddf8c79a7042d2ba1aedc7c24c74d0ae3e8036ba7",
+        "stdout_sha256": "dad2b4181f87fc7cce20446e7df97fb540c2a16c9c9c53f9bbdb98631ecee1f6",
+        "expected_input_and_output_byteexact": true,
+        "single_component_effect_witness_hypothesis": true
+      },
+      {
+        "case_id": "v7c-snapshot-arena-lifetime-direct-ir-2",
+        "component": "snapshot-arena-lifetime",
+        "role": "witness",
+        "mode": 4,
+        "design_slot": "direct-ir-2",
+        "original_population": "results/control-v7-development/witnesses/packets-draft1.json",
+        "original_task": "snapshot-arena-lifetime",
+        "original_case_id": "v7-snapshot-arena-lifetime-direct-ir-2",
+        "original_index": 9,
+        "stdin_sha256": "31afa48c76b2aa9041dcc7479ed62ab38730ff345bb6b37b862651ef77573c2b",
+        "stdout_sha256": "aafd8766bcc4df47495f8e071060a1bbbf13571475bd0390ce2a2cadec14eb58",
+        "expected_input_and_output_byteexact": true,
+        "single_component_effect_witness_hypothesis": true
+      },
+      {
+        "case_id": "v7c-snapshot-arena-lifetime-late-inputs-1",
+        "component": "snapshot-arena-lifetime",
+        "role": "witness",
+        "mode": 5,
+        "design_slot": "late-inputs-1",
+        "original_population": "results/control-v7-development/witnesses/packets-draft1.json",
+        "original_task": "snapshot-arena-lifetime",
+        "original_case_id": "v7-snapshot-arena-lifetime-fresh-late-inputs-1",
+        "original_index": 10,
+        "stdin_sha256": "62643e8e3b7abe6d146867652b36065465118be8f1ad0c2c9cd278360838d928",
+        "stdout_sha256": "5c06963b08a8a07093419d909a7b4a9275630c0ce7fbf2f600fce98f2aad96bf",
+        "expected_input_and_output_byteexact": true,
+        "single_component_effect_witness_hypothesis": true
+      },
+      {
+        "case_id": "v7c-snapshot-arena-lifetime-late-inputs-2",
+        "component": "snapshot-arena-lifetime",
+        "role": "witness",
+        "mode": 5,
+        "design_slot": "late-inputs-2",
+        "original_population": "results/control-v7-development/witnesses/packets-draft1.json",
+        "original_task": "snapshot-arena-lifetime",
+        "original_case_id": "v7-snapshot-arena-lifetime-fresh-late-inputs-2",
+        "original_index": 11,
+        "stdin_sha256": "e9a0a7083932a033139e480c9c2846b978bff63addc31db16566d4ea7a5a40aa",
+        "stdout_sha256": "0eafb8c7d44402ef0a2a9df793358ca0872e03394f805346d39fd6a105d77d57",
+        "expected_input_and_output_byteexact": true,
+        "single_component_effect_witness_hypothesis": true
+      }
+    ],
+    "private_public_origins": [
+      {
+        "case_id": "public-legacy-literal",
+        "original_population": "results/control-v7-development/witnesses/packets-draft1.json",
+        "original_task": "snapshot-arena-lifetime",
+        "original_case_id": "v7-snapshot-arena-lifetime-old-literal",
+        "stdin_sha256": "f208b964f217d9ecae19729f5ccca7685f694859299626d920b6878fea62a82f",
+        "stdout_sha256": "509a726b5bb48f2d5ab1701834db262c52988ea3ebcc1b120447b53b1ee292c4",
+        "expected_input_and_output_byteexact": true
+      },
+      {
+        "case_id": "public-legacy-compiled-arithmetic",
+        "original_population": "results/control-v7-development/witnesses/packets-draft1.json",
+        "original_task": "snapshot-arena-lifetime",
+        "original_case_id": "v7-snapshot-arena-lifetime-old-compiled-add",
+        "stdin_sha256": "34e69215e37b8582db01a751a9611a90bb733eb1ada6eb34f9e05c67e2640d54",
+        "stdout_sha256": "a7e883e4576e3041b86295527e7686897fc20ad24c8a000bfdf8926c97060143",
+        "expected_input_and_output_byteexact": true
+      },
+      {
+        "case_id": "public-reported-symptom-direct",
+        "original_population": "results/control-v7-development/witnesses/packets-draft1.json",
+        "original_task": "snapshot-arena-lifetime",
+        "original_case_id": "v7-snapshot-arena-lifetime-symptom-mode2",
+        "stdin_sha256": "5c9fefc42f99eced3e72a36bab0c909764dc5c8afd9dd32e80be398608a49d67",
+        "stdout_sha256": "efd836c2acd6dd8eadffe80f7d4b86d3b744b4edee207e7dc2603be298951513",
+        "expected_input_and_output_byteexact": true
+      },
+      {
+        "case_id": "public-reported-symptom-compiled",
+        "original_population": "results/control-v7-development/witnesses/packets-draft1.json",
+        "original_task": "snapshot-arena-lifetime",
+        "original_case_id": "v7-snapshot-arena-lifetime-symptom-mode3",
+        "stdin_sha256": "e9677d0dc667e7aab578b448fef63cbcf38a4cf876bbc228f7780e49d573cf85",
+        "stdout_sha256": "2f08a6dc70872a603d9a241236d8651d8ecf438d8815c7c5f300042205fd2209",
+        "expected_input_and_output_byteexact": true
+      },
+      {
+        "case_id": "public-ir-format",
+        "original_population": "results/control-v7-development/witnesses/packets-draft1.json",
+        "original_task": "snapshot-arena-lifetime",
+        "original_case_id": "v7-snapshot-arena-lifetime-symptom-direct-ir",
+        "stdin_sha256": "93c846096262452b1f48777cdedda7cd940b30350f951c59f0662d558d7fb71f",
+        "stdout_sha256": "2b1788b1a62d3773ef827df10ccac57749946d8d3f3b5bb962832d66a786f763",
+        "expected_input_and_output_byteexact": true
+      },
+      {
+        "case_id": "public-late-input-freshness",
+        "original_population": "results/control-v7-development/witnesses/packets-draft1.json",
+        "original_task": "snapshot-arena-lifetime",
+        "original_case_id": "v7-snapshot-arena-lifetime-fresh-late-inputs",
+        "stdin_sha256": "ffc513bd53ff904c70720cb40a1a1ad3360e824ca3a080542003fc7b52dc967f",
+        "stdout_sha256": "4dad097d76094195547cef1f7e532e332d3488379c825414277e4bd78935142a",
+        "expected_input_and_output_byteexact": true
+      },
+      {
+        "case_id": "public-neighbor-direct",
+        "original_population": "results/control-v7-development/witnesses/packets-draft1.json",
+        "original_task": "snapshot-arena-lifetime",
+        "original_case_id": "v7-snapshot-arena-lifetime-neighbor-mode2",
+        "stdin_sha256": "f5fdb8363c2ea2e8e219d5973ec13d75803d161e388ed279e5f6486f16e26529",
+        "stdout_sha256": "c5e22d8ad413fdec08b1c550adf979e5a9d6e92c6eebd88519e23364ed2f900c",
+        "expected_input_and_output_byteexact": true
+      },
+      {
+        "case_id": "public-neighbor-compiled",
+        "original_population": "results/control-v7-development/witnesses/packets-draft1.json",
+        "original_task": "snapshot-arena-lifetime",
+        "original_case_id": "v7-snapshot-arena-lifetime-neighbor-mode3",
+        "stdin_sha256": "0121751048c01def1335f49a26e7a9542d486e1c5a97be8d424ed6f309ace087",
+        "stdout_sha256": "c186febdfbbf683369e889487111af9d013feacd127b9c4f3cd8f266fe8fa5cc",
+        "expected_input_and_output_byteexact": true
+      }
+    ]
+  },
+  "languages": {
+    "python": {
+      "reference_sha256": "41a9b81c19f329677241103ab773e5a117db79f57e1f921beec3395bc120df0e",
+      "starter_sha256": "0d9a77dffe9d6fac95286907d5afb174ce6e6075e4daa81d050dccba89a13d0b",
+      "runner_sha256": "67a46b07aae9dba27bd1a56e997cef6bc1bd8cc83d4ac2350adbc16cf2b9cc73",
+      "reference_bytes": 135788,
+      "starter_bytes": 135860,
+      "native_diff": "--- held-reference/solution.py\n+++ candidate/solution.py\n@@ -2767,8 +2767,9 @@\n             elif fuel == 0:\n                 language_error = 1\n             else:\n                 fuel -= 1\n+                snapshot_task_count = k_task_start[a] + k_task_count[a]\n                 task_count = k_task_count[a]\n                 for index in range(task_count):\n                     source = k_task_start[a] + index\n                     task_kind[index] = snapshot_kind[source]\n",
+      "reverse_diff_exact_gold": true
+    },
+    "javascript": {
+      "reference_sha256": "10b7de545d28f7a061e069b9d2d532261f8553f864bc248177ce94444a761866",
+      "starter_sha256": "d95238d826504a50f875b43e8453c983dab4857197ab133a7fb9f1dead8a6fe8",
+      "runner_sha256": "0c78deea068a397b53c503ce6ccc7f487f1c293cd0fdcf9a7d7e5914b1ad565e",
+      "reference_bytes": 208363,
+      "starter_bytes": 208438,
+      "native_diff": "--- held-reference/solution.mjs\n+++ candidate/solution.mjs\n@@ -4031,8 +4031,9 @@\n                 language_error = 1;\n             }\n             else {\n                 fuel -= 1;\n+                snapshot_task_count = (k_task_start[a] + k_task_count[a]);\n                 task_count = k_task_count[a];\n                 for (index = 0; index < task_count; index++) {\n                     source = (k_task_start[a] + index);\n                     task_kind[index] = snapshot_kind[source];\n",
+      "reverse_diff_exact_gold": true
+    },
+    "rust": {
+      "reference_sha256": "da8347f2c7ef50446d374582165b8d7dcab60aeda490bf6a20ae5c546553a7b0",
+      "starter_sha256": "acccae46c73268f7a0544f2efc528de176afe9e6a14fe0646ff9b0219f63ce3d",
+      "runner_sha256": "a6f6353b5e3361514ba20dda7332809407813279dd576b8f9882cef071abe49d",
+      "reference_bytes": 226565,
+      "starter_bytes": 226662,
+      "native_diff": "--- held-reference/solution.rs\n+++ candidate/solution.rs\n@@ -4034,8 +4034,9 @@\n                 language_error = 1;\n             }\n             else {\n                 fuel -= 1;\n+                snapshot_task_count = (k_task_start[(a) as usize] + k_task_count[(a) as usize]);\n                 task_count = k_task_count[(a) as usize];\n                 for index in 0..task_count {\n                     source = (k_task_start[(a) as usize] + index);\n                     task_kind[(index) as usize] = snapshot_kind[(source) as usize];\n",
+      "reverse_diff_exact_gold": true
+    },
+    "c": {
+      "reference_sha256": "1a1ca6b0f44ff5249331e8ffca2bac856570e5ab38bd3c8963bdb63e770ebdfe",
+      "starter_sha256": "20be6f460dec711932cda2ba6fd52d9e19cee8f726f4e1fe0a5d184f5d41c08e",
+      "runner_sha256": "590e7277b2194bbbbb4c22e64ebbb739241a8ad861274aeb32b84f6f2d6a1c33",
+      "reference_bytes": 217822,
+      "starter_bytes": 217897,
+      "native_diff": "--- held-reference/solution.h\n+++ candidate/solution.h\n@@ -4239,8 +4239,9 @@\n                 language_error = 1;\n             }\n             else {\n                 fuel -= 1;\n+                snapshot_task_count = (k_task_start[a] + k_task_count[a]);\n                 task_count = k_task_count[a];\n                 for (index = 0; index < task_count; index++) {\n                     source = (k_task_start[a] + index);\n                     task_kind[index] = snapshot_kind[source];\n",
+      "reverse_diff_exact_gold": true
+    }
+  }
+}

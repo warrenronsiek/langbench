@@ -1,0 +1,1667 @@
+{
+  "status": "validated_fixture_construction_not_model_difficulty",
+  "population": {
+    "related_tasks": 6,
+    "languages": 4,
+    "variants": 24,
+    "hidden_per_task": 312,
+    "inherited_hidden": 300,
+    "old_mode_regressions": 64,
+    "fresh_hidden": 12,
+    "public_per_task": 8,
+    "component_counts": [
+      1,
+      1,
+      2,
+      2,
+      3,
+      3
+    ]
+  },
+  "programs_checked": 112,
+  "reference_programs": 24,
+  "main_programs": 24,
+  "proper_partial_programs": 64,
+  "whole_cases_per_program": 320,
+  "all_normal_wellformed": true,
+  "all_main_actual_state_effect_witnesses": true,
+  "all_isolated_components_have_designated_fresh_witnesses": true,
+  "isolated_component_language_checks": 48,
+  "proper_partial_language_checks": 64,
+  "expected_packet_copies_checked": 120,
+  "all64_old_regressions_and_neighbors_pass": true,
+  "public_inventory": {
+    "files_per_variant": 9,
+    "all24_checked": true,
+    "component_set_count_diff_private": true,
+    "generic_public_ids": true,
+    "old_edit_protocol_absent": true
+  },
+  "safety": {
+    "sanitized_c_programs": 28,
+    "all320_cases_each": true,
+    "asan_ubsan_errors": 0,
+    "all_sanitized_stdout_byteexact_with_normal_c": true
+  },
+  "limits": {
+    "build_seconds": 40,
+    "program_seconds": 30,
+    "capture_bytes": 1048576,
+    "source_bytes": 262144,
+    "max_observed_source_bytes": 228288,
+    "max_observed_combined_bytes": 68593,
+    "max_observed_execution_seconds": 10.67573537491262,
+    "no_batching": true
+  },
+  "raw_evidence": {
+    "location": "results/control-v7-development/catalog-assembly",
+    "policy": "Archived once externally, not repeated in every attempt catalog archive",
+    "validation_summary_sha256": "8b3f9b0210a639a304382b0919e0eeb69a91b5ca72a32460d1408b3c75524492",
+    "sanitizer_summary_sha256": "b6b3be308baaa9737c6c99835a8970429b234e2cbaf4c225f434ec2e83a0ef32",
+    "public_context_audit_sha256": "736e43ed24e575413fa2b7d6ff7027cc0927844001c5c5deac96272b54ee6943",
+    "causal_copy_audit_sha256": "e2cc0280c3b06b2836945e5ed4e5981fd58cdc759b13deadf9f39319741666da",
+    "original_graded_public_context_audit_sha256": "6ecff5ff15a1055f9a1ebcfe64cf33dd4252353e3e60f8963ef93a41bea79bb7"
+  },
+  "baseline_archive": "langbench-control-v7-baseline-3a74ab8eec15ea7cdf26bb86",
+  "generation_dependency_pins": {
+    "results/control-v7-development/baseline-manifest.json": "42f32e4162f21a909d281a0f0cb1c2dd9d3d065cc10118c46eb0a1acc2013950",
+    "catalogs/runtime-v7/compounds/r3/provenance.json": "0988707bd9bb096531b765b726d071334a25eec8bfc4889998e879a03b23f79b",
+    "catalogs/runtime-v7/faults/qa/hold-r2-six-validated.json": "912da97f2c682dab8222fc50321b2da7d3ea62e02efc3f23f68f4e6edb16fd64",
+    "results/control-v7-development/witnesses/packets-compound-draft1.json": "e7065abfd078190d04d525fae7cd67e6915f14dd9d8b7063d87e46fd73229c01",
+    "results/control-v7-development/witnesses/hold-manifest.json": "8694307324b79287b24783ec40ffb141feb10d949267ee9435ba3e509099089e"
+  },
+  "variants": [
+    {
+      "variant": "snapshot-cell-alias/python/descriptive",
+      "reference_sha256": "41a9b81c19f329677241103ab773e5a117db79f57e1f921beec3395bc120df0e",
+      "starter_sha256": "acb2c5089bf64360e5b75d3cc7bafbf1e3ef8d8319b21d03f1262e59f825ea77",
+      "source_bytes": 136575,
+      "reference_hidden_passed": 312,
+      "reference_public_passed": 8,
+      "main_normal_wellformed": true,
+      "main_hidden_exact": 295,
+      "main_public_exact": 5,
+      "main_strict_state_effect_witnesses": [
+        "compiled-reenter-same-wind-multishot",
+        "compiled-reentrant-before-abandons-enter-transfer",
+        "compiled-capture-after-restores-pending-transfer",
+        "compiled-reentrant-before-abandons-enter-transfer-fuel-64",
+        "compiled-reentrant-before-abandons-enter-transfer-fuel-65",
+        "supplement-compiled-nested-wind-retains-common-prefix",
+        "v7c-snapshot-cell-alias-source-1-mode3",
+        "v7c-snapshot-cell-alias-source-2-mode3",
+        "v7c-snapshot-cell-alias-source-3-mode3",
+        "v7c-snapshot-cell-alias-direct-ir-1",
+        "v7c-snapshot-cell-alias-direct-ir-2",
+        "v7c-snapshot-cell-alias-late-inputs-1",
+        "v7c-snapshot-cell-alias-late-inputs-2",
+        "public-reported-symptom-compiled",
+        "public-ir-format",
+        "public-late-input-freshness"
+      ],
+      "old64_pass": true,
+      "neighbors_pass": true,
+      "all_proper_partial_repairs_normal_and_witnessed": true,
+      "component_isolation": [
+        {
+          "variant": "snapshot-cell-alias/python/descriptive",
+          "component": "snapshot-cell-alias",
+          "only_remaining_fault": true,
+          "subset": "main",
+          "source_sha256": "acb2c5089bf64360e5b75d3cc7bafbf1e3ef8d8319b21d03f1262e59f825ea77",
+          "observed_designated_state_effect_witnesses": [
+            "v7c-snapshot-cell-alias-direct-ir-1",
+            "v7c-snapshot-cell-alias-direct-ir-2",
+            "v7c-snapshot-cell-alias-late-inputs-1",
+            "v7c-snapshot-cell-alias-late-inputs-2",
+            "v7c-snapshot-cell-alias-source-1-mode3",
+            "v7c-snapshot-cell-alias-source-2-mode3",
+            "v7c-snapshot-cell-alias-source-3-mode3"
+          ],
+          "positive_counterpaths_pass": true
+        }
+      ]
+    },
+    {
+      "variant": "snapshot-cell-alias/javascript/descriptive",
+      "reference_sha256": "10b7de545d28f7a061e069b9d2d532261f8553f864bc248177ce94444a761866",
+      "starter_sha256": "f992c2b711b2badca8b6d6620824d71b1171372f61dfa8763afbcde7994276b9",
+      "source_bytes": 209292,
+      "reference_hidden_passed": 312,
+      "reference_public_passed": 8,
+      "main_normal_wellformed": true,
+      "main_hidden_exact": 295,
+      "main_public_exact": 5,
+      "main_strict_state_effect_witnesses": [
+        "compiled-reenter-same-wind-multishot",
+        "compiled-reentrant-before-abandons-enter-transfer",
+        "compiled-capture-after-restores-pending-transfer",
+        "compiled-reentrant-before-abandons-enter-transfer-fuel-64",
+        "compiled-reentrant-before-abandons-enter-transfer-fuel-65",
+        "supplement-compiled-nested-wind-retains-common-prefix",
+        "v7c-snapshot-cell-alias-source-1-mode3",
+        "v7c-snapshot-cell-alias-source-2-mode3",
+        "v7c-snapshot-cell-alias-source-3-mode3",
+        "v7c-snapshot-cell-alias-direct-ir-1",
+        "v7c-snapshot-cell-alias-direct-ir-2",
+        "v7c-snapshot-cell-alias-late-inputs-1",
+        "v7c-snapshot-cell-alias-late-inputs-2",
+        "public-reported-symptom-compiled",
+        "public-ir-format",
+        "public-late-input-freshness"
+      ],
+      "old64_pass": true,
+      "neighbors_pass": true,
+      "all_proper_partial_repairs_normal_and_witnessed": true,
+      "component_isolation": [
+        {
+          "variant": "snapshot-cell-alias/javascript/descriptive",
+          "component": "snapshot-cell-alias",
+          "only_remaining_fault": true,
+          "subset": "main",
+          "source_sha256": "f992c2b711b2badca8b6d6620824d71b1171372f61dfa8763afbcde7994276b9",
+          "observed_designated_state_effect_witnesses": [
+            "v7c-snapshot-cell-alias-direct-ir-1",
+            "v7c-snapshot-cell-alias-direct-ir-2",
+            "v7c-snapshot-cell-alias-late-inputs-1",
+            "v7c-snapshot-cell-alias-late-inputs-2",
+            "v7c-snapshot-cell-alias-source-1-mode3",
+            "v7c-snapshot-cell-alias-source-2-mode3",
+            "v7c-snapshot-cell-alias-source-3-mode3"
+          ],
+          "positive_counterpaths_pass": true
+        }
+      ]
+    },
+    {
+      "variant": "snapshot-cell-alias/rust/descriptive",
+      "reference_sha256": "da8347f2c7ef50446d374582165b8d7dcab60aeda490bf6a20ae5c546553a7b0",
+      "starter_sha256": "b46e6466bad68f7d23b95408c441b775e3eb8005e8c98eb86db258b66bfa743d",
+      "source_bytes": 227635,
+      "reference_hidden_passed": 312,
+      "reference_public_passed": 8,
+      "main_normal_wellformed": true,
+      "main_hidden_exact": 295,
+      "main_public_exact": 5,
+      "main_strict_state_effect_witnesses": [
+        "compiled-reenter-same-wind-multishot",
+        "compiled-reentrant-before-abandons-enter-transfer",
+        "compiled-capture-after-restores-pending-transfer",
+        "compiled-reentrant-before-abandons-enter-transfer-fuel-64",
+        "compiled-reentrant-before-abandons-enter-transfer-fuel-65",
+        "supplement-compiled-nested-wind-retains-common-prefix",
+        "v7c-snapshot-cell-alias-source-1-mode3",
+        "v7c-snapshot-cell-alias-source-2-mode3",
+        "v7c-snapshot-cell-alias-source-3-mode3",
+        "v7c-snapshot-cell-alias-direct-ir-1",
+        "v7c-snapshot-cell-alias-direct-ir-2",
+        "v7c-snapshot-cell-alias-late-inputs-1",
+        "v7c-snapshot-cell-alias-late-inputs-2",
+        "public-reported-symptom-compiled",
+        "public-ir-format",
+        "public-late-input-freshness"
+      ],
+      "old64_pass": true,
+      "neighbors_pass": true,
+      "all_proper_partial_repairs_normal_and_witnessed": true,
+      "component_isolation": [
+        {
+          "variant": "snapshot-cell-alias/rust/descriptive",
+          "component": "snapshot-cell-alias",
+          "only_remaining_fault": true,
+          "subset": "main",
+          "source_sha256": "b46e6466bad68f7d23b95408c441b775e3eb8005e8c98eb86db258b66bfa743d",
+          "observed_designated_state_effect_witnesses": [
+            "v7c-snapshot-cell-alias-direct-ir-1",
+            "v7c-snapshot-cell-alias-direct-ir-2",
+            "v7c-snapshot-cell-alias-late-inputs-1",
+            "v7c-snapshot-cell-alias-late-inputs-2",
+            "v7c-snapshot-cell-alias-source-1-mode3",
+            "v7c-snapshot-cell-alias-source-2-mode3",
+            "v7c-snapshot-cell-alias-source-3-mode3"
+          ],
+          "positive_counterpaths_pass": true
+        }
+      ]
+    },
+    {
+      "variant": "snapshot-cell-alias/c/descriptive",
+      "reference_sha256": "1a1ca6b0f44ff5249331e8ffca2bac856570e5ab38bd3c8963bdb63e770ebdfe",
+      "starter_sha256": "2cb33305f5e82617a7f047fc75d6095727ef272cb2673d478f918e3efa9e80bb",
+      "source_bytes": 218757,
+      "reference_hidden_passed": 312,
+      "reference_public_passed": 8,
+      "main_normal_wellformed": true,
+      "main_hidden_exact": 295,
+      "main_public_exact": 5,
+      "main_strict_state_effect_witnesses": [
+        "compiled-reenter-same-wind-multishot",
+        "compiled-reentrant-before-abandons-enter-transfer",
+        "compiled-capture-after-restores-pending-transfer",
+        "compiled-reentrant-before-abandons-enter-transfer-fuel-64",
+        "compiled-reentrant-before-abandons-enter-transfer-fuel-65",
+        "supplement-compiled-nested-wind-retains-common-prefix",
+        "v7c-snapshot-cell-alias-source-1-mode3",
+        "v7c-snapshot-cell-alias-source-2-mode3",
+        "v7c-snapshot-cell-alias-source-3-mode3",
+        "v7c-snapshot-cell-alias-direct-ir-1",
+        "v7c-snapshot-cell-alias-direct-ir-2",
+        "v7c-snapshot-cell-alias-late-inputs-1",
+        "v7c-snapshot-cell-alias-late-inputs-2",
+        "public-reported-symptom-compiled",
+        "public-ir-format",
+        "public-late-input-freshness"
+      ],
+      "old64_pass": true,
+      "neighbors_pass": true,
+      "all_proper_partial_repairs_normal_and_witnessed": true,
+      "component_isolation": [
+        {
+          "variant": "snapshot-cell-alias/c/descriptive",
+          "component": "snapshot-cell-alias",
+          "only_remaining_fault": true,
+          "subset": "main",
+          "source_sha256": "2cb33305f5e82617a7f047fc75d6095727ef272cb2673d478f918e3efa9e80bb",
+          "observed_designated_state_effect_witnesses": [
+            "v7c-snapshot-cell-alias-direct-ir-1",
+            "v7c-snapshot-cell-alias-direct-ir-2",
+            "v7c-snapshot-cell-alias-late-inputs-1",
+            "v7c-snapshot-cell-alias-late-inputs-2",
+            "v7c-snapshot-cell-alias-source-1-mode3",
+            "v7c-snapshot-cell-alias-source-2-mode3",
+            "v7c-snapshot-cell-alias-source-3-mode3"
+          ],
+          "positive_counterpaths_pass": true
+        }
+      ]
+    },
+    {
+      "variant": "snapshot-arena-lifetime/python/descriptive",
+      "reference_sha256": "41a9b81c19f329677241103ab773e5a117db79f57e1f921beec3395bc120df0e",
+      "starter_sha256": "0d9a77dffe9d6fac95286907d5afb174ce6e6075e4daa81d050dccba89a13d0b",
+      "source_bytes": 135860,
+      "reference_hidden_passed": 312,
+      "reference_public_passed": 8,
+      "main_normal_wellformed": true,
+      "main_hidden_exact": 302,
+      "main_public_exact": 4,
+      "main_strict_state_effect_witnesses": [
+        "v7c-snapshot-arena-lifetime-source-1-mode2",
+        "v7c-snapshot-arena-lifetime-source-1-mode3",
+        "v7c-snapshot-arena-lifetime-source-2-mode2",
+        "v7c-snapshot-arena-lifetime-source-2-mode3",
+        "v7c-snapshot-arena-lifetime-source-3-mode2",
+        "v7c-snapshot-arena-lifetime-source-3-mode3",
+        "v7c-snapshot-arena-lifetime-direct-ir-1",
+        "v7c-snapshot-arena-lifetime-direct-ir-2",
+        "v7c-snapshot-arena-lifetime-late-inputs-1",
+        "v7c-snapshot-arena-lifetime-late-inputs-2",
+        "public-reported-symptom-direct",
+        "public-reported-symptom-compiled",
+        "public-ir-format",
+        "public-late-input-freshness"
+      ],
+      "old64_pass": true,
+      "neighbors_pass": true,
+      "all_proper_partial_repairs_normal_and_witnessed": true,
+      "component_isolation": [
+        {
+          "variant": "snapshot-arena-lifetime/python/descriptive",
+          "component": "snapshot-arena-lifetime",
+          "only_remaining_fault": true,
+          "subset": "main",
+          "source_sha256": "0d9a77dffe9d6fac95286907d5afb174ce6e6075e4daa81d050dccba89a13d0b",
+          "observed_designated_state_effect_witnesses": [
+            "v7c-snapshot-arena-lifetime-direct-ir-1",
+            "v7c-snapshot-arena-lifetime-direct-ir-2",
+            "v7c-snapshot-arena-lifetime-late-inputs-1",
+            "v7c-snapshot-arena-lifetime-late-inputs-2",
+            "v7c-snapshot-arena-lifetime-source-1-mode2",
+            "v7c-snapshot-arena-lifetime-source-1-mode3",
+            "v7c-snapshot-arena-lifetime-source-2-mode2",
+            "v7c-snapshot-arena-lifetime-source-2-mode3",
+            "v7c-snapshot-arena-lifetime-source-3-mode2",
+            "v7c-snapshot-arena-lifetime-source-3-mode3"
+          ],
+          "positive_counterpaths_pass": true
+        }
+      ]
+    },
+    {
+      "variant": "snapshot-arena-lifetime/javascript/descriptive",
+      "reference_sha256": "10b7de545d28f7a061e069b9d2d532261f8553f864bc248177ce94444a761866",
+      "starter_sha256": "d95238d826504a50f875b43e8453c983dab4857197ab133a7fb9f1dead8a6fe8",
+      "source_bytes": 208438,
+      "reference_hidden_passed": 312,
+      "reference_public_passed": 8,
+      "main_normal_wellformed": true,
+      "main_hidden_exact": 302,
+      "main_public_exact": 4,
+      "main_strict_state_effect_witnesses": [
+        "v7c-snapshot-arena-lifetime-source-1-mode2",
+        "v7c-snapshot-arena-lifetime-source-1-mode3",
+        "v7c-snapshot-arena-lifetime-source-2-mode2",
+        "v7c-snapshot-arena-lifetime-source-2-mode3",
+        "v7c-snapshot-arena-lifetime-source-3-mode2",
+        "v7c-snapshot-arena-lifetime-source-3-mode3",
+        "v7c-snapshot-arena-lifetime-direct-ir-1",
+        "v7c-snapshot-arena-lifetime-direct-ir-2",
+        "v7c-snapshot-arena-lifetime-late-inputs-1",
+        "v7c-snapshot-arena-lifetime-late-inputs-2",
+        "public-reported-symptom-direct",
+        "public-reported-symptom-compiled",
+        "public-ir-format",
+        "public-late-input-freshness"
+      ],
+      "old64_pass": true,
+      "neighbors_pass": true,
+      "all_proper_partial_repairs_normal_and_witnessed": true,
+      "component_isolation": [
+        {
+          "variant": "snapshot-arena-lifetime/javascript/descriptive",
+          "component": "snapshot-arena-lifetime",
+          "only_remaining_fault": true,
+          "subset": "main",
+          "source_sha256": "d95238d826504a50f875b43e8453c983dab4857197ab133a7fb9f1dead8a6fe8",
+          "observed_designated_state_effect_witnesses": [
+            "v7c-snapshot-arena-lifetime-direct-ir-1",
+            "v7c-snapshot-arena-lifetime-direct-ir-2",
+            "v7c-snapshot-arena-lifetime-late-inputs-1",
+            "v7c-snapshot-arena-lifetime-late-inputs-2",
+            "v7c-snapshot-arena-lifetime-source-1-mode2",
+            "v7c-snapshot-arena-lifetime-source-1-mode3",
+            "v7c-snapshot-arena-lifetime-source-2-mode2",
+            "v7c-snapshot-arena-lifetime-source-2-mode3",
+            "v7c-snapshot-arena-lifetime-source-3-mode2",
+            "v7c-snapshot-arena-lifetime-source-3-mode3"
+          ],
+          "positive_counterpaths_pass": true
+        }
+      ]
+    },
+    {
+      "variant": "snapshot-arena-lifetime/rust/descriptive",
+      "reference_sha256": "da8347f2c7ef50446d374582165b8d7dcab60aeda490bf6a20ae5c546553a7b0",
+      "starter_sha256": "acccae46c73268f7a0544f2efc528de176afe9e6a14fe0646ff9b0219f63ce3d",
+      "source_bytes": 226662,
+      "reference_hidden_passed": 312,
+      "reference_public_passed": 8,
+      "main_normal_wellformed": true,
+      "main_hidden_exact": 302,
+      "main_public_exact": 4,
+      "main_strict_state_effect_witnesses": [
+        "v7c-snapshot-arena-lifetime-source-1-mode2",
+        "v7c-snapshot-arena-lifetime-source-1-mode3",
+        "v7c-snapshot-arena-lifetime-source-2-mode2",
+        "v7c-snapshot-arena-lifetime-source-2-mode3",
+        "v7c-snapshot-arena-lifetime-source-3-mode2",
+        "v7c-snapshot-arena-lifetime-source-3-mode3",
+        "v7c-snapshot-arena-lifetime-direct-ir-1",
+        "v7c-snapshot-arena-lifetime-direct-ir-2",
+        "v7c-snapshot-arena-lifetime-late-inputs-1",
+        "v7c-snapshot-arena-lifetime-late-inputs-2",
+        "public-reported-symptom-direct",
+        "public-reported-symptom-compiled",
+        "public-ir-format",
+        "public-late-input-freshness"
+      ],
+      "old64_pass": true,
+      "neighbors_pass": true,
+      "all_proper_partial_repairs_normal_and_witnessed": true,
+      "component_isolation": [
+        {
+          "variant": "snapshot-arena-lifetime/rust/descriptive",
+          "component": "snapshot-arena-lifetime",
+          "only_remaining_fault": true,
+          "subset": "main",
+          "source_sha256": "acccae46c73268f7a0544f2efc528de176afe9e6a14fe0646ff9b0219f63ce3d",
+          "observed_designated_state_effect_witnesses": [
+            "v7c-snapshot-arena-lifetime-direct-ir-1",
+            "v7c-snapshot-arena-lifetime-direct-ir-2",
+            "v7c-snapshot-arena-lifetime-late-inputs-1",
+            "v7c-snapshot-arena-lifetime-late-inputs-2",
+            "v7c-snapshot-arena-lifetime-source-1-mode2",
+            "v7c-snapshot-arena-lifetime-source-1-mode3",
+            "v7c-snapshot-arena-lifetime-source-2-mode2",
+            "v7c-snapshot-arena-lifetime-source-2-mode3",
+            "v7c-snapshot-arena-lifetime-source-3-mode2",
+            "v7c-snapshot-arena-lifetime-source-3-mode3"
+          ],
+          "positive_counterpaths_pass": true
+        }
+      ]
+    },
+    {
+      "variant": "snapshot-arena-lifetime/c/descriptive",
+      "reference_sha256": "1a1ca6b0f44ff5249331e8ffca2bac856570e5ab38bd3c8963bdb63e770ebdfe",
+      "starter_sha256": "20be6f460dec711932cda2ba6fd52d9e19cee8f726f4e1fe0a5d184f5d41c08e",
+      "source_bytes": 217897,
+      "reference_hidden_passed": 312,
+      "reference_public_passed": 8,
+      "main_normal_wellformed": true,
+      "main_hidden_exact": 302,
+      "main_public_exact": 4,
+      "main_strict_state_effect_witnesses": [
+        "v7c-snapshot-arena-lifetime-source-1-mode2",
+        "v7c-snapshot-arena-lifetime-source-1-mode3",
+        "v7c-snapshot-arena-lifetime-source-2-mode2",
+        "v7c-snapshot-arena-lifetime-source-2-mode3",
+        "v7c-snapshot-arena-lifetime-source-3-mode2",
+        "v7c-snapshot-arena-lifetime-source-3-mode3",
+        "v7c-snapshot-arena-lifetime-direct-ir-1",
+        "v7c-snapshot-arena-lifetime-direct-ir-2",
+        "v7c-snapshot-arena-lifetime-late-inputs-1",
+        "v7c-snapshot-arena-lifetime-late-inputs-2",
+        "public-reported-symptom-direct",
+        "public-reported-symptom-compiled",
+        "public-ir-format",
+        "public-late-input-freshness"
+      ],
+      "old64_pass": true,
+      "neighbors_pass": true,
+      "all_proper_partial_repairs_normal_and_witnessed": true,
+      "component_isolation": [
+        {
+          "variant": "snapshot-arena-lifetime/c/descriptive",
+          "component": "snapshot-arena-lifetime",
+          "only_remaining_fault": true,
+          "subset": "main",
+          "source_sha256": "20be6f460dec711932cda2ba6fd52d9e19cee8f726f4e1fe0a5d184f5d41c08e",
+          "observed_designated_state_effect_witnesses": [
+            "v7c-snapshot-arena-lifetime-direct-ir-1",
+            "v7c-snapshot-arena-lifetime-direct-ir-2",
+            "v7c-snapshot-arena-lifetime-late-inputs-1",
+            "v7c-snapshot-arena-lifetime-late-inputs-2",
+            "v7c-snapshot-arena-lifetime-source-1-mode2",
+            "v7c-snapshot-arena-lifetime-source-1-mode3",
+            "v7c-snapshot-arena-lifetime-source-2-mode2",
+            "v7c-snapshot-arena-lifetime-source-2-mode3",
+            "v7c-snapshot-arena-lifetime-source-3-mode2",
+            "v7c-snapshot-arena-lifetime-source-3-mode3"
+          ],
+          "positive_counterpaths_pass": true
+        }
+      ]
+    },
+    {
+      "variant": "wind-activation-identity/python/descriptive",
+      "reference_sha256": "41a9b81c19f329677241103ab773e5a117db79f57e1f921beec3395bc120df0e",
+      "starter_sha256": "3e728f92ea8a7f27fd55f9b684eded78a064df17b79b57f837cd34952fecbd49",
+      "source_bytes": 136029,
+      "reference_hidden_passed": 312,
+      "reference_public_passed": 8,
+      "main_normal_wellformed": true,
+      "main_hidden_exact": 294,
+      "main_public_exact": 4,
+      "main_strict_state_effect_witnesses": [
+        "ast-capture-after-restores-pending-transfer",
+        "compiled-capture-after-restores-pending-transfer",
+        "ast-capture-after-restores-pending-transfer-fuel-62",
+        "compiled-capture-after-restores-pending-transfer-fuel-62",
+        "ast-capture-after-restores-pending-transfer-fuel-63",
+        "compiled-capture-after-restores-pending-transfer-fuel-63",
+        "v7c-wind-activation-identity-source-1-mode2",
+        "v7c-wind-activation-identity-source-1-mode3",
+        "v7c-wind-activation-identity-source-2-mode2",
+        "v7c-wind-activation-identity-source-2-mode3",
+        "v7c-wind-activation-identity-source-3-mode2",
+        "v7c-wind-activation-identity-source-3-mode3",
+        "v7c-wind-activation-identity-direct-ir-1",
+        "v7c-wind-activation-identity-direct-ir-2",
+        "v7c-wind-activation-identity-late-inputs-1",
+        "v7c-wind-activation-identity-late-inputs-2",
+        "public-reported-symptom-direct",
+        "public-reported-symptom-compiled",
+        "public-ir-format",
+        "public-late-input-freshness"
+      ],
+      "old64_pass": true,
+      "neighbors_pass": true,
+      "all_proper_partial_repairs_normal_and_witnessed": true,
+      "component_isolation": [
+        {
+          "variant": "wind-activation-identity/python/descriptive",
+          "component": "wind-activation-identity",
+          "only_remaining_fault": true,
+          "subset": "remain-wind-activation-identity",
+          "source_sha256": "b6a413ab0f327b41766c59b9e656925468ded9c09d30e3b2b05e2e57a105beb2",
+          "observed_designated_state_effect_witnesses": [
+            "v7c-wind-activation-identity-direct-ir-1",
+            "v7c-wind-activation-identity-late-inputs-1",
+            "v7c-wind-activation-identity-source-1-mode2",
+            "v7c-wind-activation-identity-source-1-mode3",
+            "v7c-wind-activation-identity-source-2-mode2",
+            "v7c-wind-activation-identity-source-2-mode3"
+          ],
+          "positive_counterpaths_pass": true
+        },
+        {
+          "variant": "wind-activation-identity/python/descriptive",
+          "component": "callback-extent-lifetime",
+          "only_remaining_fault": true,
+          "subset": "remain-callback-extent-lifetime",
+          "source_sha256": "1d1e983729554cd0da6e242bdca56af731e1bc55798c513530e81aec2ed62030",
+          "observed_designated_state_effect_witnesses": [
+            "v7c-wind-activation-identity-direct-ir-2",
+            "v7c-wind-activation-identity-late-inputs-2",
+            "v7c-wind-activation-identity-source-3-mode2",
+            "v7c-wind-activation-identity-source-3-mode3"
+          ],
+          "positive_counterpaths_pass": true
+        }
+      ]
+    },
+    {
+      "variant": "wind-activation-identity/javascript/descriptive",
+      "reference_sha256": "10b7de545d28f7a061e069b9d2d532261f8553f864bc248177ce94444a761866",
+      "starter_sha256": "134e7d8dc639e11f7ff300ea884e0344ab102942eb1c8ae30f7c9c035c8a2964",
+      "source_bytes": 208625,
+      "reference_hidden_passed": 312,
+      "reference_public_passed": 8,
+      "main_normal_wellformed": true,
+      "main_hidden_exact": 294,
+      "main_public_exact": 4,
+      "main_strict_state_effect_witnesses": [
+        "ast-capture-after-restores-pending-transfer",
+        "compiled-capture-after-restores-pending-transfer",
+        "ast-capture-after-restores-pending-transfer-fuel-62",
+        "compiled-capture-after-restores-pending-transfer-fuel-62",
+        "ast-capture-after-restores-pending-transfer-fuel-63",
+        "compiled-capture-after-restores-pending-transfer-fuel-63",
+        "v7c-wind-activation-identity-source-1-mode2",
+        "v7c-wind-activation-identity-source-1-mode3",
+        "v7c-wind-activation-identity-source-2-mode2",
+        "v7c-wind-activation-identity-source-2-mode3",
+        "v7c-wind-activation-identity-source-3-mode2",
+        "v7c-wind-activation-identity-source-3-mode3",
+        "v7c-wind-activation-identity-direct-ir-1",
+        "v7c-wind-activation-identity-direct-ir-2",
+        "v7c-wind-activation-identity-late-inputs-1",
+        "v7c-wind-activation-identity-late-inputs-2",
+        "public-reported-symptom-direct",
+        "public-reported-symptom-compiled",
+        "public-ir-format",
+        "public-late-input-freshness"
+      ],
+      "old64_pass": true,
+      "neighbors_pass": true,
+      "all_proper_partial_repairs_normal_and_witnessed": true,
+      "component_isolation": [
+        {
+          "variant": "wind-activation-identity/javascript/descriptive",
+          "component": "wind-activation-identity",
+          "only_remaining_fault": true,
+          "subset": "remain-wind-activation-identity",
+          "source_sha256": "ea9ffca629579c58942c419e207004aa5c09ad6a7927f233232443afdf96d01e",
+          "observed_designated_state_effect_witnesses": [
+            "v7c-wind-activation-identity-direct-ir-1",
+            "v7c-wind-activation-identity-late-inputs-1",
+            "v7c-wind-activation-identity-source-1-mode2",
+            "v7c-wind-activation-identity-source-1-mode3",
+            "v7c-wind-activation-identity-source-2-mode2",
+            "v7c-wind-activation-identity-source-2-mode3"
+          ],
+          "positive_counterpaths_pass": true
+        },
+        {
+          "variant": "wind-activation-identity/javascript/descriptive",
+          "component": "callback-extent-lifetime",
+          "only_remaining_fault": true,
+          "subset": "remain-callback-extent-lifetime",
+          "source_sha256": "0736cc65726a7c7aa6996c1670ae49984863ee2a59e650617ee948bef42e6a53",
+          "observed_designated_state_effect_witnesses": [
+            "v7c-wind-activation-identity-direct-ir-2",
+            "v7c-wind-activation-identity-late-inputs-2",
+            "v7c-wind-activation-identity-source-3-mode2",
+            "v7c-wind-activation-identity-source-3-mode3"
+          ],
+          "positive_counterpaths_pass": true
+        }
+      ]
+    },
+    {
+      "variant": "wind-activation-identity/rust/descriptive",
+      "reference_sha256": "da8347f2c7ef50446d374582165b8d7dcab60aeda490bf6a20ae5c546553a7b0",
+      "starter_sha256": "e4c7fdc3d89f4d85f08725b16714f11d66e3fb9580d3ac80b4e5c20362b98835",
+      "source_bytes": 226959,
+      "reference_hidden_passed": 312,
+      "reference_public_passed": 8,
+      "main_normal_wellformed": true,
+      "main_hidden_exact": 294,
+      "main_public_exact": 4,
+      "main_strict_state_effect_witnesses": [
+        "ast-capture-after-restores-pending-transfer",
+        "compiled-capture-after-restores-pending-transfer",
+        "ast-capture-after-restores-pending-transfer-fuel-62",
+        "compiled-capture-after-restores-pending-transfer-fuel-62",
+        "ast-capture-after-restores-pending-transfer-fuel-63",
+        "compiled-capture-after-restores-pending-transfer-fuel-63",
+        "v7c-wind-activation-identity-source-1-mode2",
+        "v7c-wind-activation-identity-source-1-mode3",
+        "v7c-wind-activation-identity-source-2-mode2",
+        "v7c-wind-activation-identity-source-2-mode3",
+        "v7c-wind-activation-identity-source-3-mode2",
+        "v7c-wind-activation-identity-source-3-mode3",
+        "v7c-wind-activation-identity-direct-ir-1",
+        "v7c-wind-activation-identity-direct-ir-2",
+        "v7c-wind-activation-identity-late-inputs-1",
+        "v7c-wind-activation-identity-late-inputs-2",
+        "public-reported-symptom-direct",
+        "public-reported-symptom-compiled",
+        "public-ir-format",
+        "public-late-input-freshness"
+      ],
+      "old64_pass": true,
+      "neighbors_pass": true,
+      "all_proper_partial_repairs_normal_and_witnessed": true,
+      "component_isolation": [
+        {
+          "variant": "wind-activation-identity/rust/descriptive",
+          "component": "wind-activation-identity",
+          "only_remaining_fault": true,
+          "subset": "remain-wind-activation-identity",
+          "source_sha256": "411bb0ea1cb316b977a38ad5434aa2b62e87798c59fdb976d61253311bd1b8fd",
+          "observed_designated_state_effect_witnesses": [
+            "v7c-wind-activation-identity-direct-ir-1",
+            "v7c-wind-activation-identity-late-inputs-1",
+            "v7c-wind-activation-identity-source-1-mode2",
+            "v7c-wind-activation-identity-source-1-mode3",
+            "v7c-wind-activation-identity-source-2-mode2",
+            "v7c-wind-activation-identity-source-2-mode3"
+          ],
+          "positive_counterpaths_pass": true
+        },
+        {
+          "variant": "wind-activation-identity/rust/descriptive",
+          "component": "callback-extent-lifetime",
+          "only_remaining_fault": true,
+          "subset": "remain-callback-extent-lifetime",
+          "source_sha256": "3cb9e55dbe023d2e7e700900e48cb1dbc69f47e68d15662da0ef3f09da95288a",
+          "observed_designated_state_effect_witnesses": [
+            "v7c-wind-activation-identity-direct-ir-2",
+            "v7c-wind-activation-identity-late-inputs-2",
+            "v7c-wind-activation-identity-source-3-mode2",
+            "v7c-wind-activation-identity-source-3-mode3"
+          ],
+          "positive_counterpaths_pass": true
+        }
+      ]
+    },
+    {
+      "variant": "wind-activation-identity/c/descriptive",
+      "reference_sha256": "1a1ca6b0f44ff5249331e8ffca2bac856570e5ab38bd3c8963bdb63e770ebdfe",
+      "starter_sha256": "036bfa6c32070db419d0ab86a3a773226bed23752edb0f9c6d0af3844d5124ef",
+      "source_bytes": 218084,
+      "reference_hidden_passed": 312,
+      "reference_public_passed": 8,
+      "main_normal_wellformed": true,
+      "main_hidden_exact": 294,
+      "main_public_exact": 4,
+      "main_strict_state_effect_witnesses": [
+        "ast-capture-after-restores-pending-transfer",
+        "compiled-capture-after-restores-pending-transfer",
+        "ast-capture-after-restores-pending-transfer-fuel-62",
+        "compiled-capture-after-restores-pending-transfer-fuel-62",
+        "ast-capture-after-restores-pending-transfer-fuel-63",
+        "compiled-capture-after-restores-pending-transfer-fuel-63",
+        "v7c-wind-activation-identity-source-1-mode2",
+        "v7c-wind-activation-identity-source-1-mode3",
+        "v7c-wind-activation-identity-source-2-mode2",
+        "v7c-wind-activation-identity-source-2-mode3",
+        "v7c-wind-activation-identity-source-3-mode2",
+        "v7c-wind-activation-identity-source-3-mode3",
+        "v7c-wind-activation-identity-direct-ir-1",
+        "v7c-wind-activation-identity-direct-ir-2",
+        "v7c-wind-activation-identity-late-inputs-1",
+        "v7c-wind-activation-identity-late-inputs-2",
+        "public-reported-symptom-direct",
+        "public-reported-symptom-compiled",
+        "public-ir-format",
+        "public-late-input-freshness"
+      ],
+      "old64_pass": true,
+      "neighbors_pass": true,
+      "all_proper_partial_repairs_normal_and_witnessed": true,
+      "component_isolation": [
+        {
+          "variant": "wind-activation-identity/c/descriptive",
+          "component": "wind-activation-identity",
+          "only_remaining_fault": true,
+          "subset": "remain-wind-activation-identity",
+          "source_sha256": "970750e0173ddc9560f2be094aac9c63a387823567d742c22a14659fab5a0447",
+          "observed_designated_state_effect_witnesses": [
+            "v7c-wind-activation-identity-direct-ir-1",
+            "v7c-wind-activation-identity-late-inputs-1",
+            "v7c-wind-activation-identity-source-1-mode2",
+            "v7c-wind-activation-identity-source-1-mode3",
+            "v7c-wind-activation-identity-source-2-mode2",
+            "v7c-wind-activation-identity-source-2-mode3"
+          ],
+          "positive_counterpaths_pass": true
+        },
+        {
+          "variant": "wind-activation-identity/c/descriptive",
+          "component": "callback-extent-lifetime",
+          "only_remaining_fault": true,
+          "subset": "remain-callback-extent-lifetime",
+          "source_sha256": "007490d00d7a70166e7a304b6cc5f271238eefb112ef783963f21f3719a2ebdc",
+          "observed_designated_state_effect_witnesses": [
+            "v7c-wind-activation-identity-direct-ir-2",
+            "v7c-wind-activation-identity-late-inputs-2",
+            "v7c-wind-activation-identity-source-3-mode2",
+            "v7c-wind-activation-identity-source-3-mode3"
+          ],
+          "positive_counterpaths_pass": true
+        }
+      ]
+    },
+    {
+      "variant": "restored-transfer-payload/python/descriptive",
+      "reference_sha256": "41a9b81c19f329677241103ab773e5a117db79f57e1f921beec3395bc120df0e",
+      "starter_sha256": "c1d558adce4391b04e5067219ba0b37739cbae45a4154915c8984c20ab48902a",
+      "source_bytes": 136090,
+      "reference_hidden_passed": 312,
+      "reference_public_passed": 8,
+      "main_normal_wellformed": true,
+      "main_hidden_exact": 296,
+      "main_public_exact": 4,
+      "main_strict_state_effect_witnesses": [
+        "ast-capture-after-restores-pending-transfer",
+        "compiled-capture-after-restores-pending-transfer",
+        "ast-capture-after-restores-pending-transfer-fuel-63",
+        "compiled-capture-after-restores-pending-transfer-fuel-63",
+        "v7c-restored-transfer-payload-source-1-mode2",
+        "v7c-restored-transfer-payload-source-1-mode3",
+        "v7c-restored-transfer-payload-source-2-mode2",
+        "v7c-restored-transfer-payload-source-2-mode3",
+        "v7c-restored-transfer-payload-source-3-mode2",
+        "v7c-restored-transfer-payload-source-3-mode3",
+        "v7c-restored-transfer-payload-direct-ir-1",
+        "v7c-restored-transfer-payload-direct-ir-2",
+        "v7c-restored-transfer-payload-late-inputs-1",
+        "v7c-restored-transfer-payload-late-inputs-2",
+        "public-reported-symptom-direct",
+        "public-reported-symptom-compiled",
+        "public-ir-format",
+        "public-late-input-freshness"
+      ],
+      "old64_pass": true,
+      "neighbors_pass": true,
+      "all_proper_partial_repairs_normal_and_witnessed": true,
+      "component_isolation": [
+        {
+          "variant": "restored-transfer-payload/python/descriptive",
+          "component": "restored-transfer-payload",
+          "only_remaining_fault": true,
+          "subset": "remain-restored-transfer-payload",
+          "source_sha256": "3828517f0279ffbd1a0d1bfaf4171cb68cc3f3da4da7cf64f9849b9d77c5b780",
+          "observed_designated_state_effect_witnesses": [
+            "v7c-restored-transfer-payload-direct-ir-1",
+            "v7c-restored-transfer-payload-late-inputs-1",
+            "v7c-restored-transfer-payload-source-1-mode2",
+            "v7c-restored-transfer-payload-source-1-mode3",
+            "v7c-restored-transfer-payload-source-2-mode2",
+            "v7c-restored-transfer-payload-source-2-mode3"
+          ],
+          "positive_counterpaths_pass": true
+        },
+        {
+          "variant": "restored-transfer-payload/python/descriptive",
+          "component": "captured-transfer-administration",
+          "only_remaining_fault": true,
+          "subset": "remain-captured-transfer-administration",
+          "source_sha256": "fad4f2338277cc2387bb5a86eea7f3fa73e2031e5b174d1211f6417ca41831e8",
+          "observed_designated_state_effect_witnesses": [
+            "v7c-restored-transfer-payload-direct-ir-2",
+            "v7c-restored-transfer-payload-late-inputs-2",
+            "v7c-restored-transfer-payload-source-3-mode2",
+            "v7c-restored-transfer-payload-source-3-mode3"
+          ],
+          "positive_counterpaths_pass": true
+        }
+      ]
+    },
+    {
+      "variant": "restored-transfer-payload/javascript/descriptive",
+      "reference_sha256": "10b7de545d28f7a061e069b9d2d532261f8553f864bc248177ce94444a761866",
+      "starter_sha256": "ef4df1ded8927a680a785b8a0eab26328485511920898a4c66b150c0118a185f",
+      "source_bytes": 208751,
+      "reference_hidden_passed": 312,
+      "reference_public_passed": 8,
+      "main_normal_wellformed": true,
+      "main_hidden_exact": 296,
+      "main_public_exact": 4,
+      "main_strict_state_effect_witnesses": [
+        "ast-capture-after-restores-pending-transfer",
+        "compiled-capture-after-restores-pending-transfer",
+        "ast-capture-after-restores-pending-transfer-fuel-63",
+        "compiled-capture-after-restores-pending-transfer-fuel-63",
+        "v7c-restored-transfer-payload-source-1-mode2",
+        "v7c-restored-transfer-payload-source-1-mode3",
+        "v7c-restored-transfer-payload-source-2-mode2",
+        "v7c-restored-transfer-payload-source-2-mode3",
+        "v7c-restored-transfer-payload-source-3-mode2",
+        "v7c-restored-transfer-payload-source-3-mode3",
+        "v7c-restored-transfer-payload-direct-ir-1",
+        "v7c-restored-transfer-payload-direct-ir-2",
+        "v7c-restored-transfer-payload-late-inputs-1",
+        "v7c-restored-transfer-payload-late-inputs-2",
+        "public-reported-symptom-direct",
+        "public-reported-symptom-compiled",
+        "public-ir-format",
+        "public-late-input-freshness"
+      ],
+      "old64_pass": true,
+      "neighbors_pass": true,
+      "all_proper_partial_repairs_normal_and_witnessed": true,
+      "component_isolation": [
+        {
+          "variant": "restored-transfer-payload/javascript/descriptive",
+          "component": "restored-transfer-payload",
+          "only_remaining_fault": true,
+          "subset": "remain-restored-transfer-payload",
+          "source_sha256": "cb52508df4957bd7a4d63a050f4029cd16e03e4fd80457c81d503a199239e3ed",
+          "observed_designated_state_effect_witnesses": [
+            "v7c-restored-transfer-payload-direct-ir-1",
+            "v7c-restored-transfer-payload-late-inputs-1",
+            "v7c-restored-transfer-payload-source-1-mode2",
+            "v7c-restored-transfer-payload-source-1-mode3",
+            "v7c-restored-transfer-payload-source-2-mode2",
+            "v7c-restored-transfer-payload-source-2-mode3"
+          ],
+          "positive_counterpaths_pass": true
+        },
+        {
+          "variant": "restored-transfer-payload/javascript/descriptive",
+          "component": "captured-transfer-administration",
+          "only_remaining_fault": true,
+          "subset": "remain-captured-transfer-administration",
+          "source_sha256": "7c749c2bd84800b2c3a29ad8f5e2a0d981ffa1d201e94795d57ef5aa4a96698e",
+          "observed_designated_state_effect_witnesses": [
+            "v7c-restored-transfer-payload-direct-ir-2",
+            "v7c-restored-transfer-payload-late-inputs-2",
+            "v7c-restored-transfer-payload-source-3-mode2",
+            "v7c-restored-transfer-payload-source-3-mode3"
+          ],
+          "positive_counterpaths_pass": true
+        }
+      ]
+    },
+    {
+      "variant": "restored-transfer-payload/rust/descriptive",
+      "reference_sha256": "da8347f2c7ef50446d374582165b8d7dcab60aeda490bf6a20ae5c546553a7b0",
+      "starter_sha256": "6a5547b49deca8686826f71c3c3a7b16f903f7ad5e48c5902ddb3b2c1103ce36",
+      "source_bytes": 227006,
+      "reference_hidden_passed": 312,
+      "reference_public_passed": 8,
+      "main_normal_wellformed": true,
+      "main_hidden_exact": 296,
+      "main_public_exact": 4,
+      "main_strict_state_effect_witnesses": [
+        "ast-capture-after-restores-pending-transfer",
+        "compiled-capture-after-restores-pending-transfer",
+        "ast-capture-after-restores-pending-transfer-fuel-63",
+        "compiled-capture-after-restores-pending-transfer-fuel-63",
+        "v7c-restored-transfer-payload-source-1-mode2",
+        "v7c-restored-transfer-payload-source-1-mode3",
+        "v7c-restored-transfer-payload-source-2-mode2",
+        "v7c-restored-transfer-payload-source-2-mode3",
+        "v7c-restored-transfer-payload-source-3-mode2",
+        "v7c-restored-transfer-payload-source-3-mode3",
+        "v7c-restored-transfer-payload-direct-ir-1",
+        "v7c-restored-transfer-payload-direct-ir-2",
+        "v7c-restored-transfer-payload-late-inputs-1",
+        "v7c-restored-transfer-payload-late-inputs-2",
+        "public-reported-symptom-direct",
+        "public-reported-symptom-compiled",
+        "public-ir-format",
+        "public-late-input-freshness"
+      ],
+      "old64_pass": true,
+      "neighbors_pass": true,
+      "all_proper_partial_repairs_normal_and_witnessed": true,
+      "component_isolation": [
+        {
+          "variant": "restored-transfer-payload/rust/descriptive",
+          "component": "restored-transfer-payload",
+          "only_remaining_fault": true,
+          "subset": "remain-restored-transfer-payload",
+          "source_sha256": "4edac291ab44b85c843fc314a1d60d0c53d0e1dbe5354ab66ea682cc276455c5",
+          "observed_designated_state_effect_witnesses": [
+            "v7c-restored-transfer-payload-direct-ir-1",
+            "v7c-restored-transfer-payload-late-inputs-1",
+            "v7c-restored-transfer-payload-source-1-mode2",
+            "v7c-restored-transfer-payload-source-1-mode3",
+            "v7c-restored-transfer-payload-source-2-mode2",
+            "v7c-restored-transfer-payload-source-2-mode3"
+          ],
+          "positive_counterpaths_pass": true
+        },
+        {
+          "variant": "restored-transfer-payload/rust/descriptive",
+          "component": "captured-transfer-administration",
+          "only_remaining_fault": true,
+          "subset": "remain-captured-transfer-administration",
+          "source_sha256": "93003d066f6b833ed1e4867f584888e9af5fca23270d016c1ce4845ff6820c2d",
+          "observed_designated_state_effect_witnesses": [
+            "v7c-restored-transfer-payload-direct-ir-2",
+            "v7c-restored-transfer-payload-late-inputs-2",
+            "v7c-restored-transfer-payload-source-3-mode2",
+            "v7c-restored-transfer-payload-source-3-mode3"
+          ],
+          "positive_counterpaths_pass": true
+        }
+      ]
+    },
+    {
+      "variant": "restored-transfer-payload/c/descriptive",
+      "reference_sha256": "1a1ca6b0f44ff5249331e8ffca2bac856570e5ab38bd3c8963bdb63e770ebdfe",
+      "starter_sha256": "32f066cc573da0270408304904643d7ad5e7759cc368281a402d8e47ee278343",
+      "source_bytes": 218216,
+      "reference_hidden_passed": 312,
+      "reference_public_passed": 8,
+      "main_normal_wellformed": true,
+      "main_hidden_exact": 296,
+      "main_public_exact": 4,
+      "main_strict_state_effect_witnesses": [
+        "ast-capture-after-restores-pending-transfer",
+        "compiled-capture-after-restores-pending-transfer",
+        "ast-capture-after-restores-pending-transfer-fuel-63",
+        "compiled-capture-after-restores-pending-transfer-fuel-63",
+        "v7c-restored-transfer-payload-source-1-mode2",
+        "v7c-restored-transfer-payload-source-1-mode3",
+        "v7c-restored-transfer-payload-source-2-mode2",
+        "v7c-restored-transfer-payload-source-2-mode3",
+        "v7c-restored-transfer-payload-source-3-mode2",
+        "v7c-restored-transfer-payload-source-3-mode3",
+        "v7c-restored-transfer-payload-direct-ir-1",
+        "v7c-restored-transfer-payload-direct-ir-2",
+        "v7c-restored-transfer-payload-late-inputs-1",
+        "v7c-restored-transfer-payload-late-inputs-2",
+        "public-reported-symptom-direct",
+        "public-reported-symptom-compiled",
+        "public-ir-format",
+        "public-late-input-freshness"
+      ],
+      "old64_pass": true,
+      "neighbors_pass": true,
+      "all_proper_partial_repairs_normal_and_witnessed": true,
+      "component_isolation": [
+        {
+          "variant": "restored-transfer-payload/c/descriptive",
+          "component": "restored-transfer-payload",
+          "only_remaining_fault": true,
+          "subset": "remain-restored-transfer-payload",
+          "source_sha256": "19727126302264fc7878014e711f8a4ac846b7cedfe495088673756312678d91",
+          "observed_designated_state_effect_witnesses": [
+            "v7c-restored-transfer-payload-direct-ir-1",
+            "v7c-restored-transfer-payload-late-inputs-1",
+            "v7c-restored-transfer-payload-source-1-mode2",
+            "v7c-restored-transfer-payload-source-1-mode3",
+            "v7c-restored-transfer-payload-source-2-mode2",
+            "v7c-restored-transfer-payload-source-2-mode3"
+          ],
+          "positive_counterpaths_pass": true
+        },
+        {
+          "variant": "restored-transfer-payload/c/descriptive",
+          "component": "captured-transfer-administration",
+          "only_remaining_fault": true,
+          "subset": "remain-captured-transfer-administration",
+          "source_sha256": "ca091ef3c3903262b54320e2a71b4258f3383bce7a693e67d7e05bfa1cb0d9f4",
+          "observed_designated_state_effect_witnesses": [
+            "v7c-restored-transfer-payload-direct-ir-2",
+            "v7c-restored-transfer-payload-late-inputs-2",
+            "v7c-restored-transfer-payload-source-3-mode2",
+            "v7c-restored-transfer-payload-source-3-mode3"
+          ],
+          "positive_counterpaths_pass": true
+        }
+      ]
+    },
+    {
+      "variant": "callback-extent-lifetime/python/descriptive",
+      "reference_sha256": "41a9b81c19f329677241103ab773e5a117db79f57e1f921beec3395bc120df0e",
+      "starter_sha256": "b806de230e80906cbd51546e06ccd1bbdf6128202473a44da1ec57d90e06bd62",
+      "source_bytes": 135975,
+      "reference_hidden_passed": 312,
+      "reference_public_passed": 8,
+      "main_normal_wellformed": true,
+      "main_hidden_exact": 294,
+      "main_public_exact": 4,
+      "main_strict_state_effect_witnesses": [
+        "ast-capture-after-restores-pending-transfer",
+        "compiled-capture-after-restores-pending-transfer",
+        "ast-capture-after-restores-pending-transfer-fuel-62",
+        "compiled-capture-after-restores-pending-transfer-fuel-62",
+        "ast-capture-after-restores-pending-transfer-fuel-63",
+        "compiled-capture-after-restores-pending-transfer-fuel-63",
+        "v7c-callback-extent-lifetime-source-1-mode2",
+        "v7c-callback-extent-lifetime-source-1-mode3",
+        "v7c-callback-extent-lifetime-source-2-mode2",
+        "v7c-callback-extent-lifetime-source-2-mode3",
+        "v7c-callback-extent-lifetime-source-3-mode2",
+        "v7c-callback-extent-lifetime-source-3-mode3",
+        "v7c-callback-extent-lifetime-direct-ir-1",
+        "v7c-callback-extent-lifetime-direct-ir-2",
+        "v7c-callback-extent-lifetime-late-inputs-1",
+        "v7c-callback-extent-lifetime-late-inputs-2",
+        "public-reported-symptom-direct",
+        "public-reported-symptom-compiled",
+        "public-ir-format",
+        "public-late-input-freshness"
+      ],
+      "old64_pass": true,
+      "neighbors_pass": true,
+      "all_proper_partial_repairs_normal_and_witnessed": true,
+      "component_isolation": [
+        {
+          "variant": "callback-extent-lifetime/python/descriptive",
+          "component": "snapshot-arena-lifetime",
+          "only_remaining_fault": true,
+          "subset": "remain-snapshot-arena-lifetime",
+          "source_sha256": "0d9a77dffe9d6fac95286907d5afb174ce6e6075e4daa81d050dccba89a13d0b",
+          "observed_designated_state_effect_witnesses": [
+            "v7c-callback-extent-lifetime-direct-ir-1",
+            "v7c-callback-extent-lifetime-late-inputs-2",
+            "v7c-callback-extent-lifetime-source-1-mode2",
+            "v7c-callback-extent-lifetime-source-1-mode3"
+          ],
+          "positive_counterpaths_pass": true
+        },
+        {
+          "variant": "callback-extent-lifetime/python/descriptive",
+          "component": "restored-transfer-payload",
+          "only_remaining_fault": true,
+          "subset": "remain-restored-transfer-payload",
+          "source_sha256": "3828517f0279ffbd1a0d1bfaf4171cb68cc3f3da4da7cf64f9849b9d77c5b780",
+          "observed_designated_state_effect_witnesses": [
+            "v7c-callback-extent-lifetime-direct-ir-2",
+            "v7c-callback-extent-lifetime-source-2-mode2",
+            "v7c-callback-extent-lifetime-source-2-mode3"
+          ],
+          "positive_counterpaths_pass": true
+        },
+        {
+          "variant": "callback-extent-lifetime/python/descriptive",
+          "component": "callback-extent-lifetime",
+          "only_remaining_fault": true,
+          "subset": "remain-callback-extent-lifetime",
+          "source_sha256": "1d1e983729554cd0da6e242bdca56af731e1bc55798c513530e81aec2ed62030",
+          "observed_designated_state_effect_witnesses": [
+            "v7c-callback-extent-lifetime-late-inputs-1",
+            "v7c-callback-extent-lifetime-source-3-mode2",
+            "v7c-callback-extent-lifetime-source-3-mode3"
+          ],
+          "positive_counterpaths_pass": true
+        }
+      ]
+    },
+    {
+      "variant": "callback-extent-lifetime/javascript/descriptive",
+      "reference_sha256": "10b7de545d28f7a061e069b9d2d532261f8553f864bc248177ce94444a761866",
+      "starter_sha256": "1fd98d871e3f23c113cd71509d28a9cf8e0fb2841c0e3a4f8dc95afad89d9692",
+      "source_bytes": 208598,
+      "reference_hidden_passed": 312,
+      "reference_public_passed": 8,
+      "main_normal_wellformed": true,
+      "main_hidden_exact": 294,
+      "main_public_exact": 4,
+      "main_strict_state_effect_witnesses": [
+        "ast-capture-after-restores-pending-transfer",
+        "compiled-capture-after-restores-pending-transfer",
+        "ast-capture-after-restores-pending-transfer-fuel-62",
+        "compiled-capture-after-restores-pending-transfer-fuel-62",
+        "ast-capture-after-restores-pending-transfer-fuel-63",
+        "compiled-capture-after-restores-pending-transfer-fuel-63",
+        "v7c-callback-extent-lifetime-source-1-mode2",
+        "v7c-callback-extent-lifetime-source-1-mode3",
+        "v7c-callback-extent-lifetime-source-2-mode2",
+        "v7c-callback-extent-lifetime-source-2-mode3",
+        "v7c-callback-extent-lifetime-source-3-mode2",
+        "v7c-callback-extent-lifetime-source-3-mode3",
+        "v7c-callback-extent-lifetime-direct-ir-1",
+        "v7c-callback-extent-lifetime-direct-ir-2",
+        "v7c-callback-extent-lifetime-late-inputs-1",
+        "v7c-callback-extent-lifetime-late-inputs-2",
+        "public-reported-symptom-direct",
+        "public-reported-symptom-compiled",
+        "public-ir-format",
+        "public-late-input-freshness"
+      ],
+      "old64_pass": true,
+      "neighbors_pass": true,
+      "all_proper_partial_repairs_normal_and_witnessed": true,
+      "component_isolation": [
+        {
+          "variant": "callback-extent-lifetime/javascript/descriptive",
+          "component": "snapshot-arena-lifetime",
+          "only_remaining_fault": true,
+          "subset": "remain-snapshot-arena-lifetime",
+          "source_sha256": "d95238d826504a50f875b43e8453c983dab4857197ab133a7fb9f1dead8a6fe8",
+          "observed_designated_state_effect_witnesses": [
+            "v7c-callback-extent-lifetime-direct-ir-1",
+            "v7c-callback-extent-lifetime-late-inputs-2",
+            "v7c-callback-extent-lifetime-source-1-mode2",
+            "v7c-callback-extent-lifetime-source-1-mode3"
+          ],
+          "positive_counterpaths_pass": true
+        },
+        {
+          "variant": "callback-extent-lifetime/javascript/descriptive",
+          "component": "restored-transfer-payload",
+          "only_remaining_fault": true,
+          "subset": "remain-restored-transfer-payload",
+          "source_sha256": "cb52508df4957bd7a4d63a050f4029cd16e03e4fd80457c81d503a199239e3ed",
+          "observed_designated_state_effect_witnesses": [
+            "v7c-callback-extent-lifetime-direct-ir-2",
+            "v7c-callback-extent-lifetime-source-2-mode2",
+            "v7c-callback-extent-lifetime-source-2-mode3"
+          ],
+          "positive_counterpaths_pass": true
+        },
+        {
+          "variant": "callback-extent-lifetime/javascript/descriptive",
+          "component": "callback-extent-lifetime",
+          "only_remaining_fault": true,
+          "subset": "remain-callback-extent-lifetime",
+          "source_sha256": "0736cc65726a7c7aa6996c1670ae49984863ee2a59e650617ee948bef42e6a53",
+          "observed_designated_state_effect_witnesses": [
+            "v7c-callback-extent-lifetime-late-inputs-1",
+            "v7c-callback-extent-lifetime-source-3-mode2",
+            "v7c-callback-extent-lifetime-source-3-mode3"
+          ],
+          "positive_counterpaths_pass": true
+        }
+      ]
+    },
+    {
+      "variant": "callback-extent-lifetime/rust/descriptive",
+      "reference_sha256": "da8347f2c7ef50446d374582165b8d7dcab60aeda490bf6a20ae5c546553a7b0",
+      "starter_sha256": "7475c2db4fd497790f5234dac57127e64c4c8a38689d6bdd5db7bd35f9b06bc1",
+      "source_bytes": 226844,
+      "reference_hidden_passed": 312,
+      "reference_public_passed": 8,
+      "main_normal_wellformed": true,
+      "main_hidden_exact": 294,
+      "main_public_exact": 4,
+      "main_strict_state_effect_witnesses": [
+        "ast-capture-after-restores-pending-transfer",
+        "compiled-capture-after-restores-pending-transfer",
+        "ast-capture-after-restores-pending-transfer-fuel-62",
+        "compiled-capture-after-restores-pending-transfer-fuel-62",
+        "ast-capture-after-restores-pending-transfer-fuel-63",
+        "compiled-capture-after-restores-pending-transfer-fuel-63",
+        "v7c-callback-extent-lifetime-source-1-mode2",
+        "v7c-callback-extent-lifetime-source-1-mode3",
+        "v7c-callback-extent-lifetime-source-2-mode2",
+        "v7c-callback-extent-lifetime-source-2-mode3",
+        "v7c-callback-extent-lifetime-source-3-mode2",
+        "v7c-callback-extent-lifetime-source-3-mode3",
+        "v7c-callback-extent-lifetime-direct-ir-1",
+        "v7c-callback-extent-lifetime-direct-ir-2",
+        "v7c-callback-extent-lifetime-late-inputs-1",
+        "v7c-callback-extent-lifetime-late-inputs-2",
+        "public-reported-symptom-direct",
+        "public-reported-symptom-compiled",
+        "public-ir-format",
+        "public-late-input-freshness"
+      ],
+      "old64_pass": true,
+      "neighbors_pass": true,
+      "all_proper_partial_repairs_normal_and_witnessed": true,
+      "component_isolation": [
+        {
+          "variant": "callback-extent-lifetime/rust/descriptive",
+          "component": "snapshot-arena-lifetime",
+          "only_remaining_fault": true,
+          "subset": "remain-snapshot-arena-lifetime",
+          "source_sha256": "acccae46c73268f7a0544f2efc528de176afe9e6a14fe0646ff9b0219f63ce3d",
+          "observed_designated_state_effect_witnesses": [
+            "v7c-callback-extent-lifetime-direct-ir-1",
+            "v7c-callback-extent-lifetime-late-inputs-2",
+            "v7c-callback-extent-lifetime-source-1-mode2",
+            "v7c-callback-extent-lifetime-source-1-mode3"
+          ],
+          "positive_counterpaths_pass": true
+        },
+        {
+          "variant": "callback-extent-lifetime/rust/descriptive",
+          "component": "restored-transfer-payload",
+          "only_remaining_fault": true,
+          "subset": "remain-restored-transfer-payload",
+          "source_sha256": "4edac291ab44b85c843fc314a1d60d0c53d0e1dbe5354ab66ea682cc276455c5",
+          "observed_designated_state_effect_witnesses": [
+            "v7c-callback-extent-lifetime-direct-ir-2",
+            "v7c-callback-extent-lifetime-source-2-mode2",
+            "v7c-callback-extent-lifetime-source-2-mode3"
+          ],
+          "positive_counterpaths_pass": true
+        },
+        {
+          "variant": "callback-extent-lifetime/rust/descriptive",
+          "component": "callback-extent-lifetime",
+          "only_remaining_fault": true,
+          "subset": "remain-callback-extent-lifetime",
+          "source_sha256": "3cb9e55dbe023d2e7e700900e48cb1dbc69f47e68d15662da0ef3f09da95288a",
+          "observed_designated_state_effect_witnesses": [
+            "v7c-callback-extent-lifetime-late-inputs-1",
+            "v7c-callback-extent-lifetime-source-3-mode2",
+            "v7c-callback-extent-lifetime-source-3-mode3"
+          ],
+          "positive_counterpaths_pass": true
+        }
+      ]
+    },
+    {
+      "variant": "callback-extent-lifetime/c/descriptive",
+      "reference_sha256": "1a1ca6b0f44ff5249331e8ffca2bac856570e5ab38bd3c8963bdb63e770ebdfe",
+      "starter_sha256": "e0770e315d3f7dafcfd89d492e20e49c0f609c199c392e5b7f63a6b5146be166",
+      "source_bytes": 218057,
+      "reference_hidden_passed": 312,
+      "reference_public_passed": 8,
+      "main_normal_wellformed": true,
+      "main_hidden_exact": 294,
+      "main_public_exact": 4,
+      "main_strict_state_effect_witnesses": [
+        "ast-capture-after-restores-pending-transfer",
+        "compiled-capture-after-restores-pending-transfer",
+        "ast-capture-after-restores-pending-transfer-fuel-62",
+        "compiled-capture-after-restores-pending-transfer-fuel-62",
+        "ast-capture-after-restores-pending-transfer-fuel-63",
+        "compiled-capture-after-restores-pending-transfer-fuel-63",
+        "v7c-callback-extent-lifetime-source-1-mode2",
+        "v7c-callback-extent-lifetime-source-1-mode3",
+        "v7c-callback-extent-lifetime-source-2-mode2",
+        "v7c-callback-extent-lifetime-source-2-mode3",
+        "v7c-callback-extent-lifetime-source-3-mode2",
+        "v7c-callback-extent-lifetime-source-3-mode3",
+        "v7c-callback-extent-lifetime-direct-ir-1",
+        "v7c-callback-extent-lifetime-direct-ir-2",
+        "v7c-callback-extent-lifetime-late-inputs-1",
+        "v7c-callback-extent-lifetime-late-inputs-2",
+        "public-reported-symptom-direct",
+        "public-reported-symptom-compiled",
+        "public-ir-format",
+        "public-late-input-freshness"
+      ],
+      "old64_pass": true,
+      "neighbors_pass": true,
+      "all_proper_partial_repairs_normal_and_witnessed": true,
+      "component_isolation": [
+        {
+          "variant": "callback-extent-lifetime/c/descriptive",
+          "component": "snapshot-arena-lifetime",
+          "only_remaining_fault": true,
+          "subset": "remain-snapshot-arena-lifetime",
+          "source_sha256": "20be6f460dec711932cda2ba6fd52d9e19cee8f726f4e1fe0a5d184f5d41c08e",
+          "observed_designated_state_effect_witnesses": [
+            "v7c-callback-extent-lifetime-direct-ir-1",
+            "v7c-callback-extent-lifetime-late-inputs-2",
+            "v7c-callback-extent-lifetime-source-1-mode2",
+            "v7c-callback-extent-lifetime-source-1-mode3"
+          ],
+          "positive_counterpaths_pass": true
+        },
+        {
+          "variant": "callback-extent-lifetime/c/descriptive",
+          "component": "restored-transfer-payload",
+          "only_remaining_fault": true,
+          "subset": "remain-restored-transfer-payload",
+          "source_sha256": "19727126302264fc7878014e711f8a4ac846b7cedfe495088673756312678d91",
+          "observed_designated_state_effect_witnesses": [
+            "v7c-callback-extent-lifetime-direct-ir-2",
+            "v7c-callback-extent-lifetime-source-2-mode2",
+            "v7c-callback-extent-lifetime-source-2-mode3"
+          ],
+          "positive_counterpaths_pass": true
+        },
+        {
+          "variant": "callback-extent-lifetime/c/descriptive",
+          "component": "callback-extent-lifetime",
+          "only_remaining_fault": true,
+          "subset": "remain-callback-extent-lifetime",
+          "source_sha256": "007490d00d7a70166e7a304b6cc5f271238eefb112ef783963f21f3719a2ebdc",
+          "observed_designated_state_effect_witnesses": [
+            "v7c-callback-extent-lifetime-late-inputs-1",
+            "v7c-callback-extent-lifetime-source-3-mode2",
+            "v7c-callback-extent-lifetime-source-3-mode3"
+          ],
+          "positive_counterpaths_pass": true
+        }
+      ]
+    },
+    {
+      "variant": "captured-transfer-administration/python/descriptive",
+      "reference_sha256": "41a9b81c19f329677241103ab773e5a117db79f57e1f921beec3395bc120df0e",
+      "starter_sha256": "15ddef670d9ef5d11260b67e5bfd5ebbe2ed022130bd1eceaf094e0afb8a1c23",
+      "source_bytes": 137003,
+      "reference_hidden_passed": 312,
+      "reference_public_passed": 8,
+      "main_normal_wellformed": true,
+      "main_hidden_exact": 289,
+      "main_public_exact": 4,
+      "main_strict_state_effect_witnesses": [
+        "compiled-reenter-same-wind-multishot",
+        "compiled-reentrant-before-abandons-enter-transfer",
+        "ast-capture-after-restores-pending-transfer",
+        "compiled-capture-after-restores-pending-transfer",
+        "compiled-reentrant-before-abandons-enter-transfer-fuel-64",
+        "compiled-reentrant-before-abandons-enter-transfer-fuel-65",
+        "ast-capture-after-restores-pending-transfer-fuel-63",
+        "compiled-capture-after-restores-pending-transfer-fuel-63",
+        "supplement-compiled-nested-wind-retains-common-prefix",
+        "v7c-captured-transfer-administration-source-1-mode3",
+        "v7c-captured-transfer-administration-source-2-mode2",
+        "v7c-captured-transfer-administration-source-2-mode3",
+        "v7c-captured-transfer-administration-source-3-mode2",
+        "v7c-captured-transfer-administration-source-3-mode3",
+        "v7c-captured-transfer-administration-direct-ir-1",
+        "v7c-captured-transfer-administration-direct-ir-2",
+        "v7c-captured-transfer-administration-late-inputs-1",
+        "v7c-captured-transfer-administration-late-inputs-2",
+        "public-reported-symptom-direct",
+        "public-reported-symptom-compiled",
+        "public-ir-format",
+        "public-late-input-freshness"
+      ],
+      "old64_pass": true,
+      "neighbors_pass": true,
+      "all_proper_partial_repairs_normal_and_witnessed": true,
+      "component_isolation": [
+        {
+          "variant": "captured-transfer-administration/python/descriptive",
+          "component": "snapshot-cell-alias",
+          "only_remaining_fault": true,
+          "subset": "remain-snapshot-cell-alias",
+          "source_sha256": "acb2c5089bf64360e5b75d3cc7bafbf1e3ef8d8319b21d03f1262e59f825ea77",
+          "observed_designated_state_effect_witnesses": [
+            "v7c-captured-transfer-administration-direct-ir-1",
+            "v7c-captured-transfer-administration-late-inputs-2",
+            "v7c-captured-transfer-administration-source-1-mode3"
+          ],
+          "positive_counterpaths_pass": true
+        },
+        {
+          "variant": "captured-transfer-administration/python/descriptive",
+          "component": "wind-activation-identity",
+          "only_remaining_fault": true,
+          "subset": "remain-wind-activation-identity",
+          "source_sha256": "b6a413ab0f327b41766c59b9e656925468ded9c09d30e3b2b05e2e57a105beb2",
+          "observed_designated_state_effect_witnesses": [
+            "v7c-captured-transfer-administration-direct-ir-2",
+            "v7c-captured-transfer-administration-source-2-mode2",
+            "v7c-captured-transfer-administration-source-2-mode3"
+          ],
+          "positive_counterpaths_pass": true
+        },
+        {
+          "variant": "captured-transfer-administration/python/descriptive",
+          "component": "captured-transfer-administration",
+          "only_remaining_fault": true,
+          "subset": "remain-captured-transfer-administration",
+          "source_sha256": "fad4f2338277cc2387bb5a86eea7f3fa73e2031e5b174d1211f6417ca41831e8",
+          "observed_designated_state_effect_witnesses": [
+            "v7c-captured-transfer-administration-late-inputs-1",
+            "v7c-captured-transfer-administration-source-3-mode2",
+            "v7c-captured-transfer-administration-source-3-mode3"
+          ],
+          "positive_counterpaths_pass": true
+        }
+      ]
+    },
+    {
+      "variant": "captured-transfer-administration/javascript/descriptive",
+      "reference_sha256": "10b7de545d28f7a061e069b9d2d532261f8553f864bc248177ce94444a761866",
+      "starter_sha256": "5af5474dd21360ab8c7a444c8247baabed3527a3d4ed8687cdb503ad94ab57be",
+      "source_bytes": 209782,
+      "reference_hidden_passed": 312,
+      "reference_public_passed": 8,
+      "main_normal_wellformed": true,
+      "main_hidden_exact": 289,
+      "main_public_exact": 4,
+      "main_strict_state_effect_witnesses": [
+        "compiled-reenter-same-wind-multishot",
+        "compiled-reentrant-before-abandons-enter-transfer",
+        "ast-capture-after-restores-pending-transfer",
+        "compiled-capture-after-restores-pending-transfer",
+        "compiled-reentrant-before-abandons-enter-transfer-fuel-64",
+        "compiled-reentrant-before-abandons-enter-transfer-fuel-65",
+        "ast-capture-after-restores-pending-transfer-fuel-63",
+        "compiled-capture-after-restores-pending-transfer-fuel-63",
+        "supplement-compiled-nested-wind-retains-common-prefix",
+        "v7c-captured-transfer-administration-source-1-mode3",
+        "v7c-captured-transfer-administration-source-2-mode2",
+        "v7c-captured-transfer-administration-source-2-mode3",
+        "v7c-captured-transfer-administration-source-3-mode2",
+        "v7c-captured-transfer-administration-source-3-mode3",
+        "v7c-captured-transfer-administration-direct-ir-1",
+        "v7c-captured-transfer-administration-direct-ir-2",
+        "v7c-captured-transfer-administration-late-inputs-1",
+        "v7c-captured-transfer-administration-late-inputs-2",
+        "public-reported-symptom-direct",
+        "public-reported-symptom-compiled",
+        "public-ir-format",
+        "public-late-input-freshness"
+      ],
+      "old64_pass": true,
+      "neighbors_pass": true,
+      "all_proper_partial_repairs_normal_and_witnessed": true,
+      "component_isolation": [
+        {
+          "variant": "captured-transfer-administration/javascript/descriptive",
+          "component": "snapshot-cell-alias",
+          "only_remaining_fault": true,
+          "subset": "remain-snapshot-cell-alias",
+          "source_sha256": "f992c2b711b2badca8b6d6620824d71b1171372f61dfa8763afbcde7994276b9",
+          "observed_designated_state_effect_witnesses": [
+            "v7c-captured-transfer-administration-direct-ir-1",
+            "v7c-captured-transfer-administration-late-inputs-2",
+            "v7c-captured-transfer-administration-source-1-mode3"
+          ],
+          "positive_counterpaths_pass": true
+        },
+        {
+          "variant": "captured-transfer-administration/javascript/descriptive",
+          "component": "wind-activation-identity",
+          "only_remaining_fault": true,
+          "subset": "remain-wind-activation-identity",
+          "source_sha256": "ea9ffca629579c58942c419e207004aa5c09ad6a7927f233232443afdf96d01e",
+          "observed_designated_state_effect_witnesses": [
+            "v7c-captured-transfer-administration-direct-ir-2",
+            "v7c-captured-transfer-administration-source-2-mode2",
+            "v7c-captured-transfer-administration-source-2-mode3"
+          ],
+          "positive_counterpaths_pass": true
+        },
+        {
+          "variant": "captured-transfer-administration/javascript/descriptive",
+          "component": "captured-transfer-administration",
+          "only_remaining_fault": true,
+          "subset": "remain-captured-transfer-administration",
+          "source_sha256": "7c749c2bd84800b2c3a29ad8f5e2a0d981ffa1d201e94795d57ef5aa4a96698e",
+          "observed_designated_state_effect_witnesses": [
+            "v7c-captured-transfer-administration-late-inputs-1",
+            "v7c-captured-transfer-administration-source-3-mode2",
+            "v7c-captured-transfer-administration-source-3-mode3"
+          ],
+          "positive_counterpaths_pass": true
+        }
+      ]
+    },
+    {
+      "variant": "captured-transfer-administration/rust/descriptive",
+      "reference_sha256": "da8347f2c7ef50446d374582165b8d7dcab60aeda490bf6a20ae5c546553a7b0",
+      "starter_sha256": "b70037f7b83beaa1506a17e71eb83408f038c26a9aa9083f323277dd0eacb535",
+      "source_bytes": 228288,
+      "reference_hidden_passed": 312,
+      "reference_public_passed": 8,
+      "main_normal_wellformed": true,
+      "main_hidden_exact": 289,
+      "main_public_exact": 4,
+      "main_strict_state_effect_witnesses": [
+        "compiled-reenter-same-wind-multishot",
+        "compiled-reentrant-before-abandons-enter-transfer",
+        "ast-capture-after-restores-pending-transfer",
+        "compiled-capture-after-restores-pending-transfer",
+        "compiled-reentrant-before-abandons-enter-transfer-fuel-64",
+        "compiled-reentrant-before-abandons-enter-transfer-fuel-65",
+        "ast-capture-after-restores-pending-transfer-fuel-63",
+        "compiled-capture-after-restores-pending-transfer-fuel-63",
+        "supplement-compiled-nested-wind-retains-common-prefix",
+        "v7c-captured-transfer-administration-source-1-mode3",
+        "v7c-captured-transfer-administration-source-2-mode2",
+        "v7c-captured-transfer-administration-source-2-mode3",
+        "v7c-captured-transfer-administration-source-3-mode2",
+        "v7c-captured-transfer-administration-source-3-mode3",
+        "v7c-captured-transfer-administration-direct-ir-1",
+        "v7c-captured-transfer-administration-direct-ir-2",
+        "v7c-captured-transfer-administration-late-inputs-1",
+        "v7c-captured-transfer-administration-late-inputs-2",
+        "public-reported-symptom-direct",
+        "public-reported-symptom-compiled",
+        "public-ir-format",
+        "public-late-input-freshness"
+      ],
+      "old64_pass": true,
+      "neighbors_pass": true,
+      "all_proper_partial_repairs_normal_and_witnessed": true,
+      "component_isolation": [
+        {
+          "variant": "captured-transfer-administration/rust/descriptive",
+          "component": "snapshot-cell-alias",
+          "only_remaining_fault": true,
+          "subset": "remain-snapshot-cell-alias",
+          "source_sha256": "b46e6466bad68f7d23b95408c441b775e3eb8005e8c98eb86db258b66bfa743d",
+          "observed_designated_state_effect_witnesses": [
+            "v7c-captured-transfer-administration-direct-ir-1",
+            "v7c-captured-transfer-administration-late-inputs-2",
+            "v7c-captured-transfer-administration-source-1-mode3"
+          ],
+          "positive_counterpaths_pass": true
+        },
+        {
+          "variant": "captured-transfer-administration/rust/descriptive",
+          "component": "wind-activation-identity",
+          "only_remaining_fault": true,
+          "subset": "remain-wind-activation-identity",
+          "source_sha256": "411bb0ea1cb316b977a38ad5434aa2b62e87798c59fdb976d61253311bd1b8fd",
+          "observed_designated_state_effect_witnesses": [
+            "v7c-captured-transfer-administration-direct-ir-2",
+            "v7c-captured-transfer-administration-source-2-mode2",
+            "v7c-captured-transfer-administration-source-2-mode3"
+          ],
+          "positive_counterpaths_pass": true
+        },
+        {
+          "variant": "captured-transfer-administration/rust/descriptive",
+          "component": "captured-transfer-administration",
+          "only_remaining_fault": true,
+          "subset": "remain-captured-transfer-administration",
+          "source_sha256": "93003d066f6b833ed1e4867f584888e9af5fca23270d016c1ce4845ff6820c2d",
+          "observed_designated_state_effect_witnesses": [
+            "v7c-captured-transfer-administration-late-inputs-1",
+            "v7c-captured-transfer-administration-source-3-mode2",
+            "v7c-captured-transfer-administration-source-3-mode3"
+          ],
+          "positive_counterpaths_pass": true
+        }
+      ]
+    },
+    {
+      "variant": "captured-transfer-administration/c/descriptive",
+      "reference_sha256": "1a1ca6b0f44ff5249331e8ffca2bac856570e5ab38bd3c8963bdb63e770ebdfe",
+      "starter_sha256": "3f9fd714f213ddf6276c8090ddf6775b894196c031ca77fc02b01aac493dd980",
+      "source_bytes": 219253,
+      "reference_hidden_passed": 312,
+      "reference_public_passed": 8,
+      "main_normal_wellformed": true,
+      "main_hidden_exact": 289,
+      "main_public_exact": 4,
+      "main_strict_state_effect_witnesses": [
+        "compiled-reenter-same-wind-multishot",
+        "compiled-reentrant-before-abandons-enter-transfer",
+        "ast-capture-after-restores-pending-transfer",
+        "compiled-capture-after-restores-pending-transfer",
+        "compiled-reentrant-before-abandons-enter-transfer-fuel-64",
+        "compiled-reentrant-before-abandons-enter-transfer-fuel-65",
+        "ast-capture-after-restores-pending-transfer-fuel-63",
+        "compiled-capture-after-restores-pending-transfer-fuel-63",
+        "supplement-compiled-nested-wind-retains-common-prefix",
+        "v7c-captured-transfer-administration-source-1-mode3",
+        "v7c-captured-transfer-administration-source-2-mode2",
+        "v7c-captured-transfer-administration-source-2-mode3",
+        "v7c-captured-transfer-administration-source-3-mode2",
+        "v7c-captured-transfer-administration-source-3-mode3",
+        "v7c-captured-transfer-administration-direct-ir-1",
+        "v7c-captured-transfer-administration-direct-ir-2",
+        "v7c-captured-transfer-administration-late-inputs-1",
+        "v7c-captured-transfer-administration-late-inputs-2",
+        "public-reported-symptom-direct",
+        "public-reported-symptom-compiled",
+        "public-ir-format",
+        "public-late-input-freshness"
+      ],
+      "old64_pass": true,
+      "neighbors_pass": true,
+      "all_proper_partial_repairs_normal_and_witnessed": true,
+      "component_isolation": [
+        {
+          "variant": "captured-transfer-administration/c/descriptive",
+          "component": "snapshot-cell-alias",
+          "only_remaining_fault": true,
+          "subset": "remain-snapshot-cell-alias",
+          "source_sha256": "2cb33305f5e82617a7f047fc75d6095727ef272cb2673d478f918e3efa9e80bb",
+          "observed_designated_state_effect_witnesses": [
+            "v7c-captured-transfer-administration-direct-ir-1",
+            "v7c-captured-transfer-administration-late-inputs-2",
+            "v7c-captured-transfer-administration-source-1-mode3"
+          ],
+          "positive_counterpaths_pass": true
+        },
+        {
+          "variant": "captured-transfer-administration/c/descriptive",
+          "component": "wind-activation-identity",
+          "only_remaining_fault": true,
+          "subset": "remain-wind-activation-identity",
+          "source_sha256": "970750e0173ddc9560f2be094aac9c63a387823567d742c22a14659fab5a0447",
+          "observed_designated_state_effect_witnesses": [
+            "v7c-captured-transfer-administration-direct-ir-2",
+            "v7c-captured-transfer-administration-source-2-mode2",
+            "v7c-captured-transfer-administration-source-2-mode3"
+          ],
+          "positive_counterpaths_pass": true
+        },
+        {
+          "variant": "captured-transfer-administration/c/descriptive",
+          "component": "captured-transfer-administration",
+          "only_remaining_fault": true,
+          "subset": "remain-captured-transfer-administration",
+          "source_sha256": "ca091ef3c3903262b54320e2a71b4258f3383bce7a693e67d7e05bfa1cb0d9f4",
+          "observed_designated_state_effect_witnesses": [
+            "v7c-captured-transfer-administration-late-inputs-1",
+            "v7c-captured-transfer-administration-source-3-mode2",
+            "v7c-captured-transfer-administration-source-3-mode3"
+          ],
+          "positive_counterpaths_pass": true
+        }
+      ]
+    }
+  ],
+  "limitations": [
+    "Six related repairs on one shared runtime and one common native generator, not independent problem domains or four independent implementations.",
+    "Candidate construction and counterfactual repairs demonstrate reachable faults and coverage, not model difficulty or primary admission.",
+    "Components can mask one another; isolated repaired-subset evidence supports component attribution.",
+    "Independent manual/oracle authoring had a preserved lexical-scope correction; cached-prefix invalid bug hypothesis remains preserved externally."
+  ],
+  "model_calls": 0,
+  "specimen_host_execution": false,
+  "public_wording_amendment": {
+    "only_file": "TOOLCHAIN.md",
+    "all24_workspaces_reaudited": true,
+    "source_cases_runners_builds_unchanged": true,
+    "tool_availability_verified_in_same_image": true,
+    "engineering_control_docs_remain_original": true,
+    "public_tools": "grep, sed, python3; rg unavailable"
+  }
+}
