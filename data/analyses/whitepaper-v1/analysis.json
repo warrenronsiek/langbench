@@ -1,0 +1,3359 @@
+{
+  "observations": 6000,
+  "source_correct": 2039,
+  "inference_status": "post-hoc-exploratory",
+  "bootstrap_draws": 20000,
+  "bootstrap_seed": 20261205,
+  "language_comparisons": [
+    {
+      "comparison": {
+        "axis": "language",
+        "left": "python",
+        "right": "javascript"
+      },
+      "language": null,
+      "pairs": 1200,
+      "left_correct": 454,
+      "right_correct": 449,
+      "left_only_correct": 95,
+      "right_only_correct": 90,
+      "difference_pp": 0.4166666666666667,
+      "bootstrap_95_interval_pp": {
+        "lower_pp": -2.4166666666666665,
+        "upper_pp": 3.25
+      },
+      "cluster_sign_flip_p": 0.81866455078125,
+      "holm_adjusted_cluster_p": 1.0,
+      "holm_adjusted_all_contrasts_p": 1.0,
+      "pair_independence_mcnemar_p": 0.7687855622330488,
+      "families": [
+        {
+          "task": "business-freight-billing",
+          "domain": "business",
+          "pairs": 30,
+          "left_correct": 6,
+          "right_correct": 6
+        },
+        {
+          "task": "business-hotel-stay-charges",
+          "domain": "business",
+          "pairs": 30,
+          "left_correct": 3,
+          "right_correct": 4
+        },
+        {
+          "task": "business-inventory-promises",
+          "domain": "business",
+          "pairs": 30,
+          "left_correct": 8,
+          "right_correct": 10
+        },
+        {
+          "task": "business-loyalty-redemptions",
+          "domain": "business",
+          "pairs": 30,
+          "left_correct": 4,
+          "right_correct": 3
+        },
+        {
+          "task": "business-order-release",
+          "domain": "business",
+          "pairs": 30,
+          "left_correct": 5,
+          "right_correct": 6
+        },
+        {
+          "task": "business-purchase-approvals",
+          "domain": "business",
+          "pairs": 30,
+          "left_correct": 5,
+          "right_correct": 7
+        },
+        {
+          "task": "business-return-refunds",
+          "domain": "business",
+          "pairs": 30,
+          "left_correct": 6,
+          "right_correct": 6
+        },
+        {
+          "task": "business-subscription-invoices",
+          "domain": "business",
+          "pairs": 30,
+          "left_correct": 6,
+          "right_correct": 4
+        },
+        {
+          "task": "business-vehicle-quotes",
+          "domain": "business",
+          "pairs": 30,
+          "left_correct": 6,
+          "right_correct": 6
+        },
+        {
+          "task": "business-warranty-eligibility",
+          "domain": "business",
+          "pairs": 30,
+          "left_correct": 6,
+          "right_correct": 6
+        },
+        {
+          "task": "cs-cache",
+          "domain": "cs",
+          "pairs": 90,
+          "left_correct": 42,
+          "right_correct": 39
+        },
+        {
+          "task": "cs-configuration",
+          "domain": "cs",
+          "pairs": 90,
+          "left_correct": 55,
+          "right_correct": 56
+        },
+        {
+          "task": "cs-expressions",
+          "domain": "cs",
+          "pairs": 90,
+          "left_correct": 37,
+          "right_correct": 43
+        },
+        {
+          "task": "cs-intervals",
+          "domain": "cs",
+          "pairs": 90,
+          "left_correct": 30,
+          "right_correct": 29
+        },
+        {
+          "task": "cs-inventory",
+          "domain": "cs",
+          "pairs": 90,
+          "left_correct": 48,
+          "right_correct": 38
+        },
+        {
+          "task": "cs-ledger",
+          "domain": "cs",
+          "pairs": 90,
+          "left_correct": 27,
+          "right_correct": 26
+        },
+        {
+          "task": "cs-planner",
+          "domain": "cs",
+          "pairs": 90,
+          "left_correct": 47,
+          "right_correct": 46
+        },
+        {
+          "task": "cs-policy",
+          "domain": "cs",
+          "pairs": 90,
+          "left_correct": 36,
+          "right_correct": 45
+        },
+        {
+          "task": "cs-streaming",
+          "domain": "cs",
+          "pairs": 90,
+          "left_correct": 30,
+          "right_correct": 30
+        },
+        {
+          "task": "cs-workflow",
+          "domain": "cs",
+          "pairs": 90,
+          "left_correct": 47,
+          "right_correct": 39
+        }
+      ]
+    },
+    {
+      "comparison": {
+        "axis": "language",
+        "left": "python",
+        "right": "rust"
+      },
+      "language": null,
+      "pairs": 1200,
+      "left_correct": 454,
+      "right_correct": 404,
+      "left_only_correct": 121,
+      "right_only_correct": 71,
+      "difference_pp": 4.166666666666667,
+      "bootstrap_95_interval_pp": {
+        "lower_pp": 0.8333333333333334,
+        "upper_pp": 7.5
+      },
+      "cluster_sign_flip_p": 0.0517578125,
+      "holm_adjusted_cluster_p": 0.310546875,
+      "holm_adjusted_all_contrasts_p": 0.724609375,
+      "pair_independence_mcnemar_p": 0.0003789054762399938,
+      "families": [
+        {
+          "task": "business-freight-billing",
+          "domain": "business",
+          "pairs": 30,
+          "left_correct": 6,
+          "right_correct": 6
+        },
+        {
+          "task": "business-hotel-stay-charges",
+          "domain": "business",
+          "pairs": 30,
+          "left_correct": 3,
+          "right_correct": 5
+        },
+        {
+          "task": "business-inventory-promises",
+          "domain": "business",
+          "pairs": 30,
+          "left_correct": 8,
+          "right_correct": 6
+        },
+        {
+          "task": "business-loyalty-redemptions",
+          "domain": "business",
+          "pairs": 30,
+          "left_correct": 4,
+          "right_correct": 4
+        },
+        {
+          "task": "business-order-release",
+          "domain": "business",
+          "pairs": 30,
+          "left_correct": 5,
+          "right_correct": 6
+        },
+        {
+          "task": "business-purchase-approvals",
+          "domain": "business",
+          "pairs": 30,
+          "left_correct": 5,
+          "right_correct": 7
+        },
+        {
+          "task": "business-return-refunds",
+          "domain": "business",
+          "pairs": 30,
+          "left_correct": 6,
+          "right_correct": 6
+        },
+        {
+          "task": "business-subscription-invoices",
+          "domain": "business",
+          "pairs": 30,
+          "left_correct": 6,
+          "right_correct": 1
+        },
+        {
+          "task": "business-vehicle-quotes",
+          "domain": "business",
+          "pairs": 30,
+          "left_correct": 6,
+          "right_correct": 6
+        },
+        {
+          "task": "business-warranty-eligibility",
+          "domain": "business",
+          "pairs": 30,
+          "left_correct": 6,
+          "right_correct": 6
+        },
+        {
+          "task": "cs-cache",
+          "domain": "cs",
+          "pairs": 90,
+          "left_correct": 42,
+          "right_correct": 40
+        },
+        {
+          "task": "cs-configuration",
+          "domain": "cs",
+          "pairs": 90,
+          "left_correct": 55,
+          "right_correct": 56
+        },
+        {
+          "task": "cs-expressions",
+          "domain": "cs",
+          "pairs": 90,
+          "left_correct": 37,
+          "right_correct": 27
+        },
+        {
+          "task": "cs-intervals",
+          "domain": "cs",
+          "pairs": 90,
+          "left_correct": 30,
+          "right_correct": 24
+        },
+        {
+          "task": "cs-inventory",
+          "domain": "cs",
+          "pairs": 90,
+          "left_correct": 48,
+          "right_correct": 32
+        },
+        {
+          "task": "cs-ledger",
+          "domain": "cs",
+          "pairs": 90,
+          "left_correct": 27,
+          "right_correct": 32
+        },
+        {
+          "task": "cs-planner",
+          "domain": "cs",
+          "pairs": 90,
+          "left_correct": 47,
+          "right_correct": 36
+        },
+        {
+          "task": "cs-policy",
+          "domain": "cs",
+          "pairs": 90,
+          "left_correct": 36,
+          "right_correct": 30
+        },
+        {
+          "task": "cs-streaming",
+          "domain": "cs",
+          "pairs": 90,
+          "left_correct": 30,
+          "right_correct": 33
+        },
+        {
+          "task": "cs-workflow",
+          "domain": "cs",
+          "pairs": 90,
+          "left_correct": 47,
+          "right_correct": 41
+        }
+      ]
+    },
+    {
+      "comparison": {
+        "axis": "language",
+        "left": "python",
+        "right": "c"
+      },
+      "language": null,
+      "pairs": 1200,
+      "left_correct": 454,
+      "right_correct": 328,
+      "left_only_correct": 166,
+      "right_only_correct": 40,
+      "difference_pp": 10.5,
+      "bootstrap_95_interval_pp": {
+        "lower_pp": 6.831250000000002,
+        "upper_pp": 14.252083333333152
+      },
+      "cluster_sign_flip_p": 0.0015869140625,
+      "holm_adjusted_cluster_p": 0.0142822265625,
+      "holm_adjusted_all_contrasts_p": 0.028564453125,
+      "pair_independence_mcnemar_p": 1.9435372906100788e-19,
+      "families": [
+        {
+          "task": "business-freight-billing",
+          "domain": "business",
+          "pairs": 30,
+          "left_correct": 6,
+          "right_correct": 4
+        },
+        {
+          "task": "business-hotel-stay-charges",
+          "domain": "business",
+          "pairs": 30,
+          "left_correct": 3,
+          "right_correct": 5
+        },
+        {
+          "task": "business-inventory-promises",
+          "domain": "business",
+          "pairs": 30,
+          "left_correct": 8,
+          "right_correct": 6
+        },
+        {
+          "task": "business-loyalty-redemptions",
+          "domain": "business",
+          "pairs": 30,
+          "left_correct": 4,
+          "right_correct": 2
+        },
+        {
+          "task": "business-order-release",
+          "domain": "business",
+          "pairs": 30,
+          "left_correct": 5,
+          "right_correct": 6
+        },
+        {
+          "task": "business-purchase-approvals",
+          "domain": "business",
+          "pairs": 30,
+          "left_correct": 5,
+          "right_correct": 6
+        },
+        {
+          "task": "business-return-refunds",
+          "domain": "business",
+          "pairs": 30,
+          "left_correct": 6,
+          "right_correct": 6
+        },
+        {
+          "task": "business-subscription-invoices",
+          "domain": "business",
+          "pairs": 30,
+          "left_correct": 6,
+          "right_correct": 6
+        },
+        {
+          "task": "business-vehicle-quotes",
+          "domain": "business",
+          "pairs": 30,
+          "left_correct": 6,
+          "right_correct": 6
+        },
+        {
+          "task": "business-warranty-eligibility",
+          "domain": "business",
+          "pairs": 30,
+          "left_correct": 6,
+          "right_correct": 6
+        },
+        {
+          "task": "cs-cache",
+          "domain": "cs",
+          "pairs": 90,
+          "left_correct": 42,
+          "right_correct": 32
+        },
+        {
+          "task": "cs-configuration",
+          "domain": "cs",
+          "pairs": 90,
+          "left_correct": 55,
+          "right_correct": 30
+        },
+        {
+          "task": "cs-expressions",
+          "domain": "cs",
+          "pairs": 90,
+          "left_correct": 37,
+          "right_correct": 22
+        },
+        {
+          "task": "cs-intervals",
+          "domain": "cs",
+          "pairs": 90,
+          "left_correct": 30,
+          "right_correct": 25
+        },
+        {
+          "task": "cs-inventory",
+          "domain": "cs",
+          "pairs": 90,
+          "left_correct": 48,
+          "right_correct": 25
+        },
+        {
+          "task": "cs-ledger",
+          "domain": "cs",
+          "pairs": 90,
+          "left_correct": 27,
+          "right_correct": 27
+        },
+        {
+          "task": "cs-planner",
+          "domain": "cs",
+          "pairs": 90,
+          "left_correct": 47,
+          "right_correct": 33
+        },
+        {
+          "task": "cs-policy",
+          "domain": "cs",
+          "pairs": 90,
+          "left_correct": 36,
+          "right_correct": 27
+        },
+        {
+          "task": "cs-streaming",
+          "domain": "cs",
+          "pairs": 90,
+          "left_correct": 30,
+          "right_correct": 20
+        },
+        {
+          "task": "cs-workflow",
+          "domain": "cs",
+          "pairs": 90,
+          "left_correct": 47,
+          "right_correct": 34
+        }
+      ]
+    },
+    {
+      "comparison": {
+        "axis": "language",
+        "left": "python",
+        "right": "java"
+      },
+      "language": null,
+      "pairs": 1200,
+      "left_correct": 454,
+      "right_correct": 404,
+      "left_only_correct": 124,
+      "right_only_correct": 74,
+      "difference_pp": 4.166666666666667,
+      "bootstrap_95_interval_pp": {
+        "lower_pp": 0.08333333333333333,
+        "upper_pp": 8.583333333333334
+      },
+      "cluster_sign_flip_p": 0.10211181640625,
+      "holm_adjusted_cluster_p": 0.51055908203125,
+      "holm_adjusted_all_contrasts_p": 1.0,
+      "pair_independence_mcnemar_p": 0.0004670853748948131,
+      "families": [
+        {
+          "task": "business-freight-billing",
+          "domain": "business",
+          "pairs": 30,
+          "left_correct": 6,
+          "right_correct": 6
+        },
+        {
+          "task": "business-hotel-stay-charges",
+          "domain": "business",
+          "pairs": 30,
+          "left_correct": 3,
+          "right_correct": 3
+        },
+        {
+          "task": "business-inventory-promises",
+          "domain": "business",
+          "pairs": 30,
+          "left_correct": 8,
+          "right_correct": 6
+        },
+        {
+          "task": "business-loyalty-redemptions",
+          "domain": "business",
+          "pairs": 30,
+          "left_correct": 4,
+          "right_correct": 2
+        },
+        {
+          "task": "business-order-release",
+          "domain": "business",
+          "pairs": 30,
+          "left_correct": 5,
+          "right_correct": 6
+        },
+        {
+          "task": "business-purchase-approvals",
+          "domain": "business",
+          "pairs": 30,
+          "left_correct": 5,
+          "right_correct": 6
+        },
+        {
+          "task": "business-return-refunds",
+          "domain": "business",
+          "pairs": 30,
+          "left_correct": 6,
+          "right_correct": 6
+        },
+        {
+          "task": "business-subscription-invoices",
+          "domain": "business",
+          "pairs": 30,
+          "left_correct": 6,
+          "right_correct": 5
+        },
+        {
+          "task": "business-vehicle-quotes",
+          "domain": "business",
+          "pairs": 30,
+          "left_correct": 6,
+          "right_correct": 6
+        },
+        {
+          "task": "business-warranty-eligibility",
+          "domain": "business",
+          "pairs": 30,
+          "left_correct": 6,
+          "right_correct": 6
+        },
+        {
+          "task": "cs-cache",
+          "domain": "cs",
+          "pairs": 90,
+          "left_correct": 42,
+          "right_correct": 37
+        },
+        {
+          "task": "cs-configuration",
+          "domain": "cs",
+          "pairs": 90,
+          "left_correct": 55,
+          "right_correct": 41
+        },
+        {
+          "task": "cs-expressions",
+          "domain": "cs",
+          "pairs": 90,
+          "left_correct": 37,
+          "right_correct": 29
+        },
+        {
+          "task": "cs-intervals",
+          "domain": "cs",
+          "pairs": 90,
+          "left_correct": 30,
+          "right_correct": 31
+        },
+        {
+          "task": "cs-inventory",
+          "domain": "cs",
+          "pairs": 90,
+          "left_correct": 48,
+          "right_correct": 40
+        },
+        {
+          "task": "cs-ledger",
+          "domain": "cs",
+          "pairs": 90,
+          "left_correct": 27,
+          "right_correct": 33
+        },
+        {
+          "task": "cs-planner",
+          "domain": "cs",
+          "pairs": 90,
+          "left_correct": 47,
+          "right_correct": 26
+        },
+        {
+          "task": "cs-policy",
+          "domain": "cs",
+          "pairs": 90,
+          "left_correct": 36,
+          "right_correct": 42
+        },
+        {
+          "task": "cs-streaming",
+          "domain": "cs",
+          "pairs": 90,
+          "left_correct": 30,
+          "right_correct": 31
+        },
+        {
+          "task": "cs-workflow",
+          "domain": "cs",
+          "pairs": 90,
+          "left_correct": 47,
+          "right_correct": 42
+        }
+      ]
+    },
+    {
+      "comparison": {
+        "axis": "language",
+        "left": "javascript",
+        "right": "rust"
+      },
+      "language": null,
+      "pairs": 1200,
+      "left_correct": 449,
+      "right_correct": 404,
+      "left_only_correct": 119,
+      "right_only_correct": 74,
+      "difference_pp": 3.75,
+      "bootstrap_95_interval_pp": {
+        "lower_pp": 0.08333333333333333,
+        "upper_pp": 7.666666666666667
+      },
+      "cluster_sign_flip_p": 0.106689453125,
+      "holm_adjusted_cluster_p": 0.51055908203125,
+      "holm_adjusted_all_contrasts_p": 1.0,
+      "pair_independence_mcnemar_p": 0.0014738975238987916,
+      "families": [
+        {
+          "task": "business-freight-billing",
+          "domain": "business",
+          "pairs": 30,
+          "left_correct": 6,
+          "right_correct": 6
+        },
+        {
+          "task": "business-hotel-stay-charges",
+          "domain": "business",
+          "pairs": 30,
+          "left_correct": 4,
+          "right_correct": 5
+        },
+        {
+          "task": "business-inventory-promises",
+          "domain": "business",
+          "pairs": 30,
+          "left_correct": 10,
+          "right_correct": 6
+        },
+        {
+          "task": "business-loyalty-redemptions",
+          "domain": "business",
+          "pairs": 30,
+          "left_correct": 3,
+          "right_correct": 4
+        },
+        {
+          "task": "business-order-release",
+          "domain": "business",
+          "pairs": 30,
+          "left_correct": 6,
+          "right_correct": 6
+        },
+        {
+          "task": "business-purchase-approvals",
+          "domain": "business",
+          "pairs": 30,
+          "left_correct": 7,
+          "right_correct": 7
+        },
+        {
+          "task": "business-return-refunds",
+          "domain": "business",
+          "pairs": 30,
+          "left_correct": 6,
+          "right_correct": 6
+        },
+        {
+          "task": "business-subscription-invoices",
+          "domain": "business",
+          "pairs": 30,
+          "left_correct": 4,
+          "right_correct": 1
+        },
+        {
+          "task": "business-vehicle-quotes",
+          "domain": "business",
+          "pairs": 30,
+          "left_correct": 6,
+          "right_correct": 6
+        },
+        {
+          "task": "business-warranty-eligibility",
+          "domain": "business",
+          "pairs": 30,
+          "left_correct": 6,
+          "right_correct": 6
+        },
+        {
+          "task": "cs-cache",
+          "domain": "cs",
+          "pairs": 90,
+          "left_correct": 39,
+          "right_correct": 40
+        },
+        {
+          "task": "cs-configuration",
+          "domain": "cs",
+          "pairs": 90,
+          "left_correct": 56,
+          "right_correct": 56
+        },
+        {
+          "task": "cs-expressions",
+          "domain": "cs",
+          "pairs": 90,
+          "left_correct": 43,
+          "right_correct": 27
+        },
+        {
+          "task": "cs-intervals",
+          "domain": "cs",
+          "pairs": 90,
+          "left_correct": 29,
+          "right_correct": 24
+        },
+        {
+          "task": "cs-inventory",
+          "domain": "cs",
+          "pairs": 90,
+          "left_correct": 38,
+          "right_correct": 32
+        },
+        {
+          "task": "cs-ledger",
+          "domain": "cs",
+          "pairs": 90,
+          "left_correct": 26,
+          "right_correct": 32
+        },
+        {
+          "task": "cs-planner",
+          "domain": "cs",
+          "pairs": 90,
+          "left_correct": 46,
+          "right_correct": 36
+        },
+        {
+          "task": "cs-policy",
+          "domain": "cs",
+          "pairs": 90,
+          "left_correct": 45,
+          "right_correct": 30
+        },
+        {
+          "task": "cs-streaming",
+          "domain": "cs",
+          "pairs": 90,
+          "left_correct": 30,
+          "right_correct": 33
+        },
+        {
+          "task": "cs-workflow",
+          "domain": "cs",
+          "pairs": 90,
+          "left_correct": 39,
+          "right_correct": 41
+        }
+      ]
+    },
+    {
+      "comparison": {
+        "axis": "language",
+        "left": "javascript",
+        "right": "c"
+      },
+      "language": null,
+      "pairs": 1200,
+      "left_correct": 449,
+      "right_correct": 328,
+      "left_only_correct": 169,
+      "right_only_correct": 48,
+      "difference_pp": 10.083333333333334,
+      "bootstrap_95_interval_pp": {
+        "lower_pp": 6.0,
+        "upper_pp": 14.25
+      },
+      "cluster_sign_flip_p": 0.001251220703125,
+      "holm_adjusted_cluster_p": 0.01251220703125,
+      "holm_adjusted_all_contrasts_p": 0.023773193359375,
+      "pair_independence_mcnemar_p": 5.407404094279064e-17,
+      "families": [
+        {
+          "task": "business-freight-billing",
+          "domain": "business",
+          "pairs": 30,
+          "left_correct": 6,
+          "right_correct": 4
+        },
+        {
+          "task": "business-hotel-stay-charges",
+          "domain": "business",
+          "pairs": 30,
+          "left_correct": 4,
+          "right_correct": 5
+        },
+        {
+          "task": "business-inventory-promises",
+          "domain": "business",
+          "pairs": 30,
+          "left_correct": 10,
+          "right_correct": 6
+        },
+        {
+          "task": "business-loyalty-redemptions",
+          "domain": "business",
+          "pairs": 30,
+          "left_correct": 3,
+          "right_correct": 2
+        },
+        {
+          "task": "business-order-release",
+          "domain": "business",
+          "pairs": 30,
+          "left_correct": 6,
+          "right_correct": 6
+        },
+        {
+          "task": "business-purchase-approvals",
+          "domain": "business",
+          "pairs": 30,
+          "left_correct": 7,
+          "right_correct": 6
+        },
+        {
+          "task": "business-return-refunds",
+          "domain": "business",
+          "pairs": 30,
+          "left_correct": 6,
+          "right_correct": 6
+        },
+        {
+          "task": "business-subscription-invoices",
+          "domain": "business",
+          "pairs": 30,
+          "left_correct": 4,
+          "right_correct": 6
+        },
+        {
+          "task": "business-vehicle-quotes",
+          "domain": "business",
+          "pairs": 30,
+          "left_correct": 6,
+          "right_correct": 6
+        },
+        {
+          "task": "business-warranty-eligibility",
+          "domain": "business",
+          "pairs": 30,
+          "left_correct": 6,
+          "right_correct": 6
+        },
+        {
+          "task": "cs-cache",
+          "domain": "cs",
+          "pairs": 90,
+          "left_correct": 39,
+          "right_correct": 32
+        },
+        {
+          "task": "cs-configuration",
+          "domain": "cs",
+          "pairs": 90,
+          "left_correct": 56,
+          "right_correct": 30
+        },
+        {
+          "task": "cs-expressions",
+          "domain": "cs",
+          "pairs": 90,
+          "left_correct": 43,
+          "right_correct": 22
+        },
+        {
+          "task": "cs-intervals",
+          "domain": "cs",
+          "pairs": 90,
+          "left_correct": 29,
+          "right_correct": 25
+        },
+        {
+          "task": "cs-inventory",
+          "domain": "cs",
+          "pairs": 90,
+          "left_correct": 38,
+          "right_correct": 25
+        },
+        {
+          "task": "cs-ledger",
+          "domain": "cs",
+          "pairs": 90,
+          "left_correct": 26,
+          "right_correct": 27
+        },
+        {
+          "task": "cs-planner",
+          "domain": "cs",
+          "pairs": 90,
+          "left_correct": 46,
+          "right_correct": 33
+        },
+        {
+          "task": "cs-policy",
+          "domain": "cs",
+          "pairs": 90,
+          "left_correct": 45,
+          "right_correct": 27
+        },
+        {
+          "task": "cs-streaming",
+          "domain": "cs",
+          "pairs": 90,
+          "left_correct": 30,
+          "right_correct": 20
+        },
+        {
+          "task": "cs-workflow",
+          "domain": "cs",
+          "pairs": 90,
+          "left_correct": 39,
+          "right_correct": 34
+        }
+      ]
+    },
+    {
+      "comparison": {
+        "axis": "language",
+        "left": "javascript",
+        "right": "java"
+      },
+      "language": null,
+      "pairs": 1200,
+      "left_correct": 449,
+      "right_correct": 404,
+      "left_only_correct": 123,
+      "right_only_correct": 78,
+      "difference_pp": 3.75,
+      "bootstrap_95_interval_pp": {
+        "lower_pp": -0.4166666666666667,
+        "upper_pp": 8.5
+      },
+      "cluster_sign_flip_p": 0.1700439453125,
+      "holm_adjusted_cluster_p": 0.51055908203125,
+      "holm_adjusted_all_contrasts_p": 1.0,
+      "pair_independence_mcnemar_p": 0.0018405645403007597,
+      "families": [
+        {
+          "task": "business-freight-billing",
+          "domain": "business",
+          "pairs": 30,
+          "left_correct": 6,
+          "right_correct": 6
+        },
+        {
+          "task": "business-hotel-stay-charges",
+          "domain": "business",
+          "pairs": 30,
+          "left_correct": 4,
+          "right_correct": 3
+        },
+        {
+          "task": "business-inventory-promises",
+          "domain": "business",
+          "pairs": 30,
+          "left_correct": 10,
+          "right_correct": 6
+        },
+        {
+          "task": "business-loyalty-redemptions",
+          "domain": "business",
+          "pairs": 30,
+          "left_correct": 3,
+          "right_correct": 2
+        },
+        {
+          "task": "business-order-release",
+          "domain": "business",
+          "pairs": 30,
+          "left_correct": 6,
+          "right_correct": 6
+        },
+        {
+          "task": "business-purchase-approvals",
+          "domain": "business",
+          "pairs": 30,
+          "left_correct": 7,
+          "right_correct": 6
+        },
+        {
+          "task": "business-return-refunds",
+          "domain": "business",
+          "pairs": 30,
+          "left_correct": 6,
+          "right_correct": 6
+        },
+        {
+          "task": "business-subscription-invoices",
+          "domain": "business",
+          "pairs": 30,
+          "left_correct": 4,
+          "right_correct": 5
+        },
+        {
+          "task": "business-vehicle-quotes",
+          "domain": "business",
+          "pairs": 30,
+          "left_correct": 6,
+          "right_correct": 6
+        },
+        {
+          "task": "business-warranty-eligibility",
+          "domain": "business",
+          "pairs": 30,
+          "left_correct": 6,
+          "right_correct": 6
+        },
+        {
+          "task": "cs-cache",
+          "domain": "cs",
+          "pairs": 90,
+          "left_correct": 39,
+          "right_correct": 37
+        },
+        {
+          "task": "cs-configuration",
+          "domain": "cs",
+          "pairs": 90,
+          "left_correct": 56,
+          "right_correct": 41
+        },
+        {
+          "task": "cs-expressions",
+          "domain": "cs",
+          "pairs": 90,
+          "left_correct": 43,
+          "right_correct": 29
+        },
+        {
+          "task": "cs-intervals",
+          "domain": "cs",
+          "pairs": 90,
+          "left_correct": 29,
+          "right_correct": 31
+        },
+        {
+          "task": "cs-inventory",
+          "domain": "cs",
+          "pairs": 90,
+          "left_correct": 38,
+          "right_correct": 40
+        },
+        {
+          "task": "cs-ledger",
+          "domain": "cs",
+          "pairs": 90,
+          "left_correct": 26,
+          "right_correct": 33
+        },
+        {
+          "task": "cs-planner",
+          "domain": "cs",
+          "pairs": 90,
+          "left_correct": 46,
+          "right_correct": 26
+        },
+        {
+          "task": "cs-policy",
+          "domain": "cs",
+          "pairs": 90,
+          "left_correct": 45,
+          "right_correct": 42
+        },
+        {
+          "task": "cs-streaming",
+          "domain": "cs",
+          "pairs": 90,
+          "left_correct": 30,
+          "right_correct": 31
+        },
+        {
+          "task": "cs-workflow",
+          "domain": "cs",
+          "pairs": 90,
+          "left_correct": 39,
+          "right_correct": 42
+        }
+      ]
+    },
+    {
+      "comparison": {
+        "axis": "language",
+        "left": "rust",
+        "right": "c"
+      },
+      "language": null,
+      "pairs": 1200,
+      "left_correct": 404,
+      "right_correct": 328,
+      "left_only_correct": 136,
+      "right_only_correct": 60,
+      "difference_pp": 6.333333333333333,
+      "bootstrap_95_interval_pp": {
+        "lower_pp": 3.0833333333333335,
+        "upper_pp": 10.416666666666666
+      },
+      "cluster_sign_flip_p": 0.005615234375,
+      "holm_adjusted_cluster_p": 0.044921875,
+      "holm_adjusted_all_contrasts_p": 0.08984375,
+      "pair_independence_mcnemar_p": 5.833103132089974e-8,
+      "families": [
+        {
+          "task": "business-freight-billing",
+          "domain": "business",
+          "pairs": 30,
+          "left_correct": 6,
+          "right_correct": 4
+        },
+        {
+          "task": "business-hotel-stay-charges",
+          "domain": "business",
+          "pairs": 30,
+          "left_correct": 5,
+          "right_correct": 5
+        },
+        {
+          "task": "business-inventory-promises",
+          "domain": "business",
+          "pairs": 30,
+          "left_correct": 6,
+          "right_correct": 6
+        },
+        {
+          "task": "business-loyalty-redemptions",
+          "domain": "business",
+          "pairs": 30,
+          "left_correct": 4,
+          "right_correct": 2
+        },
+        {
+          "task": "business-order-release",
+          "domain": "business",
+          "pairs": 30,
+          "left_correct": 6,
+          "right_correct": 6
+        },
+        {
+          "task": "business-purchase-approvals",
+          "domain": "business",
+          "pairs": 30,
+          "left_correct": 7,
+          "right_correct": 6
+        },
+        {
+          "task": "business-return-refunds",
+          "domain": "business",
+          "pairs": 30,
+          "left_correct": 6,
+          "right_correct": 6
+        },
+        {
+          "task": "business-subscription-invoices",
+          "domain": "business",
+          "pairs": 30,
+          "left_correct": 1,
+          "right_correct": 6
+        },
+        {
+          "task": "business-vehicle-quotes",
+          "domain": "business",
+          "pairs": 30,
+          "left_correct": 6,
+          "right_correct": 6
+        },
+        {
+          "task": "business-warranty-eligibility",
+          "domain": "business",
+          "pairs": 30,
+          "left_correct": 6,
+          "right_correct": 6
+        },
+        {
+          "task": "cs-cache",
+          "domain": "cs",
+          "pairs": 90,
+          "left_correct": 40,
+          "right_correct": 32
+        },
+        {
+          "task": "cs-configuration",
+          "domain": "cs",
+          "pairs": 90,
+          "left_correct": 56,
+          "right_correct": 30
+        },
+        {
+          "task": "cs-expressions",
+          "domain": "cs",
+          "pairs": 90,
+          "left_correct": 27,
+          "right_correct": 22
+        },
+        {
+          "task": "cs-intervals",
+          "domain": "cs",
+          "pairs": 90,
+          "left_correct": 24,
+          "right_correct": 25
+        },
+        {
+          "task": "cs-inventory",
+          "domain": "cs",
+          "pairs": 90,
+          "left_correct": 32,
+          "right_correct": 25
+        },
+        {
+          "task": "cs-ledger",
+          "domain": "cs",
+          "pairs": 90,
+          "left_correct": 32,
+          "right_correct": 27
+        },
+        {
+          "task": "cs-planner",
+          "domain": "cs",
+          "pairs": 90,
+          "left_correct": 36,
+          "right_correct": 33
+        },
+        {
+          "task": "cs-policy",
+          "domain": "cs",
+          "pairs": 90,
+          "left_correct": 30,
+          "right_correct": 27
+        },
+        {
+          "task": "cs-streaming",
+          "domain": "cs",
+          "pairs": 90,
+          "left_correct": 33,
+          "right_correct": 20
+        },
+        {
+          "task": "cs-workflow",
+          "domain": "cs",
+          "pairs": 90,
+          "left_correct": 41,
+          "right_correct": 34
+        }
+      ]
+    },
+    {
+      "comparison": {
+        "axis": "language",
+        "left": "rust",
+        "right": "java"
+      },
+      "language": null,
+      "pairs": 1200,
+      "left_correct": 404,
+      "right_correct": 404,
+      "left_only_correct": 97,
+      "right_only_correct": 97,
+      "difference_pp": 0.0,
+      "bootstrap_95_interval_pp": {
+        "lower_pp": -3.9166666666666665,
+        "upper_pp": 4.166666666666667
+      },
+      "cluster_sign_flip_p": 1.0,
+      "holm_adjusted_cluster_p": 1.0,
+      "holm_adjusted_all_contrasts_p": 1.0,
+      "pair_independence_mcnemar_p": 1.0,
+      "families": [
+        {
+          "task": "business-freight-billing",
+          "domain": "business",
+          "pairs": 30,
+          "left_correct": 6,
+          "right_correct": 6
+        },
+        {
+          "task": "business-hotel-stay-charges",
+          "domain": "business",
+          "pairs": 30,
+          "left_correct": 5,
+          "right_correct": 3
+        },
+        {
+          "task": "business-inventory-promises",
+          "domain": "business",
+          "pairs": 30,
+          "left_correct": 6,
+          "right_correct": 6
+        },
+        {
+          "task": "business-loyalty-redemptions",
+          "domain": "business",
+          "pairs": 30,
+          "left_correct": 4,
+          "right_correct": 2
+        },
+        {
+          "task": "business-order-release",
+          "domain": "business",
+          "pairs": 30,
+          "left_correct": 6,
+          "right_correct": 6
+        },
+        {
+          "task": "business-purchase-approvals",
+          "domain": "business",
+          "pairs": 30,
+          "left_correct": 7,
+          "right_correct": 6
+        },
+        {
+          "task": "business-return-refunds",
+          "domain": "business",
+          "pairs": 30,
+          "left_correct": 6,
+          "right_correct": 6
+        },
+        {
+          "task": "business-subscription-invoices",
+          "domain": "business",
+          "pairs": 30,
+          "left_correct": 1,
+          "right_correct": 5
+        },
+        {
+          "task": "business-vehicle-quotes",
+          "domain": "business",
+          "pairs": 30,
+          "left_correct": 6,
+          "right_correct": 6
+        },
+        {
+          "task": "business-warranty-eligibility",
+          "domain": "business",
+          "pairs": 30,
+          "left_correct": 6,
+          "right_correct": 6
+        },
+        {
+          "task": "cs-cache",
+          "domain": "cs",
+          "pairs": 90,
+          "left_correct": 40,
+          "right_correct": 37
+        },
+        {
+          "task": "cs-configuration",
+          "domain": "cs",
+          "pairs": 90,
+          "left_correct": 56,
+          "right_correct": 41
+        },
+        {
+          "task": "cs-expressions",
+          "domain": "cs",
+          "pairs": 90,
+          "left_correct": 27,
+          "right_correct": 29
+        },
+        {
+          "task": "cs-intervals",
+          "domain": "cs",
+          "pairs": 90,
+          "left_correct": 24,
+          "right_correct": 31
+        },
+        {
+          "task": "cs-inventory",
+          "domain": "cs",
+          "pairs": 90,
+          "left_correct": 32,
+          "right_correct": 40
+        },
+        {
+          "task": "cs-ledger",
+          "domain": "cs",
+          "pairs": 90,
+          "left_correct": 32,
+          "right_correct": 33
+        },
+        {
+          "task": "cs-planner",
+          "domain": "cs",
+          "pairs": 90,
+          "left_correct": 36,
+          "right_correct": 26
+        },
+        {
+          "task": "cs-policy",
+          "domain": "cs",
+          "pairs": 90,
+          "left_correct": 30,
+          "right_correct": 42
+        },
+        {
+          "task": "cs-streaming",
+          "domain": "cs",
+          "pairs": 90,
+          "left_correct": 33,
+          "right_correct": 31
+        },
+        {
+          "task": "cs-workflow",
+          "domain": "cs",
+          "pairs": 90,
+          "left_correct": 41,
+          "right_correct": 42
+        }
+      ]
+    },
+    {
+      "comparison": {
+        "axis": "language",
+        "left": "c",
+        "right": "java"
+      },
+      "language": null,
+      "pairs": 1200,
+      "left_correct": 328,
+      "right_correct": 404,
+      "left_only_correct": 55,
+      "right_only_correct": 131,
+      "difference_pp": -6.333333333333333,
+      "bootstrap_95_interval_pp": {
+        "lower_pp": -9.166666666666666,
+        "upper_pp": -2.8333333333333335
+      },
+      "cluster_sign_flip_p": 0.01123046875,
+      "holm_adjusted_cluster_p": 0.07861328125,
+      "holm_adjusted_all_contrasts_p": 0.16845703125,
+      "pair_independence_mcnemar_p": 2.462042856524791e-8,
+      "families": [
+        {
+          "task": "business-freight-billing",
+          "domain": "business",
+          "pairs": 30,
+          "left_correct": 4,
+          "right_correct": 6
+        },
+        {
+          "task": "business-hotel-stay-charges",
+          "domain": "business",
+          "pairs": 30,
+          "left_correct": 5,
+          "right_correct": 3
+        },
+        {
+          "task": "business-inventory-promises",
+          "domain": "business",
+          "pairs": 30,
+          "left_correct": 6,
+          "right_correct": 6
+        },
+        {
+          "task": "business-loyalty-redemptions",
+          "domain": "business",
+          "pairs": 30,
+          "left_correct": 2,
+          "right_correct": 2
+        },
+        {
+          "task": "business-order-release",
+          "domain": "business",
+          "pairs": 30,
+          "left_correct": 6,
+          "right_correct": 6
+        },
+        {
+          "task": "business-purchase-approvals",
+          "domain": "business",
+          "pairs": 30,
+          "left_correct": 6,
+          "right_correct": 6
+        },
+        {
+          "task": "business-return-refunds",
+          "domain": "business",
+          "pairs": 30,
+          "left_correct": 6,
+          "right_correct": 6
+        },
+        {
+          "task": "business-subscription-invoices",
+          "domain": "business",
+          "pairs": 30,
+          "left_correct": 6,
+          "right_correct": 5
+        },
+        {
+          "task": "business-vehicle-quotes",
+          "domain": "business",
+          "pairs": 30,
+          "left_correct": 6,
+          "right_correct": 6
+        },
+        {
+          "task": "business-warranty-eligibility",
+          "domain": "business",
+          "pairs": 30,
+          "left_correct": 6,
+          "right_correct": 6
+        },
+        {
+          "task": "cs-cache",
+          "domain": "cs",
+          "pairs": 90,
+          "left_correct": 32,
+          "right_correct": 37
+        },
+        {
+          "task": "cs-configuration",
+          "domain": "cs",
+          "pairs": 90,
+          "left_correct": 30,
+          "right_correct": 41
+        },
+        {
+          "task": "cs-expressions",
+          "domain": "cs",
+          "pairs": 90,
+          "left_correct": 22,
+          "right_correct": 29
+        },
+        {
+          "task": "cs-intervals",
+          "domain": "cs",
+          "pairs": 90,
+          "left_correct": 25,
+          "right_correct": 31
+        },
+        {
+          "task": "cs-inventory",
+          "domain": "cs",
+          "pairs": 90,
+          "left_correct": 25,
+          "right_correct": 40
+        },
+        {
+          "task": "cs-ledger",
+          "domain": "cs",
+          "pairs": 90,
+          "left_correct": 27,
+          "right_correct": 33
+        },
+        {
+          "task": "cs-planner",
+          "domain": "cs",
+          "pairs": 90,
+          "left_correct": 33,
+          "right_correct": 26
+        },
+        {
+          "task": "cs-policy",
+          "domain": "cs",
+          "pairs": 90,
+          "left_correct": 27,
+          "right_correct": 42
+        },
+        {
+          "task": "cs-streaming",
+          "domain": "cs",
+          "pairs": 90,
+          "left_correct": 20,
+          "right_correct": 31
+        },
+        {
+          "task": "cs-workflow",
+          "domain": "cs",
+          "pairs": 90,
+          "left_correct": 34,
+          "right_correct": 42
+        }
+      ]
+    }
+  ],
+  "secondary_comparisons": [
+    {
+      "comparison": {
+        "axis": "representation",
+        "left": "plain",
+        "right": "golfed"
+      },
+      "language": null,
+      "pairs": 1500,
+      "left_correct": 640,
+      "right_correct": 583,
+      "left_only_correct": 155,
+      "right_only_correct": 98,
+      "difference_pp": 3.8,
+      "bootstrap_95_interval_pp": {
+        "lower_pp": 1.9333333333333333,
+        "upper_pp": 5.8
+      },
+      "cluster_sign_flip_p": 0.00390625,
+      "holm_adjusted_cluster_p": 0.015625,
+      "holm_adjusted_all_contrasts_p": 0.06640625,
+      "pair_independence_mcnemar_p": 0.00040910004688427947,
+      "families": [
+        {
+          "task": "cs-cache",
+          "domain": "cs",
+          "pairs": 150,
+          "left_correct": 77,
+          "right_correct": 63
+        },
+        {
+          "task": "cs-configuration",
+          "domain": "cs",
+          "pairs": 150,
+          "left_correct": 88,
+          "right_correct": 87
+        },
+        {
+          "task": "cs-expressions",
+          "domain": "cs",
+          "pairs": 150,
+          "left_correct": 60,
+          "right_correct": 52
+        },
+        {
+          "task": "cs-intervals",
+          "domain": "cs",
+          "pairs": 150,
+          "left_correct": 41,
+          "right_correct": 41
+        },
+        {
+          "task": "cs-inventory",
+          "domain": "cs",
+          "pairs": 150,
+          "left_correct": 60,
+          "right_correct": 56
+        },
+        {
+          "task": "cs-ledger",
+          "domain": "cs",
+          "pairs": 150,
+          "left_correct": 51,
+          "right_correct": 50
+        },
+        {
+          "task": "cs-planner",
+          "domain": "cs",
+          "pairs": 150,
+          "left_correct": 63,
+          "right_correct": 62
+        },
+        {
+          "task": "cs-policy",
+          "domain": "cs",
+          "pairs": 150,
+          "left_correct": 65,
+          "right_correct": 58
+        },
+        {
+          "task": "cs-streaming",
+          "domain": "cs",
+          "pairs": 150,
+          "left_correct": 60,
+          "right_correct": 49
+        },
+        {
+          "task": "cs-workflow",
+          "domain": "cs",
+          "pairs": 150,
+          "left_correct": 75,
+          "right_correct": 65
+        }
+      ]
+    },
+    {
+      "comparison": {
+        "axis": "representation",
+        "left": "plain",
+        "right": "no-implementation"
+      },
+      "language": null,
+      "pairs": 1500,
+      "left_correct": 640,
+      "right_correct": 545,
+      "left_only_correct": 209,
+      "right_only_correct": 114,
+      "difference_pp": 6.333333333333333,
+      "bootstrap_95_interval_pp": {
+        "lower_pp": 0.6,
+        "upper_pp": 11.8
+      },
+      "cluster_sign_flip_p": 0.07421875,
+      "holm_adjusted_cluster_p": 0.22265625,
+      "holm_adjusted_all_contrasts_p": 0.96484375,
+      "pair_independence_mcnemar_p": 1.3866939574750683e-7,
+      "families": [
+        {
+          "task": "cs-cache",
+          "domain": "cs",
+          "pairs": 150,
+          "left_correct": 77,
+          "right_correct": 50
+        },
+        {
+          "task": "cs-configuration",
+          "domain": "cs",
+          "pairs": 150,
+          "left_correct": 88,
+          "right_correct": 63
+        },
+        {
+          "task": "cs-expressions",
+          "domain": "cs",
+          "pairs": 150,
+          "left_correct": 60,
+          "right_correct": 46
+        },
+        {
+          "task": "cs-intervals",
+          "domain": "cs",
+          "pairs": 150,
+          "left_correct": 41,
+          "right_correct": 57
+        },
+        {
+          "task": "cs-inventory",
+          "domain": "cs",
+          "pairs": 150,
+          "left_correct": 60,
+          "right_correct": 67
+        },
+        {
+          "task": "cs-ledger",
+          "domain": "cs",
+          "pairs": 150,
+          "left_correct": 51,
+          "right_correct": 44
+        },
+        {
+          "task": "cs-planner",
+          "domain": "cs",
+          "pairs": 150,
+          "left_correct": 63,
+          "right_correct": 63
+        },
+        {
+          "task": "cs-policy",
+          "domain": "cs",
+          "pairs": 150,
+          "left_correct": 65,
+          "right_correct": 57
+        },
+        {
+          "task": "cs-streaming",
+          "domain": "cs",
+          "pairs": 150,
+          "left_correct": 60,
+          "right_correct": 35
+        },
+        {
+          "task": "cs-workflow",
+          "domain": "cs",
+          "pairs": 150,
+          "left_correct": 75,
+          "right_correct": 63
+        }
+      ]
+    },
+    {
+      "comparison": {
+        "axis": "representation",
+        "left": "golfed",
+        "right": "no-implementation"
+      },
+      "language": null,
+      "pairs": 1500,
+      "left_correct": 583,
+      "right_correct": 545,
+      "left_only_correct": 183,
+      "right_only_correct": 145,
+      "difference_pp": 2.533333333333333,
+      "bootstrap_95_interval_pp": {
+        "lower_pp": -2.068333333333332,
+        "upper_pp": 7.133333333333334
+      },
+      "cluster_sign_flip_p": 0.34765625,
+      "holm_adjusted_cluster_p": 0.69439697265625,
+      "holm_adjusted_all_contrasts_p": 1.0,
+      "pair_independence_mcnemar_p": 0.04089068911797303,
+      "families": [
+        {
+          "task": "cs-cache",
+          "domain": "cs",
+          "pairs": 150,
+          "left_correct": 63,
+          "right_correct": 50
+        },
+        {
+          "task": "cs-configuration",
+          "domain": "cs",
+          "pairs": 150,
+          "left_correct": 87,
+          "right_correct": 63
+        },
+        {
+          "task": "cs-expressions",
+          "domain": "cs",
+          "pairs": 150,
+          "left_correct": 52,
+          "right_correct": 46
+        },
+        {
+          "task": "cs-intervals",
+          "domain": "cs",
+          "pairs": 150,
+          "left_correct": 41,
+          "right_correct": 57
+        },
+        {
+          "task": "cs-inventory",
+          "domain": "cs",
+          "pairs": 150,
+          "left_correct": 56,
+          "right_correct": 67
+        },
+        {
+          "task": "cs-ledger",
+          "domain": "cs",
+          "pairs": 150,
+          "left_correct": 50,
+          "right_correct": 44
+        },
+        {
+          "task": "cs-planner",
+          "domain": "cs",
+          "pairs": 150,
+          "left_correct": 62,
+          "right_correct": 63
+        },
+        {
+          "task": "cs-policy",
+          "domain": "cs",
+          "pairs": 150,
+          "left_correct": 58,
+          "right_correct": 57
+        },
+        {
+          "task": "cs-streaming",
+          "domain": "cs",
+          "pairs": 150,
+          "left_correct": 49,
+          "right_correct": 35
+        },
+        {
+          "task": "cs-workflow",
+          "domain": "cs",
+          "pairs": 150,
+          "left_correct": 65,
+          "right_correct": 63
+        }
+      ]
+    },
+    {
+      "comparison": {
+        "axis": "feedback",
+        "left": "checked",
+        "right": "raw"
+      },
+      "language": null,
+      "pairs": 3000,
+      "left_correct": 1030,
+      "right_correct": 1009,
+      "left_only_correct": 212,
+      "right_only_correct": 191,
+      "difference_pp": 0.7,
+      "bootstrap_95_interval_pp": {
+        "lower_pp": -0.6,
+        "upper_pp": 1.9666666666666666
+      },
+      "cluster_sign_flip_p": 0.347198486328125,
+      "holm_adjusted_cluster_p": 0.69439697265625,
+      "holm_adjusted_all_contrasts_p": 1.0,
+      "pair_independence_mcnemar_p": 0.3191195774528606,
+      "families": [
+        {
+          "task": "business-freight-billing",
+          "domain": "business",
+          "pairs": 75,
+          "left_correct": 14,
+          "right_correct": 14
+        },
+        {
+          "task": "business-hotel-stay-charges",
+          "domain": "business",
+          "pairs": 75,
+          "left_correct": 12,
+          "right_correct": 8
+        },
+        {
+          "task": "business-inventory-promises",
+          "domain": "business",
+          "pairs": 75,
+          "left_correct": 17,
+          "right_correct": 19
+        },
+        {
+          "task": "business-loyalty-redemptions",
+          "domain": "business",
+          "pairs": 75,
+          "left_correct": 8,
+          "right_correct": 7
+        },
+        {
+          "task": "business-order-release",
+          "domain": "business",
+          "pairs": 75,
+          "left_correct": 15,
+          "right_correct": 14
+        },
+        {
+          "task": "business-purchase-approvals",
+          "domain": "business",
+          "pairs": 75,
+          "left_correct": 15,
+          "right_correct": 16
+        },
+        {
+          "task": "business-return-refunds",
+          "domain": "business",
+          "pairs": 75,
+          "left_correct": 15,
+          "right_correct": 15
+        },
+        {
+          "task": "business-subscription-invoices",
+          "domain": "business",
+          "pairs": 75,
+          "left_correct": 10,
+          "right_correct": 12
+        },
+        {
+          "task": "business-vehicle-quotes",
+          "domain": "business",
+          "pairs": 75,
+          "left_correct": 15,
+          "right_correct": 15
+        },
+        {
+          "task": "business-warranty-eligibility",
+          "domain": "business",
+          "pairs": 75,
+          "left_correct": 15,
+          "right_correct": 15
+        },
+        {
+          "task": "cs-cache",
+          "domain": "cs",
+          "pairs": 225,
+          "left_correct": 97,
+          "right_correct": 93
+        },
+        {
+          "task": "cs-configuration",
+          "domain": "cs",
+          "pairs": 225,
+          "left_correct": 121,
+          "right_correct": 117
+        },
+        {
+          "task": "cs-expressions",
+          "domain": "cs",
+          "pairs": 225,
+          "left_correct": 84,
+          "right_correct": 74
+        },
+        {
+          "task": "cs-intervals",
+          "domain": "cs",
+          "pairs": 225,
+          "left_correct": 67,
+          "right_correct": 72
+        },
+        {
+          "task": "cs-inventory",
+          "domain": "cs",
+          "pairs": 225,
+          "left_correct": 89,
+          "right_correct": 94
+        },
+        {
+          "task": "cs-ledger",
+          "domain": "cs",
+          "pairs": 225,
+          "left_correct": 77,
+          "right_correct": 68
+        },
+        {
+          "task": "cs-planner",
+          "domain": "cs",
+          "pairs": 225,
+          "left_correct": 91,
+          "right_correct": 97
+        },
+        {
+          "task": "cs-policy",
+          "domain": "cs",
+          "pairs": 225,
+          "left_correct": 88,
+          "right_correct": 92
+        },
+        {
+          "task": "cs-streaming",
+          "domain": "cs",
+          "pairs": 225,
+          "left_correct": 76,
+          "right_correct": 68
+        },
+        {
+          "task": "cs-workflow",
+          "domain": "cs",
+          "pairs": 225,
+          "left_correct": 104,
+          "right_correct": 99
+        }
+      ]
+    }
+  ],
+  "feedback_by_language": [
+    {
+      "comparison": {
+        "axis": "feedback",
+        "left": "checked",
+        "right": "raw"
+      },
+      "language": "python",
+      "pairs": 600,
+      "left_correct": 229,
+      "right_correct": 225,
+      "left_only_correct": 47,
+      "right_only_correct": 43,
+      "difference_pp": 0.6666666666666666,
+      "bootstrap_95_interval_pp": {
+        "lower_pp": -2.8374999999999964,
+        "upper_pp": 4.333333333333333
+      },
+      "cluster_sign_flip_p": 0.797607421875,
+      "holm_adjusted_cluster_p": 1.0,
+      "holm_adjusted_all_contrasts_p": 1.0,
+      "pair_independence_mcnemar_p": 0.7520332015985947,
+      "families": [
+        {
+          "task": "business-freight-billing",
+          "domain": "business",
+          "pairs": 15,
+          "left_correct": 3,
+          "right_correct": 3
+        },
+        {
+          "task": "business-hotel-stay-charges",
+          "domain": "business",
+          "pairs": 15,
+          "left_correct": 2,
+          "right_correct": 1
+        },
+        {
+          "task": "business-inventory-promises",
+          "domain": "business",
+          "pairs": 15,
+          "left_correct": 4,
+          "right_correct": 4
+        },
+        {
+          "task": "business-loyalty-redemptions",
+          "domain": "business",
+          "pairs": 15,
+          "left_correct": 3,
+          "right_correct": 1
+        },
+        {
+          "task": "business-order-release",
+          "domain": "business",
+          "pairs": 15,
+          "left_correct": 3,
+          "right_correct": 2
+        },
+        {
+          "task": "business-purchase-approvals",
+          "domain": "business",
+          "pairs": 15,
+          "left_correct": 2,
+          "right_correct": 3
+        },
+        {
+          "task": "business-return-refunds",
+          "domain": "business",
+          "pairs": 15,
+          "left_correct": 3,
+          "right_correct": 3
+        },
+        {
+          "task": "business-subscription-invoices",
+          "domain": "business",
+          "pairs": 15,
+          "left_correct": 3,
+          "right_correct": 3
+        },
+        {
+          "task": "business-vehicle-quotes",
+          "domain": "business",
+          "pairs": 15,
+          "left_correct": 3,
+          "right_correct": 3
+        },
+        {
+          "task": "business-warranty-eligibility",
+          "domain": "business",
+          "pairs": 15,
+          "left_correct": 3,
+          "right_correct": 3
+        },
+        {
+          "task": "cs-cache",
+          "domain": "cs",
+          "pairs": 45,
+          "left_correct": 18,
+          "right_correct": 24
+        },
+        {
+          "task": "cs-configuration",
+          "domain": "cs",
+          "pairs": 45,
+          "left_correct": 30,
+          "right_correct": 25
+        },
+        {
+          "task": "cs-expressions",
+          "domain": "cs",
+          "pairs": 45,
+          "left_correct": 20,
+          "right_correct": 17
+        },
+        {
+          "task": "cs-intervals",
+          "domain": "cs",
+          "pairs": 45,
+          "left_correct": 14,
+          "right_correct": 16
+        },
+        {
+          "task": "cs-inventory",
+          "domain": "cs",
+          "pairs": 45,
+          "left_correct": 25,
+          "right_correct": 23
+        },
+        {
+          "task": "cs-ledger",
+          "domain": "cs",
+          "pairs": 45,
+          "left_correct": 12,
+          "right_correct": 15
+        },
+        {
+          "task": "cs-planner",
+          "domain": "cs",
+          "pairs": 45,
+          "left_correct": 23,
+          "right_correct": 24
+        },
+        {
+          "task": "cs-policy",
+          "domain": "cs",
+          "pairs": 45,
+          "left_correct": 18,
+          "right_correct": 18
+        },
+        {
+          "task": "cs-streaming",
+          "domain": "cs",
+          "pairs": 45,
+          "left_correct": 14,
+          "right_correct": 16
+        },
+        {
+          "task": "cs-workflow",
+          "domain": "cs",
+          "pairs": 45,
+          "left_correct": 26,
+          "right_correct": 21
+        }
+      ]
+    },
+    {
+      "comparison": {
+        "axis": "feedback",
+        "left": "checked",
+        "right": "raw"
+      },
+      "language": "javascript",
+      "pairs": 600,
+      "left_correct": 228,
+      "right_correct": 221,
+      "left_only_correct": 43,
+      "right_only_correct": 36,
+      "difference_pp": 1.1666666666666667,
+      "bootstrap_95_interval_pp": {
+        "lower_pp": -1.1666666666666667,
+        "upper_pp": 3.8333333333333335
+      },
+      "cluster_sign_flip_p": 0.513671875,
+      "holm_adjusted_cluster_p": 1.0,
+      "holm_adjusted_all_contrasts_p": 1.0,
+      "pair_independence_mcnemar_p": 0.49989687686032663,
+      "families": [
+        {
+          "task": "business-freight-billing",
+          "domain": "business",
+          "pairs": 15,
+          "left_correct": 3,
+          "right_correct": 3
+        },
+        {
+          "task": "business-hotel-stay-charges",
+          "domain": "business",
+          "pairs": 15,
+          "left_correct": 2,
+          "right_correct": 2
+        },
+        {
+          "task": "business-inventory-promises",
+          "domain": "business",
+          "pairs": 15,
+          "left_correct": 4,
+          "right_correct": 6
+        },
+        {
+          "task": "business-loyalty-redemptions",
+          "domain": "business",
+          "pairs": 15,
+          "left_correct": 1,
+          "right_correct": 2
+        },
+        {
+          "task": "business-order-release",
+          "domain": "business",
+          "pairs": 15,
+          "left_correct": 3,
+          "right_correct": 3
+        },
+        {
+          "task": "business-purchase-approvals",
+          "domain": "business",
+          "pairs": 15,
+          "left_correct": 3,
+          "right_correct": 4
+        },
+        {
+          "task": "business-return-refunds",
+          "domain": "business",
+          "pairs": 15,
+          "left_correct": 3,
+          "right_correct": 3
+        },
+        {
+          "task": "business-subscription-invoices",
+          "domain": "business",
+          "pairs": 15,
+          "left_correct": 2,
+          "right_correct": 2
+        },
+        {
+          "task": "business-vehicle-quotes",
+          "domain": "business",
+          "pairs": 15,
+          "left_correct": 3,
+          "right_correct": 3
+        },
+        {
+          "task": "business-warranty-eligibility",
+          "domain": "business",
+          "pairs": 15,
+          "left_correct": 3,
+          "right_correct": 3
+        },
+        {
+          "task": "cs-cache",
+          "domain": "cs",
+          "pairs": 45,
+          "left_correct": 20,
+          "right_correct": 19
+        },
+        {
+          "task": "cs-configuration",
+          "domain": "cs",
+          "pairs": 45,
+          "left_correct": 28,
+          "right_correct": 28
+        },
+        {
+          "task": "cs-expressions",
+          "domain": "cs",
+          "pairs": 45,
+          "left_correct": 24,
+          "right_correct": 19
+        },
+        {
+          "task": "cs-intervals",
+          "domain": "cs",
+          "pairs": 45,
+          "left_correct": 15,
+          "right_correct": 14
+        },
+        {
+          "task": "cs-inventory",
+          "domain": "cs",
+          "pairs": 45,
+          "left_correct": 18,
+          "right_correct": 20
+        },
+        {
+          "task": "cs-ledger",
+          "domain": "cs",
+          "pairs": 45,
+          "left_correct": 13,
+          "right_correct": 13
+        },
+        {
+          "task": "cs-planner",
+          "domain": "cs",
+          "pairs": 45,
+          "left_correct": 23,
+          "right_correct": 23
+        },
+        {
+          "task": "cs-policy",
+          "domain": "cs",
+          "pairs": 45,
+          "left_correct": 22,
+          "right_correct": 23
+        },
+        {
+          "task": "cs-streaming",
+          "domain": "cs",
+          "pairs": 45,
+          "left_correct": 18,
+          "right_correct": 12
+        },
+        {
+          "task": "cs-workflow",
+          "domain": "cs",
+          "pairs": 45,
+          "left_correct": 20,
+          "right_correct": 19
+        }
+      ]
+    },
+    {
+      "comparison": {
+        "axis": "feedback",
+        "left": "checked",
+        "right": "raw"
+      },
+      "language": "rust",
+      "pairs": 600,
+      "left_correct": 201,
+      "right_correct": 203,
+      "left_only_correct": 37,
+      "right_only_correct": 39,
+      "difference_pp": -0.3333333333333333,
+      "bootstrap_95_interval_pp": {
+        "lower_pp": -2.6666666666666665,
+        "upper_pp": 2.0
+      },
+      "cluster_sign_flip_p": 0.89453125,
+      "holm_adjusted_cluster_p": 1.0,
+      "holm_adjusted_all_contrasts_p": 1.0,
+      "pair_independence_mcnemar_p": 0.9087769252754921,
+      "families": [
+        {
+          "task": "business-freight-billing",
+          "domain": "business",
+          "pairs": 15,
+          "left_correct": 3,
+          "right_correct": 3
+        },
+        {
+          "task": "business-hotel-stay-charges",
+          "domain": "business",
+          "pairs": 15,
+          "left_correct": 2,
+          "right_correct": 3
+        },
+        {
+          "task": "business-inventory-promises",
+          "domain": "business",
+          "pairs": 15,
+          "left_correct": 3,
+          "right_correct": 3
+        },
+        {
+          "task": "business-loyalty-redemptions",
+          "domain": "business",
+          "pairs": 15,
+          "left_correct": 2,
+          "right_correct": 2
+        },
+        {
+          "task": "business-order-release",
+          "domain": "business",
+          "pairs": 15,
+          "left_correct": 3,
+          "right_correct": 3
+        },
+        {
+          "task": "business-purchase-approvals",
+          "domain": "business",
+          "pairs": 15,
+          "left_correct": 4,
+          "right_correct": 3
+        },
+        {
+          "task": "business-return-refunds",
+          "domain": "business",
+          "pairs": 15,
+          "left_correct": 3,
+          "right_correct": 3
+        },
+        {
+          "task": "business-subscription-invoices",
+          "domain": "business",
+          "pairs": 15,
+          "left_correct": 0,
+          "right_correct": 1
+        },
+        {
+          "task": "business-vehicle-quotes",
+          "domain": "business",
+          "pairs": 15,
+          "left_correct": 3,
+          "right_correct": 3
+        },
+        {
+          "task": "business-warranty-eligibility",
+          "domain": "business",
+          "pairs": 15,
+          "left_correct": 3,
+          "right_correct": 3
+        },
+        {
+          "task": "cs-cache",
+          "domain": "cs",
+          "pairs": 45,
+          "left_correct": 21,
+          "right_correct": 19
+        },
+        {
+          "task": "cs-configuration",
+          "domain": "cs",
+          "pairs": 45,
+          "left_correct": 28,
+          "right_correct": 28
+        },
+        {
+          "task": "cs-expressions",
+          "domain": "cs",
+          "pairs": 45,
+          "left_correct": 13,
+          "right_correct": 14
+        },
+        {
+          "task": "cs-intervals",
+          "domain": "cs",
+          "pairs": 45,
+          "left_correct": 12,
+          "right_correct": 12
+        },
+        {
+          "task": "cs-inventory",
+          "domain": "cs",
+          "pairs": 45,
+          "left_correct": 14,
+          "right_correct": 18
+        },
+        {
+          "task": "cs-ledger",
+          "domain": "cs",
+          "pairs": 45,
+          "left_correct": 18,
+          "right_correct": 14
+        },
+        {
+          "task": "cs-planner",
+          "domain": "cs",
+          "pairs": 45,
+          "left_correct": 18,
+          "right_correct": 18
+        },
+        {
+          "task": "cs-policy",
+          "domain": "cs",
+          "pairs": 45,
+          "left_correct": 15,
+          "right_correct": 15
+        },
+        {
+          "task": "cs-streaming",
+          "domain": "cs",
+          "pairs": 45,
+          "left_correct": 15,
+          "right_correct": 18
+        },
+        {
+          "task": "cs-workflow",
+          "domain": "cs",
+          "pairs": 45,
+          "left_correct": 21,
+          "right_correct": 20
+        }
+      ]
+    },
+    {
+      "comparison": {
+        "axis": "feedback",
+        "left": "checked",
+        "right": "raw"
+      },
+      "language": "c",
+      "pairs": 600,
+      "left_correct": 166,
+      "right_correct": 162,
+      "left_only_correct": 45,
+      "right_only_correct": 41,
+      "difference_pp": 0.6666666666666666,
+      "bootstrap_95_interval_pp": {
+        "lower_pp": -2.5,
+        "upper_pp": 3.6666666666666665
+      },
+      "cluster_sign_flip_p": 0.759765625,
+      "holm_adjusted_cluster_p": 1.0,
+      "holm_adjusted_all_contrasts_p": 1.0,
+      "pair_independence_mcnemar_p": 0.7465343822890573,
+      "families": [
+        {
+          "task": "business-freight-billing",
+          "domain": "business",
+          "pairs": 15,
+          "left_correct": 1,
+          "right_correct": 3
+        },
+        {
+          "task": "business-hotel-stay-charges",
+          "domain": "business",
+          "pairs": 15,
+          "left_correct": 4,
+          "right_correct": 1
+        },
+        {
+          "task": "business-inventory-promises",
+          "domain": "business",
+          "pairs": 15,
+          "left_correct": 3,
+          "right_correct": 3
+        },
+        {
+          "task": "business-loyalty-redemptions",
+          "domain": "business",
+          "pairs": 15,
+          "left_correct": 1,
+          "right_correct": 1
+        },
+        {
+          "task": "business-order-release",
+          "domain": "business",
+          "pairs": 15,
+          "left_correct": 3,
+          "right_correct": 3
+        },
+        {
+          "task": "business-purchase-approvals",
+          "domain": "business",
+          "pairs": 15,
+          "left_correct": 3,
+          "right_correct": 3
+        },
+        {
+          "task": "business-return-refunds",
+          "domain": "business",
+          "pairs": 15,
+          "left_correct": 3,
+          "right_correct": 3
+        },
+        {
+          "task": "business-subscription-invoices",
+          "domain": "business",
+          "pairs": 15,
+          "left_correct": 3,
+          "right_correct": 3
+        },
+        {
+          "task": "business-vehicle-quotes",
+          "domain": "business",
+          "pairs": 15,
+          "left_correct": 3,
+          "right_correct": 3
+        },
+        {
+          "task": "business-warranty-eligibility",
+          "domain": "business",
+          "pairs": 15,
+          "left_correct": 3,
+          "right_correct": 3
+        },
+        {
+          "task": "cs-cache",
+          "domain": "cs",
+          "pairs": 45,
+          "left_correct": 17,
+          "right_correct": 15
+        },
+        {
+          "task": "cs-configuration",
+          "domain": "cs",
+          "pairs": 45,
+          "left_correct": 15,
+          "right_correct": 15
+        },
+        {
+          "task": "cs-expressions",
+          "domain": "cs",
+          "pairs": 45,
+          "left_correct": 12,
+          "right_correct": 10
+        },
+        {
+          "task": "cs-intervals",
+          "domain": "cs",
+          "pairs": 45,
+          "left_correct": 11,
+          "right_correct": 14
+        },
+        {
+          "task": "cs-inventory",
+          "domain": "cs",
+          "pairs": 45,
+          "left_correct": 12,
+          "right_correct": 13
+        },
+        {
+          "task": "cs-ledger",
+          "domain": "cs",
+          "pairs": 45,
+          "left_correct": 16,
+          "right_correct": 11
+        },
+        {
+          "task": "cs-planner",
+          "domain": "cs",
+          "pairs": 45,
+          "left_correct": 14,
+          "right_correct": 19
+        },
+        {
+          "task": "cs-policy",
+          "domain": "cs",
+          "pairs": 45,
+          "left_correct": 14,
+          "right_correct": 13
+        },
+        {
+          "task": "cs-streaming",
+          "domain": "cs",
+          "pairs": 45,
+          "left_correct": 11,
+          "right_correct": 9
+        },
+        {
+          "task": "cs-workflow",
+          "domain": "cs",
+          "pairs": 45,
+          "left_correct": 17,
+          "right_correct": 17
+        }
+      ]
+    },
+    {
+      "comparison": {
+        "axis": "feedback",
+        "left": "checked",
+        "right": "raw"
+      },
+      "language": "java",
+      "pairs": 600,
+      "left_correct": 206,
+      "right_correct": 198,
+      "left_only_correct": 40,
+      "right_only_correct": 32,
+      "difference_pp": 1.3333333333333333,
+      "bootstrap_95_interval_pp": {
+        "lower_pp": -1.6666666666666667,
+        "upper_pp": 4.333333333333333
+      },
+      "cluster_sign_flip_p": 0.4765625,
+      "holm_adjusted_cluster_p": 1.0,
+      "holm_adjusted_all_contrasts_p": 1.0,
+      "pair_independence_mcnemar_p": 0.4095793959270717,
+      "families": [
+        {
+          "task": "business-freight-billing",
+          "domain": "business",
+          "pairs": 15,
+          "left_correct": 4,
+          "right_correct": 2
+        },
+        {
+          "task": "business-hotel-stay-charges",
+          "domain": "business",
+          "pairs": 15,
+          "left_correct": 2,
+          "right_correct": 1
+        },
+        {
+          "task": "business-inventory-promises",
+          "domain": "business",
+          "pairs": 15,
+          "left_correct": 3,
+          "right_correct": 3
+        },
+        {
+          "task": "business-loyalty-redemptions",
+          "domain": "business",
+          "pairs": 15,
+          "left_correct": 1,
+          "right_correct": 1
+        },
+        {
+          "task": "business-order-release",
+          "domain": "business",
+          "pairs": 15,
+          "left_correct": 3,
+          "right_correct": 3
+        },
+        {
+          "task": "business-purchase-approvals",
+          "domain": "business",
+          "pairs": 15,
+          "left_correct": 3,
+          "right_correct": 3
+        },
+        {
+          "task": "business-return-refunds",
+          "domain": "business",
+          "pairs": 15,
+          "left_correct": 3,
+          "right_correct": 3
+        },
+        {
+          "task": "business-subscription-invoices",
+          "domain": "business",
+          "pairs": 15,
+          "left_correct": 2,
+          "right_correct": 3
+        },
+        {
+          "task": "business-vehicle-quotes",
+          "domain": "business",
+          "pairs": 15,
+          "left_correct": 3,
+          "right_correct": 3
+        },
+        {
+          "task": "business-warranty-eligibility",
+          "domain": "business",
+          "pairs": 15,
+          "left_correct": 3,
+          "right_correct": 3
+        },
+        {
+          "task": "cs-cache",
+          "domain": "cs",
+          "pairs": 45,
+          "left_correct": 21,
+          "right_correct": 16
+        },
+        {
+          "task": "cs-configuration",
+          "domain": "cs",
+          "pairs": 45,
+          "left_correct": 20,
+          "right_correct": 21
+        },
+        {
+          "task": "cs-expressions",
+          "domain": "cs",
+          "pairs": 45,
+          "left_correct": 15,
+          "right_correct": 14
+        },
+        {
+          "task": "cs-intervals",
+          "domain": "cs",
+          "pairs": 45,
+          "left_correct": 15,
+          "right_correct": 16
+        },
+        {
+          "task": "cs-inventory",
+          "domain": "cs",
+          "pairs": 45,
+          "left_correct": 20,
+          "right_correct": 20
+        },
+        {
+          "task": "cs-ledger",
+          "domain": "cs",
+          "pairs": 45,
+          "left_correct": 18,
+          "right_correct": 15
+        },
+        {
+          "task": "cs-planner",
+          "domain": "cs",
+          "pairs": 45,
+          "left_correct": 13,
+          "right_correct": 13
+        },
+        {
+          "task": "cs-policy",
+          "domain": "cs",
+          "pairs": 45,
+          "left_correct": 19,
+          "right_correct": 23
+        },
+        {
+          "task": "cs-streaming",
+          "domain": "cs",
+          "pairs": 45,
+          "left_correct": 18,
+          "right_correct": 13
+        },
+        {
+          "task": "cs-workflow",
+          "domain": "cs",
+          "pairs": 45,
+          "left_correct": 20,
+          "right_correct": 22
+        }
+      ]
+    }
+  ],
+  "model_language_accuracy": [
+    {
+      "model": "deepseek3",
+      "language": "python",
+      "attempts": 240,
+      "source_correct": 132,
+      "normal_correct": 132
+    },
+    {
+      "model": "deepseek3",
+      "language": "javascript",
+      "attempts": 240,
+      "source_correct": 131,
+      "normal_correct": 131
+    },
+    {
+      "model": "deepseek3",
+      "language": "rust",
+      "attempts": 240,
+      "source_correct": 109,
+      "normal_correct": 109
+    },
+    {
+      "model": "deepseek3",
+      "language": "c",
+      "attempts": 240,
+      "source_correct": 89,
+      "normal_correct": 87
+    },
+    {
+      "model": "deepseek3",
+      "language": "java",
+      "attempts": 240,
+      "source_correct": 116,
+      "normal_correct": 116
+    },
+    {
+      "model": "haiku55",
+      "language": "python",
+      "attempts": 240,
+      "source_correct": 231,
+      "normal_correct": 229
+    },
+    {
+      "model": "haiku55",
+      "language": "javascript",
+      "attempts": 240,
+      "source_correct": 231,
+      "normal_correct": 227
+    },
+    {
+      "model": "haiku55",
+      "language": "rust",
+      "attempts": 240,
+      "source_correct": 225,
+      "normal_correct": 224
+    },
+    {
+      "model": "haiku55",
+      "language": "c",
+      "attempts": 240,
+      "source_correct": 215,
+      "normal_correct": 213
+    },
+    {
+      "model": "haiku55",
+      "language": "java",
+      "attempts": 240,
+      "source_correct": 226,
+      "normal_correct": 224
+    },
+    {
+      "model": "mistral24",
+      "language": "python",
+      "attempts": 240,
+      "source_correct": 49,
+      "normal_correct": 49
+    },
+    {
+      "model": "mistral24",
+      "language": "javascript",
+      "attempts": 240,
+      "source_correct": 38,
+      "normal_correct": 37
+    },
+    {
+      "model": "mistral24",
+      "language": "rust",
+      "attempts": 240,
+      "source_correct": 38,
+      "normal_correct": 38
+    },
+    {
+      "model": "mistral24",
+      "language": "c",
+      "attempts": 240,
+      "source_correct": 10,
+      "normal_correct": 10
+    },
+    {
+      "model": "mistral24",
+      "language": "java",
+      "attempts": 240,
+      "source_correct": 62,
+      "normal_correct": 62
+    },
+    {
+      "model": "qwen14",
+      "language": "python",
+      "attempts": 240,
+      "source_correct": 1,
+      "normal_correct": 1
+    },
+    {
+      "model": "qwen14",
+      "language": "javascript",
+      "attempts": 240,
+      "source_correct": 0,
+      "normal_correct": 0
+    },
+    {
+      "model": "qwen14",
+      "language": "rust",
+      "attempts": 240,
+      "source_correct": 0,
+      "normal_correct": 0
+    },
+    {
+      "model": "qwen14",
+      "language": "c",
+      "attempts": 240,
+      "source_correct": 0,
+      "normal_correct": 0
+    },
+    {
+      "model": "qwen14",
+      "language": "java",
+      "attempts": 240,
+      "source_correct": 0,
+      "normal_correct": 0
+    },
+    {
+      "model": "qwen32",
+      "language": "python",
+      "attempts": 240,
+      "source_correct": 41,
+      "normal_correct": 41
+    },
+    {
+      "model": "qwen32",
+      "language": "javascript",
+      "attempts": 240,
+      "source_correct": 49,
+      "normal_correct": 47
+    },
+    {
+      "model": "qwen32",
+      "language": "rust",
+      "attempts": 240,
+      "source_correct": 32,
+      "normal_correct": 32
+    },
+    {
+      "model": "qwen32",
+      "language": "c",
+      "attempts": 240,
+      "source_correct": 14,
+      "normal_correct": 13
+    },
+    {
+      "model": "qwen32",
+      "language": "java",
+      "attempts": 240,
+      "source_correct": 0,
+      "normal_correct": 0
+    }
+  ],
+  "resource_totals": {
+    "scheduled": 6000,
+    "recorded": 6000,
+    "graded": 6000,
+    "pending": 0,
+    "source_correct": 2039,
+    "normal_completed": 5817,
+    "normal_correct": 2022,
+    "statuses": {
+      "completed": 5817,
+      "budget_exhausted": 174,
+      "truncated": 9
+    },
+    "program_outcomes": {
+      "exact_success": 2039,
+      "wrong_answer": 3114,
+      "build_failure": 331,
+      "program_failure": 371,
+      "build_output_limit": 3,
+      "program_output_limit": 35,
+      "program_timeout": 8,
+      "incomplete_output": 99
+    },
+    "compilation_checks": 3245,
+    "failed_compilation_checks": 389,
+    "api_requests": 28637,
+    "api_known_tokens_lower_bound": 29674391,
+    "api_reported_charge_subtotal": "4.80550944500",
+    "api_unavailable_token_requests": 2358,
+    "api_unavailable_request_charges": 2358,
+    "api_unavailable_trace_rows": 0,
+    "cli_requests": 5377,
+    "cli_known_tokens": 22181468,
+    "cli_estimated_usd_subtotal": "4.273100620000000012726",
+    "cli_unavailable_usage_requests": 0,
+    "cli_unavailable_estimate_requests": 0,
+    "cli_unavailable_trace_rows": 0,
+    "cli_billed_usd": null,
+    "implementation_seconds_subtotal": 184274.80265382119,
+    "infrastructure_seconds_subtotal": 137962.10781691875
+  },
+  "model_resources": [
+    {
+      "model": "deepseek3",
+      "statistics": {
+        "scheduled": 1200,
+        "recorded": 1200,
+        "graded": 1200,
+        "pending": 0,
+        "source_correct": 577,
+        "normal_completed": 1197,
+        "normal_correct": 575,
+        "statuses": {
+          "completed": 1197,
+          "budget_exhausted": 2,
+          "truncated": 1
+        },
+        "program_outcomes": {
+          "exact_success": 577,
+          "wrong_answer": 510,
+          "build_failure": 28,
+          "program_failure": 75,
+          "program_timeout": 5,
+          "incomplete_output": 5
+        },
+        "compilation_checks": 636,
+        "failed_compilation_checks": 39,
+        "api_requests": 6161,
+        "api_known_tokens_lower_bound": 6795521,
+        "api_reported_charge_subtotal": "2.40339050",
+        "api_unavailable_token_requests": 87,
+        "api_unavailable_request_charges": 87,
+        "api_unavailable_trace_rows": 0,
+        "cli_requests": 0,
+        "cli_known_tokens": 0,
+        "cli_estimated_usd_subtotal": "0",
+        "cli_unavailable_usage_requests": 0,
+        "cli_unavailable_estimate_requests": 0,
+        "cli_unavailable_trace_rows": 0,
+        "cli_billed_usd": null,
+        "implementation_seconds_subtotal": 51910.90880931774,
+        "infrastructure_seconds_subtotal": 33702.5273062801
+      }
+    },
+    {
+      "model": "haiku55",
+      "statistics": {
+        "scheduled": 1200,
+        "recorded": 1200,
+        "graded": 1200,
+        "pending": 0,
+        "source_correct": 1128,
+        "normal_completed": 1188,
+        "normal_correct": 1117,
+        "statuses": {
+          "completed": 1188,
+          "budget_exhausted": 12
+        },
+        "program_outcomes": {
+          "exact_success": 1128,
+          "wrong_answer": 71,
+          "build_failure": 1
+        },
+        "compilation_checks": 594,
+        "failed_compilation_checks": 0,
+        "api_requests": 0,
+        "api_known_tokens_lower_bound": 0,
+        "api_reported_charge_subtotal": "0",
+        "api_unavailable_token_requests": 0,
+        "api_unavailable_request_charges": 0,
+        "api_unavailable_trace_rows": 0,
+        "cli_requests": 5377,
+        "cli_known_tokens": 22181468,
+        "cli_estimated_usd_subtotal": "4.273100620000000012726",
+        "cli_unavailable_usage_requests": 0,
+        "cli_unavailable_estimate_requests": 0,
+        "cli_unavailable_trace_rows": 0,
+        "cli_billed_usd": null,
+        "implementation_seconds_subtotal": 40695.06491185818,
+        "infrastructure_seconds_subtotal": 0.0
+      }
+    },
+    {
+      "model": "mistral24",
+      "statistics": {
+        "scheduled": 1200,
+        "recorded": 1200,
+        "graded": 1200,
+        "pending": 0,
+        "source_correct": 197,
+        "normal_completed": 1143,
+        "normal_correct": 196,
+        "statuses": {
+          "completed": 1143,
+          "budget_exhausted": 56,
+          "truncated": 1
+        },
+        "program_outcomes": {
+          "wrong_answer": 672,
+          "exact_success": 197,
+          "build_failure": 123,
+          "program_failure": 196,
+          "program_timeout": 2,
+          "program_output_limit": 1,
+          "incomplete_output": 8,
+          "build_output_limit": 1
+        },
+        "compilation_checks": 714,
+        "failed_compilation_checks": 166,
+        "api_requests": 6328,
+        "api_known_tokens_lower_bound": 7767829,
+        "api_reported_charge_subtotal": "0.77946422500",
+        "api_unavailable_token_requests": 65,
+        "api_unavailable_request_charges": 65,
+        "api_unavailable_trace_rows": 0,
+        "cli_requests": 0,
+        "cli_known_tokens": 0,
+        "cli_estimated_usd_subtotal": "0",
+        "cli_unavailable_usage_requests": 0,
+        "cli_unavailable_estimate_requests": 0,
+        "cli_unavailable_trace_rows": 0,
+        "cli_billed_usd": null,
+        "implementation_seconds_subtotal": 37625.62371890433,
+        "infrastructure_seconds_subtotal": 14190.974858398084
+      }
+    },
+    {
+      "model": "qwen14",
+      "statistics": {
+        "scheduled": 1200,
+        "recorded": 1200,
+        "graded": 1200,
+        "pending": 0,
+        "source_correct": 1,
+        "normal_completed": 1167,
+        "normal_correct": 1,
+        "statuses": {
+          "completed": 1167,
+          "budget_exhausted": 33
+        },
+        "program_outcomes": {
+          "wrong_answer": 1072,
+          "build_failure": 40,
+          "program_failure": 12,
+          "program_output_limit": 25,
+          "incomplete_output": 50,
+          "exact_success": 1
+        },
+        "compilation_checks": 609,
+        "failed_compilation_checks": 32,
+        "api_requests": 6319,
+        "api_known_tokens_lower_bound": 5489054,
+        "api_reported_charge_subtotal": "0.70193016",
+        "api_unavailable_token_requests": 101,
+        "api_unavailable_request_charges": 101,
+        "api_unavailable_trace_rows": 0,
+        "cli_requests": 0,
+        "cli_known_tokens": 0,
+        "cli_estimated_usd_subtotal": "0",
+        "cli_unavailable_usage_requests": 0,
+        "cli_unavailable_estimate_requests": 0,
+        "cli_unavailable_trace_rows": 0,
+        "cli_billed_usd": null,
+        "implementation_seconds_subtotal": 18667.450688402634,
+        "infrastructure_seconds_subtotal": 23761.015075520147
+      }
+    },
+    {
+      "model": "qwen32",
+      "statistics": {
+        "scheduled": 1200,
+        "recorded": 1200,
+        "graded": 1200,
+        "pending": 0,
+        "source_correct": 136,
+        "normal_completed": 1122,
+        "normal_correct": 133,
+        "statuses": {
+          "completed": 1122,
+          "budget_exhausted": 71,
+          "truncated": 7
+        },
+        "program_outcomes": {
+          "build_failure": 139,
+          "program_failure": 88,
+          "exact_success": 136,
+          "wrong_answer": 789,
+          "build_output_limit": 2,
+          "program_output_limit": 9,
+          "program_timeout": 1,
+          "incomplete_output": 36
+        },
+        "compilation_checks": 692,
+        "failed_compilation_checks": 152,
+        "api_requests": 9829,
+        "api_known_tokens_lower_bound": 9621987,
+        "api_reported_charge_subtotal": "0.92072456",
+        "api_unavailable_token_requests": 2105,
+        "api_unavailable_request_charges": 2105,
+        "api_unavailable_trace_rows": 0,
+        "cli_requests": 0,
+        "cli_known_tokens": 0,
+        "cli_estimated_usd_subtotal": "0",
+        "cli_unavailable_usage_requests": 0,
+        "cli_unavailable_estimate_requests": 0,
+        "cli_unavailable_trace_rows": 0,
+        "cli_billed_usd": null,
+        "implementation_seconds_subtotal": 35375.7545253383,
+        "infrastructure_seconds_subtotal": 66307.59057672042
+      }
+    }
+  ],
+  "assumptions": [
+    "Models, authored translations and tasks are fixed instruments, not random samples.",
+    "The unit resampled or sign-flipped is the whole task family, retaining all nested observations.",
+    "Bootstrap resamples families within domain strata. Mixed-domain comparisons retain the original 75/25 CS/business pair mixture; source comparisons use CS only.",
+    "Intervals are pointwise percentile intervals, not simultaneous confidence intervals.",
+    "Exact sign-flip p-values require independent symmetric family-level differences under the null; assignment was not randomized at family level.",
+    "Holm families are ten language contrasts, four secondary source/feedback contrasts, and five within-language feedback contrasts, separately.",
+    "A further Holm sensitivity treats all nineteen reported contrasts as one family.",
+    "Pair-independence McNemar p-values are a sensitivity only and ignore shared families.",
+    "Few synthetic families and post-hoc choices prevent confirmatory or universal causal claims."
+  ]
+}

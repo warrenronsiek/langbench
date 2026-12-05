@@ -1,0 +1,82 @@
+{
+  "inputs": [
+    {
+      "path": "data/recorded/manifest.json",
+      "sha256": "855b63ead2f1f565e68f7003fa5957c9e4fd27adbc5e76e297a17c684797e6ce",
+      "bytes": 17415
+    },
+    {
+      "path": "data/recorded/projections-00000.jsonl",
+      "sha256": "20dc17e973779234cd17c0eb3235307674a2b31bc74cf65c11c907bc1441beab",
+      "bytes": 8388471
+    },
+    {
+      "path": "data/recorded/projections-00001.jsonl",
+      "sha256": "138be519ee3e760222669d9eee2542580872782b4dde32f982adc37ec05636df",
+      "bytes": 8387342
+    },
+    {
+      "path": "data/recorded/projections-00002.jsonl",
+      "sha256": "339b15fc878ce2fcd84a9dff645ecd3120032ea656f834f3fc1b37f1bd94b6e7",
+      "bytes": 8387113
+    },
+    {
+      "path": "data/recorded/projections-00003.jsonl",
+      "sha256": "a6d0e905936244665ee8160577cda27310572aaa1d30d3b0eff8938292d8cb5e",
+      "bytes": 8387989
+    },
+    {
+      "path": "data/recorded/projections-00004.jsonl",
+      "sha256": "1e3df80fe001d3f256fa2b1fc1528b909b9ffb4841fe5ac0093dc6d2325ae564",
+      "bytes": 8387851
+    },
+    {
+      "path": "data/recorded/projections-00005.jsonl",
+      "sha256": "880013388e0b1b0432712a92a19b323322529d5b89e922607a50746f73620cd5",
+      "bytes": 8387684
+    },
+    {
+      "path": "data/recorded/projections-00006.jsonl",
+      "sha256": "c02e9057909f4583e364355bbe1a933c7353ad1f757b2833a386ba1051ca5622",
+      "bytes": 8387682
+    },
+    {
+      "path": "data/recorded/projections-00007.jsonl",
+      "sha256": "af81d0726cd89eabbac40c42a6152ceef90a09133d644756477251d96e521733",
+      "bytes": 8387139
+    },
+    {
+      "path": "data/recorded/projections-00008.jsonl",
+      "sha256": "ddcdf86a72f74271d2e49ca1bc9c1370e2b8f568a771dc53a7ce8790c50e1bb3",
+      "bytes": 8387702
+    },
+    {
+      "path": "data/recorded/projections-00009.jsonl",
+      "sha256": "7bf4618db354c2624afba473220fcda10557c3bf5839f6c57ee1831591e2c685",
+      "bytes": 3782918
+    },
+    {
+      "path": "data/analyses/source-control-v1/report.json",
+      "sha256": "60e3aceddc2d36a4a844e80161d2a112c8abe82424b98b62a201a499f4877527",
+      "bytes": 3388743
+    },
+    {
+      "path": "scripts/whitepaper_analysis.py",
+      "sha256": "f3ec82667eaec3a2ede05a9ea4cdaa2181a905bce6a3b02e3df4686341f841d7",
+      "bytes": 17354
+    }
+  ],
+  "outputs": [
+    {
+      "path": "analysis.json",
+      "sha256": "56ade8cdf28673e51efeb6adcde6beedb6fe4b57ff7382d0fe0340e98b0df3c4"
+    },
+    {
+      "path": "tables.md",
+      "sha256": "49d7a00cbe690992d0bed6171c2fbbc584eee6218753234daf275550475e2183"
+    }
+  ],
+  "final_projection_path": "source-control-v1/reporting/final/attempts.json",
+  "final_projection_sha256": "5ed84e776b01cd955d2ce3f9ca662d1c5bd545c915fa695dd55c0ba32fc54c9f",
+  "model_program_and_nexus_calls": 0
+}

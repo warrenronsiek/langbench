@@ -16,6 +16,11 @@ new experiment from a clone. You do not need the original machine or a Nexus
 service. Complete model-written programs and conversations are deliberately kept
 outside Git; puzzle starters, trusted references and evaluator cases are included.
 
+Read the [white paper](docs/studies/source-control-v1.md) for the research question,
+matched language comparisons, statistical uncertainty and limitations. The central
+question is whether language choice and language semantics affect model-produced
+correctness; resource accounting is separate operational context.
+
 ## What is an experiment here?
 
 A **task family** is a self-contained feature request with a known behavioral
@@ -126,11 +131,11 @@ recorded catalog/harness digests; current files are the editable authoring surfa
 ### 1. Install dependencies and inspect the matrix — no model calls
 
 Prerequisites are Python 3.11+ and [uv](https://docs.astral.sh/uv/). Docker is needed
-for specimen execution, not for previewing or reading results. For this private
-repository, your GitHub account must have repository access.
+for specimen execution, not for previewing or reading results. The repository and
+recorded measurements are public; cloning does not require GitHub credentials.
 
 ```sh
-git clone git@github.com:warrenronsiek/langbench.git
+git clone https://github.com/warrenronsiek/langbench.git
 cd langbench
 uv sync --locked
 uv run python -m scripts.rerun --dry-run
@@ -317,6 +322,7 @@ explains these boundaries.
 | --- | --- |
 | `uv run python -m scripts.rerun` | Portable preview, reference validation and fresh local execution; start here. |
 | `uv run python -m scripts.export_dataset` | Export a local run into compact measurements, or `--verify` an existing export. |
+| `uv run python -m scripts.whitepaper_analysis --output <fresh-directory>` | Reproduce the white paper's matched language/source/feedback statistics from committed measurements; no model calls or generated-program execution. |
 | `uv run langbench --help` | Lower-level catalog, freeze, run, report, grading and archival commands; some historical paths attempt Nexus publication. |
 | `uv run python scripts/feature_map.py --list` | Explore the maintained harness by feature. |
 | `./scripts/check.sh` | Lint, format, type, feature-map and unit-test checks. |
@@ -334,6 +340,13 @@ The destination must be fresh. Exporting reads measurements; it does not call
 models or regrade programs.
 
 ## Findings and reproducibility limits
+
+Pooled saved-source correctness was **454/1,200 Python**, **449/1,200 JavaScript**,
+**404/1,200 each Java and Rust**, and **328/1,200 C**. Model-specific ordering
+changes. The [white paper](docs/studies/source-control-v1.md) reports matched
+language effects with task-family uncertainty and retrospective significance
+tests. These compare authored language environments; they do not isolate a
+semantic property or establish a universal best language.
 
 Fresh CS saved-source correctness was **640/1,500 plain**, **583/1,500 golfed**,
 and **545/1,500 no implementation**. Raw versus mandatory checking scored

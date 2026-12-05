@@ -2,6 +2,37 @@
 feature: reporting
 ---
 
+## Exploratory white-paper comparisons
+
+`uv run python -m scripts.whitepaper_analysis --output FRESH_DIRECTORY` reads the
+committed compact measurement shards and the immutable source-control report. It
+selects the final 6,000-row projection by its exact original path and SHA-256,
+validates shard digests, complete grades and distinct identities, and requires the
+expected final population and correctness count. Historical checkpoints and prior
+result revisions cannot become extra observations.
+
+The calculator pairs languages by task, model, source condition, feedback and
+repetition. Source comparisons use CS only; feedback comparisons retain both
+domains. It retains each whole task family as one cluster. Percentile bootstrap
+intervals use 20,000 deterministic draws, seed 20261205, resampling families within
+domain strata so mixed-domain comparisons retain their original CS/business
+mixture. Exact two-sided family sign-flip probabilities require independent,
+symmetric family differences under the null; they are assumption-bound post-hoc
+sensitivity analyses, not randomized causal tests or proof of generalization.
+
+Holm adjustments apply separately to the ten language contrasts, the four source/
+overall-feedback contrasts, and five within-language feedback contrasts. A further
+sensitivity treats all nineteen reported contrasts as one Holm family. Intervals
+remain pointwise, not simultaneous. Pair-independent exact McNemar probabilities
+are retained only as a sensitivity that ignores shared task families. Model-by-
+language correctness and resource summaries remain descriptive. Tests verify
+coordinate pairing, missing/duplicate rejection, consistent family-domain labels,
+family rather than conversation independence, domain-preserving resampling, Holm
+ordering, the exact resource-report byte version, and the real committed
+population. Output is a fresh `analysis.json`, `tables.md` and input/output digest
+manifest. The operation executes no model, generated program, compiler or Nexus
+write, and does not modify original definitions or measurement files.
+
 Native recovery may report a cumulative known-token counter to charge interrupted
 wire exchanges against the remaining solver budget. Trace auditing accepts that
 counter only when it equals all known wire usage through the accepted response,

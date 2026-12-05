@@ -1,0 +1,1536 @@
+{
+  "schema_version": 1,
+  "catalog": "catalogs/source-control-v1",
+  "selection": "task.domain == cs OR variant.condition == no-implementation",
+  "method": {
+    "materialization": "Catalog.materialize into a disposable directory per selected variant",
+    "workspace_bytes": "Sum stat().st_size of all regular materialized public files, including TASK.md and public-tests.json when present",
+    "source_lines": "len(source.read_text().splitlines())",
+    "input_digest": "SHA-256 of UTF-8 json.dumps(sorted distinct per-file path/bytes/sha256 records, sort_keys=True, separators=(',', ':'))",
+    "excluded": "Model prompts, tool schemas, provider-added context, conversation history and evaluator-only reference files",
+    "model_and_generated_program_calls": 0
+  },
+  "inputs": {
+    "all_catalog_manifests": {
+      "files": 320,
+      "bytes": 399501,
+      "sha256": "387e05f84924498c3c9109d5ce9e19a91f45a4025e1b9ecea11118a4b2187f7b"
+    },
+    "selected_contracts": {
+      "files": 20,
+      "bytes": 15200,
+      "sha256": "ea00b9ea0213d4164a29defec8b24bfe182f7efda582e4df332302ca89517372"
+    },
+    "selected_public_starters": {
+      "files": 450,
+      "bytes": 240201,
+      "sha256": "a2fd5b97e565b552f664294bc933aaa64279de8f7340d96c5d2af010328ea048"
+    },
+    "materializer_and_dependency_definitions": {
+      "files": 4,
+      "bytes": 115747,
+      "sha256": "c073636ff0fc5c31fb845825f6058578226538ca0dcf12966d526093fb934268"
+    }
+  },
+  "fresh_population": {
+    "variants": 200,
+    "source_bytes": {
+      "min": 42,
+      "median": 114.0,
+      "max": 2067
+    },
+    "source_lines": {
+      "min": 1,
+      "median": 5.0,
+      "max": 57
+    },
+    "workspace_bytes": {
+      "min": 1135,
+      "median": 2184.5,
+      "max": 4137
+    },
+    "public_files": {
+      "min": 3,
+      "median": 3.0,
+      "max": 5
+    }
+  },
+  "conditions": {
+    "plain": {
+      "variants": 50,
+      "source_bytes": {
+        "min": 261,
+        "median": 882.5,
+        "max": 2067
+      },
+      "source_lines": {
+        "min": 8,
+        "median": 22.5,
+        "max": 57
+      },
+      "workspace_bytes": {
+        "min": 1517,
+        "median": 2346.5,
+        "max": 4137
+      },
+      "public_files": {
+        "min": 3,
+        "median": 3.0,
+        "max": 3
+      }
+    },
+    "golfed": {
+      "variants": 50,
+      "source_bytes": {
+        "min": 125,
+        "median": 382.5,
+        "max": 841
+      },
+      "source_lines": {
+        "min": 1,
+        "median": 1.0,
+        "max": 16
+      },
+      "workspace_bytes": {
+        "min": 1281,
+        "median": 1878.0,
+        "max": 2798
+      },
+      "public_files": {
+        "min": 3,
+        "median": 3.0,
+        "max": 3
+      }
+    },
+    "no-implementation": {
+      "variants": 100,
+      "source_bytes": {
+        "min": 42,
+        "median": 58.0,
+        "max": 103
+      },
+      "source_lines": {
+        "min": 2,
+        "median": 3.0,
+        "max": 7
+      },
+      "workspace_bytes": {
+        "min": 1135,
+        "median": 2658.5,
+        "max": 3909
+      },
+      "public_files": {
+        "min": 3,
+        "median": 4.0,
+        "max": 5
+      }
+    }
+  },
+  "variants": [
+    {
+      "variant": "business-freight-billing/c/no-implementation",
+      "source_bytes": 100,
+      "source_lines": 7,
+      "workspace_bytes": 3257,
+      "public_files": 5
+    },
+    {
+      "variant": "business-freight-billing/java/no-implementation",
+      "source_bytes": 83,
+      "source_lines": 5,
+      "workspace_bytes": 3577,
+      "public_files": 5
+    },
+    {
+      "variant": "business-freight-billing/javascript/no-implementation",
+      "source_bytes": 47,
+      "source_lines": 3,
+      "workspace_bytes": 3164,
+      "public_files": 5
+    },
+    {
+      "variant": "business-freight-billing/python/no-implementation",
+      "source_bytes": 43,
+      "source_lines": 2,
+      "workspace_bytes": 3060,
+      "public_files": 5
+    },
+    {
+      "variant": "business-freight-billing/rust/no-implementation",
+      "source_bytes": 58,
+      "source_lines": 3,
+      "workspace_bytes": 3144,
+      "public_files": 5
+    },
+    {
+      "variant": "business-hotel-stay-charges/c/no-implementation",
+      "source_bytes": 100,
+      "source_lines": 7,
+      "workspace_bytes": 3399,
+      "public_files": 5
+    },
+    {
+      "variant": "business-hotel-stay-charges/java/no-implementation",
+      "source_bytes": 83,
+      "source_lines": 5,
+      "workspace_bytes": 3719,
+      "public_files": 5
+    },
+    {
+      "variant": "business-hotel-stay-charges/javascript/no-implementation",
+      "source_bytes": 47,
+      "source_lines": 3,
+      "workspace_bytes": 3306,
+      "public_files": 5
+    },
+    {
+      "variant": "business-hotel-stay-charges/python/no-implementation",
+      "source_bytes": 43,
+      "source_lines": 2,
+      "workspace_bytes": 3202,
+      "public_files": 5
+    },
+    {
+      "variant": "business-hotel-stay-charges/rust/no-implementation",
+      "source_bytes": 58,
+      "source_lines": 3,
+      "workspace_bytes": 3286,
+      "public_files": 5
+    },
+    {
+      "variant": "business-inventory-promises/c/no-implementation",
+      "source_bytes": 100,
+      "source_lines": 7,
+      "workspace_bytes": 3215,
+      "public_files": 5
+    },
+    {
+      "variant": "business-inventory-promises/java/no-implementation",
+      "source_bytes": 83,
+      "source_lines": 5,
+      "workspace_bytes": 3535,
+      "public_files": 5
+    },
+    {
+      "variant": "business-inventory-promises/javascript/no-implementation",
+      "source_bytes": 47,
+      "source_lines": 3,
+      "workspace_bytes": 3122,
+      "public_files": 5
+    },
+    {
+      "variant": "business-inventory-promises/python/no-implementation",
+      "source_bytes": 43,
+      "source_lines": 2,
+      "workspace_bytes": 3018,
+      "public_files": 5
+    },
+    {
+      "variant": "business-inventory-promises/rust/no-implementation",
+      "source_bytes": 58,
+      "source_lines": 3,
+      "workspace_bytes": 3102,
+      "public_files": 5
+    },
+    {
+      "variant": "business-loyalty-redemptions/c/no-implementation",
+      "source_bytes": 100,
+      "source_lines": 7,
+      "workspace_bytes": 3392,
+      "public_files": 5
+    },
+    {
+      "variant": "business-loyalty-redemptions/java/no-implementation",
+      "source_bytes": 83,
+      "source_lines": 5,
+      "workspace_bytes": 3712,
+      "public_files": 5
+    },
+    {
+      "variant": "business-loyalty-redemptions/javascript/no-implementation",
+      "source_bytes": 47,
+      "source_lines": 3,
+      "workspace_bytes": 3299,
+      "public_files": 5
+    },
+    {
+      "variant": "business-loyalty-redemptions/python/no-implementation",
+      "source_bytes": 43,
+      "source_lines": 2,
+      "workspace_bytes": 3195,
+      "public_files": 5
+    },
+    {
+      "variant": "business-loyalty-redemptions/rust/no-implementation",
+      "source_bytes": 58,
+      "source_lines": 3,
+      "workspace_bytes": 3279,
+      "public_files": 5
+    },
+    {
+      "variant": "business-order-release/c/no-implementation",
+      "source_bytes": 100,
+      "source_lines": 7,
+      "workspace_bytes": 3528,
+      "public_files": 5
+    },
+    {
+      "variant": "business-order-release/java/no-implementation",
+      "source_bytes": 83,
+      "source_lines": 5,
+      "workspace_bytes": 3848,
+      "public_files": 5
+    },
+    {
+      "variant": "business-order-release/javascript/no-implementation",
+      "source_bytes": 47,
+      "source_lines": 3,
+      "workspace_bytes": 3435,
+      "public_files": 5
+    },
+    {
+      "variant": "business-order-release/python/no-implementation",
+      "source_bytes": 43,
+      "source_lines": 2,
+      "workspace_bytes": 3331,
+      "public_files": 5
+    },
+    {
+      "variant": "business-order-release/rust/no-implementation",
+      "source_bytes": 58,
+      "source_lines": 3,
+      "workspace_bytes": 3415,
+      "public_files": 5
+    },
+    {
+      "variant": "business-purchase-approvals/c/no-implementation",
+      "source_bytes": 100,
+      "source_lines": 7,
+      "workspace_bytes": 3380,
+      "public_files": 5
+    },
+    {
+      "variant": "business-purchase-approvals/java/no-implementation",
+      "source_bytes": 83,
+      "source_lines": 5,
+      "workspace_bytes": 3700,
+      "public_files": 5
+    },
+    {
+      "variant": "business-purchase-approvals/javascript/no-implementation",
+      "source_bytes": 47,
+      "source_lines": 3,
+      "workspace_bytes": 3287,
+      "public_files": 5
+    },
+    {
+      "variant": "business-purchase-approvals/python/no-implementation",
+      "source_bytes": 43,
+      "source_lines": 2,
+      "workspace_bytes": 3183,
+      "public_files": 5
+    },
+    {
+      "variant": "business-purchase-approvals/rust/no-implementation",
+      "source_bytes": 58,
+      "source_lines": 3,
+      "workspace_bytes": 3267,
+      "public_files": 5
+    },
+    {
+      "variant": "business-return-refunds/c/no-implementation",
+      "source_bytes": 100,
+      "source_lines": 7,
+      "workspace_bytes": 3246,
+      "public_files": 5
+    },
+    {
+      "variant": "business-return-refunds/java/no-implementation",
+      "source_bytes": 83,
+      "source_lines": 5,
+      "workspace_bytes": 3566,
+      "public_files": 5
+    },
+    {
+      "variant": "business-return-refunds/javascript/no-implementation",
+      "source_bytes": 47,
+      "source_lines": 3,
+      "workspace_bytes": 3153,
+      "public_files": 5
+    },
+    {
+      "variant": "business-return-refunds/python/no-implementation",
+      "source_bytes": 43,
+      "source_lines": 2,
+      "workspace_bytes": 3049,
+      "public_files": 5
+    },
+    {
+      "variant": "business-return-refunds/rust/no-implementation",
+      "source_bytes": 58,
+      "source_lines": 3,
+      "workspace_bytes": 3133,
+      "public_files": 5
+    },
+    {
+      "variant": "business-subscription-invoices/c/no-implementation",
+      "source_bytes": 100,
+      "source_lines": 7,
+      "workspace_bytes": 3384,
+      "public_files": 5
+    },
+    {
+      "variant": "business-subscription-invoices/java/no-implementation",
+      "source_bytes": 83,
+      "source_lines": 5,
+      "workspace_bytes": 3704,
+      "public_files": 5
+    },
+    {
+      "variant": "business-subscription-invoices/javascript/no-implementation",
+      "source_bytes": 47,
+      "source_lines": 3,
+      "workspace_bytes": 3291,
+      "public_files": 5
+    },
+    {
+      "variant": "business-subscription-invoices/python/no-implementation",
+      "source_bytes": 43,
+      "source_lines": 2,
+      "workspace_bytes": 3187,
+      "public_files": 5
+    },
+    {
+      "variant": "business-subscription-invoices/rust/no-implementation",
+      "source_bytes": 58,
+      "source_lines": 3,
+      "workspace_bytes": 3271,
+      "public_files": 5
+    },
+    {
+      "variant": "business-vehicle-quotes/c/no-implementation",
+      "source_bytes": 100,
+      "source_lines": 7,
+      "workspace_bytes": 3234,
+      "public_files": 5
+    },
+    {
+      "variant": "business-vehicle-quotes/java/no-implementation",
+      "source_bytes": 83,
+      "source_lines": 5,
+      "workspace_bytes": 3554,
+      "public_files": 5
+    },
+    {
+      "variant": "business-vehicle-quotes/javascript/no-implementation",
+      "source_bytes": 47,
+      "source_lines": 3,
+      "workspace_bytes": 3141,
+      "public_files": 5
+    },
+    {
+      "variant": "business-vehicle-quotes/python/no-implementation",
+      "source_bytes": 43,
+      "source_lines": 2,
+      "workspace_bytes": 3037,
+      "public_files": 5
+    },
+    {
+      "variant": "business-vehicle-quotes/rust/no-implementation",
+      "source_bytes": 58,
+      "source_lines": 3,
+      "workspace_bytes": 3121,
+      "public_files": 5
+    },
+    {
+      "variant": "business-warranty-eligibility/c/no-implementation",
+      "source_bytes": 100,
+      "source_lines": 7,
+      "workspace_bytes": 3589,
+      "public_files": 5
+    },
+    {
+      "variant": "business-warranty-eligibility/java/no-implementation",
+      "source_bytes": 83,
+      "source_lines": 5,
+      "workspace_bytes": 3909,
+      "public_files": 5
+    },
+    {
+      "variant": "business-warranty-eligibility/javascript/no-implementation",
+      "source_bytes": 47,
+      "source_lines": 3,
+      "workspace_bytes": 3496,
+      "public_files": 5
+    },
+    {
+      "variant": "business-warranty-eligibility/python/no-implementation",
+      "source_bytes": 43,
+      "source_lines": 2,
+      "workspace_bytes": 3392,
+      "public_files": 5
+    },
+    {
+      "variant": "business-warranty-eligibility/rust/no-implementation",
+      "source_bytes": 58,
+      "source_lines": 3,
+      "workspace_bytes": 3476,
+      "public_files": 5
+    },
+    {
+      "variant": "cs-cache/c/golfed",
+      "source_bytes": 769,
+      "source_lines": 5,
+      "workspace_bytes": 2345,
+      "public_files": 3
+    },
+    {
+      "variant": "cs-cache/c/no-implementation",
+      "source_bytes": 100,
+      "source_lines": 7,
+      "workspace_bytes": 1676,
+      "public_files": 3
+    },
+    {
+      "variant": "cs-cache/c/plain",
+      "source_bytes": 1779,
+      "source_lines": 46,
+      "workspace_bytes": 3355,
+      "public_files": 3
+    },
+    {
+      "variant": "cs-cache/java/golfed",
+      "source_bytes": 728,
+      "source_lines": 1,
+      "workspace_bytes": 2798,
+      "public_files": 3
+    },
+    {
+      "variant": "cs-cache/java/no-implementation",
+      "source_bytes": 83,
+      "source_lines": 5,
+      "workspace_bytes": 2153,
+      "public_files": 3
+    },
+    {
+      "variant": "cs-cache/java/plain",
+      "source_bytes": 2067,
+      "source_lines": 57,
+      "workspace_bytes": 4137,
+      "public_files": 3
+    },
+    {
+      "variant": "cs-cache/javascript/golfed",
+      "source_bytes": 432,
+      "source_lines": 1,
+      "workspace_bytes": 1933,
+      "public_files": 3
+    },
+    {
+      "variant": "cs-cache/javascript/no-implementation",
+      "source_bytes": 47,
+      "source_lines": 3,
+      "workspace_bytes": 1548,
+      "public_files": 3
+    },
+    {
+      "variant": "cs-cache/javascript/plain",
+      "source_bytes": 1088,
+      "source_lines": 22,
+      "workspace_bytes": 2589,
+      "public_files": 3
+    },
+    {
+      "variant": "cs-cache/python/golfed",
+      "source_bytes": 324,
+      "source_lines": 11,
+      "workspace_bytes": 1744,
+      "public_files": 3
+    },
+    {
+      "variant": "cs-cache/python/no-implementation",
+      "source_bytes": 43,
+      "source_lines": 2,
+      "workspace_bytes": 1463,
+      "public_files": 3
+    },
+    {
+      "variant": "cs-cache/python/plain",
+      "source_bytes": 840,
+      "source_lines": 22,
+      "workspace_bytes": 2260,
+      "public_files": 3
+    },
+    {
+      "variant": "cs-cache/rust/golfed",
+      "source_bytes": 665,
+      "source_lines": 1,
+      "workspace_bytes": 2154,
+      "public_files": 3
+    },
+    {
+      "variant": "cs-cache/rust/no-implementation",
+      "source_bytes": 58,
+      "source_lines": 3,
+      "workspace_bytes": 1547,
+      "public_files": 3
+    },
+    {
+      "variant": "cs-cache/rust/plain",
+      "source_bytes": 1519,
+      "source_lines": 33,
+      "workspace_bytes": 3008,
+      "public_files": 3
+    },
+    {
+      "variant": "cs-configuration/c/golfed",
+      "source_bytes": 646,
+      "source_lines": 5,
+      "workspace_bytes": 2183,
+      "public_files": 3
+    },
+    {
+      "variant": "cs-configuration/c/no-implementation",
+      "source_bytes": 100,
+      "source_lines": 7,
+      "workspace_bytes": 1637,
+      "public_files": 3
+    },
+    {
+      "variant": "cs-configuration/c/plain",
+      "source_bytes": 1327,
+      "source_lines": 40,
+      "workspace_bytes": 2864,
+      "public_files": 3
+    },
+    {
+      "variant": "cs-configuration/java/golfed",
+      "source_bytes": 491,
+      "source_lines": 1,
+      "workspace_bytes": 2522,
+      "public_files": 3
+    },
+    {
+      "variant": "cs-configuration/java/no-implementation",
+      "source_bytes": 83,
+      "source_lines": 5,
+      "workspace_bytes": 2114,
+      "public_files": 3
+    },
+    {
+      "variant": "cs-configuration/java/plain",
+      "source_bytes": 1117,
+      "source_lines": 33,
+      "workspace_bytes": 3148,
+      "public_files": 3
+    },
+    {
+      "variant": "cs-configuration/javascript/golfed",
+      "source_bytes": 245,
+      "source_lines": 1,
+      "workspace_bytes": 1707,
+      "public_files": 3
+    },
+    {
+      "variant": "cs-configuration/javascript/no-implementation",
+      "source_bytes": 47,
+      "source_lines": 3,
+      "workspace_bytes": 1509,
+      "public_files": 3
+    },
+    {
+      "variant": "cs-configuration/javascript/plain",
+      "source_bytes": 580,
+      "source_lines": 15,
+      "workspace_bytes": 2042,
+      "public_files": 3
+    },
+    {
+      "variant": "cs-configuration/python/golfed",
+      "source_bytes": 186,
+      "source_lines": 8,
+      "workspace_bytes": 1567,
+      "public_files": 3
+    },
+    {
+      "variant": "cs-configuration/python/no-implementation",
+      "source_bytes": 43,
+      "source_lines": 2,
+      "workspace_bytes": 1424,
+      "public_files": 3
+    },
+    {
+      "variant": "cs-configuration/python/plain",
+      "source_bytes": 468,
+      "source_lines": 14,
+      "workspace_bytes": 1849,
+      "public_files": 3
+    },
+    {
+      "variant": "cs-configuration/rust/golfed",
+      "source_bytes": 332,
+      "source_lines": 1,
+      "workspace_bytes": 1782,
+      "public_files": 3
+    },
+    {
+      "variant": "cs-configuration/rust/no-implementation",
+      "source_bytes": 58,
+      "source_lines": 3,
+      "workspace_bytes": 1508,
+      "public_files": 3
+    },
+    {
+      "variant": "cs-configuration/rust/plain",
+      "source_bytes": 714,
+      "source_lines": 19,
+      "workspace_bytes": 2164,
+      "public_files": 3
+    },
+    {
+      "variant": "cs-expressions/c/golfed",
+      "source_bytes": 841,
+      "source_lines": 5,
+      "workspace_bytes": 2144,
+      "public_files": 3
+    },
+    {
+      "variant": "cs-expressions/c/no-implementation",
+      "source_bytes": 100,
+      "source_lines": 7,
+      "workspace_bytes": 1403,
+      "public_files": 3
+    },
+    {
+      "variant": "cs-expressions/c/plain",
+      "source_bytes": 1514,
+      "source_lines": 53,
+      "workspace_bytes": 2817,
+      "public_files": 3
+    },
+    {
+      "variant": "cs-expressions/java/golfed",
+      "source_bytes": 573,
+      "source_lines": 1,
+      "workspace_bytes": 2370,
+      "public_files": 3
+    },
+    {
+      "variant": "cs-expressions/java/no-implementation",
+      "source_bytes": 83,
+      "source_lines": 5,
+      "workspace_bytes": 1880,
+      "public_files": 3
+    },
+    {
+      "variant": "cs-expressions/java/plain",
+      "source_bytes": 1502,
+      "source_lines": 51,
+      "workspace_bytes": 3299,
+      "public_files": 3
+    },
+    {
+      "variant": "cs-expressions/javascript/golfed",
+      "source_bytes": 349,
+      "source_lines": 1,
+      "workspace_bytes": 1577,
+      "public_files": 3
+    },
+    {
+      "variant": "cs-expressions/javascript/no-implementation",
+      "source_bytes": 47,
+      "source_lines": 3,
+      "workspace_bytes": 1275,
+      "public_files": 3
+    },
+    {
+      "variant": "cs-expressions/javascript/plain",
+      "source_bytes": 787,
+      "source_lines": 26,
+      "workspace_bytes": 2015,
+      "public_files": 3
+    },
+    {
+      "variant": "cs-expressions/python/golfed",
+      "source_bytes": 522,
+      "source_lines": 16,
+      "workspace_bytes": 1669,
+      "public_files": 3
+    },
+    {
+      "variant": "cs-expressions/python/no-implementation",
+      "source_bytes": 43,
+      "source_lines": 2,
+      "workspace_bytes": 1190,
+      "public_files": 3
+    },
+    {
+      "variant": "cs-expressions/python/plain",
+      "source_bytes": 1101,
+      "source_lines": 35,
+      "workspace_bytes": 2248,
+      "public_files": 3
+    },
+    {
+      "variant": "cs-expressions/rust/golfed",
+      "source_bytes": 606,
+      "source_lines": 1,
+      "workspace_bytes": 1822,
+      "public_files": 3
+    },
+    {
+      "variant": "cs-expressions/rust/no-implementation",
+      "source_bytes": 58,
+      "source_lines": 3,
+      "workspace_bytes": 1274,
+      "public_files": 3
+    },
+    {
+      "variant": "cs-expressions/rust/plain",
+      "source_bytes": 1323,
+      "source_lines": 38,
+      "workspace_bytes": 2539,
+      "public_files": 3
+    },
+    {
+      "variant": "cs-intervals/c/golfed",
+      "source_bytes": 527,
+      "source_lines": 3,
+      "workspace_bytes": 1778,
+      "public_files": 3
+    },
+    {
+      "variant": "cs-intervals/c/no-implementation",
+      "source_bytes": 103,
+      "source_lines": 7,
+      "workspace_bytes": 1354,
+      "public_files": 3
+    },
+    {
+      "variant": "cs-intervals/c/plain",
+      "source_bytes": 1004,
+      "source_lines": 23,
+      "workspace_bytes": 2255,
+      "public_files": 3
+    },
+    {
+      "variant": "cs-intervals/java/golfed",
+      "source_bytes": 519,
+      "source_lines": 1,
+      "workspace_bytes": 2262,
+      "public_files": 3
+    },
+    {
+      "variant": "cs-intervals/java/no-implementation",
+      "source_bytes": 83,
+      "source_lines": 5,
+      "workspace_bytes": 1826,
+      "public_files": 3
+    },
+    {
+      "variant": "cs-intervals/java/plain",
+      "source_bytes": 1147,
+      "source_lines": 34,
+      "workspace_bytes": 2890,
+      "public_files": 3
+    },
+    {
+      "variant": "cs-intervals/javascript/golfed",
+      "source_bytes": 266,
+      "source_lines": 1,
+      "workspace_bytes": 1440,
+      "public_files": 3
+    },
+    {
+      "variant": "cs-intervals/javascript/no-implementation",
+      "source_bytes": 46,
+      "source_lines": 3,
+      "workspace_bytes": 1220,
+      "public_files": 3
+    },
+    {
+      "variant": "cs-intervals/javascript/plain",
+      "source_bytes": 522,
+      "source_lines": 13,
+      "workspace_bytes": 1696,
+      "public_files": 3
+    },
+    {
+      "variant": "cs-intervals/python/golfed",
+      "source_bytes": 188,
+      "source_lines": 4,
+      "workspace_bytes": 1281,
+      "public_files": 3
+    },
+    {
+      "variant": "cs-intervals/python/no-implementation",
+      "source_bytes": 42,
+      "source_lines": 2,
+      "workspace_bytes": 1135,
+      "public_files": 3
+    },
+    {
+      "variant": "cs-intervals/python/plain",
+      "source_bytes": 424,
+      "source_lines": 12,
+      "workspace_bytes": 1517,
+      "public_files": 3
+    },
+    {
+      "variant": "cs-intervals/rust/golfed",
+      "source_bytes": 283,
+      "source_lines": 1,
+      "workspace_bytes": 1445,
+      "public_files": 3
+    },
+    {
+      "variant": "cs-intervals/rust/no-implementation",
+      "source_bytes": 43,
+      "source_lines": 3,
+      "workspace_bytes": 1205,
+      "public_files": 3
+    },
+    {
+      "variant": "cs-intervals/rust/plain",
+      "source_bytes": 513,
+      "source_lines": 12,
+      "workspace_bytes": 1675,
+      "public_files": 3
+    },
+    {
+      "variant": "cs-inventory/c/golfed",
+      "source_bytes": 672,
+      "source_lines": 5,
+      "workspace_bytes": 2327,
+      "public_files": 3
+    },
+    {
+      "variant": "cs-inventory/c/no-implementation",
+      "source_bytes": 100,
+      "source_lines": 7,
+      "workspace_bytes": 1755,
+      "public_files": 3
+    },
+    {
+      "variant": "cs-inventory/c/plain",
+      "source_bytes": 1503,
+      "source_lines": 45,
+      "workspace_bytes": 3158,
+      "public_files": 3
+    },
+    {
+      "variant": "cs-inventory/java/golfed",
+      "source_bytes": 627,
+      "source_lines": 1,
+      "workspace_bytes": 2776,
+      "public_files": 3
+    },
+    {
+      "variant": "cs-inventory/java/no-implementation",
+      "source_bytes": 83,
+      "source_lines": 5,
+      "workspace_bytes": 2232,
+      "public_files": 3
+    },
+    {
+      "variant": "cs-inventory/java/plain",
+      "source_bytes": 1543,
+      "source_lines": 43,
+      "workspace_bytes": 3692,
+      "public_files": 3
+    },
+    {
+      "variant": "cs-inventory/javascript/golfed",
+      "source_bytes": 293,
+      "source_lines": 1,
+      "workspace_bytes": 1873,
+      "public_files": 3
+    },
+    {
+      "variant": "cs-inventory/javascript/no-implementation",
+      "source_bytes": 47,
+      "source_lines": 3,
+      "workspace_bytes": 1627,
+      "public_files": 3
+    },
+    {
+      "variant": "cs-inventory/javascript/plain",
+      "source_bytes": 835,
+      "source_lines": 22,
+      "workspace_bytes": 2415,
+      "public_files": 3
+    },
+    {
+      "variant": "cs-inventory/python/golfed",
+      "source_bytes": 251,
+      "source_lines": 9,
+      "workspace_bytes": 1750,
+      "public_files": 3
+    },
+    {
+      "variant": "cs-inventory/python/no-implementation",
+      "source_bytes": 43,
+      "source_lines": 2,
+      "workspace_bytes": 1542,
+      "public_files": 3
+    },
+    {
+      "variant": "cs-inventory/python/plain",
+      "source_bytes": 697,
+      "source_lines": 18,
+      "workspace_bytes": 2196,
+      "public_files": 3
+    },
+    {
+      "variant": "cs-inventory/rust/golfed",
+      "source_bytes": 457,
+      "source_lines": 1,
+      "workspace_bytes": 2025,
+      "public_files": 3
+    },
+    {
+      "variant": "cs-inventory/rust/no-implementation",
+      "source_bytes": 58,
+      "source_lines": 3,
+      "workspace_bytes": 1626,
+      "public_files": 3
+    },
+    {
+      "variant": "cs-inventory/rust/plain",
+      "source_bytes": 1063,
+      "source_lines": 26,
+      "workspace_bytes": 2631,
+      "public_files": 3
+    },
+    {
+      "variant": "cs-ledger/c/golfed",
+      "source_bytes": 272,
+      "source_lines": 3,
+      "workspace_bytes": 1883,
+      "public_files": 3
+    },
+    {
+      "variant": "cs-ledger/c/no-implementation",
+      "source_bytes": 103,
+      "source_lines": 7,
+      "workspace_bytes": 1714,
+      "public_files": 3
+    },
+    {
+      "variant": "cs-ledger/c/plain",
+      "source_bytes": 443,
+      "source_lines": 12,
+      "workspace_bytes": 2054,
+      "public_files": 3
+    },
+    {
+      "variant": "cs-ledger/java/golfed",
+      "source_bytes": 253,
+      "source_lines": 1,
+      "workspace_bytes": 2356,
+      "public_files": 3
+    },
+    {
+      "variant": "cs-ledger/java/no-implementation",
+      "source_bytes": 83,
+      "source_lines": 5,
+      "workspace_bytes": 2186,
+      "public_files": 3
+    },
+    {
+      "variant": "cs-ledger/java/plain",
+      "source_bytes": 554,
+      "source_lines": 16,
+      "workspace_bytes": 2657,
+      "public_files": 3
+    },
+    {
+      "variant": "cs-ledger/javascript/golfed",
+      "source_bytes": 164,
+      "source_lines": 1,
+      "workspace_bytes": 1698,
+      "public_files": 3
+    },
+    {
+      "variant": "cs-ledger/javascript/no-implementation",
+      "source_bytes": 46,
+      "source_lines": 3,
+      "workspace_bytes": 1580,
+      "public_files": 3
+    },
+    {
+      "variant": "cs-ledger/javascript/plain",
+      "source_bytes": 307,
+      "source_lines": 9,
+      "workspace_bytes": 1841,
+      "public_files": 3
+    },
+    {
+      "variant": "cs-ledger/python/golfed",
+      "source_bytes": 125,
+      "source_lines": 6,
+      "workspace_bytes": 1578,
+      "public_files": 3
+    },
+    {
+      "variant": "cs-ledger/python/no-implementation",
+      "source_bytes": 42,
+      "source_lines": 2,
+      "workspace_bytes": 1495,
+      "public_files": 3
+    },
+    {
+      "variant": "cs-ledger/python/plain",
+      "source_bytes": 261,
+      "source_lines": 8,
+      "workspace_bytes": 1714,
+      "public_files": 3
+    },
+    {
+      "variant": "cs-ledger/rust/golfed",
+      "source_bytes": 202,
+      "source_lines": 1,
+      "workspace_bytes": 1724,
+      "public_files": 3
+    },
+    {
+      "variant": "cs-ledger/rust/no-implementation",
+      "source_bytes": 43,
+      "source_lines": 3,
+      "workspace_bytes": 1565,
+      "public_files": 3
+    },
+    {
+      "variant": "cs-ledger/rust/plain",
+      "source_bytes": 335,
+      "source_lines": 9,
+      "workspace_bytes": 1857,
+      "public_files": 3
+    },
+    {
+      "variant": "cs-planner/c/golfed",
+      "source_bytes": 725,
+      "source_lines": 5,
+      "workspace_bytes": 1979,
+      "public_files": 3
+    },
+    {
+      "variant": "cs-planner/c/no-implementation",
+      "source_bytes": 100,
+      "source_lines": 7,
+      "workspace_bytes": 1354,
+      "public_files": 3
+    },
+    {
+      "variant": "cs-planner/c/plain",
+      "source_bytes": 1611,
+      "source_lines": 45,
+      "workspace_bytes": 2865,
+      "public_files": 3
+    },
+    {
+      "variant": "cs-planner/java/golfed",
+      "source_bytes": 668,
+      "source_lines": 1,
+      "workspace_bytes": 2416,
+      "public_files": 3
+    },
+    {
+      "variant": "cs-planner/java/no-implementation",
+      "source_bytes": 83,
+      "source_lines": 5,
+      "workspace_bytes": 1831,
+      "public_files": 3
+    },
+    {
+      "variant": "cs-planner/java/plain",
+      "source_bytes": 1797,
+      "source_lines": 49,
+      "workspace_bytes": 3545,
+      "public_files": 3
+    },
+    {
+      "variant": "cs-planner/javascript/golfed",
+      "source_bytes": 455,
+      "source_lines": 1,
+      "workspace_bytes": 1634,
+      "public_files": 3
+    },
+    {
+      "variant": "cs-planner/javascript/no-implementation",
+      "source_bytes": 47,
+      "source_lines": 3,
+      "workspace_bytes": 1226,
+      "public_files": 3
+    },
+    {
+      "variant": "cs-planner/javascript/plain",
+      "source_bytes": 1133,
+      "source_lines": 26,
+      "workspace_bytes": 2312,
+      "public_files": 3
+    },
+    {
+      "variant": "cs-planner/python/golfed",
+      "source_bytes": 381,
+      "source_lines": 15,
+      "workspace_bytes": 1479,
+      "public_files": 3
+    },
+    {
+      "variant": "cs-planner/python/no-implementation",
+      "source_bytes": 43,
+      "source_lines": 2,
+      "workspace_bytes": 1141,
+      "public_files": 3
+    },
+    {
+      "variant": "cs-planner/python/plain",
+      "source_bytes": 954,
+      "source_lines": 25,
+      "workspace_bytes": 2052,
+      "public_files": 3
+    },
+    {
+      "variant": "cs-planner/rust/golfed",
+      "source_bytes": 534,
+      "source_lines": 1,
+      "workspace_bytes": 1701,
+      "public_files": 3
+    },
+    {
+      "variant": "cs-planner/rust/no-implementation",
+      "source_bytes": 58,
+      "source_lines": 3,
+      "workspace_bytes": 1225,
+      "public_files": 3
+    },
+    {
+      "variant": "cs-planner/rust/plain",
+      "source_bytes": 1214,
+      "source_lines": 28,
+      "workspace_bytes": 2381,
+      "public_files": 3
+    },
+    {
+      "variant": "cs-policy/c/golfed",
+      "source_bytes": 384,
+      "source_lines": 3,
+      "workspace_bytes": 1857,
+      "public_files": 3
+    },
+    {
+      "variant": "cs-policy/c/no-implementation",
+      "source_bytes": 103,
+      "source_lines": 7,
+      "workspace_bytes": 1576,
+      "public_files": 3
+    },
+    {
+      "variant": "cs-policy/c/plain",
+      "source_bytes": 760,
+      "source_lines": 17,
+      "workspace_bytes": 2233,
+      "public_files": 3
+    },
+    {
+      "variant": "cs-policy/java/golfed",
+      "source_bytes": 356,
+      "source_lines": 1,
+      "workspace_bytes": 2321,
+      "public_files": 3
+    },
+    {
+      "variant": "cs-policy/java/no-implementation",
+      "source_bytes": 83,
+      "source_lines": 5,
+      "workspace_bytes": 2048,
+      "public_files": 3
+    },
+    {
+      "variant": "cs-policy/java/plain",
+      "source_bytes": 880,
+      "source_lines": 25,
+      "workspace_bytes": 2845,
+      "public_files": 3
+    },
+    {
+      "variant": "cs-policy/javascript/golfed",
+      "source_bytes": 241,
+      "source_lines": 1,
+      "workspace_bytes": 1637,
+      "public_files": 3
+    },
+    {
+      "variant": "cs-policy/javascript/no-implementation",
+      "source_bytes": 46,
+      "source_lines": 3,
+      "workspace_bytes": 1442,
+      "public_files": 3
+    },
+    {
+      "variant": "cs-policy/javascript/plain",
+      "source_bytes": 513,
+      "source_lines": 14,
+      "workspace_bytes": 1909,
+      "public_files": 3
+    },
+    {
+      "variant": "cs-policy/python/golfed",
+      "source_bytes": 196,
+      "source_lines": 8,
+      "workspace_bytes": 1511,
+      "public_files": 3
+    },
+    {
+      "variant": "cs-policy/python/no-implementation",
+      "source_bytes": 42,
+      "source_lines": 2,
+      "workspace_bytes": 1357,
+      "public_files": 3
+    },
+    {
+      "variant": "cs-policy/python/plain",
+      "source_bytes": 453,
+      "source_lines": 12,
+      "workspace_bytes": 1768,
+      "public_files": 3
+    },
+    {
+      "variant": "cs-policy/rust/golfed",
+      "source_bytes": 294,
+      "source_lines": 1,
+      "workspace_bytes": 1678,
+      "public_files": 3
+    },
+    {
+      "variant": "cs-policy/rust/no-implementation",
+      "source_bytes": 43,
+      "source_lines": 3,
+      "workspace_bytes": 1427,
+      "public_files": 3
+    },
+    {
+      "variant": "cs-policy/rust/plain",
+      "source_bytes": 644,
+      "source_lines": 15,
+      "workspace_bytes": 2028,
+      "public_files": 3
+    },
+    {
+      "variant": "cs-streaming/c/golfed",
+      "source_bytes": 616,
+      "source_lines": 5,
+      "workspace_bytes": 2338,
+      "public_files": 3
+    },
+    {
+      "variant": "cs-streaming/c/no-implementation",
+      "source_bytes": 100,
+      "source_lines": 7,
+      "workspace_bytes": 1822,
+      "public_files": 3
+    },
+    {
+      "variant": "cs-streaming/c/plain",
+      "source_bytes": 1358,
+      "source_lines": 40,
+      "workspace_bytes": 3080,
+      "public_files": 3
+    },
+    {
+      "variant": "cs-streaming/java/golfed",
+      "source_bytes": 546,
+      "source_lines": 1,
+      "workspace_bytes": 2762,
+      "public_files": 3
+    },
+    {
+      "variant": "cs-streaming/java/no-implementation",
+      "source_bytes": 83,
+      "source_lines": 5,
+      "workspace_bytes": 2299,
+      "public_files": 3
+    },
+    {
+      "variant": "cs-streaming/java/plain",
+      "source_bytes": 1254,
+      "source_lines": 36,
+      "workspace_bytes": 3470,
+      "public_files": 3
+    },
+    {
+      "variant": "cs-streaming/javascript/golfed",
+      "source_bytes": 250,
+      "source_lines": 1,
+      "workspace_bytes": 1897,
+      "public_files": 3
+    },
+    {
+      "variant": "cs-streaming/javascript/no-implementation",
+      "source_bytes": 47,
+      "source_lines": 3,
+      "workspace_bytes": 1694,
+      "public_files": 3
+    },
+    {
+      "variant": "cs-streaming/javascript/plain",
+      "source_bytes": 622,
+      "source_lines": 16,
+      "workspace_bytes": 2269,
+      "public_files": 3
+    },
+    {
+      "variant": "cs-streaming/python/golfed",
+      "source_bytes": 206,
+      "source_lines": 10,
+      "workspace_bytes": 1772,
+      "public_files": 3
+    },
+    {
+      "variant": "cs-streaming/python/no-implementation",
+      "source_bytes": 43,
+      "source_lines": 2,
+      "workspace_bytes": 1609,
+      "public_files": 3
+    },
+    {
+      "variant": "cs-streaming/python/plain",
+      "source_bytes": 520,
+      "source_lines": 15,
+      "workspace_bytes": 2086,
+      "public_files": 3
+    },
+    {
+      "variant": "cs-streaming/rust/golfed",
+      "source_bytes": 350,
+      "source_lines": 1,
+      "workspace_bytes": 1985,
+      "public_files": 3
+    },
+    {
+      "variant": "cs-streaming/rust/no-implementation",
+      "source_bytes": 58,
+      "source_lines": 3,
+      "workspace_bytes": 1693,
+      "public_files": 3
+    },
+    {
+      "variant": "cs-streaming/rust/plain",
+      "source_bytes": 777,
+      "source_lines": 19,
+      "workspace_bytes": 2412,
+      "public_files": 3
+    },
+    {
+      "variant": "cs-workflow/c/golfed",
+      "source_bytes": 751,
+      "source_lines": 5,
+      "workspace_bytes": 2339,
+      "public_files": 3
+    },
+    {
+      "variant": "cs-workflow/c/no-implementation",
+      "source_bytes": 100,
+      "source_lines": 7,
+      "workspace_bytes": 1688,
+      "public_files": 3
+    },
+    {
+      "variant": "cs-workflow/c/plain",
+      "source_bytes": 1395,
+      "source_lines": 36,
+      "workspace_bytes": 2983,
+      "public_files": 3
+    },
+    {
+      "variant": "cs-workflow/java/golfed",
+      "source_bytes": 687,
+      "source_lines": 1,
+      "workspace_bytes": 2769,
+      "public_files": 3
+    },
+    {
+      "variant": "cs-workflow/java/no-implementation",
+      "source_bytes": 83,
+      "source_lines": 5,
+      "workspace_bytes": 2165,
+      "public_files": 3
+    },
+    {
+      "variant": "cs-workflow/java/plain",
+      "source_bytes": 1493,
+      "source_lines": 41,
+      "workspace_bytes": 3575,
+      "public_files": 3
+    },
+    {
+      "variant": "cs-workflow/javascript/golfed",
+      "source_bytes": 373,
+      "source_lines": 1,
+      "workspace_bytes": 1886,
+      "public_files": 3
+    },
+    {
+      "variant": "cs-workflow/javascript/no-implementation",
+      "source_bytes": 47,
+      "source_lines": 3,
+      "workspace_bytes": 1560,
+      "public_files": 3
+    },
+    {
+      "variant": "cs-workflow/javascript/plain",
+      "source_bytes": 764,
+      "source_lines": 15,
+      "workspace_bytes": 2277,
+      "public_files": 3
+    },
+    {
+      "variant": "cs-workflow/python/golfed",
+      "source_bytes": 322,
+      "source_lines": 8,
+      "workspace_bytes": 1754,
+      "public_files": 3
+    },
+    {
+      "variant": "cs-workflow/python/no-implementation",
+      "source_bytes": 43,
+      "source_lines": 2,
+      "workspace_bytes": 1475,
+      "public_files": 3
+    },
+    {
+      "variant": "cs-workflow/python/plain",
+      "source_bytes": 677,
+      "source_lines": 15,
+      "workspace_bytes": 2109,
+      "public_files": 3
+    },
+    {
+      "variant": "cs-workflow/rust/golfed",
+      "source_bytes": 446,
+      "source_lines": 1,
+      "workspace_bytes": 1947,
+      "public_files": 3
+    },
+    {
+      "variant": "cs-workflow/rust/no-implementation",
+      "source_bytes": 58,
+      "source_lines": 3,
+      "workspace_bytes": 1559,
+      "public_files": 3
+    },
+    {
+      "variant": "cs-workflow/rust/plain",
+      "source_bytes": 885,
+      "source_lines": 21,
+      "workspace_bytes": 2386,
+      "public_files": 3
+    }
+  ],
+  "limitations": [
+    "This measures initial available public fixture bytes, not actual model context occupancy or token counts.",
+    "The fresh study has 200 distinct source variants reused across model, feedback and repetition coordinates; existing-source business variants are excluded.",
+    "Evaluator-only task case contents are parsed by Catalog but never materialized; only their manifest digest contributes to provenance."
+  ]
+}
